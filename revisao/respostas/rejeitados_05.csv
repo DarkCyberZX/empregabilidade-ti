@@ -1,0 +1,70 @@
+﻿id_exemplo;titulo;veredito;consultou_descricao;motivo;termo_para_regra
+catho-37711252;Planner;LIMITROFE;sim;"Coordena projetos, processos e sistemas de planejamento; SQL/Python; não é TI pura";
+solides-943052;Processo seletivo Chain Academy - 3a turma DF;TI;sim;Programa de entrada em TI (ServiceNow), exige lógica, JavaScript, APIs;chain academy
+gupy-12613142;Product Desginer Pleno;TI;sim;Product designer de produto digital: UX/UI, pesquisa e prototipação;product designer
+solides-748949;Product Design Sênior;TI;sim;Product designer de produto digital: UX/UI, pesquisa e prototipação;product designer
+gupy-11299480;Product Designer;TI;sim;Product designer de produto digital: UX/UI, pesquisa e prototipação;product designer
+gupy-12591766;Product Designer - Especialista I (Vaga afirmativa para pessoas com deficiência);TI;sim;Product designer de produto digital: UX/UI, pesquisa e prototipação;product designer
+gupy-12584079;Product Designer - Sênior;TI;sim;Product designer de produto digital: UX/UI, pesquisa e prototipação;product designer
+solides-922270;Product Designer JR;TI;sim;Product designer de produto digital: UX/UI, pesquisa e prototipação;product designer
+gupy-12394343;Product Designer Pleno;TI;sim;Product designer de produto digital: UX/UI, pesquisa e prototipação;product designer
+solides-937943;Product Designer Pleno - Joinville;TI;sim;Product designer de produto digital: UX/UI, pesquisa e prototipação;product designer
+gupy-11861747;Product Designer Sr;TI;sim;Product designer de produto digital: UX/UI, pesquisa e prototipação;product designer
+gupy-11710646;Product Designer Sr. (Temporário);TI;sim;Product designer de produto digital: UX/UI, pesquisa e prototipação;product designer
+gupy-12392692;Product Designer Sênior;TI;sim;Product designer de produto digital: UX/UI, pesquisa e prototipação;product designer
+gupy-12642354;Product Designer Sênior - Marketplace (Flapp Store);TI;sim;Product designer de produto digital: UX/UI, pesquisa e prototipação;product designer
+gupy-8861002;Product Designer Sênior | Afirmativa para Pessoas Pretas e Pardas;TI;sim;Product designer de produto digital: UX/UI, pesquisa e prototipação;product designer
+gupy-12755274;Product Designer Sênior | Remoto;TI;sim;Product designer de produto digital: UX/UI, pesquisa e prototipação;product designer
+gupy-2812382;Product Designer | Banco de Talentos;TI;sim;Product designer de produto digital: UX/UI, pesquisa e prototipação;product designer
+infojobs-12134161;Product Onwer Pleno;TI;sim;"Product owner com erro de grafia no título; anúncio sem descrição";product onwer
+gupy-12657073;Product Operations;LIMITROFE;sim;"Governança de produtos de crédito com backlog e squads; mais negócio que TI";product operations
+gupy-12490425;Product Ops II - Núcleo de Inovação e Melhoria | Grupo Autoglass;TI;sim;Product ops de produtos digitais: métricas, ritos, exige vivência como PO/PM;product ops
+gupy-12688458;Product Owner | Segmento Saúde | Formação em Enfermagem;TI;sim;"Product owner de produtos de dados em consultoria de dados; conduz ritos ágeis";product owner
+gupy-1000019072;Programador(a) Júnior – Automação Industrial;LIMITROFE;sim;Programador de automação industrial que mistura CLP/Ladder com C# e Python;
+solides-894985;PSE - Legal Engineer;LIMITROFE;sim;"Testa e valida saídas de IA e aplicativos de lawtech; mistura QA e operação";legal engineer
+infojobs-12027162;Quality Engineer Pleno - E-Commerce;TI;nao;"Quality engineer de software; mesmo anúncio da Catho descreve automação de testes";quality engineer
+catho-38448880;Quality Engineer Pleno Ecommerce;TI;sim;QA de software: testes automatizados web, mobile e APIs;quality engineer
+gupy-12279249;RiskOps Analyst (Threat-Intelligence);LIMITROFE;sim;"Antifraude com regras, análise de logs e automação de alertas; segurança digital";riskops
+gupy-11452764;SECURITY DELIVERY MANAGER;TI;sim;Segurança da informação: resposta a incidentes e análise forense;security delivery manager
+gupy-11565024;Senior Business Analyst;TI;sim;Analista de requisitos funcionais de software em empresa de tecnologia financeira;business analyst
+gupy-12615302;Senior Business Analyst (Analista Sênior de Negócios) - São Paulo;LIMITROFE;sim;"Trecho visível só institucional; requisitos citam 3 grupos de TI; conferir";business analyst
+gupy-12666975;Senior Marketing Data Analyst (Vaga afirmativa para PcD);LIMITROFE;sim;Análise de dados aplicada a marketing (marketing analytics & growth);marketing data analyst
+gupy-12774740;Senior System Administrator;TI;sim;Administração de servidores, hipervisores, monitoramento e backup;system administrator
+gupy-12670453;Senior System Analyst (4805);TI;sim;Analista de sistemas: requisitos e soluções de sistemas de seguros;system analyst
+infojobs-12098926;Senior Tableau Engineer;TI;sim;"Engenheiro de Tableau (BI); anúncio sem descrição, decidido pelo título";tableau
+infojobs-12044993;SOLUTIONS ENGINEER | REMOTE | LATAM;LIMITROFE;sim;"Solutions engineer sem descrição; pode ser pré-vendas ou implantação técnica";solutions engineer
+gupy-12465588;Sr Business Analyst;TI;sim;Analista de negócios que levanta requisitos e homologa software;business analyst
+solides-GEUehdDuoS;Sr. Product Designer;TI;sim;Product designer de produto digital: UX/UI, pesquisa e prototipação;product designer
+gupy-11743910;Staff Engineer;TI;sim;Engenharia de software sênior: arquitetura entre squads, RFCs, incidentes;staff engineer
+infojobs-12029329;SUPERVISOR ADM SETOR SUPORTE;TI;sim;"Lidera suporte e programação de software de gestão; distribui chamados e desenvolvimento";setor suporte
+infojobs-12135306;Supervisor De Automação Comercial | Santo André;TI;sim;Equipe de TI: supervisiona sistemas, software e equipamentos de automação comercial;automação comercial
+solides-904486;Supervisor de Delivery;TI;sim;Supervisiona projetos de infraestrutura de TI, GMUD e equipe técnica;supervisor de delivery
+gupy-12278315;Supervisor de Manufatura Digital;LIMITROFE;sim;Roadmap de manufatura digital: mistura digitalização e automação industrial;manufatura digital
+solides-847926;SUPERVISOR DE OPERAÇÕES DE SISTEMAS;TI;sim;Operação de infraestrutura on-premise e cloud, incidentes, DR e segurança;operações de sistemas
+catho-38166509;Supervisor de serviços de Infraestrutura de instalação de redes de cabeamento;LIMITROFE;sim;Supervisiona instalação de cabeamento estruturado e tomadas elétricas;cabeamento
+catho-38254876;Supervisor de Telecom;TI;sim;Supervisiona redes WAN/LAN, links e segurança da informação corporativos;supervisor de telecom
+catho-38452108;SUPERVISORA ADM SETOR SUPORTE;TI;sim;"Lidera suporte e programação de software de gestão; distribui chamados e desenvolvimento";setor suporte
+gupy-12159320;Supervisão de Suporte;LIMITROFE;sim;Gestão do time N1 de suporte de software para restaurantes;supervisão de suporte
+solides-423069;SUPORTE;TI;sim;Suporte a usuários de ERP com ajustes em relatórios, telas e regras;
+infojobs-12028441;Suporte - Fiscal/Contábil;LIMITROFE;sim;"Suporte a usuários de software contábil; exige conhecimento fiscal/contábil";suporte fiscal
+infojobs-12070352;Suporte - Folha;LIMITROFE;sim;"Suporte a usuários de software de folha; classificado como suporte técnico";suporte folha
+solides-938811;Suporte - Técnico;TI;sim;Suporte, configuração e personalização de sistema hospitalar em empresa de software;suporte - técnico
+solides-940341;Suporte - Técnico - (Cópia);TI;sim;Suporte, configuração e personalização de sistema hospitalar em empresa de software;suporte - técnico
+solides-940222;SUPORTE A CLIENTES - Presencial em São Sebastião do Paraíso/MG.;LIMITROFE;sim;"Suporte a clientes no uso de software; analisa problemas do sistema";suporte a clientes
+solides-841276;Suporte ao Cliente | Tecnologia (Chatbot & IA);LIMITROFE;sim;Suporte de plataforma de chatbot: investiga erros e reproduz falhas;suporte ao cliente
+infojobs-12068026;Suporte Ao Cliente-Sistema De Compras, Frotas, Licitações E Almoxarifado;LIMITROFE;sim;"Suporte a sistema de gestão em empresa de informática; sem descrição";suporte ao cliente-sistema
+catho-38434387;Suporte de Rede de Hardware de Impressoras;LIMITROFE;sim;Suporte técnico remoto de manutenção de impressoras;impressoras
+gupy-12645539;SUPORTE EM AUTOMAÇÃO PLATAFORMA ALTA PL;TI;sim;Automação de infraestrutura de TI: fluxos, provisionamento, IaC e IaaS;suporte em automação plataforma
+infojobs-11951412;Suporte Fiscal/Contábil Ou Folha De Pagamento;LIMITROFE;sim;"Suporte a clientes de software contábil (Domínio); exige conhecimento contábil";suporte fiscal/contábil
+infojobs-12137233;Suporte Folha De Pagamento (Soluções Domínio);LIMITROFE;sim;"Suporte a clientes de software de folha (Domínio); exige conhecimento de DP";suporte folha
+solides-939828;Suporte Interno;LIMITROFE;sim;Suporte técnico interno de provedor: roteadores, ONUs, monitoramento de rede;suporte interno
+solides-936749;Suporte Interno N2;LIMITROFE;sim;Suporte N2 de provedor: configura Mikrotik e hotspot para clientes;suporte interno n2
+solides-889550;Suporte telecom;TI;sim;Suporte N3 com Windows, Linux e redes internas, junto à equipe de TI;suporte telecom
+solides-940678;Suporte Tésnico;TI;sim;"Suporte técnico e treinamento de sistema ERP; título com erro de grafia";suporte tésnico
+solides-940819;Team Leader;TI;sim;Lidera equipe de TI: suporte, infraestrutura, redes e cloud;team leader
+solides-923731;Team Leader da Equipe de Suporte;LIMITROFE;sim;"Lidera suporte de empresa de software; perfil de atendimento e customer success";team leader da equipe de suporte
+gupy-12756441;Tech Manager (AGSCAN);TI;sim;Gestão técnica de squads de data science, backend, frontend e infraestrutura;tech manager
+gupy-11983961;Tech Manager em Dados (Foco em Anti-Fraude);TI;sim;"Gestão de time de cientistas e engenheiros de dados; modelos antifraude";tech manager
+gupy-12505085;Technical Support Analyst (After-Sales);LIMITROFE;sim;Suporte de equipamentos de rede GPON de fabricante para operadoras;technical support analyst
+gupy-12495692;TECNICO DE ATENDIMENTO N1;TI;sim;Suporte de microinformática N1: ITIL, Active Directory, Office 365, redes;técnico de atendimento n1
+catho-38214991;TECNICO DE CABEAMENTO DE REDES;LIMITROFE;sim;Cabeamento estruturado, racks e fibra, junto com elétrica e CFTV;cabeamento de redes

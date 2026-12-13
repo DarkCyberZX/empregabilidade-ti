@@ -1,15 +1,13 @@
 """
-Análise consolidada das vagas de TI: junta os catálogos das fontes, aplica o filtro de TI e o dicionário de
-competências, completa o nível de senioridade e remove as vagas repetidas entre plataformas.
+Análise consolidada das vagas de TI (coleta de 24/10/2026): junta os catálogos das quatro plataformas, aplica o filtro
+de TI e o dicionário de competências, completa o nível de senioridade e remove as vagas repetidas entre plataformas.
 
 Uso:
-    python analise_multifontes.py                       Gupy, Sólides e InfoJobs
-    python analise_multifontes.py --incluir-remotar     inclui a Remotar
-    python analise_multifontes.py --incluir-pequenas    inclui ProgramaThor, Trampos e GitHub
-    python analise_multifontes.py --excluir=infojobs    exclui uma ou mais fontes
+    python analise_multifontes.py                       Gupy, Sólides, InfoJobs e Catho
+    python analise_multifontes.py --excluir=catho       exclui uma ou mais fontes (análise de sensibilidade)
 
-Entrada: saida/catalogo_<fonte>.csv.gz
-Saída:   saida/vagas_ti_multifontes.xlsx e saida/multi_*.png
+Entrada: ../saida/coleta_2026-10-24/catalogo_<fonte>.csv.gz (catálogos coletados em 24/10/2026)
+Saída:   saida/vagas_ti_multifontes.xlsx e saida/multi_*.png (nesta pasta)
 """
 import importlib.util
 import re
@@ -24,12 +22,13 @@ import pandas as pd
 warnings.filterwarnings("ignore")
 AQUI = Path(__file__).parent
 SAIDA = AQUI / "saida"
+ENTRADA = AQUI.parent / "saida" / "coleta_2026-10-24"   # catálogos coletados em 24/10/2026
 _spec = importlib.util.spec_from_file_location("gupy", AQUI / "coleta_vagas_gupy.py")
 gupy = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(gupy)
 
 # a ordem define a prioridade na remoção de repetições
-FONTES_PRINCIPAIS = ["gupy", "solides", "infojobs"]
+FONTES_PRINCIPAIS = ["gupy", "solides", "infojobs", "catho"]
 # a Remotar republica vagas de outras plataformas e mantém anúncios já encerrados
 FONTES_REMOTAR = ["remotar"]
 # fontes com poucas vagas de TI
@@ -48,17 +47,41 @@ def sem_acento(t: str) -> str:
     return "".join(c for c in unicodedata.normalize("NFKD", t or "") if not unicodedata.combining(c))
 
 
+# Empresas não identificadas ("Empresa confidencial", "Cliente", "********"): o nome não distingue uma empresa da outra
+EMPRESA_NAO_IDENTIFICADA = re.compile(r"confiden|sigilo|^\s*cliente\s*$|^[\s*]+$|n[aã]o (?:informad|divulg)", re.I)
+MIN_CONTENCAO = 0.7   # fração das palavras da descrição menor presentes na maior para ser o mesmo anúncio
+
+
+def _norm(s) -> str:
+    return re.sub(r"[^a-z0-9]+", "", sem_acento(str(s)).lower().replace("(a)", ""))
+
+
+def empresa_identificada(empresa) -> bool:
+    return isinstance(empresa, str) and bool(empresa.strip()) and not EMPRESA_NAO_IDENTIFICADA.search(empresa)
+
+
 def chave_vaga(titulo, empresa) -> str | None:
-    if not isinstance(empresa, str) or not empresa.strip() or empresa.strip().lower() == "confidencial":
+    """Título e empresa normalizados; None quando a empresa não é identificada."""
+    if not empresa_identificada(empresa):
         return None
-    norm = lambda s: re.sub(r"[^a-z0-9]+", "", sem_acento(str(s)).lower().replace("(a)", ""))
-    return norm(titulo) + "|" + norm(empresa)
+    return _norm(titulo) + "|" + _norm(empresa)
+
+
+def _palavras(texto) -> set:
+    return set(re.findall(r"[a-zà-ú0-9#+]{3,}", str(texto or "").lower()))
+
+
+def contencao(a, b) -> float:
+    """Fração das palavras distintas da descrição menor que aparecem na maior (0 se uma delas é curta demais)."""
+    pa, pb = _palavras(a), _palavras(b)
+    menor = min(len(pa), len(pb))
+    return len(pa & pb) / menor if menor >= 15 else 0.0
 
 
 def carrega() -> tuple[pd.DataFrame, list[dict]]:
     partes, resumo = [], []
     for f in FONTES:
-        arq = SAIDA / f"catalogo_{f}.csv.gz"
+        arq = ENTRADA / f"catalogo_{f}.csv.gz"
         if not arq.exists():
             print(f"(sem {arq.name}; fonte pulada)")
             continue
@@ -146,10 +169,26 @@ def completa_nivel(df: pd.DataFrame) -> pd.DataFrame:
 
 
 def remove_duplicatas(df: pd.DataFrame) -> pd.DataFrame:
-    """Remove vagas repetidas entre plataformas (mesmo título e empresa), mantendo a fonte de maior prioridade."""
+    """Remove vagas repetidas entre plataformas, mantendo a fonte de maior prioridade.
+
+    Empresa identificada: mesmo título e mesma empresa. Empresa não identificada (confidencial): mesmo título e
+    descrições com o mesmo texto (contenção de palavras >= MIN_CONTENCAO), porque o nome não distingue as empresas.
+    Anúncios repetidos dentro da mesma plataforma são mantidos."""
     df = df.copy()
     df["_prio"] = df["fonte_arquivo"].map({f: i for i, f in enumerate(FONTES)})
     df["_chave"] = [chave_vaga(t, e) or f"id:{i}" for t, e, i in zip(df["name"], df["careerPageName"], df["id"])]
+    # empresas não identificadas: liga cada anúncio ao de maior prioridade com o mesmo título e o mesmo texto
+    sem = df[df["_chave"].str.startswith("id:")].assign(_t=lambda d: d["name"].map(_norm))
+    for _, g in sem.groupby("_t"):
+        if g["_prio"].nunique() < 2:
+            continue
+        g = g.sort_values("_prio")
+        for i in range(len(g)):
+            for j in range(i):
+                if (g["_prio"].iloc[j] < g["_prio"].iloc[i]
+                        and contencao(g["description"].iloc[i], g["description"].iloc[j]) >= MIN_CONTENCAO):
+                    df.at[g.index[i], "_chave"] = df.at[g.index[j], "_chave"]
+                    break
     fontes = df.groupby("_chave")["fonte"].agg(lambda s: "; ".join(sorted(set(s))))
     melhor = df.groupby("_chave")["_prio"].transform("min")
     df = df[df["_prio"] == melhor]
@@ -236,6 +275,16 @@ def main():
         uf.to_excel(w, sheet_name="uf", index=False)
     gupy.graficos(unicas, comp, prefixo="multi_", rotulo=f"{len(resumo)} fontes")
 
+    import json
+    resumo_json = {
+        "anuncios_coletados": int(len(catalogo)), "exterior_gupy": int(ti.attrs.get("exterior_gupy", 0)),
+        "ti_antes_das_repetidas": int(len(ti)), "repetidas_removidas": int(len(ti) - len(unicas)),
+        "ti_unicas": int(len(unicas)), "revisao": ti.attrs.get("revisao", {}),
+        "por_fonte": {r["fonte"]: {k: (None if pd.isna(v) else (int(v) if k != "%_ti_no_catalogo" else float(v)))
+                                   for k, v in r.items() if k != "fonte"} for r in res.to_dict("records")},
+    }
+    (SAIDA / "resumo_pipeline.json").write_text(json.dumps(resumo_json, ensure_ascii=False, indent=1), encoding="utf-8")
+    ti[["id", "fonte"]].assign(id=ti["id"].astype(str)).to_csv(SAIDA / "ids_ti_antes_das_repetidas.csv", index=False)
     print(res.to_string(index=False))
     print(f"\nVagas de TI únicas (todas as fontes): {len(unicas)}  |  duplicatas removidas: {len(ti) - len(unicas)}")
     print(kpis.to_string(index=False))

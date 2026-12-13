@@ -1,0 +1,1401 @@
+id_exemplo	anuncios	plataformas	grupos_ti_na_descricao	titulo
+catho-38813582	1	Catho	0	Carpinteiro de Segurança Coletiva
+solides-766796	1	Sólides	0	Caruaru - Enfermeiro, Técnico de enfermagem, Farmacêutico, Administrativo, T.I., Recepcionista, Manutenção, Auxiliares e Serviços Gerais
+gupy-12434145	1	Gupy	3	CAS | Analista Contábil PL - Foco em Agente de Dados (Preferencialmente pessoas negras ou pardas)
+gupy-11261659	1	Gupy	1	CAS | Analista de Gestão de Produtos SR - Foco em Consórcio
+gupy-12437289	1	Gupy	1	CAS | Analista de Operações de Produtos - Afirmativa para pessoas com deficiência
+gupy-12592451	1	Gupy	2	CAS | Analista de Prevenção a Fraudes SR - Foco em Monitoramento Onboarding Digital
+gupy-12453417	1	Gupy	3	CAS | Analista de Prevenção à Lavagem de Dinheiro SR
+gupy-12437860	1	Gupy	3	CAS | Analista de Riscos Tecnológicos SR
+gupy-11622269	1	Gupy	0	Category & Product Coordinator - International Distributors Markets
+infojobs-11963315	3	Catho/InfoJobs	0	CHAPEIRO PARA REDE DE PADARIA ARTESANAL INAUGURAÇÃO UNIDADE VILA MADALENA - ZO
+gupy-12648199	1	Gupy	0	Chefe Atendimento - Produtos e Serviços Financeiros
+gupy-12670832	1	Gupy	0	Chefe Atendimento Produtos Financeiros - Loja Capão Redondo-SP
+solides-921314	1	Sólides	0	Chefe de diagnóstico (Piloto de Teste) - Hyundai Uberlândia/MG
+infojobs-11881841	2	Catho/InfoJobs	0	Chefe De Seção - Assaí Digital
+gupy-12747007	1	Gupy	1	Chefe de Seção B INS - Programação
+infojobs-12029909	2	Catho/InfoJobs	0	Chief Product Officer (CPO) #1067
+infojobs-12035526	2	Catho/InfoJobs	0	Closer (Lure Digital)
+solides-665546	1	Sólides	0	Closer - Group Digital
+infojobs-12093653	1	InfoJobs	0	Closer Com Experiência - Expansão De Rede
+infojobs-11857788	1	InfoJobs	0	Closer Comercial (PJ) Venda Software - Híbrido
+catho-37930479	1	Catho	0	Closer Consultivo - Vendas Estratégicas em Marketing Digital
+solides-810478	1	Sólides	0	Closer de Vendas Pleno - Vaga em Agência de Marketing Digital
+solides-939242	1	Sólides	0	Closer de Vendas – Agência de Marketing Digital
+catho-37831399	1	Catho	0	closer digital
+catho-38334910	1	Catho	0	Closer Interno e Atendimento Digital - República, SP Envie uma mensagem para [telefone]
+infojobs-11998411	1	InfoJobs	0	Closer Interno E Atendimento Digital – República, SP Envie Uma Mensagem Para (11)92194-8740
+solides-911846	1	Sólides	0	CLOSER l VENDAS NO DIGITAL l 100% REMOTO
+catho-37748962	1	Catho	0	CLOSER NA ÁREA DIGITAL
+solides-918931	1	Sólides	0	Closer PJ| Ventas no Digital | ESPAÑOL FLUIDO ES NECESARIO l 100% REMOTO
+catho-38663836	1	Catho	0	Closer | Digitalmap Marketing
+gupy-12636823	1	Gupy	0	Colaborador de produtos financeiros.
+catho-38916871	1	Catho	0	COLETORA DE DADOS/AUDITORIA
+catho-38872009	1	Catho	0	COLORISTA - REDE DE SALÕES DE BELEZA | JARDINS (ZONA OESTE)
+infojobs-12126996	1	InfoJobs	0	COLORISTA – REDE DE SALÕES DE BELEZA | JARDINS (ZONA OESTE)
+infojobs-12085390	6	Catho/InfoJobs	0	Colsultor De Vendas De Segurança
+solides-429395	1	Sólides	0	COMERCIAL (VENDAS)/ EMPRESA DE SEGURANÇA
+solides-511444	1	Sólides	0	Comercial teste
+gupy-11540530	1	Gupy	1	Compliance Analyst
+gupy-12442267	1	Gupy	4	Comprador - Inbetta - Esteio / RS
+infojobs-12097263	2	Catho/InfoJobs	0	Comprador De Brindes E Produtos Para Personalização
+infojobs-12021535	1	InfoJobs	0	Comprador De Mídia Sênior - Google Ads - Rede De Pesquisa
+gupy-12772230	1	Gupy	0	Comprador Sr de Tecnologia
+solides-940744	1	Sólides	1	Comprador Sênior - Instalações e Infraestrutura - PE l MDNE
+catho-38919825	1	Catho	1	Comprador(a) de Produtos Alimenticios Itu SP
+infojobs-12136381	1	InfoJobs	0	Comprador(A) De Produtos Alimenticios| Itu - SP
+gupy-12706807	1	Gupy	1	Comprador(a) Júnior - TI - Jd. Paulista (578012/578013)
+catho-37717900	1	Catho	1	Compradora de produtos quimicos
+solides-929163	1	Sólides	0	Comunicador(a) Social - OBRAS DE INFRAESTRUTURA
+gupy-12482387	1	Gupy	0	Conasa Infraestrutura | Analista Contábil
+gupy-12699737	1	Gupy	0	Conasa Infraestrutura | Analista Fiscal
+gupy-11900469	1	Gupy	0	CONFERENTE DE PRODUTO LOJA GUARAPUAVA
+gupy-12319239	1	Gupy	0	CONFERENTE DE PRODUTO LOJA JOINVILLE NORTE
+catho-38944366	1	Catho	0	Consierge Digital
+catho-38462030	1	Catho	3	Consultor
+catho-38028986	1	Catho	0	Consultor (a) Comercial B2B - Software - PJ
+gupy-11170436	1	Gupy	3	Consultor (a) de Pricing (Rede Hospitalar)
+catho-38016385	1	Catho	0	Consultor (a) de vendas de Produtos Médicos - Barueri -SP
+solides-863732	1	Sólides	0	Consultor (a) de Vendas de Soluções ERP
+gupy-4778834	1	Gupy	1	Consultor (a) de Vendas técnicas em sistemas de esquadrias de alto padrão
+solides-806882	1	Sólides	0	Consultor Comecial de Vendas de Software - RECIFE
+infojobs-12003174	1	InfoJobs	0	Consultor Comercial - Executivo Comercial B2B – Soluções De TI & Cloud
+catho-37927647	1	Catho	1	Consultor Comercial - REDE DE INFRA TI
+solides-897588	1	Sólides	0	Consultor Comercial - Segurança Eletrônica
+infojobs-11927320	1	InfoJobs	0	Consultor Comercial - Tecnologia
+solides-828569	1	Sólides	0	CONSULTOR COMERCIAL - UNOPAR REDE GP MONTES CLAROS
+infojobs-11975573	1	InfoJobs	0	Consultor Comercial - Venda De Cursos – Atendimento Digital
+infojobs-12131658	1	InfoJobs	0	CONSULTOR COMERCIAL - Venda De Software
+infojobs-12048155	1	InfoJobs	0	CONSULTOR COMERCIAL - Vendas De Software Para Varejo E Indústrias De Confecções
+solides-874665	1	Sólides	0	Consultor Comercial de Produtos Financeiros - Almenara/MG
+solides-808425	1	Sólides	0	Consultor Comercial de Produtos Financeiros - Araçatuba/SP
+solides-874709	1	Sólides	0	Consultor Comercial de Produtos Financeiros - Araçuaí/MG
+solides-615078	1	Sólides	0	Consultor Comercial de Produtos Financeiros - Belo Horizonte/MG e Região Metropolitana
+solides-794948	1	Sólides	0	Consultor Comercial de Produtos Financeiros - Cabo Frio/RJ
+solides-794955	1	Sólides	0	Consultor Comercial de Produtos Financeiros - Cachoeiro do Itapemirim/ES
+solides-906904	1	Sólides	0	Consultor Comercial de Produtos Financeiros - Corumbá/MS
+solides-738118	1	Sólides	0	Consultor Comercial de Produtos Financeiros - Cuiabá/MT
+solides-738119	1	Sólides	0	Consultor Comercial de Produtos Financeiros - Cáceres/MT
+solides-931451	1	Sólides	0	Consultor Comercial de Produtos Financeiros - Estado de Goiás
+solides-882346	1	Sólides	0	Consultor Comercial de Produtos Financeiros - Formosa/GO
+solides-878110	1	Sólides	0	Consultor Comercial de Produtos Financeiros - Goiânia/GO e Anápolis/GO
+solides-773264	1	Sólides	0	Consultor Comercial de Produtos Financeiros - Governador Valadares/MG
+solides-773259	1	Sólides	0	Consultor Comercial de Produtos Financeiros - Guanhães/MG
+solides-677181	1	Sólides	0	Consultor Comercial de Produtos Financeiros - João Monlevade/MG e Itabira/MG
+solides-749388	1	Sólides	0	Consultor Comercial de Produtos Financeiros - Juiz de Fora/MG
+solides-906918	1	Sólides	0	Consultor Comercial de Produtos Financeiros - Lucas do Rio Verde/MT e Nova Ubiratã/MT
+solides-794949	1	Sólides	0	Consultor Comercial de Produtos Financeiros - Niterói/RJ
+solides-794942	1	Sólides	0	Consultor Comercial de Produtos Financeiros - Nova Friburgo/RJ
+solides-794936	1	Sólides	0	Consultor Comercial de Produtos Financeiros - Petrópolis/RJ
+solides-906894	1	Sólides	0	Consultor Comercial de Produtos Financeiros - Ponta Porã/MS
+solides-738131	1	Sólides	0	Consultor Comercial de Produtos Financeiros - Sapezal/MT
+solides-906912	1	Sólides	0	Consultor Comercial de Produtos Financeiros - Sinop/MT e Sorriso/MT
+solides-906903	1	Sólides	0	Consultor Comercial de Produtos Financeiros - São Gabriel do Oeste/MS
+solides-738124	1	Sólides	0	Consultor Comercial de Produtos Financeiros - Tangará da Serra/MT
+solides-773271	1	Sólides	0	Consultor Comercial de Produtos Financeiros - Teófilo Otoni/MG
+solides-894062	1	Sólides	0	Consultor Comercial de Produtos Financeiros - Ubá/MG, Ponte Nova/MG e Viçosa/MG
+solides-882347	1	Sólides	0	Consultor Comercial de Produtos Financeiros - Vila Propício/GO
+solides-794950	1	Sólides	0	Consultor Comercial de Produtos Financeiros - Vitória/ES
+solides-906920	1	Sólides	0	Consultor Comercial de Produtos Financeiros - Água Boa/MT e Canarana/MT
+infojobs-12020714	12	Catho/InfoJobs	0	Consultor Comercial De Segurança
+solides-786841	2	Catho/Sólides	1	Consultor Comercial de TI
+gupy-12719317	3	Catho/Gupy	1	Consultor Comercial Digital
+solides-9581	1	Sólides	1	Consultor Comercial Especialista De Produtos
+infojobs-12151424	2	Catho/InfoJobs	0	Consultor Comercial Home Office | Wise Up Canal Digital #3
+solides-738729	1	Sólides	0	Consultor Comercial IA
+catho-38044073	1	Catho	1	Consultor Comercial na aréa de TI- AM SP
+catho-38721440	1	Catho	0	Consultor comercial técnico - bess e sistemas híbridos
+infojobs-12107713	2	Catho/InfoJobs	0	Consultor Comercial Técnico Externo - Produtos Químicos - Porto Alegre/RS
+infojobs-12090984	1	InfoJobs	0	CONSULTOR COMERCIAL TÉCNICO — BESS E SISTEMAS HÍBRIDOS
+catho-38323604	1	Catho	0	Consultor Comercial | Educação e Desenvolvimento Cognitivo
+catho-38722632	1	Catho	0	Consultor Comercial | Produtos Bancários | Centro de São Paulo
+infojobs-12137307	2	Catho/InfoJobs	0	CONSULTOR COMERCIAL | PRODUTOS FINANCEIROS (ZONA SUL, SP)
+gupy-12776606	1	Gupy	0	Consultor CRM :: Produtos Fintech :: São Paulo - Eco Berrini
+infojobs-12055238	2	Catho/InfoJobs	1	Consultor Da Qualidade (Segurança De Alimentos
+infojobs-11875262	1	InfoJobs	0	Consultor De Atendimento - Ativo De Vendas Produtos Digitais
+infojobs-12041123	1	InfoJobs	0	Consultor De Atendimento - Ativo De Vendas Produtos Digitais - 5X2
+catho-38549125	6	Catho	0	Consultor de Atendimento - ECommerce e Plataforma Digital
+catho-37655694	1	Catho	0	Consultor de Atendimento - Suporte App de Streaming Bilíngue - VL PRUDENTE SP
+catho-37787132	1	Catho	0	Consultor de Atendimento Ativo de Vendas Produtos Digitais (Exclusiva PcD)
+catho-38516990	1	Catho	0	Consultor de Atendimento Ativo de Vendas Produtos Digitais 5x2
+infojobs-12102044	2	Catho/InfoJobs	1	Consultor De Atendimento Digital
+infojobs-12134409	1	InfoJobs	0	Consultor De Atendimento Digital - Barra Da Tijuca
+catho-38917070	1	Catho	0	Consultor de Atendimento Digital Receptivo
+infojobs-12111819	1	InfoJobs	0	Consultor De Atendimento – E-Commerce E Plataforma Digital
+catho-37717771	1	Catho	1	Consultor de Credenciamento de Rede (Serra Sede)
+catho-37708414	1	Catho	1	Consultor de Credenciamento de Rede (SP)
+catho-37717885	1	Catho	1	Consultor de Credenciamento de Rede (Vila Velha)
+infojobs-12130401	1	InfoJobs	0	CONSULTOR DE DESENVOLVIMENTO
+gupy-12481467	1	Gupy	0	Consultor de Desenvolvimento - Unidades Japonês
+solides-900530	1	Sólides	0	CONSULTOR DE DESENVOLVIMENTO COMERCIAL
+catho-37453381	1	Catho	0	Consultor de Desenvolvimento de Negócios Sênior (B2B)
+gupy-11565275	1	Gupy	0	Consultor de Desenvolvimento Imobiliário | Legalização | São Paulo
+gupy-12749774	1	Gupy	0	Consultor de Desenvolvimento Imobiliário | Novos negócios | Recife
+gupy-12701191	1	Gupy	0	Consultor de Desenvolvimento Imobiliário | Novos Negócios | São Paulo
+catho-38836882	1	Catho	1	Consultor de Engenharia - GIS & Planejamento de Redes Móveis
+solides-931133	1	Sólides	0	Consultor de expansão de infraestrutura de telecomunicações
+solides-934756	1	Sólides	1	CONSULTOR DE FRANQUIAS (Rede Bem Drogarias | Vaga Remota)
+catho-38753445	1	Catho	1	Consultor de Franquias Rede Bem Drogarias
+infojobs-12124061	2	Catho/InfoJobs	3	Consultor De Implantação Traniee | Nova Lima - MG
+infojobs-12072296	12	Catho/InfoJobs	0	Consultor De Manutenção De Rede
+gupy-12736351	1	Gupy	1	CONSULTOR DE NEGOCIOS DIGITAL
+gupy-12574276	1	Gupy	0	Consultor de Negócios Rede Urbano - Região Araxá/Pato de Minas
+solides-765068	1	Sólides	3	Consultor de Processos de Negócio - BPC
+catho-38467708	1	Catho	0	Consultor de Produto Tributário JR / Pleno
+gupy-12675542	3	Catho/Gupy/InfoJobs	1	Consultor de Produtos
+catho-38754417	1	Catho	0	Consultor de Produtos - Arapiraca.
+infojobs-12004551	2	Catho/InfoJobs	0	Consultor De Produtos - Baixada Fluminense
+catho-38831655	1	Catho	0	Consultor de Produtos - Campo Grande
+infojobs-12044062	2	Catho/InfoJobs	0	Consultor De Produtos - João Pessoa E Campina Grande.
+catho-38754421	1	Catho	0	Consultor de Produtos - Recife, Jaboatão, Paulista, Olinda e Camaragibe.
+infojobs-12014869	2	Catho/InfoJobs	0	Consultor De Produtos - Zona Norte
+solides-yM71AdNzkO	1	Sólides	0	CONSULTOR DE PROJETOS DE SEGURANÇA ELETRÔNICA
+infojobs-11895096	1	InfoJobs	0	Consultor De Pré-Venda - Profissional Atuará Com Pré Vendedor (A) E Suporte Comercial
+gupy-12612184	1	Gupy	0	Consultor de Rede de Revendas Interno
+catho-37717738	1	Catho	1	Consultor de Relacionamento de Rede (Laranjeiras/Serra)
+catho-37717760	1	Catho	1	Consultor de Relacionamento de Rede (Serra Sede)
+catho-37708441	1	Catho	1	Consultor de Relacionamento de Rede (SP)
+catho-37717904	1	Catho	1	Consultor de Relacionamento de Rede (Vila Velha)
+gupy-12744365	1	Gupy	0	Consultor de Segurança
+gupy-12777602	1	Gupy	1	Consultor de Segurança (Redes Telemáticas SDWAN) - Remoto
+catho-38812963	1	Catho	0	Consultor de Segurança Alimentar
+catho-38635158	1	Catho	0	Consultor de Segurança do Trabalho
+gupy-11970806	1	Gupy	0	Consultor de Segurança Pleno
+infojobs-12101116	2	Catho/InfoJobs	0	Consultor De Serviços E Vendas De Softwares
+catho-38753514	1	Catho	0	Consultor de serviços e vendas de softwares 5x2
+infojobs-12101338	1	InfoJobs	0	Consultor De Serviços E Vendas De Softwares | 5X2
+infojobs-11871486	2	Catho/InfoJobs	1	Consultor De Tecnologia Para Contabilidade
+gupy-12508762	1	Gupy	2	CONSULTOR DE TREINAMENTO & DESENVOLVIMENTO
+solides-47277	1	Sólides	0	Consultor de Treinamento e Desenvolvimento
+infojobs-12118534	2	Catho/InfoJobs	1	Consultor De Treinamento/Suporte
+infojobs-12041993	1	InfoJobs	0	Consultor De Venda Digital - Com CNH - Com Cnh
+gupy-12496660	2	Gupy	0	Consultor de Vendas - Digital
+solides-879092	1	Sólides	0	Consultor de Vendas - Operação Digital
+infojobs-11886733	1	InfoJobs	0	Consultor De Vendas - Produtos Bancarios E Emprestimos
+infojobs-12051076	2	InfoJobs	0	Consultor De Vendas - Produtos Financeiros
+catho-38933649	1	Catho	0	Consultor de Vendas - Produtos Financeiros - Ipatinga/MG
+catho-38933681	1	Catho	0	Consultor de Vendas - Produtos Financeiros - Uberlândia/MG
+solides-934279	1	Sólides	0	Consultor de Vendas - Segurança Eletrônica
+solides-888827	1	Sólides	1	CONSULTOR DE VENDAS - SISTEMAS (GOIÂNIA)
+infojobs-11954672	1	InfoJobs	0	Consultor De Vendas Corporativas - Tecnologia
+catho-37895544	1	Catho	0	CONSULTOR DE VENDAS DE INFORMATICA
+infojobs-12085388	3	Catho/InfoJobs	0	Consultor De Vendas De Segurança
+infojobs-12043821	2	Catho/InfoJobs	0	Consultor De Vendas De Software
+solides-898212	1	Sólides	0	Consultor de Vendas de Software / SDR
+solides-927538	1	Sólides	0	CONSULTOR DE VENDAS DIGITAL
+solides-845665	1	Sólides	0	Consultor de Vendas Digital - Ariquemes/RO
+solides-925793	1	Sólides	0	CONSULTOR DE VENDAS DIGITAL - TELEVENDAS | SÃO LUÍS (RP 261.26)
+solides-920275	1	Sólides	1	Consultor de Vendas I (Serviços de transporte de produtos químicos)
+catho-37940337	2	Catho	0	Consultor de Vendas Imobiliárias - Digital | Butantã - SP
+infojobs-11927185	1	InfoJobs	0	Consultor De Vendas Imobiliárias - Digital | Butantã - SP | 100% Comissionado
+infojobs-11910177	1	InfoJobs	0	Consultor De Vendas Internas - Produto Financeiro
+solides-860245	1	Sólides	0	Consultor de Vendas Internas - Produtos de Refrigeração
+infojobs-12124220	1	InfoJobs	0	Consultor De Vendas Internas - Produtos De Tecnologia
+infojobs-11976890	1	InfoJobs	0	Consultor De Vendas Internas - Tecnologia
+gupy-12288554	1	Gupy	1	Consultor de Vendas Pleno - Automação Comercial (TEF)
+catho-38117154	1	Catho	0	Consultor de vendas presencial - Produtos Apple
+infojobs-12114354	4	InfoJobs	0	Consultor De Vendas Tecnologia (Motorizado) - Vitória/ES
+catho-38820115	4	Catho	0	Consultor de Vendas Tecnologia (Motorizado) Vitória/ES
+infojobs-12144538	1	InfoJobs	0	Consultor De Vendas Tecnologia - Blumenau/SC
+catho-38947306	1	Catho	0	Consultor de Vendas Tecnologia Blumenau/SC
+catho-38220019	1	Catho	1	Consultor de Vendas Técnicas - Metrologia e Ensaios Não Destrutivos (Produtos)
+catho-38555668	1	Catho	0	Consultor de Vendas Técnicas Automação Industrial
+catho-38555363	1	Catho	0	Consultor de Vendas Técnicas-Hidráulica e Automação Industrial
+gupy-12734197	1	Gupy	1	CONSULTOR DE VENDAS TÉCNICO - COM EXPERIÊNCIA NO SEGMENTO DE SUBLIMAÇÃO E IMPRESSÃO DIGITAL
+infojobs-11918714	2	Catho/InfoJobs	0	Consultor De Vendas Web
+infojobs-12014839	3	Catho/InfoJobs	0	Consultor De Vendas | Produtos Bancários | Santos| SP
+infojobs-12139388	1	InfoJobs	0	Consultor De Vendas – Produtos Financeiros - Ipatinga/MG
+infojobs-12139276	1	InfoJobs	0	Consultor De Vendas – Produtos Financeiros - Uberlândia/MG
+gupy-12533292	1	Gupy	1	Consultor Desenvolvimento Humano e Organizacional PL - Corporativo
+gupy-11879119	1	Gupy	1	Consultor Desenvolvimento Humano e Organizacional SR - Corporativo
+solides-924560	1	Sólides	3	CONSULTOR DFe
+catho-37170152	1	Catho	0	Consultor Digital
+infojobs-12001440	1	InfoJobs	0	Consultor Digital - Construtora
+gupy-12595995	1	Gupy	1	Consultor Digital Linha Amarela - Passo Fundo
+infojobs-12135282	1	InfoJobs	0	Consultor Digital Receptivo
+catho-37957616	3	Catho	1	Consultor e Instrutor Autodesk - Infraestrutura
+solides-732814	1	Sólides	0	Consultor em Cultura de Segurança
+solides-866314	1	Sólides	0	Consultor em Cultura de Segurança Pleno
+solides-787204	1	Sólides	0	Consultor em Cultura de Segurança Senior
+catho-37795814	1	Catho	1	Consultor em sistema de gestão comercial ERP
+solides-SGkyCxppU2	1	Sólides	0	CONSULTOR ESPECIALISTA EM ENERGIA SOLAR E AUTOMAÇÃO
+gupy-12688436	1	Gupy	4	CONSULTOR ESPECIALISTA EM TESTES
+gupy-12688442	1	Gupy	3	CONSULTOR ESPECIALISTA EM TESTES (001805)
+solides-IRaYHeW7Kn	1	Sólides	0	CONSULTOR ESTRATÉGICO DE AGRICULTURA DIGITAL
+solides-629960	1	Sólides	0	Consultor Externo — Rede de Clínicas Odontológicas
+gupy-12058179	2	Gupy	3	Consultor Financeiro
+catho-37685137	1	Catho	2	Consultor funcional totvs protheus - módulo compras
+solides-740154	2	Catho/Sólides	2	Consultor HCM - Sistema SENIOR
+catho-38508235	1	Catho	0	Consultor Imobiliário Digital - Alto Padrão
+gupy-12533326	1	Gupy	5	CONSULTOR MARKETING - ANALYTIC
+gupy-12438198	1	Gupy	1	Consultor Rede de Revendas
+gupy-12760449	1	Gupy	0	Consultor RH - Entrevista Ativa - TESTE
+solides-WFVFRQxdQm	1	Sólides	5	CONSULTOR RM
+catho-37700378	1	Catho	1	Consultor Sr de Desenvolvimento de Negócios - Segurança Eletrônica
+gupy-12392859	1	Gupy	2	Consultor Técnico - Sistemas Thomson (Taxone / DFE)
+infojobs-11986300	1	InfoJobs	0	Consultor Validação Qualificação - Consultor De Validação Qualificação De Equipamentos E Sistemas
+gupy-12763218	1	Gupy	2	Consultor Zendesk CX e Automação Pleno
+solides-930041	2	Catho/Sólides	0	CONSULTOR(A) COMERCIAL (Rede Bem | Aracaju, SE)
+gupy-12042264	1	Gupy	0	CONSULTOR(A) COMERCIAL - SUPORTE (FLAMBOYANT/JAÓ)
+gupy-12571299	1	Gupy	1	Consultor(a) Comercial de Produtos - Soluções para Alugar
+infojobs-12140014	1	InfoJobs	0	Consultor(A) Comercial – PJ | Híbrido | Tecnologia Educacional
+gupy-12422326	1	Gupy	0	Consultor(a) de Desenvolvimento de Mercado - Araxá ou Ibiá/MG
+gupy-12422335	1	Gupy	0	Consultor(a) de Desenvolvimento de Mercado - Patos de Minas ou São Gotardo/MG
+gupy-12420021	1	Gupy	0	Consultor(a) de Desenvolvimento de Mercado - Uberlândia ou Uberaba/MG
+catho-37689093	1	Catho	0	CONSULTOR(A) DE DESENVOLVIMENTO DE NEGÓCIOS B2B
+gupy-12501251	1	Gupy	1	Consultor(a) de Desenvolvimento Organizacional - HR Business Partner
+gupy-12739353	1	Gupy	5	CONSULTOR(A) DE ESTRATÉGIA
+gupy-12764817	1	Gupy	3	Consultor(a) de Implantação - Setor Financeiro
+gupy-12765086	1	Gupy	3	Consultor(a) de Implantação - Setor Logístico
+gupy-12763889	1	Gupy	3	Consultor(a) de Implantação - Setor Público
+solides-936879	1	Sólides	0	CONSULTOR(A) DE LOJA DIGITAL - IG SHOPPING
+infojobs-12096270	2	Catho/InfoJobs	0	Consultor(A) De Maquiagem - REDE Araxá
+infojobs-12109185	2	Catho/InfoJobs	0	Consultor(A) De Maquiagem - REDE Uberlândia II
+solides-916646	1	Sólides	1	Consultor(a) de Marketing Digital
+gupy-12768919	1	Gupy	1	Consultor(a) de Negócios - Rede Urbano | Brasília (DF)
+catho-37822349	1	Catho	0	Consultor(a) de Negócios | Desenvolva sua Carreira Comercial
+gupy-12754654	1	Gupy	1	Consultor(a) de Produto Pl - Área Contabilidade Pública
+gupy-12319479	1	Gupy	1	Consultor(a) de Produto Pl - Área Suprimentos
+gupy-12650058	1	Gupy	1	Consultor(a) de Produto Pl – Área Financeiro
+gupy-12602938	1	Gupy	1	Consultor(a) de Produto Sr - Área Contabilidade Pública
+gupy-12611130	1	Gupy	1	Consultor(a) de Produto Sr - Área Suprimentos
+infojobs-11844020	1	InfoJobs	0	Consultor(A) De Produtos E Serviços Financeiros
+catho-38829258	1	Catho	0	Consultor(a) de Televendas Ativo - Produtos Médico-Hospitalares
+infojobs-11699556	1	InfoJobs	0	Consultor(A) De Vendas (Produtos Financeiros) - Americana Shopping
+infojobs-11963410	1	InfoJobs	0	Consultor(A) De Vendas - Especialista Em Produtos Apple
+catho-38937560	1	Catho	0	Consultor(a) de Vendas - Produto Consórcio - Belo Horizonte (MG)
+catho-38940355	1	Catho	0	Consultor(a) de Vendas - Produto Consórcio - Goiania (GO)
+catho-38937512	1	Catho	0	Consultor(a) de Vendas - Produto Consórcio - Uberlândia (MG)
+infojobs-11695563	1	InfoJobs	0	Consultor(A) De Vendas - PRODUTOS FINANCEIROS
+infojobs-12029406	1	InfoJobs	0	Consultor(A) De Vendas - Sistema De Automaçao
+catho-38606102	1	Catho	0	Consultor(a) de Vendas Corporativas B2B - Tecnologia
+solides-934255	1	Sólides	0	CONSULTOR(A) DE VENDAS DE PRODUTOS FINANCEIROS - LIBERDADE SP
+gupy-12435981	1	Gupy	1	Consultor(a) de Vendas Digital
+solides-662072	1	Sólides	0	Consultor(a) de Vendas Digital - O Boticário | São Luís/MA
+solides-942282	1	Sólides	0	Consultor(a) de Vendas Digital - SDR
+solides-776557	1	Sólides	0	Consultor(a) de Vendas PJ | Multiprodutos (Seguros)
+catho-36964244	1	Catho	0	Consultor(a) de vendas produtos financeiros
+catho-38866620	4	Catho	0	Consultor(a) de Vendas Rede Ótica Premium
+infojobs-11850004	2	Catho/InfoJobs	0	Consultor(A) De Vendas | Loja De Colchões E Produtos Para Descanso
+catho-38423862	1	Catho	0	Consultor(a) de Vendas | PC & Tecnologia- República, SP Envie uma mensagem para [telefone]
+infojobs-12019133	1	InfoJobs	0	Consultor(A) De Vendas | PC & Tecnologia– República, SP Envie Uma Mensagem Para (11)92194-8740
+infojobs-12126960	4	InfoJobs	0	Consultor(A) De Vendas | Rede Ótica Premium
+catho-37618401	1	Catho	0	CONSULTOR(A) DE VENDAS | TECNOLOGIA E INFORMÁTICA
+infojobs-12140515	1	InfoJobs	0	Consultor(A) De Vendas – Produto Consórcio - Belo Horizonte (MG)
+infojobs-12141900	1	InfoJobs	0	Consultor(A) De Vendas – Produto Consórcio - Goiania (GO)
+infojobs-12140717	1	InfoJobs	0	Consultor(A) De Vendas – Produto Consórcio - Uberlândia (MG)
+infojobs-11898192	2	Catho/InfoJobs	0	Consultor(A) Técnico Em Segurança Do Trabalho
+gupy-12468989	1	Gupy	1	Consultor/a de Implantação e Suporte - Porto Alegre (Presencial)
+gupy-12093022	1	Gupy	0	Consultora (or) de Desenvolvimento Comercial
+infojobs-11795163	1	InfoJobs	0	CONSULTORA DE ATENDIMENTO DIGITAL
+infojobs-11867572	1	InfoJobs	0	Consultora De Atendimento E Sistema - ATENDIMENTO
+catho-38536526	1	Catho	0	Consultora de expansão e relacionamento com rede credenciada
+catho-38812999	1	Catho	0	Consultora de Segurança Alimentar
+solides-34054	1	Sólides	0	Consultora de Vendas - Teste
+catho-38753350	1	Catho	0	Consultora de Vendas Ativas e Indicações - Produto Digital
+catho-38818028	2	Catho	0	Consultora de Vendas de Produtos e Serviços - Varejo
+infojobs-12108332	1	InfoJobs	0	Consultora De Vendas De Produtos E Serviços – Varejo
+solides-860148	1	Sólides	0	Consultora de Vendas Digital - O Boticário - São José do Rio Preto/SP
+gupy-11679972	1	Gupy	4	Consultora | Consultor de Planejamento Energético II
+solides-906294	1	Sólides	3	Consultoria para avaliação de impacto em obesidade
+infojobs-12064385	1	InfoJobs	0	CONTENT MODERATION - BILINGUE | REDE SOCIAL | VAGA INCLUSIVA PCD
+catho-37959146	1	Catho	1	CONTENT MODERATION - BILINGUE: REDE SOCIAL | VAGA INCLUSIVA PCD
+solides-61970	1	Sólides	0	Contrata-se Promotor de Marketing Digital
+infojobs-11934648	1	InfoJobs	0	CONTRATA-SE | RECEPCIONISTA, CAIXA, GARÇOM E SEGURANÇA
+catho-38044018	1	Catho	1	Contratase recepcionista, caixa, garçom e segurança
+infojobs-12118674	1	InfoJobs	0	Controlador De Acesso - Segurança
+infojobs-12142138	1	InfoJobs	0	CONTROLADOR DE ACESSO - SUPERMERCADOS MAMBO REDE PREMIUM
+catho-38843782	1	Catho	0	Controlador de Acesso Segurança
+catho-38939897	1	Catho	0	Controlador de acesso supermercados mambo rede premium
+infojobs-11960462	2	Catho/InfoJobs	0	Controlador De Manutenção (Dados)
+infojobs-12120892	1	InfoJobs	0	CONTROLADOR DE QUALIDADE OFICINA FIAT - PILOTO DE TESTE
+catho-38850130	1	Catho	0	Controlador de qualidade oficina fiat piloto de teste
+solides-927119	1	Sólides	0	Controlador(a) de Programaçao - Radios Fortaleza
+gupy-12427114	1	Gupy	1	Controlador(a) Operador(a) do Sistema Elétrico I
+gupy-11941535	2	Gupy	1	Controlador(a) Operador(a) do Sistema Elétrico II
+gupy-11941406	1	Gupy	1	Controlador(a) Operador(a) do Sistema Elétrico III
+gupy-12702699	1	Gupy	3	Controladoria: Analista de Controladoria PL
+solides-181020	1	Sólides	1	COOAPI
+infojobs-12120879	2	Catho/InfoJobs	1	Coord De Processos E Sistemas
+solides-SDMQkSRqM1	1	Sólides	1	Coordenador (a) de Automação
+solides-934538	1	Sólides	1	COORDENADOR (A) DE DESENV. DE PRODUTOS E MKT PLENO (WELLNESS)
+gupy-12415766	1	Gupy	0	Coordenador (a) de Projetos Executivos | Desenvolvimento Imobiliário
+catho-38524131	1	Catho	0	Coordenador (a) de TI | Operações e Processos | Logística
+solides-Ya1za10TqG	1	Sólides	1	Coordenador (a) de Tráfego Digital
+solides-822444	1	Sólides	0	Coordenador (a) Pedagógico (a) com foco em Treinamento e desenvolvimento Institucional
+solides-922453	1	Sólides	1	Coordenador (a) Regional de Meio Ambiente e Segurança
+catho-37840994	1	Catho	1	Coordenador Comercial - Produtos Tecnologia e Serviços de TI
+catho-37190605	1	Catho	1	Coordenador Comercial de Produto Imobiliário
+solides-902719	1	Sólides	0	COORDENADOR COMERCIAL DE PRODUTOS
+solides-937335	1	Sólides	0	Coordenador Comercial | Rede Valorize + Saúde
+gupy-12760171	1	Gupy	0	COORDENADOR CURSO I - ANÁLISE E DESENVOLVIMENTO DE SISTEMAS - ESTÁCIO NOVA AMÉRICA
+gupy-11550997	1	Gupy	0	COORDENADOR CURSO I - CIÊNCIA DA COMPUTAÇÃO - ESTÁCIO SÃO LUÍS
+gupy-12603472	1	Gupy	3	Coordenador de Abastecimento - Ciclo de Caixa
+catho-37787467	1	Catho	5	COORDENADOR DE ARQUITETURA TECNOLOGICA
+solides-798319	1	Sólides	0	Coordenador de automação, instrumentação e elétrica - R260240- Banco de Talentos
+solides-939167	1	Sólides	1	Coordenador de Backup
+solides-878070	1	Sólides	0	Coordenador de BIM (Infraestrutura)
+gupy-12690530	1	Gupy	3	Coordenador de Cobrança
+catho-37946564	1	Catho	0	Coordenador de curso - Tecnologia da Informação
+catho-38850181	1	Catho	1	Coordenador de Desenvolv. de Produtos e Mkt Pl (com foco em Wellness)
+gupy-12702180	1	Gupy	0	COORDENADOR DE DESENVOLVIMENTO
+catho-38604934	5	Catho	0	Coordenador de Desenvolvimento Comercial
+solides-923183	1	Sólides	1	COORDENADOR DE DESENVOLVIMENTO DE NEGÓCIOS E PARCERIAS INDUSTRIAIS
+solides-748411	1	Sólides	0	Coordenador de Desenvolvimento de Novos Negócios
+solides-8KRNkxsH12	4	Catho/InfoJobs/Sólides	0	COORDENADOR DE DESENVOLVIMENTO DE PRODUTO
+solides-468660	1	Sólides	0	COORDENADOR DE DESENVOLVIMENTO DE PRODUTO E PROCESSOS
+solides-940892	2	InfoJobs/Sólides	1	Coordenador de Desenvolvimento de Produtos
+gupy-12508427	1	Gupy	0	Coordenador de Desenvolvimento e Cultura
+catho-37794614	1	Catho	1	Coordenador de Desenvolvimento Humano e Organizacional
+catho-38217256	1	Catho	0	Coordenador de Desenvolvimento Organizacional
+solides-926094	1	Sólides	2	COORDENADOR DE DESENVOLVIMENTO TÉCNICO
+solides-CEUxoY7NRr	1	Sólides	0	COORDENADOR DE ENGENHARIA E INFRAESTRUTURA
+gupy-12161531	1	Gupy	3	Coordenador de Estratégia de Negócios
+gupy-12766271	1	Gupy	1	Coordenador de Experiência Digital
+gupy-12306183	1	Gupy	3	Coordenador de FP&A | CORPORATIVO
+gupy-12699928	1	Gupy	1	Coordenador de Gente e Gestão - Programa Porta de Entrada
+solides-552861	1	Sólides	5	Coordenador de Hardware
+gupy-12497986	1	Gupy	3	Coordenador de Implementações e Processos de Crédito
+catho-38718812	1	Catho	3	COORDENADOR DE INDICADORES
+solides-919263	1	Sólides	1	COORDENADOR DE INFRAESTRUTURA PREDIAL E FROTAS
+catho-38280998	1	Catho	3	Coordenador de Inovação
+catho-38404387	1	Catho	0	Coordenador de Instalações de sistema de climatização
+solides-KnZv9Av0vY	1	Sólides	3	COORDENADOR DE INTELIGÊNCIA DE MERCADO
+solides-938314	1	Sólides	1	Coordenador de Linha de Produtos Raio X - São Paulo (SP)
+infojobs-12099271	2	Catho/InfoJobs	1	Coordenador De Manutenção De Rede
+infojobs-12141081	1	InfoJobs	0	Coordenador De Manutenção De Utilidades E Sistemas Críticos Da Planta
+solides-783411	2	Sólides	1	COORDENADOR DE MANUTENÇÃO E INFRAESTRUTURA
+catho-38784332	1	Catho	0	Coordenador de Manutenção e Infraestrutura Hospitalar
+solides-942626	1	Sólides	0	Coordenador de Manutenção Industrial – Fábrica de Farinha, Graxaria e Subprodutos
+solides-924591	9	Catho/Sólides	1	COORDENADOR DE MARKETING DIGITAL
+solides-934041	1	Sólides	0	Coordenador de Marketing Digital e Performance
+catho-38370138	1	Catho	1	Coordenador de Marketing e Growth - Saas e IA
+infojobs-12009957	1	InfoJobs	1	Coordenador De Marketing E Growth- Saas E IA
+catho-37725359	1	Catho	0	Coordenador de marketing e produto JR
+gupy-12715179	1	Gupy	0	Coordenador de Mídia De Performance Digital - Opusmúltipla
+catho-38407716	1	Catho	0	Coordenador de obras - Infraestrutura
+gupy-12617160	1	Gupy	3	Coordenador de Operações
+infojobs-12082651	2	Catho/InfoJobs	1	Coordenador De Operações - Facilities E Segurança
+solides-923954	1	Sólides	1	COORDENADOR DE PERFORMANCE DIGITAL
+gupy-12423099	1	Gupy	1	Coordenador de Performance Digital | CORPORATIVO
+solides-925978	1	Sólides	0	Coordenador de Pesquisa e Desenvolvimento | P&D
+catho-38666098	1	Catho	1	Coordenador de Peças e Rede Credenciada
+catho-38717621	1	Catho	3	Coordenador de Planejamento de Suprimentos
+infojobs-12126726	1	InfoJobs	0	Coordenador De Planejamento E Dados - SC
+catho-38866463	1	Catho	1	Coordenador de Planejamento e Dados SC
+catho-38663041	1	Catho	3	Coordenador de Planejamento e Estratégia
+gupy-12655649	1	Gupy	3	Coordenador de Planejamento Financeiro Estratégico
+solides-919383	1	Sólides	0	COORDENADOR DE PROCESSOS E SISTEMAS
+catho-36977964	2	Catho	1	Coordenador de Produto
+solides-941140	1	Sólides	1	Coordenador de Produto ( Segmento joalheria )
+solides-934399	1	Sólides	1	Coordenador de Produto - Expansão Grupo Aste
+gupy-12500217	1	Gupy	0	Coordenador de Produto - Mkt Estratégico
+gupy-12301902	1	Gupy	1	Coordenador de Produto e Sucesso do Cliente
+solides-862015	2	Sólides	0	Coordenador de produto imobiliário
+solides-627332	1	Sólides	0	Coordenador de Produto Pleno
+solides-830072	1	Sólides	1	COORDENADOR DE PRODUTO SÊNIOR
+gupy-12498002	5	Catho/Gupy/InfoJobs	1	Coordenador de Produtos
+gupy-12336615	1	Gupy	1	Coordenador de Produtos (Chocolates)
+solides-926485	1	Sólides	0	Coordenador de Produtos (Inovação e Portfólio)
+gupy-11744547	1	Gupy	1	Coordenador de Produtos e Negócios com Foco em Seguros
+gupy-12751431	1	Gupy	0	Coordenador de Produtos e Processos (Qualidade e Validação)
+catho-38608569	1	Catho	1	Coordenador de Programação de Transportes
+catho-38166308	1	Catho	1	Coordenador de Programação Transportes
+catho-37705312	1	Catho	1	Coordenador de Projetos - Implantação Senior Sistemas
+solides-939179	1	Sólides	10	COORDENADOR DE PROJETOS CUSTOMIZÁVEIS
+catho-37846915	1	Catho	0	Coordenador de Projetos de Redes de Distribuição de Energia Elétrica
+catho-38117383	1	Catho	4	Coordenador de Projetos Logísticos
+catho-38220634	1	Catho	1	Coordenador de Qualidade e Segurança no Trabalho
+catho-38829686	1	Catho	0	Coordenador de Redes Sociais
+gupy-12777389	1	Gupy	0	Coordenador de Saúde e Segurança do Trabalho
+solides-927296	1	Sólides	0	Coordenador de Saúde, Segurança e Meio Ambiente (EHS) - Ramo: Industria de Alimentos - Rialma
+solides-941637	3	Catho/InfoJobs/Sólides	0	COORDENADOR DE SEGURANÇA
+gupy-11282733	1	Gupy	0	Coordenador de Segurança - Jaraguá do Sul/SC
+solides-913430	8	Catho/Sólides	1	COORDENADOR DE SEGURANÇA DO TRABALHO
+gupy-12737057	1	Gupy	0	Coordenador De Segurança do Trabalho / Itapecerica da Serra - SP
+infojobs-12018313	4	Catho/InfoJobs	0	Coordenador De Segurança Do Trabalho E Meio Ambiente
+catho-38517154	1	Catho	0	Coordenador de Segurança do Trabalho e Meio Ambiente (EHS) - São Paulo/SP
+catho-38100902	1	Catho	0	Coordenador de Segurança e Meio Ambiente (EHS)
+infojobs-12087669	3	Catho/InfoJobs	0	Coordenador De Segurança Patrimonial
+catho-38049308	1	Catho	0	Coordenador de Segurança Patrimonial - Feira de Santana / BA
+catho-38220957	1	Catho	0	Coordenador de Sistema da Qualidade
+infojobs-11917387	3	Catho/InfoJobs	1	Coordenador De Treinamento E Desenvolvimento
+solides-908275	1	Sólides	1	Coordenador de Treinamento e Desenvolvimento - Bragança Paulista - Presencial
+catho-37958446	1	Catho	0	Coordenador Desenvolvimento de Negócios - Lubrificantes - ESPECIALIDADES
+solides-545948	1	Sólides	0	COORDENADOR DESENVOLVIMENTO MERCADO E NOVOS NEGÓCIOS
+solides-910724	1	Sólides	0	Coordenador em Segurança do Trabalho - Ribeirão Preto/SP
+solides-G633e6BkrR	1	Sólides	2	COORDENADOR ESTRATÉGIA DIGITAL
+catho-38770290	1	Catho	4	Coordenador Financeiro - Barra Funda
+gupy-11540466	1	Gupy	3	Coordenador Finanças Estruturadas
+solides-888269	1	Sólides	0	Coordenador Industrial – Fábrica de Farinha, Graxaria e Subprodutos
+infojobs-12132639	2	Catho/InfoJobs	1	Coordenador Operacional - Segurança Privada
+gupy-12440708	1	Gupy	3	Coordenador Planejamento Fiscal e Tributário
+solides-623499	1	Sólides	0	Coordenador Produto
+solides-G3VcOQ1fqR	1	Sólides	1	Coordenador Produtos ERPs
+gupy-12055590	1	Gupy	1	Coordenador Rede Regional I - CASCAVEL & REGIÃO
+infojobs-11933755	2	Catho/InfoJobs	0	COORDENADOR SEGURANÇA DO TRABALHO- QUATRO BARRAS- PR
+catho-38963816	1	Catho	1	Coordenador Segurança Patrimonial
+gupy-11891776	1	Gupy	3	Coordenador Sortimento Senior
+gupy-12634746	1	Gupy	0	Coordenador TI - Excelência Operacional
+solides-868431	1	Sólides	0	Coordenador Técnico - Rede Stronger
+solides-911023	1	Sólides	0	COORDENADOR TÉCNICO DE PRODUTO
+solides-863327	1	Sólides	0	COORDENADOR TÉCNICO – PROGRAMA INCLUIR + POA
+infojobs-11987089	1	InfoJobs	0	COORDENADOR TÉCNICO – SEGURANÇA ELETRÔNICA
+gupy-12613400	1	Gupy	4	Coordenador(a) de Arquitetura e Governança de Dados
+solides-918404	1	Sólides	0	Coordenador(a) de Atendimento Digital
+catho-37940804	2	Catho	0	Coordenador(a) de Comunicação Social e Digital
+gupy-12605913	1	Gupy	3	Coordenador(a) de Controles Financeiros / Conciliação
+gupy-12643546	1	Gupy	1	Coordenador(a) de CRM Dados
+gupy-12198097	1	Gupy	1	Coordenador(a) de Cursos – Área de Tecnologia
+solides-887504	2	InfoJobs/Sólides	0	Coordenador(a) de Desenvolvimento de Negócios e Parcerias | Turismo e Eventos
+catho-38707727	1	Catho	1	Coordenador(a) de Desenvolvimento Humano Organizacional
+catho-38220639	1	Catho	0	Coordenador(a) de Desenvolvimento, Cultura e Performance
+gupy-11925373	1	Gupy	0	Coordenador(a) de Engenharia - Automação
+catho-37337779	1	Catho	0	Coordenador(a) de Equipe - Rede de Fast Food
+gupy-12616940	1	Gupy	1	Coordenador(a) de Gestão de Pessoas e Desenvolvimento Organizacional - Montes Claros/MG
+gupy-12486784	1	Gupy	1	Coordenador(a) de Marketing de Produtos
+infojobs-12114899	2	Catho/InfoJobs	0	Coordenador(A) De Marketing Digital
+infojobs-12123340	1	InfoJobs	0	Coordenador(A) De Pesquisa E Desenvolvimento (P&D) De Produtos E Marketing - São Paulo/SP
+catho-38859996	1	Catho	0	Coordenador(a) de Pesquisa e Desenvolvimento (PD) de Produtos e Marketing São Paulo/SP
+catho-38135451	1	Catho	3	Coordenador(a) de Pesquisa e Inteligência de Mercado
+infojobs-12011775	2	Catho/InfoJobs	1	Coordenador(A) De Planejamento De Produto
+gupy-12298978	1	Gupy	1	Coordenador(a) de Produto - Clube Vibe
+gupy-11520278	1	Gupy	0	Coordenador(a) de Produtos
+catho-38346481	1	Catho	0	Coordenador(a) de Produtos e Parcerias em Previdência (Afirmativa para Pessoas com Deficiência)
+gupy-12732660	1	Gupy	1	Coordenador(a) de Programação Logística
+infojobs-12117514	1	InfoJobs	0	Coordenador(A) De Projetos Digitais E Dados - Presencial - Cravinhos SP
+gupy-12716175	1	Gupy	4	Coordenador(a) de Riscos | Prudencial e Capital
+catho-38769429	1	Catho	6	Coordenador(a) de Sales Operations (Sales Ops)
+gupy-12736699	1	Gupy	1	Coordenador(a) de Saúde e Segurança
+infojobs-12069219	2	Catho/InfoJobs	1	Coordenador(A) De Saúde E Segurança Do Trabalho - Bauru/SP
+infojobs-12081554	2	Catho/InfoJobs	1	Coordenador(A) De Segurança Do Trabalho
+gupy-12745859	1	Gupy	0	Coordenador(a) de Segurança do Trabalho - Salvador/BA
+infojobs-11943302	2	Catho/InfoJobs	0	Coordenador(A) De Segurança E Meio Ambiente
+solides-767896	1	Sólides	0	Coordenador(a) de Segurança e Saúde Ocupacional
+gupy-12763906	1	Gupy	0	Coordenador(a) de Segurança Patrimonial | Sede Recife - PE
+gupy-12507334	1	Gupy	1	Coordenador(a) de Segurança | Boa Vista Village
+gupy-12770272	1	Gupy	1	Coordenador(a) de Sistema de Gestão Pleno
+catho-38753231	1	Catho	0	Coordenador(a) de SSMA - Segurança, Saúde e Meio Ambiente
+infojobs-12101054	1	InfoJobs	0	Coordenador(A) De SSMA – Segurança, Saúde E Meio Ambiente
+gupy-12508625	1	Gupy	4	Coordenador(a) de Tesouraria (Ribeirão Preto/SP)
+solides-941830	1	Sólides	1	Coordenador(a) de Treinamento e Desenvolvimento
+gupy-12547074	1	Gupy	1	Coordenador(a) de Vendas - Rede AutoZ Campinas
+solides-937309	1	Sólides	1	Coordenador(a) de Vendas Digital
+solides-908709	1	Sólides	0	COORDENADOR(A) DIGITAL
+gupy-11825178	1	Gupy	0	Coordenador(a) Médico(a) - Relacionamento e Gestão de Rede
+gupy-12708253	1	Gupy	3	Coordenador(a) Pricing e Produtos
+solides-795810	1	Sólides	0	COORDENADOR(A) REGIONAL - Programa Incluir + POA
+gupy-12690153	1	Gupy	0	Coordenador(a) Segurança do Trabalho | SESMT | Ribeirão D'Or
+catho-36863353	1	Catho	1	Coordenador(a) Sistema de Gestão da Qualidade
+solides-911777	1	Sólides	0	Coordenador(a) Técnico(a) de Laboratório e Desenvolvimento – Cosméticos e Perfumaria
+solides-43350	1	Sólides	1	Coordenador(a) Técnico(a) em Segurança do Trabalho
+infojobs-11879241	1	InfoJobs	0	Coordenador(A)Estrategista De Comunicação Digital Política
+gupy-12516165	1	Gupy	2	Coordenação de Estratégia de Prevenção a Fraudes – Produtos Financeiros
+gupy-12218057	1	Gupy	1	Coordenação de Prevenção a Fraudes de Produtos Financeiros
+gupy-12545931	1	Gupy	1	Coordenação de Sistemas Comerciais & Produtos Digitais
+solides-886612	1	Sólides	0	Coordenação e Suporte ao Atendimento
+catho-38035630	1	Catho	3	Coordenação | Controladoria Juridica
+solides-921611	1	Sólides	0	Coordernador(a) de Segurança do Trabalho
+infojobs-11963351	3	Catho/InfoJobs	0	COPEIRA PARA REDE DE PADARIA ARTESANAL INAUGURAÇÃO UNIDADE VILA MADALENA - ZO
+solides-744473	1	Sólides	0	COPEIRA PCD - REDE HOSPITAL CASA - DIVERSOS LOCAIS - RIO DE JANEIRO
+solides-XlbX4D7Wjf	1	Sólides	0	Copeiro(a) - Rede ICC Saúde
+infojobs-12085908	1	InfoJobs	0	CORRETOR DE IMOVÉIS (PLANTÃO DE VENDAS OU DIGITAL)
+infojobs-11922663	1	InfoJobs	0	Corretor De Imóveis - Com Treinamento E Desenvolvimento Contínuo
+catho-37917679	2	Catho	1	Corretor de Imóveis - Comissão Alta + Leads Qualificados + IA Exclusiva
+infojobs-12148302	1	InfoJobs	0	Corretor De Imóveis - Imobiliária - Produto: Terceiros - Guarulhos
+infojobs-11966136	2	Catho/InfoJobs	0	Corretor De Imóveis - Produtos De Médio A Altíssimo Padrão
+infojobs-12099355	1	InfoJobs	0	Corretor De Imóveis Digital | SEM EXPERIÊNCIA
+infojobs-11907468	1	InfoJobs	1	Corretor De Imóveis — Comissão Alta + Leads Qualificados + IA Exclusiva - Joinville
+infojobs-12106721	1	InfoJobs	0	Corretor De Seguros - Produtos Seguro De Vida, E Planos De Saúde
+catho-37031455	2	Catho	0	CORRETOR(A) DE IMÓVEIS - COM OU SEM EXPERIÊNCIA | ALTOS GANHOS E DESENVOLVIMENTO PROFISSIONAL
+infojobs-12043718	1	InfoJobs	0	Cortador De Tecido - SABER PROGRAMA AUDACES
+gupy-12736008	1	Gupy	0	Cosourcing | Pessoa Analista de Transformação de Processos Pleno - Foco em Processos, dados e CRM
+solides-4cvDwaneVq	1	Sólides	0	Cozinheiro (a) - Rede ICC Saúde
+infojobs-12095600	4	Catho/InfoJobs	0	COZINHEIRO JUNIOR PARA REDE DE CAFETEIRA DE ALTO PADRÃO EM MOEMA (TARDE/NOITE)
+solides-729990	1	Sólides	0	Criador de conteudo para redes sociais
+infojobs-11951331	1	InfoJobs	0	Criador De Conteúdo Digital - Zona Oeste De SP
+catho-38615295	1	Catho	0	Criador(a) de Conteúdo Digital
+infojobs-12086313	2	Catho/InfoJobs	0	Criador(A) De Conteúdo Digital & Social Media
+infojobs-12126112	1	InfoJobs	0	Criador(A) De Conteúdo Para Redes Sociais - Videomaker
+catho-38877578	1	Catho	0	criação de conteudo digital midias sociais
+gupy-11607799	1	Gupy	0	Criação Posição - Teste (CÓPIA)
+gupy-12620944	1	Gupy	1	CRM Analyst JR.
+gupy-12749572	1	Gupy	1	CRM Analyst PL.
+gupy-12749394	1	Gupy	2	CRM Analyst SR.
+infojobs-12095143	4	Catho/InfoJobs	0	CUMIM PARA REDE DE CAFETEIRA DE ALTO PADRÃO EM MOEMA (MANHÃ/TARDE)
+infojobs-12095159	4	Catho/InfoJobs	0	CUMIM PARA REDE DE CAFETEIRA DE ALTO PADRÃO EM MOEMA (TARDE/NOITE)
+catho-38834037	1	Catho	0	Cursando Engenharia de Automação
+gupy-12746061	1	Gupy	3	Customer Experience & Support
+gupy-11608058	2	Gupy	3	Customer Experience & Support Analyst
+gupy-11225540	1	Gupy	3	Customer Experience & Support Manager
+solides-37988	1	Sólides	0	Customer Experience - Analyst
+catho-38663216	2	Catho	0	Customer Experience Analyst (Bilingual)
+gupy-12320363	2	Gupy	1	CUSTOMER OPERATIONS ANALYST
+infojobs-11882695	2	Catho/InfoJobs	1	Customer Service Analyst
+solides-9090	1	Sólides	0	Customer Success (Foco em Marketing Digital)
+infojobs-11959476	2	Catho/InfoJobs	1	Customer Success (Suporte E Relacionamento Interno)
+solides-900583	1	Sólides	0	Customer Success de Marketing Digital (SEO)
+solides-913433	1	Sólides	3	Customer Success Manager - Tecnologia Informação
+gupy-12492476	1	Gupy	3	CVLB | COORDENADOR DE INTELIGÊNCIA EM PREVENÇÃO DE PERDAS
+gupy-12705351	1	Gupy	0	CVLB | DESIGNER DE MARCAS PRÓPRIAS (DESENVOLVIMENTO DE PRODUTO E BRANDING)
+gupy-12408472	1	Gupy	1	CVLB | GERENTE DE PRODUTO - ELETROPORTÁTEIS
+gupy-11473911	1	Gupy	0	DAS Design / Indoor Coverage Engineer
+catho-37807710	1	Catho	0	Data Center Electricity Operator
+catho-36209566	1	Catho	0	degustadora demonstradora de produtos externo
+catho-38765759	1	Catho	0	Demonstrador de Produtos
+solides-899026	1	Sólides	0	Demonstrador(a) de Produto
+catho-38236882	1	Catho	0	DEPARTAMENTO PESSOAL / SUPORTE SISTEMAS
+catho-38605467	1	Catho	0	Desenhista Cadista Automação Predial
+infojobs-12063073	1	InfoJobs	0	Desenhista Cadista | Automação Predial
+catho-37818063	1	Catho	0	Desenhista JR. - Produto
+catho-38851410	1	Catho	0	Desenhista Projetista - Foco em Banco de Dados Geográfico (GDB)
+infojobs-11111931	2	Catho/InfoJobs	0	Desenhista Projetista De Elétrica E Automação
+catho-38865659	1	Catho	0	Desenvolva negócios com a gestão curã
+catho-38865753	1	Catho	0	Desenvolva seu potencial em vendas
+infojobs-12125384	1	InfoJobs	0	DESENVOLVEDOR DE AUTOMAÇÃO INDUSTRIAL
+catho-38765573	1	Catho	1	Desenvolvedor de Negócios - Logística e Armazenagem
+gupy-11984683	1	Gupy	1	Desenvolvedor de Negócios - PR
+gupy-12694664	1	Gupy	0	Desenvolvedor de Negócios - RS
+infojobs-12083435	2	Catho/InfoJobs	0	Desenvolvedor De Negócios | BDR
+solides-859735	2	Sólides	1	Desenvolvedor de Novos Negócios - Saneamento
+gupy-12323834	1	Gupy	1	Desenvolvedor(a) de Mercado
+gupy-12586343	1	Gupy	1	Desenvolvedor(a) de Mercado (Rondonópolis)
+gupy-12487631	1	Gupy	1	Desenvolvedor(a) de Mercado - (Várzea Grande - MT)
+gupy-12396117	2	Gupy	1	Desenvolvedor(a) de Mercado | Comercial – Agentes Autorizados
+gupy-12392870	7	Gupy	1	Desenvolvedor(a) de Mercado | Varejo 5G
+catho-38235968	1	Catho	0	Desenvolver e otimizar processos de engenharia para produtos plástico e metálicos
+solides-864930	1	Sólides	0	Desenvolver Senior
+catho-38601344	1	Catho	1	Desenvolvimento Comercial | IDEAL ANILHAS
+infojobs-12141505	2	Catho/InfoJobs	1	Desenvolvimento De Mercado
+gupy-12698200	1	Gupy	0	Design System Com telefone Gestor com Teste Comportamental
+infojobs-12120957	1	InfoJobs	0	Designer Criativo De Marca E Produtos De Beleza
+gupy-11251435	1	Gupy	0	Designer de Marketing Digital Pl.
+gupy-12717452	12	Catho/Gupy/Sólides	0	Designer de Produto
+solides-69450	1	Sólides	0	designer de produto ( Gustavo)
+infojobs-12019834	1	InfoJobs	0	Designer De Produto - Acessórios
+catho-38420753	1	Catho	0	Designer de Produto Acessórios
+gupy-12664846	1	Gupy	0	Designer de Produto Jr.
+solides-912644	1	Sólides	0	DESIGNER DE PRODUTO PL
+gupy-12479964	1	Gupy	0	Designer de Produto/Jóias
+gupy-12612790	2	Gupy/Sólides	1	Designer de Produtos
+solides-943038	1	Sólides	0	DESIGNER DE PRODUTOS | PINHAIS/PR
+infojobs-12079760	9	Catho/InfoJobs	1	Designer Digital
+infojobs-12130819	2	Catho/InfoJobs	0	Designer Digital - Jundiaí SP
+catho-38734246	1	Catho	0	Designer Gráfico & Digital - Arkos Brasil
+catho-37241200	1	Catho	0	Designer Gráfico (Foco em Desenvolvimento de Produtos)
+solides-905180	1	Sólides	1	DESIGNER GRÁFICO (MATERIAIS DE PDV, ARTES PARA REDES SOCIAIS)
+solides-819180	1	Sólides	0	Designer Gráfico (Web/Creator/Ads) - (Recrutamento Contínuo)
+solides-448178	1	Sólides	0	Designer Gráfico (Web/Creator/Ads) - Recrutamento Contínuo
+infojobs-12094675	1	InfoJobs	0	Designer Gráfico - Fotografia De Produtos - E-Commerce
+infojobs-12141331	1	InfoJobs	0	Designer Gráfico - Impressão Digital
+catho-38452521	1	Catho	0	DESIGNER GRÁFICO - MÍDIAS E PRODUTOS
+solides-704942	1	Sólides	0	DESIGNER GRÁFICO - Venha fazer parte da equipe criativa da rede de franquias que mais cresce no sul do Brasil!
+catho-37784484	6	Catho	0	Designer Gráfico / Web Designer
+solides-26768	1	Sólides	0	Designer Gráfico Digital
+solides-913077	1	Sólides	0	Designer Gráfico para rede de franquias em Porto Alegre/RS
+gupy-12745347	1	Gupy	0	Designer Gráfico | Fotografia e Conteúdo Digital
+solides-856955	1	Sólides	0	Designer Gráfico | Web Designer | Gestor de Tráfego Pago
+solides-918085	1	Sólides	0	Designer Gráfico – Conteúdo Digital, Vídeo e IA
+solides-943047	1	Sólides	0	Designer Gráfico/Digital Pl
+catho-38113710	1	Catho	0	Designer Industrial - Desenvolvimento de Mobiliário e Produto
+solides-352444	1	Sólides	0	Designer Industrial - Designer de Produto
+catho-37957926	1	Catho	0	Designer Jr - redes sociais
+gupy-12233354	1	Gupy	3	Designer Júnior | Pós-Produção & Design (Prazo Determinado) - Vaga exclusiva para pessoas com deficiência🦾
+solides-906268	1	Sólides	1	Designer Multimídia e Social Media com IA | Pleno/Sênior_Curitiba,PR
+infojobs-12146872	2	Catho/InfoJobs	0	Designer PL (Foco Em Digital E Apresentações De Powerpoint) - Curitiba
+catho-38607936	1	Catho	0	Designer Pleno - Digital & Social
+catho-38598894	1	Catho	0	Designer Produto Automotivo
+solides-922335	1	Sólides	0	DESIGNER — PROJETOS & PRODUTOS
+catho-37855593	1	Catho	0	DESING GRÁFICO PARA TRÁFEGO DIGITAL
+solides-377613	1	Sólides	1	Desperte a Inovação com a ACE - Programa de Estágio [Banco de Talentos]
+gupy-12676238	2	Gupy	1	Digital Citizenship: Specialist Teacher
+catho-37954432	1	Catho	0	Digital Influencer
+catho-35713144	1	Catho	0	digital marketing coordinator
+gupy-4555690	1	Gupy	0	Digital Marketing Planner
+gupy-12319180	1	Gupy	1	Digital Marketing Specialist | Martech
+gupy-11663278	1	Gupy	1	Digital Media Analyst SR. (Inglês)
+solides-273056	1	Sólides	0	Digital midia sons
+infojobs-12151642	3	Catho/InfoJobs	0	DIGITAL/Assistente Atendimento Digital
+solides-826722	1	Sólides	1	Diretor de Arte & Web Specialist (Banco de Talentos)
+gupy-12485815	1	Gupy	0	Diretor de Arte Digital HÍBRIDO
+solides-908199	1	Sólides	0	Diretor de Arte para Digital - Presencial (Cuiabá)
+infojobs-12060060	1	InfoJobs	0	Diretor(A) De Criação & Design De Produto
+gupy-12378594	2	Gupy	0	DMS LOG | Air Freight Operations Analyst | Inland (USA)
+gupy-12375503	1	Gupy	1	DMS LOG | Air Freight Operations Analyst | Inland Europe
+gupy-12376881	1	Gupy	0	DMS LOG | Air Freight Operations Analyst | Operations (Asia)
+gupy-12375298	3	Gupy	0	DMS LOG | Air Freight Operations Analyst | Operations (Europe)
+gupy-12395208	1	Gupy	1	DMS LOG | Air Inside Sales Analyst | Air Product
+gupy-11713136	1	Gupy	0	DMS LOG | Air Operations Export Analyst | Operations & Customer Care
+gupy-12472040	2	Gupy	0	DMS LOG | Air Operations Import Analyst | Operations & Customer Care - Américas
+gupy-11600042	1	Gupy	0	DMS LOG | Air Pricing Analyst | Air Product
+gupy-11413557	1	Gupy	0	DMS LOG | Air Pricing Team Leader | Air Product
+gupy-10805064	1	Gupy	0	DMS LOG | Air Strategy Analyst| Air Product
+gupy-11937475	1	Gupy	1	DMS LOG | Compensation & Benefits Analyst | Talent Management
+gupy-12486558	1	Gupy	0	DMS LOG | Control Tower Analyst | Special Operations
+gupy-12444171	2	Gupy	1	DMS LOG | Financial Analyst | Financial
+gupy-11170450	1	Gupy	0	DMS LOG | Import Analyst | Ocean & Air Operations
+gupy-12427792	1	Gupy	0	DMS LOG | Ocean Export Analyst | Operations & Customer Care
+gupy-10096510	1	Gupy	1	DNA Cury Júnior | Programa Jovem Aprendiz / RJ (Banco de talentos 2025/2026)
+gupy-10029675	1	Gupy	0	DNA Cury Júnior | Programa Jovem Aprendiz / SP (Banco de talentos 2025/ 2026)
+catho-37827379	1	Catho	0	Duteiro / Mecânico de Sistema de Ventilação
+catho-37853299	1	Catho	1	E00392 Analista de Desenvolvimento de Produtos e Fornecedores Internacionais
+gupy-12682732	1	Gupy	3	Economista Pleno | RESEARCH
+catho-37685247	1	Catho	1	Edital 763/2026 técnico de segurança do trabalho (externo) são paulo errata
+infojobs-12018894	1	InfoJobs	0	EDITAL 965/2026 - TÉCNICO DE SEGURANÇA DO TRABALHO (EXTERNO) - SÃO PAULO - PARTO SEGURO
+gupy-12533325	1	Gupy	0	EDITAL DE SELEÇÃO DE PROFESSOR/ PESQUISADOR DO PROGRAMA DE PÓS-GRADUAÇÃO EM CIÊNCIA ANIMAL - no. 2027/1
+infojobs-11847079	1	InfoJobs	1	Editor De Conteúdo Web II
+solides-908874	1	Sólides	0	Editor de Vídeo (TV e Digital - material jornalístico e comercial)
+infojobs-12035039	1	InfoJobs	0	Editor De Vídeo - Clipper E Conteúdo Para Redes Sociais
+solides-919800	1	Sólides	0	Editor de Vídeo - IA Creator
+catho-38619387	1	Catho	0	Editor de Vídeo Digital
+infojobs-11853086	2	Catho/InfoJobs	0	Editor(A)-Assistente De Redes Sociais
+solides-828256	1	Sólides	1	EDUCADOR DE INFORMÁTICA MARINGÁ CENTRO
+infojobs-12116743	2	Catho/InfoJobs	0	EDUCADOR EM TECNOLOGIAS E ARTES
+catho-38203928	1	Catho	0	Educador Social de Tecnologias Criativas
+catho-38667178	1	Catho	0	Educador(a) de Tecnologia e Inovação
+infojobs-12028072	1	InfoJobs	0	Eletricista - Eletricista De Rede De Distribuição
+infojobs-12026390	1	InfoJobs	0	Eletricista - Instalações Elétricas Em Infraestrutura
+infojobs-12088283	1	InfoJobs	0	Eletricista - Rede De Baixa Tensão / Sem Redes Energizadas
+gupy-11842186	2	Gupy	0	Eletricista Automotivo II - Tecnologia Agrícola
+infojobs-11954423	1	InfoJobs	0	Eletricista Auxiliar - Área De Testes
+infojobs-12142239	2	InfoJobs	0	Eletricista De Automação
+infojobs-12088788	1	InfoJobs	0	Eletricista De Automação Industrial - Foco Em Automação Industrial
+solides-644740	1	Sólides	0	Eletricista de Automação no PA
+solides-796147	1	Sólides	0	Eletricista de Automação no PA - (Cópia)
+infojobs-11882472	2	Catho/InfoJobs	0	Eletricista De Infraestrutura - Bertioga
+catho-36594218	1	Catho	0	Eletricista de Infraestrutura / Construção Civil
+solides-721105	1	Sólides	0	Eletricista de infraestrutura I
+infojobs-11843305	1	InfoJobs	0	Eletricista De Manutenção De Sistemas De Incêndio E Predial - Multifuncional
+catho-38134618	1	Catho	0	Eletricista de Obras e Manutenção de Rede de Distribuição Subterrânea
+catho-38462174	1	Catho	0	Eletricista de Obras e Manutenção Rede Distribuição Subterrânea
+catho-38524064	1	Catho	0	Eletricista de Rede Aérea
+solides-940653	1	Sólides	0	Eletricista de redes de distribuição
+gupy-11730743	1	Gupy	0	Eletricista de Redes I
+gupy-11731146	1	Gupy	0	Eletricista de Redes II
+infojobs-12027928	1	InfoJobs	0	Eletricista De Serviço De Rede - Brejolandia
+infojobs-11895946	1	InfoJobs	0	Eletricista De Serviço De Rede - Cansanção
+infojobs-11902091	1	InfoJobs	0	Eletricista De Serviço De Rede - CANUDOS
+infojobs-11897314	1	InfoJobs	0	Eletricista De Serviço De Rede - Ibipeba
+infojobs-11902092	1	InfoJobs	0	Eletricista De Serviço De Rede - MACUCURÉ
+infojobs-11979340	1	InfoJobs	0	Eletricista De Serviço De Rede - PLANALTINA
+infojobs-11892168	1	InfoJobs	0	Eletricista De Serviço De Rede - Porto Seguro - BA
+infojobs-11979342	1	InfoJobs	0	Eletricista De Serviço De Rede - SOBRADINHO
+infojobs-11979341	1	InfoJobs	0	Eletricista De Serviço De Rede - TAGUATINGA
+infojobs-11893142	1	InfoJobs	0	Eletricista De Serviço De Rede - Utinga
+infojobs-11895958	1	InfoJobs	0	Eletricista De Serviço De Rede - Wanderley
+catho-37889009	1	Catho	0	Eletricista de Serviço de Rede Cansanção
+catho-37907525	1	Catho	0	Eletricista de serviço de rede canudos
+infojobs-11946432	4	Catho/InfoJobs	0	Eletricista De Serviço De Rede I
+infojobs-11912198	1	InfoJobs	0	Eletricista De Serviço De Rede I - GUANAMBI
+infojobs-11945625	1	InfoJobs	0	Eletricista De Serviço De Rede I - REMANSO
+catho-37940370	1	Catho	0	Eletricista de serviço de rede i guanambi
+catho-38100361	1	Catho	0	Eletricista de serviço de rede i remanso
+catho-37891762	1	Catho	0	Eletricista de Serviço de Rede Ibipeba
+infojobs-11986724	1	InfoJobs	0	Eletricista De Serviço De Rede II - Obras
+infojobs-12023948	1	InfoJobs	0	Eletricista De Serviço De Rede II - Obras - Feira De Santana
+catho-38266064	1	Catho	0	Eletricista de Serviço de Rede II Obras
+catho-38436943	1	Catho	0	Eletricista de Serviço de Rede II Obras Feira de Santana
+catho-37907527	1	Catho	0	Eletricista de serviço de rede macucuré
+catho-38235883	1	Catho	0	Eletricista de serviço de rede planaltina
+catho-37855635	1	Catho	0	Eletricista de Serviço de Rede Porto Seguro BA
+catho-38235885	1	Catho	0	Eletricista de serviço de rede sobradinho
+catho-38235884	1	Catho	0	Eletricista de serviço de rede taguatinga
+catho-37858227	1	Catho	0	Eletricista de Serviço de Rede Utinga
+catho-37889028	1	Catho	0	Eletricista de Serviço de Rede Wanderley
+infojobs-11964217	3	Catho/InfoJobs	0	Eletricista De Teste
+solides-802568	1	Sólides	0	ELETRICISTA EQUIPAMENTO ELÉTRICOS E DE AUTOMAÇÃO
+solides-771854	1	Sólides	0	Eletricista Industrial (Teste)
+infojobs-12108381	7	Catho/InfoJobs	0	Eletricista Industrial Com Foco Automação
+solides-938146	1	Sólides	0	Eletricista Infraestrutura de Mina (Subsolo)
+infojobs-11955673	2	InfoJobs	0	Eletricista IV – Sistemas Fotovoltaicos
+infojobs-12003648	4	InfoJobs	0	Eletricista Manutenção Rede De Distribuição Subterrânea II
+catho-38703808	1	Catho	0	ELETRICISTA MONTADOR - SISTEMA SOLAR
+infojobs-12085376	4	Catho/InfoJobs	0	ELETRICISTA MONTADOR - SISTEMA SOLAR - SOROCABA/SP
+infojobs-11761519	1	InfoJobs	0	Eletricista Predial - Infraestrutura E Montagem
+catho-37805319	1	Catho	0	Eletricista RDA - Linhas e Rede de Distribuição Aereas
+infojobs-11851292	2	Catho/InfoJobs	0	ELETRICISTA REDE DE DISTRIBUIÇÃO (Extensivo Para Pcds)
+infojobs-12028552	1	InfoJobs	0	ELETRICISTA SERVICOS DE REDE - FEIRA DE SANTANA
+infojobs-11884098	1	InfoJobs	0	ELETRICISTA SERVICOS DE REDE - Gandu
+infojobs-11884038	1	InfoJobs	0	ELETRICISTA SERVICOS DE REDE - Guarajuba
+infojobs-12042912	1	InfoJobs	0	ELETRICISTA SERVICOS DE REDE - IBOTIRAMA
+infojobs-11884034	1	InfoJobs	0	ELETRICISTA SERVICOS DE REDE - Itarantim
+infojobs-11887928	1	InfoJobs	0	ELETRICISTA SERVICOS DE REDE - Ituberá
+infojobs-12005052	1	InfoJobs	0	ELETRICISTA SERVICOS DE REDE - Luis Eduardo Magalhaes
+infojobs-11872955	1	InfoJobs	0	ELETRICISTA SERVICOS DE REDE - São José Do Egito
+catho-38451916	1	Catho	0	Eletricista servicos de rede feira de santana
+catho-37825110	1	Catho	0	Eletricista servicos de rede gandu
+catho-37825073	1	Catho	0	Eletricista servicos de rede guarajuba
+catho-38520087	1	Catho	0	Eletricista servicos de rede ibotirama
+infojobs-12029049	1	InfoJobs	0	ELETRICISTA SERVICOS DE REDE II - Jacobina (BA)
+catho-38452282	1	Catho	0	Eletricista servicos de rede ii jacobina (ba)
+catho-37825070	1	Catho	0	Eletricista servicos de rede itarantim
+catho-37840427	1	Catho	0	Eletricista servicos de rede ituberá
+catho-38352391	1	Catho	0	Eletricista servicos de rede luis eduardo magalhaes
+infojobs-11856553	1	InfoJobs	0	ELETRICISTA SERVICOS DE REDE LV II - Ipiaú
+catho-37700899	1	Catho	0	Eletricista servicos de rede lv ii ipiaú
+catho-37783979	1	Catho	0	Eletricista servicos de rede são josé do egito
+infojobs-12052252	1	InfoJobs	0	Eletricista Serviços De Rede I - Atibaia
+infojobs-12052392	1	InfoJobs	0	Eletricista Serviços De Rede I - Ilhabela
+infojobs-12052360	1	InfoJobs	0	Eletricista Serviços De Rede I - Santa Isabel
+infojobs-12052381	1	InfoJobs	0	Eletricista Serviços De Rede I - Ubatuba
+catho-38552261	1	Catho	0	Eletricista Serviços de Rede I Atibaia
+catho-38552392	1	Catho	0	Eletricista Serviços de Rede I Ilhabela
+catho-38552363	1	Catho	0	Eletricista Serviços de Rede I Santa Isabel
+catho-38552384	1	Catho	0	Eletricista Serviços de Rede I Ubatuba
+infojobs-12136127	2	Catho/InfoJobs	0	Eletricista TBM (Tunnel Boring Machine)
+gupy-11545396	1	Gupy	0	Eletricista Tecnologia Operacional Agrícola II
+solides-pLBRtlBAxG	1	Sólides	0	Eletricista- Rede ICC Saúde
+solides-uyxBVZwm4w	1	Sólides	0	ELETROMECANICO T.I
+solides-8yGrUU4zzx	1	Sólides	0	ELETROMECÂNICO - MANUTENÇÃO AUTOMAÇÃO
+solides-807204	1	Sólides	0	Eletrotécnico de programação A
+catho-38830997	1	Catho	0	Embaladora de Produtos
+catho-38370503	1	Catho	0	Emprego para Analista de Pesquisa e Desenvolvimento (P&D)
+gupy-12663939	1	Gupy	1	Empréstimo Conta de Energia - Assistente de Suporte ao Cliente
+infojobs-11616626	1	InfoJobs	0	Encanador (Infraestrutura)
+catho-37633708	1	Catho	0	Encanador de Infraestrutura (Fundação)
+catho-38909539	1	Catho	0	ENCANADOR DE INSTALAÇÃO - REDES DE GÁS
+infojobs-12132369	1	InfoJobs	0	ENCANADOR DE INSTALAÇÃO – REDES DE GÁS
+gupy-11205505	1	Gupy	0	Encanador de Obras Infra e Acabamento - São Paulo/SP
+gupy-12537008	1	Gupy	0	Encanador de Redes de Esgoto - I
+gupy-12747812	1	Gupy	0	Encanador de Redes de Água I
+catho-37704652	1	Catho	0	Encanador Industrial (Rede de Gás)
+infojobs-11814998	2	Catho/InfoJobs	0	ENCANADOR INFRA/FUNDAÇÃO
+infojobs-12043478	1	InfoJobs	0	ENCANADOR MANUTENÇÃO DE REDE I - LIMEIRA/SP
+gupy-12672562	1	Gupy	0	Encanador(a) de Redes de Esgoto I
+gupy-11728831	1	Gupy	0	Encanador(a) de Redes de Esgoto I - Capitão Leônidas Marques
+gupy-12571381	1	Gupy	0	Encanador(a) Redes de Esgoto
+gupy-12619995	1	Gupy	0	Encanador(a) Redes de Esgoto II (VAGA TESTE ARLA)
+gupy-12492562	1	Gupy	0	Encanador(a) Redes Esgoto I
+gupy-11943816	1	Gupy	0	Encanador(a) Redes Água I
+gupy-12756589	1	Gupy	1	Encarregada de Redes de Água - Vaga afirmativa para mulheres
+infojobs-12087527	1	InfoJobs	1	ENCARREGADA INFRAESTRUTURA
+infojobs-12138296	2	Catho/InfoJobs	0	Encarregado (A) De Técnico De Segurança Do Trabalho
+catho-38623386	1	Catho	0	Encarregado de construção de rede optica
+infojobs-11992725	2	Catho/InfoJobs	0	Encarregado De Infra (Terraplanagem)
+infojobs-11925310	2	Catho/InfoJobs	0	ENCARREGADO DE INFRA-ESTRUTURA DE LOTEAMENTO
+solides-811967	5	Catho/InfoJobs/Sólides	1	ENCARREGADO DE INFRAESTRUTURA
+catho-38694763	1	Catho	0	Encarregado de Loja | Produtos Naturais
+catho-37788005	1	Catho	0	Encarregado de obra - Infraestrutura
+catho-38669826	1	Catho	0	Encarregado de Obras (Infraestrutura e Cabeamento Estruturado)
+gupy-12664387	1	Gupy	1	Encarregado de obras - Infraestrutura | Boa Vista Village
+infojobs-12122030	2	Catho/InfoJobs	0	Encarregado De Rede De Distribuição Elétrica
+infojobs-12037885	2	Catho/InfoJobs	0	Encarregado De Segurança
+infojobs-12131907	3	Catho/InfoJobs	0	ENCARREGADO DE SEGURANÇA DO TRABALHO
+solides-934052	3	Catho/InfoJobs/Sólides	0	Encarregado de segurança patrimonial
+gupy-12706930	1	Gupy	1	Encarregado de Segurança Patrimônial (Construção civil)
+gupy-3708710	1	Gupy	0	Encarregado Eletricista Fotovoltaico e de Rede
+infojobs-12151323	2	Catho/InfoJobs	1	ENCARREGADO SISTEMA TRATAMENTO DE ESGOTO | MEDIANEIRA PR
+catho-38468258	1	Catho	0	Encarregado(a) de Produção - Instalações Elétricas / Infraestrutura Urbana
+infojobs-12031587	1	InfoJobs	0	Encarregado(A) De Produção – Instalações Elétricas / Infraestrutura Urbana
+infojobs-11998858	1	InfoJobs	0	Encarregado(A) De Supermercado — (Produtos Orientais)
+gupy-12285442	1	Gupy	1	Encarregado(a) Redes Agua
+gupy-12594118	1	Gupy	1	Energia Solar - Gerente de Relacionamento Digital
+infojobs-12116109	2	Catho/InfoJobs	0	ENFERMEIRA DE APS DIGITAL (HÍBRIDA) #1289
+gupy-12331474	1	Gupy	0	Enfermeiro - UI Adulto/HSI
+gupy-12285179	1	Gupy	0	Enfermeiro de Tecnologia e Equipamentos Cirúrgicos / Pilar Hospital
+gupy-12734757	1	Gupy	1	ENFERMEIRO REGULAÇÃO REDE CREDENCIADA- RIO DE JANEIRO
+gupy-12331614	1	Gupy	0	Enfermeiro Trainee - UI / HSI
+solides-KQHtd46KkC	1	Sólides	0	Enfermeiro(a) (Banco de Talentos) - Rede ICC Saúde
+solides-922644	1	Sólides	0	Enfermeiro(a) Analista de Tecnologia em Saúde
+solides-932168	1	Sólides	1	ENFERMEIRO(A) DO NÚCLEO DE SEGURANÇA DO PACIENTE
+solides-757228	1	Sólides	1	ENFERMEIRO(A) EDUCAÇÃO CONTINUADA - VAGA INCLUSIVA PCD- REDE DE HOSPITAIS /RJ (PJ)
+solides-940713	1	Sólides	1	ENFERMEIRO(A) EDUCAÇÃO CONTINUADA - VAGA INCLUSIVA PCD- REDE DE HOSPITAIS /RJ (PJ) - (Cópia)
+solides-904999	1	Sólides	0	ENFERMEIRO(A) ESPECIALISTA EM PRODUTOS
+catho-38921110	1	Catho	0	Enfermeiro(a) Supervisor(a) de Desenvolvimento Profissional
+gupy-11930675	1	Gupy	0	Engagement Lead / Product Executive
+infojobs-11947935	1	InfoJobs	0	Engenharia De Produto - Têxtil
+gupy-12579016	1	Gupy	0	Engenheira (o) de Automação Sênior
+gupy-12744545	1	Gupy	0	Engenheira ou Engenheiro de Projetos e Desenvolvimento de Negócios III - Florianópolis/SC
+gupy-12432131	1	Gupy	0	Engenheiro (a) de Automação e Elétrica Pleno
+gupy-12679377	1	Gupy	1	Engenheiro (a) de Segurança de Processos Sênior
+solides-935493	1	Sólides	0	Engenheiro (a) De Segurança Do Trabalho
+solides-874735	1	Sólides	0	Engenheiro (a) de Segurança do Trabalho, pavimentação
+gupy-12774632	1	Gupy	1	Engenheiro (a) de Segurança do Trabalho- EcoOsasco
+gupy-12433523	1	Gupy	0	Engenheiro (a) Sênior de Segurança do Trabalho
+solides-543036	1	Sólides	0	Engenheiro - Infraestrutura Rodoviária - Macapá/AP
+gupy-12442925	1	Gupy	0	Engenheiro / Custos - Obras de infraestrutura
+infojobs-12078031	1	InfoJobs	0	Engenheiro / Gerenciamento De Obras De Sistema De Proteção Contra Incêndio E Ade
+gupy-2637150	1	Gupy	0	ENGENHEIRO ADAS DRE(DESIGN RELEASE ENGINEER)
+gupy-12664767	1	Gupy	4	Engenheiro Analítico Sênior (DBT / GCP)
+gupy-11850372	1	Gupy	0	ENGENHEIRO AUTOMAÇÃO SR
+infojobs-11918519	1	InfoJobs	0	Engenheiro Cartográfico - Foco Em Programação
+catho-37960977	1	Catho	1	Engenheiro Cartográfico Foco em Programação
+solides-817640	1	Sólides	0	Engenheiro Civil (Infraestrutura Urbana)
+gupy-12696672	1	Gupy	0	Engenheiro Coordenador de Segurança do Trabalho (Caxias do Sul-Perus) - Seara
+gupy-12627761	1	Gupy	0	Engenheiro Coordenador de Segurança do Trabalho I Osasco SP - Seara
+gupy-12556338	5	Catho/Gupy/InfoJobs/Sólides	0	Engenheiro de Automação
+gupy-12683084	1	Gupy	0	Engenheiro de Automação - Home Office
+solides-932683	1	Sólides	0	ENGENHEIRO DE AUTOMAÇÃO - SÃO PAULO/SP
+solides-424461	1	Sólides	0	Engenheiro de Automação e Instrumentação
+catho-38787892	1	Catho	0	Engenheiro de Automação e Sistemas de Energia
+gupy-12514240	1	Gupy	0	Engenheiro de Automação Especialista
+catho-38718253	1	Catho	0	Engenheiro de Automação Industrial
+infojobs-11960960	1	InfoJobs	0	ENGENHEIRO DE AUTOMAÇÃO PL - V 027652
+catho-38151484	1	Catho	0	Engenheiro de automação pl v 027652
+catho-37888916	1	Catho	0	ENGENHEIRO DE CONTROLE E AUTOMAÇÃO | RESIDENTE
+infojobs-11846757	3	Catho/InfoJobs	0	ENGENHEIRO DE DESENVOLVIMENTO
+catho-38138964	1	Catho	1	Engenheiro de Desenvolvimento de Produto - Zona Norte de SP
+catho-38618880	2	Catho	0	Engenheiro de Desenvolvimento de Produtos
+solides-873616	2	Sólides	0	Engenheiro de Desenvolvimento e Inovação
+catho-38558562	1	Catho	0	Engenheiro de Desenvolvimento- Produto
+solides-930626	1	Sólides	3	ENGENHEIRO DE ESTÁTICOS E DINÂMICOS - VITÓRIA/ES
+catho-38780714	1	Catho	0	Engenheiro de HVAC / Facilities - Data Center - Climatização
+catho-38423760	1	Catho	0	ENGENHEIRO DE OBRAS / INFRAESTRUTURA
+catho-38782547	1	Catho	2	Engenheiro de Operações e Manutenção (O&M) / Infraestrutura
+infojobs-12072792	3	Catho/InfoJobs	1	ENGENHEIRO DE PROCESSOS E DESENVOLVIMENTO
+gupy-12740593	8	Catho/Gupy/InfoJobs/Sólides	0	ENGENHEIRO DE PRODUTO
+infojobs-11972214	1	InfoJobs	0	Engenheiro De Produto - MG - Extrema
+gupy-2637228	1	Gupy	0	ENGENHEIRO DE PRODUTO ADAS FI (Integrador Funcional)
+catho-38367419	1	Catho	0	Engenheiro de Produto Pleno
+solides-qvay96Ip7y	1	Sólides	0	Engenheiro de Produto Trainee
+gupy-4877357	1	Gupy	0	Engenheiro de Produtos PL
+catho-38204149	1	Catho	3	Engenheiro de Produção
+solides-341516	1	Sólides	0	ENGENHEIRO DE PROJETOS (AUTOMAÇÃO)
+catho-38047322	1	Catho	1	Engenheiro de Projetos - Automação
+solides-939564	1	Sólides	1	ENGENHEIRO DE PROJETOS - ENGENHARIA DIGITAL OFFSHORE - VITÓRIA/ES
+catho-38433340	1	Catho	0	Engenheiro de Projetos de Segurança Eletrônica - Licitações
+gupy-12737228	1	Gupy	0	Engenheiro de Qualidade(Programas)
+solides-935325	1	Sólides	1	Engenheiro de RF (Redes Móveis)
+solides-938795	2	Catho/Sólides	0	ENGENHEIRO DE SEGURANCA DO TRABALHO
+gupy-7950255	1	Gupy	0	Engenheiro de Segurança (Análise de riscos) - Home Office
+solides-ifawr1aTI2	1	Sólides	0	ENGENHEIRO DE SEGURANÇA - BANCO DE TALENTOS
+gupy-12765549	24	Catho/Gupy/InfoJobs/Sólides	1	Engenheiro de Segurança do Trabalho
+solides-jwMwnzPmyz	1	Sólides	0	Engenheiro de Segurança do Trabalho (Consórcio - BIG)
+catho-38198602	1	Catho	0	Engenheiro de Segurança do Trabalho (Jundiaí)
+catho-38648423	1	Catho	1	Engenheiro de Segurança do Trabalho (Paragominas-PA)
+catho-37734109	1	Catho	0	Engenheiro de Segurança do Trabalho - Angra dos Reis
+catho-38756701	1	Catho	1	Engenheiro de Segurança do Trabalho - Brasília
+catho-37787451	1	Catho	0	Engenheiro de Segurança do Trabalho - CLT Intermitente
+solides-933554	1	Sólides	0	Engenheiro de Segurança do Trabalho - Corporativo
+solides-786148	1	Sólides	1	Engenheiro de Segurança do Trabalho - Manaus
+gupy-12184770	1	Gupy	0	Engenheiro de Segurança do Trabalho - Nível Brasil
+catho-38012443	2	Catho	0	Engenheiro de Segurança do Trabalho e Meio Ambiente
+infojobs-11729605	1	InfoJobs	0	Engenheiro De Segurança Do Trabalho E Meio Ambiente - Barueri/SP
+catho-38400282	1	Catho	0	Engenheiro de Segurança do Trabalho Full Time
+catho-38216879	1	Catho	0	Engenheiro de Segurança do Trabalho I
+gupy-11582045	1	Gupy	0	Engenheiro de Segurança do Trabalho Junior
+infojobs-12099519	8	Catho/InfoJobs	0	Engenheiro De Segurança Do Trabalho LT E SE
+solides-937779	1	Sólides	0	Engenheiro de Segurança do Trabalho Offshore
+catho-38400274	1	Catho	0	Engenheiro de Segurança do Trabalho Part time 03x
+infojobs-11606633	1	InfoJobs	0	Engenheiro De Segurança Do Trabalho SR
+gupy-12739417	2	Catho/Gupy	0	Engenheiro de Segurança do Trabalho Sênior
+gupy-12415433	1	Gupy	0	Engenheiro de Segurança do Trabalho | Implantação de Sistemas de Segurança
+catho-38377400	1	Catho	0	Engenheiro de Segurança do Trabalho | Nível nacional
+catho-38937704	1	Catho	0	Engenheiro de Segurança e Compliance - Sênior
+infojobs-12140068	1	InfoJobs	0	Engenheiro De Segurança E Compliance – Sênior
+infojobs-12142688	1	InfoJobs	0	Engenheiro De Segurança E Meio Ambiente
+catho-38823031	1	Catho	0	Engenheiro de Testes
+gupy-12695442	1	Gupy	1	ENGENHEIRO DE TURBOMÁQUINAS ESPECIALISTA / Turbomachinery Engineer Specialist
+catho-38330191	1	Catho	0	ENGENHEIRO DESENVOLVIMENTO DE PRODUTOS
+infojobs-12107284	2	Catho/InfoJobs	0	Engenheiro Elétrico De Suporte A Frotas
+solides-917837	3	Catho/Sólides	1	Engenheiro em Segurança do trabalho
+infojobs-12129953	1	InfoJobs	0	Engenheiro Especialista Em Sinalização E Segurança Viária
+catho-38904198	1	Catho	0	Engenheiro Especialista em Sinalização e Segurança Viária (PCD)
+gupy-12669896	1	Gupy	0	ENGENHEIRO I - PROJETOS DE INFRAESTRUTURA RODOVIÁRIA
+solides-jkfKaKWEmX	1	Sólides	0	ENGENHEIRO PL DE AUTOMACAO
+gupy-12419225	2	Gupy/Sólides	1	ENGENHEIRO SEGURANCA TRABALHO
+gupy-12267866	1	Gupy	0	Engenheiro Segurança de Processos
+catho-36843762	3	Catho	1	Engenheiro Segurança do Trabalho
+gupy-7195806	2	Catho/Gupy	1	ENGENHEIRO SEGURANÇA TRABALHO
+gupy-12587353	1	Gupy	0	Engenheiro Sênior de Automação & Instrumentação – PJ
+solides-544167	1	Sólides	0	Engenheiro sênior infraestrutura rodoviária - Presidente Prudente/ SP
+catho-38254278	1	Catho	1	Engenheiro Trainee de Segurança do Trabalho
+gupy-12581505	1	Gupy	0	Engenheiro(a) Agrônomo(a) de Desenvolvimento de Mercado PL - Dourados/MS
+gupy-12582852	4	Catho/Gupy/InfoJobs	0	Engenheiro(a) de Automação
+catho-37734175	1	Catho	0	Engenheiro(a) de Automação de Campo - Projetos NR12
+gupy-12753774	1	Gupy	1	Engenheiro(a) de Automação Sênior
+solides-739746	1	Sólides	0	Engenheiro(a) de Controle - Desenvolvimento de Funcionalidades de Controle de Veículos (Controls Engineer - Vehicle Control Functionalities Development)
+gupy-12753395	1	Gupy	0	Engenheiro(a) de Produto: Implementos Agrícolas
+gupy-10843316	1	Gupy	0	Engenheiro(a) de Segurança de Processos - Carmopolis/SE
+solides-788949	3	Catho/Sólides	1	Engenheiro(a) de Segurança do trabalho
+solides-grmMoxBq6I	1	Sólides	1	ENGENHEIRO(A) DE SEGURANÇA DO TRABALHO - 004/2026 (CADASTRO DE RESERVA)
+infojobs-12119796	1	InfoJobs	0	ENGENHEIRO(A) DE SEGURANÇA DO TRABALHO I
+gupy-12768143	2	Gupy	1	Engenheiro(a) de Segurança do Trabalho Sênior
+gupy-12615684	1	Gupy	2	Engenheiro(a) de Testes Pleno
+gupy-12768266	1	Gupy	1	Engenheiro(a) do Produto Elétrico Pleno
+gupy-12754911	1	Gupy	1	Engenheiro(a) do Produto Pleno - Desenvolvimento de Produto
+infojobs-11892277	1	InfoJobs	0	Engenheiro(A) Eletricista - Ênfase Em Proteção De Sistemas Elétricos
+catho-37734150	1	Catho	0	Engenheiro(a) Eletricista / Automação - Segurança de Máquinas (NR12)
+gupy-12376573	1	Gupy	0	Engenheiro(a) Eletricista SR – Infraestrutura de Mina
+catho-37855732	1	Catho	0	Engenheiro(a) Eletricista Ênfase em Proteção de Sistemas Elétricos
+catho-38717918	1	Catho	0	Engenheiro(a) Elétrico ou de Automação - Setor da Qualidade
+gupy-12450963	1	Gupy	4	Engenheiro(a) Martech - Especialista
+gupy-12570030	1	Gupy	0	Engenheiro(a) Mecânico (HVAC) Jr. | Data Center
+catho-38932385	1	Catho	5	Engenheiro(a) scada
+gupy-3097492	1	Gupy	0	Engenheiro/Técnico de Segurança Veicular Betim
+infojobs-11899029	2	Catho/InfoJobs	0	Engenheirod(A) E Segurança Do Trabalho Sênior
+solides-mxhcYEeJ9v	1	Sólides	8	Engineer Sr.
+solides-765825	1	Sólides	0	Engineering Job Leader – Processos
+infojobs-12061877	1	InfoJobs	0	English Teacher - Programa Bilíngue
+catho-38604484	1	Catho	0	English Teacher Programa Bilíngue
+solides-773451	3	Sólides	0	English Teacher- Programa Bilíngue (João Monlevade)
+gupy-9486236	1	Gupy	0	Ensino e Pesquisa - Docente em Redes de Telecomunicações
+infojobs-12144314	8	Catho/InfoJobs	0	Enterprise Account Executive | Vendas B2B De Tecnologia
+infojobs-12098730	1	InfoJobs	0	Enterprise Mobility Engineer (DWP Mobility)
+solides-345400	1	Sólides	0	Entregador e Repositor de Revistas e Produtos
+solides-785427	1	Sólides	0	ESCOLA ESMERALDA - PROGRAMA DE FORMAÇÃO DE GARÇONS | NATAL/RN
+infojobs-12111557	1	InfoJobs	0	Escriturário - Rede Hospitalar Santa Marcelina Saúde - Exclusivo Para Pessoas Com Deficiência
+catho-38820536	1	Catho	1	Escriturário - Rede Hospitalar Santa Marcelina Saúde - Exclusivo para Pessoas com Deficiência (PCD)
+catho-38766480	1	Catho	1	Escriturário Administrativo - Banco de Talentos para Rede Santa Marcelina Saúde
+gupy-11675580	1	Gupy	0	ESPEC PRODUTOS
+solides-917551	1	Sólides	0	ESPECIALISTA / GERENTE DE PROJETOS E AUTOMAÇÃO
+gupy-12627667	1	Gupy	4	Especialista Arquitetura I
+gupy-12757468	1	Gupy	3	Especialista Atuarial I
+solides-910912	1	Sólides	0	ESPECIALISTA AUTOMAÇÃO
+infojobs-11891303	1	InfoJobs	0	Especialista Cardapio Digital
+gupy-12628084	1	Gupy	0	Especialista Científico Digital
+gupy-12490754	1	Gupy	1	Especialista COE de API
+gupy-12419694	1	Gupy	4	Especialista Contábil | TRACK&FIELD | Ipiranga
+solides-K8LmZx6dDd	1	Sólides	5	Especialista de Aplicações Júnior - Squad Serviços (Afirmativa PCD)
+solides-MUtdemQuzE	1	Sólides	5	Especialista de Aplicações Pleno - Afirmativa PCD
+gupy-12341459	1	Gupy	0	Especialista de Articulação e Desenvolvimento Territorial
+gupy-12623603	1	Gupy	2	Especialista de Atendimento Corporativo (Qualidade & CX) - Suporte em Telecomunicações 💙🚀 B2G/B2C
+infojobs-11940203	2	Catho/InfoJobs	0	Especialista De Automação
+catho-38232723	1	Catho	3	Especialista de Canais Digitais
+gupy-12634811	1	Gupy	4	Especialista de Compliance
+catho-38847010	1	Catho	3	Especialista de Controladoria
+gupy-12726214	1	Gupy	0	ESPECIALISTA DE CONTROLE E AUTOMAÇÃO
+gupy-10744017	1	Gupy	3	Especialista de Crédito PJ
+infojobs-12112170	2	Catho/InfoJobs	1	Especialista De Desenvolvimento Comercial
+catho-38320341	1	Catho	1	Especialista de Desenvolvimento de Fornecedores
+solides-926541	1	Sólides	0	Especialista de Desenvolvimento de Negócios
+infojobs-12073035	1	InfoJobs	1	Especialista De Desenvolvimento De Negócios - Remoto
+gupy-12687574	1	Gupy	1	Especialista de Desenvolvimento de Negócios Digitais
+solides-903456	1	Sólides	0	Especialista de Desenvolvimento de Produto e Sistemas Construtivos
+infojobs-12022073	2	Catho/InfoJobs	1	ESPECIALISTA DE DESENVOLVIMENTO E TREINAMENTO (PJ)
+gupy-12507120	1	Gupy	1	ESPECIALISTA DE DESENVOLVIMENTO E TREINAMENTO - PJ
+gupy-12513347	1	Gupy	1	Especialista de Desenvolvimento em Novos Negócios
+infojobs-12129411	2	Catho/InfoJobs	1	Especialista De Desenvolvimento Humano
+solides-924593	1	Sólides	1	Especialista de Desenvolvimento Imobiliário
+gupy-12490497	2	Gupy/Sólides	0	Especialista de Desenvolvimento Organizacional
+gupy-12719124	1	Gupy	0	Especialista de Desenvolvimento Organizacional | T&D
+gupy-12748823	1	Gupy	0	Especialista de Desenvolvimento | Cresol Confederação
+gupy-11566946	1	Gupy	1	Especialista de Desenvolvimento, Performance e Sucessão
+solides-883895	1	Sólides	1	ESPECIALISTA DE ENGENHARIA E SUPORTE A FERRAMENTAS
+catho-38255286	1	Catho	0	Especialista de expansão e rede
+gupy-11450729	1	Gupy	3	Especialista de Governança de Processos (Tech)
+infojobs-12107254	1	InfoJobs	0	Especialista De Imagem I - Ressonância Magnética E Tomografia Computadorizada
+catho-38780752	1	Catho	1	Especialista de Imagem I Ressonância Magnética e Tomografia Computadorizada
+gupy-12653639	1	Gupy	3	Especialista de Inteligência de Mercado - (Líquidos e Cargas Gerais)
+gupy-11985260	1	Gupy	3	Especialista de Inteligência de Mercado - Agro
+gupy-12653636	1	Gupy	3	Especialista de Inteligência de Mercado e Precificação – Grãos
+solides-878626	1	Sólides	1	Especialista de Laboratório de Testes
+catho-38544979	1	Catho	3	ESPECIALISTA DE MARKETING
+gupy-12436690	1	Gupy	1	Especialista de Marketing de Produto - Cocção
+catho-38221991	1	Catho	1	Especialista de Marketing Digital
+infojobs-12112222	2	Catho/InfoJobs	1	Especialista De Marketing E Redes Sociais
+solides-1bqlkwvSeU	1	Sólides	0	ESPECIALISTA DE MARKETING INOVAÇÃO DE PRODUTOS
+gupy-11767959	1	Gupy	3	Especialista de Martech | Produtos Digitais
+solides-941135	1	Sólides	4	Especialista de Meta & Google
+gupy-12037847	1	Gupy	3	Especialista de Operações de Fundos
+gupy-12724474	1	Gupy	3	Especialista de Performance CX
+gupy-12738676	2	Gupy/Sólides	1	Especialista de performance digital
+catho-38647615	1	Catho	1	Especialista de Performance Digital - Campinas e região
+catho-38647547	1	Catho	1	Especialista de Performance Digital - SP
+gupy-12426171	1	Gupy	1	Especialista de Pesquisa Clínica - Desenvolvimento de Protocolos Clínicos
+gupy-12770509	1	Gupy	0	Especialista de Pesquisa e Desenvolvimento
+infojobs-12149537	2	Catho/InfoJobs	0	Especialista De Pesquisa E Desenvolvimento De Produto ( Engenharia)
+infojobs-11896233	1	InfoJobs	0	Especialista De Planejamento - Digital
+catho-37890949	1	Catho	5	Especialista de Planejamento Digital
+gupy-12643972	1	Gupy	2	Especialista de Planejamento e Desenvolvimento de Negócios
+gupy-12634517	1	Gupy	3	ESPECIALISTA DE PLANEJAMENTO E GESTÃO – E-COMMERCE
+gupy-12694164	1	Gupy	3	Especialista de Politicas de Crédito (Foco em Consignado Privado)
+gupy-11717704	1	Gupy	3	Especialista de Portfólio de Crédito
+gupy-12164727	1	Gupy	0	Especialista de Precision Upgrade (Tecnologia Agrícola) - Santa Maria
+solides-848983	1	Sólides	3	Especialista de Processos
+gupy-12659460	9	Catho/Gupy/InfoJobs/Sólides	1	Especialista de Produto
+gupy-12703969	1	Gupy	1	Especialista de Produto (Escavadeira)
+infojobs-11873568	2	Catho/InfoJobs	0	Especialista De Produto (PL)
+gupy-5756034	1	Gupy	1	Especialista de Produto - Curitiba/PR (Franquias)
+gupy-12672561	1	Gupy	2	Especialista de Produto - Gestão de Clientes
+gupy-12441894	1	Gupy	1	Especialista de Produto - Randon Consórcios | Rands
+catho-38805467	3	Catho	0	Especialista de Produto / VENDEDOR
+gupy-12628049	1	Gupy	0	ESPECIALISTA DE PRODUTO E ENTREGA TÉCNICA - ROBÓTICA | ARAÇATUBA - SP
+catho-37708434	1	Catho	0	Especialista de Produto Pleno
+infojobs-11859228	2	Catho/InfoJobs	0	Especialista De Produto Pleno #1288
+solides-920978	6	Catho/InfoJobs/Sólides	1	Especialista de Produtos
+catho-36863271	1	Catho	0	Especialista de Produtos (Fisioterapeuta)
+gupy-12571465	1	Gupy	0	Especialista de Produtos (Foco Marketing)
+gupy-10972750	1	Gupy	1	Especialista de Produtos (Marketing | Inovação)
+gupy-12618844	1	Gupy	0	Especialista de Produtos (PMO)
+solides-918377	1	Sólides	1	Especialista de Produtos [Surgical Line]
+solides-932495	1	Sólides	1	ESPECIALISTA DE PRODUTOS CLINICOS
+infojobs-11963220	1	InfoJobs	0	Especialista De Produtos De Câmbio - Banco
+infojobs-11914351	1	InfoJobs	0	Especialista De Produtos De Equipamentos Hospitalares
+infojobs-12143300	2	Catho/InfoJobs	0	Especialista De Produtos E Serviços
+catho-38218018	1	Catho	0	ESPECIALISTA DE PRODUTOS ELETRÔNICOS (Instrutor Técnico)
+infojobs-12044589	2	Catho/InfoJobs	1	Especialista De Produtos HR Tech
+catho-36063111	1	Catho	0	especialista de produtos medical devices
+gupy-12668434	1	Gupy	1	ESPECIALISTA DE PRODUTOS MÉDICOS
+solides-885336	1	Sólides	0	Especialista de Produtos Robótica - São Paulo (SP)
+gupy-11969728	1	Gupy	1	Especialista de Produtos Robóticos Sr - São Paulo
+gupy-12496384	1	Gupy	0	Especialista de Produtos Sr | Foco em Ressonância Magnética (Barueri/SP)
+solides-938408	1	Sólides	0	Especialista de Produtos SURGICAL/ CMI - São Paulo (SP)
+gupy-11882173	1	Gupy	1	Especialista de Produtos | Capital de Giro com Garantia FGI
+gupy-11557941	1	Gupy	1	Especialista de Produtos | Investment Solutions
+gupy-12729470	1	Gupy	0	Especialista de Programação de Filmes e Performance
+gupy-11777954	1	Gupy	0	Especialista de Programação Integrada | Globoplay
+gupy-12622060	1	Gupy	5	Especialista de Projetos - Foco Automatização
+solides-912478	1	Sólides	1	Especialista de Projetos de Pesquisa Desenvolvimento e Inovação
+solides-922510	1	Sólides	0	ESPECIALISTA DE QUALIDADE DO PRODUTO URBANO
+solides-941724	1	Sólides	1	Especialista de Rede
+gupy-12677936	1	Gupy	1	Especialista de Relacionamento Ecossistema de Inovação Internacional
+gupy-12714838	1	Gupy	0	Especialista de Relacionamento III - Atendimento Suporte (Banco de Investimentos) - Unidade Nova São Paulo II (Zona Sul de São Paulo)
+gupy-12295294	1	Gupy	3	ESPECIALISTA DE REMUNERACAO
+infojobs-12136174	2	Catho/InfoJobs	0	Especialista De RH Em Treinamento E Desenvolvimento (T&D)
+gupy-12737915	1	Gupy	3	Especialista de Riscos
+gupy-12306933	1	Gupy	4	Especialista de Riscos (Foco em Consignado Privado)
+gupy-12675768	1	Gupy	3	Especialista de Segurança de Mercado - Trabalho híbrido | Vaga afirmativa para Pessoas Pretas e Pardas, LGBTIA+, PCD e Gerações
+gupy-12769873	1	Gupy	0	Especialista de Segurança de Processos - Farmoquimica
+infojobs-12089471	3	Catho/InfoJobs	0	Especialista De Segurança Do Trabalho
+gupy-12767650	1	Gupy	0	Especialista de Segurança e Meio Ambiente - Neodiesel
+catho-38407340	1	Catho	1	Especialista de Segurança Operacional e Frota
+gupy-11112622	1	Gupy	0	Especialista de Segurança Processos - Polo Araçatuba
+catho-38151358	4	Catho	1	Especialista de Suporte ao Cliente (SAC) Taboão da Serra
+gupy-12499262	2	Gupy	4	ESPECIALISTA DE TESOURARIA
+gupy-12432668	2	Catho/Gupy	1	Especialista de Treinamento e Desenvolvimento
+infojobs-12016933	1	InfoJobs	0	Especialista De Treinamento E Desenvolvimento Comercial - 84726
+gupy-12466320	1	Gupy	0	Especialista Desenvolvimento Analítico - Toxicologia
+gupy-12740001	1	Gupy	0	Especialista Desenvolvimento Estratégico
+gupy-12568279	1	Gupy	2	Especialista Desenvolvimento Fluig II
+infojobs-11974709	1	InfoJobs	1	ESPECIALISTA DESENVOLVIMENTO NEGÓCIOS
+gupy-12396448	1	Gupy	1	Especialista Desenvolvimento Organizacional - Business Partner
+solides-923522	1	Sólides	1	ESPECIALISTA DIGITAL
+catho-38724705	1	Catho	1	Especialista do Sistema de Qualidade Integrada
+solides-927600	1	Sólides	1	ESPECIALISTA EDUCACIONAL - Sistema de Ensino
+gupy-12745621	1	Gupy	3	Especialista em Antifraude Transacional
+gupy-12659773	1	Gupy	0	Especialista em Atendimento (Suporte para Notebooks) - Unidade Santana
+infojobs-12152345	1	InfoJobs	0	ESPECIALISTA EM ATENDIMENTO AO CLIENTE - IMOBILIÁRIA DIGITAL - TAMBÉM VAGA PARA PCD
+gupy-12415654	1	Gupy	3	ESPECIALISTA EM AUDITORIA
+catho-38316269	2	Catho	3	Especialista em Auditoria Fiscal e Tributária
+gupy-12572770	6	Catho/Gupy/InfoJobs/Sólides	2	Especialista em Automação
+infojobs-12035261	2	Catho/InfoJobs	0	Especialista Em Automação E CRM
+infojobs-12100792	1	InfoJobs	0	Especialista Em Automação Industrial - CLP, Robótica E Comissionamento
+gupy-12143497	1	Gupy	3	ESPECIALISTA EM CIENCIAS DE DADOS II
+catho-38348540	1	Catho	3	Especialista em compras
+infojobs-12075265	2	Catho/InfoJobs	1	Especialista Em Compras (BI)
+infojobs-12037346	1	InfoJobs	0	Especialista Em Comunicação Digital E Conteúdo Audiovisual
+gupy-12690964	1	Gupy	0	Especialista em Contas Médicas - Rede
+infojobs-11918412	1	InfoJobs	0	Especialista Em Conteúdo Digital
+solides-845981	1	Sólides	2	Especialista em Desenvolvimento de Materiais
+solides-DXesMIFCpd	2	Catho/Sólides	1	Especialista em Desenvolvimento de Negócios
+gupy-12746866	1	Gupy	1	Especialista em Desenvolvimento de Negócios - ATLAS - Atuação externa
+gupy-12302943	1	Gupy	1	Especialista em Desenvolvimento de Negócios - Atuação externa
+solides-878583	3	Catho/Sólides	2	Especialista em Desenvolvimento de Produto
+solides-925622	1	Sólides	0	Especialista em Desenvolvimento de Produtos e Inovação - Alimentos
+gupy-11651244	1	Gupy	0	Especialista em Desenvolvimento Pré-Clínico / P&D — DMPK & Farmacometria
+catho-37731147	1	Catho	0	ESPECIALISTA EM DESIGNER MECÂNICO E DESENVOLVIMENTO DE PRODUTOS SÊNIOR
+infojobs-12028280	2	Catho/InfoJobs	0	Especialista Em Documentação De Produtos Químicos Controlados
+gupy-12468312	1	Gupy	3	Especialista em Eficiência Operacional
+infojobs-12014863	2	Catho/InfoJobs	1	Especialista Em Eventos E Redes Sociais
+gupy-11520930	1	Gupy	5	Especialista em Excelência Operacional com IA
+gupy-12543402	1	Gupy	6	Especialista em FP&A
+catho-38936845	1	Catho	0	Especialista em Growth Marketing | Foco em Estratégia de Produtos, Inteligência de Mercado e Go-to-Market (GTM)
+solides-809714	1	Sólides	0	Especialista em Marketing de Performance e Dados (São Paulo, SP)
+catho-38399877	1	Catho	0	Especialista em marketing digital
+solides-577177	1	Sólides	0	Especialista em Marketing Digital e Performance
+solides-941934	1	Sólides	0	Especialista em Obras e Infraestrutura
+infojobs-11945197	2	Catho/InfoJobs	0	Especialista Em Pesquisa E Desenvolvimento
+gupy-12477790	2	Gupy	1	Especialista em Produtos
+gupy-12736764	1	Gupy	3	Especialista em Produtos Financeiros
+gupy-12486606	1	Gupy	0	Especialista em Recuperação de Crédito (Telefonia) - Unidade São Caetano do Sul (Home Office - 30 primeiros dias presencial para adaptação do produto)
+gupy-12558731	2	Gupy	0	Especialista em Recuperação de Crédito (Telefonia) - Unidade São Caetano do Sul (Home Office - 90 primeiros dias presencial para adaptação do produto)
+gupy-12721293	1	Gupy	0	Especialista em Recuperação de Crédito I (Telefonia) - Unidade São José dos Campos (Home Office- 60 primeiros dias presencial para adaptação do produto)
+catho-38028881	1	Catho	0	Especialista em Redes Sociais
+gupy-12740612	1	Gupy	0	Especialista em Relacionamento Digital (Banco Digital) - Unidade Santana
+gupy-12574277	2	Gupy	0	Especialista em Relacionamento Digital - Unidade Del Castilho (Possibilidade de Home Office)
+gupy-10677281	2	Gupy	0	Especialista em Relacionamento Digital - Unidade Macaíba
+gupy-12582397	2	Gupy	0	Especialista em Relacionamento Digital - Unidade Macaíba (Possibilidade de Home Office)
+gupy-12706115	1	Gupy	0	Especialista em Relacionamento Digital - Unidade São Caetano do Sul
+catho-37895249	1	Catho	0	Especialista em Relacionamento Digital Jogos Esportivos
+gupy-12730007	1	Gupy	3	Especialista em Revops
+catho-38772280	1	Catho	3	Especialista em Riscos - Ênfase em Antifraude
+gupy-12535675	3	Catho/Gupy/InfoJobs	1	ESPECIALISTA EM SEGURANÇA DO TRABALHO
+infojobs-11892466	1	InfoJobs	0	ESPECIALISTA EM SEGURANÇA DO TRABALHO - FOCO EM HIGIENE OCUPACIONAL
+gupy-12434615	1	Gupy	0	Especialista em Segurança Patrimonial
+catho-38954448	1	Catho	3	Especialista em SEO e GEO
+gupy-11573363	1	Gupy	3	Especialista em SEO | IA & Growth
+gupy-12507570	2	Gupy	0	Especialista em Suporte de Eletroeletrônico - Unidade Nova São Paulo II (Zona Sul de São Paulo)
+infojobs-11945860	1	InfoJobs	0	Especialista Em Tecnologia (Esteticista)
+infojobs-12075074	2	Catho/InfoJobs	0	Especialista Em Treinamento De Vendas E Produtos (Farmacêutico Oftalmológico))
+catho-38349754	2	Catho	1	Especialista em Treinamento e Desenvolvimento
+solides-2MrTio54wr	1	Sólides	1	Especialista em Tráfego Digital II
+gupy-12508784	1	Gupy	3	ESPECIALISTA FINANCEIRO
+gupy-12715854	1	Gupy	3	Especialista FP&A
+gupy-12748824	2	Catho/Gupy	4	Especialista I
+gupy-12504826	1	Gupy	0	Especialista II MES (Sistemas Industriais)
+catho-38064317	1	Catho	4	Especialista inteligencia de vendas
+gupy-12737144	1	Gupy	1	Especialista Manutenção (Automação) - Montes Claros
+gupy-12473836	1	Gupy	0	ESPECIALISTA MARKETING DIGITAL
+solides-940695	1	Sólides	1	ESPECIALISTA PRODUTO
+gupy-12719984	1	Gupy	1	Especialista Produtos - Moeda Local, Repasses e Agro
+gupy-12626701	1	Gupy	6	Especialista Qualidade de Testes I
+gupy-12740660	1	Gupy	1	Especialista Relacionamento Cliente I (Receptivo Voz - Suporte ADM) - Unidade Belo Horizonte (Prado)
+gupy-12721417	1	Gupy	0	Especialista Relacionamento Cliente I (SAC e Suporte Técnico - Máquina de Cartão) - Unidade Cabula
+gupy-12434915	3	Gupy	0	Especialista Relacionamento Cliente I (SAC e Suporte Técnico - Máquina de Cartão) - Unidade Sede (Zona Sul de São Paulo)
+gupy-12513110	1	Gupy	1	Especialista Relacionamento Cliente I (Suporte a Fornecedores) - Unidade Belo Horizonte (Prado)
+gupy-12613243	2	Gupy	0	Especialista Relacionamento Cliente I - SAC/Suporte Técnico (Telefonia) Possibilidade de Home office após 90 dias - Unidade Cabula
+gupy-12677450	1	Gupy	0	Especialista Relacionamento Cliente I - SAC/Suporte Técnico (Telefonia) Possibilidade de Home office após 90 dias - Unidade São Caetano do Sul
+gupy-12636331	1	Gupy	0	Especialista Relacionamento Cliente I - SAC/Suporte Técnico (Telefonia) Possibilidade de Home office após 90 dias - Unidade São José dos Campos)
+gupy-12717612	1	Gupy	0	Especialista Relacionamento Cliente III (Rede Linha de Frente) - Unidade São Bento
+gupy-12667749	1	Gupy	0	Especialista Relacionamento Cliente III (Suporte Comercial PJ - Produto Bancário) - Unidade São Bento
+gupy-12435381	1	Gupy	0	Especialista Relacionamento Digital (Área de E-commerce e Tecnologia) - São Paulo (Home Office)
+gupy-12528662	1	Gupy	0	Especialista Relacionamento Digital II - (Esportes/Apostas) - Zona Sul (Berrini SP)
+gupy-12746890	1	Gupy	0	Especialista Relacionamento Digital III (Libras - Produto Bancário) - Unidade São Bento
+gupy-12533630	1	Gupy	0	Especialista Relacionamento Digital III - Unidade Sede (Zona Sul de São Paulo)
+gupy-12532265	1	Gupy	1	Especialista Relacionamento Digital III Time Risco - (Esportes/Apostas) - Zona Sul (Berrini SP)
+gupy-11969029	1	Gupy	1	ESPECIALISTA SEGURANCA VIARIA - Cascavel
+gupy-12618845	1	Gupy	3	Especialista Segurança Informação
+gupy-12719704	1	Gupy	5	ESPECIALISTA SOLUÇÕES DE SEG I
+catho-38329877	1	Catho	0	Especialista SR em Desenvolvimento de Óleos
+solides-mMlDneawFt	1	Sólides	0	Especialista Sênior em Gestão de Infraestrutura Rodoviária e Ferroviária
+solides-697205	1	Sólides	1	Especialista Sênior em Tráfego Pago & Inteligência Artificial (IA)
+catho-38932465	1	Catho	0	Especialista Tecnico de Produto
+infojobs-12118796	2	Catho/InfoJobs	0	Especialista Técnico De Produtos
+solides-900735	1	Sólides	0	Especialista Técnico em Comissionamento e Testes de Proteção (PJ)
+solides-937348	1	Sólides	0	ESPECIALISTA TÉCNICO EM PRODUTOS MÉDICOS
+solides-931174	1	Sólides	0	ESPECIALISTA | DADOS E INTELIGÊNCIA
+gupy-12696172	2	Gupy/Sólides	4	ESTAGIARIO
+solides-911603	1	Sólides	0	Estagiario (a) de Segurança do Trabalho e SGI
+solides-938203	1	Sólides	1	ESTAGIARIO (A) TEC. EM SEGURANÇA DO TRABALHO
+gupy-12338585	1	Gupy	1	ESTAGIARIO - SEGURANÇA DO TRABALHO
+solides-864860	1	Sólides	0	ESTAGIARIO DE ANOTAÇÃO DE DADOS - HOME OFFICE
+gupy-12700407	1	Gupy	0	ESTAGIARIO DE SEGURANÇA DO TRABALHO - POA
+infojobs-11994629	4	Catho/InfoJobs	0	Estagiario De Segurança Do Trabalho;Meio Ambiente
+solides-277889	1	Sólides	0	Estagiario de Teste
+solides-CXw9ZIFYpH	1	Sólides	0	ESTAGIARIO DESENVOLVIMENTO HUMANO
+solides-810659	1	Sólides	1	Estagiario em Marketing Digital
+solides-Kf1b46k4VW	1	Sólides	0	ESTAGIARIO NIVEL MEDIO - SUPORTE
+gupy-12336801	1	Gupy	1	ESTAGIARIO NIVEL SUPERIOR - Estagiário de Treinamento e Desenvolvimento (RH)
+solides-ZcHp4dF8ps	1	Sólides	0	ESTAGIARIO NIVEL SUPERIOR - SUPORTE
+catho-38613199	1	Catho	1	estagiario redes sociais
+catho-38946603	1	Catho	0	ESTAGIARIO TECNICO SEGURANÇA DO TRABALHO
+gupy-12452683	1	Gupy	0	ESTAGIARIO(A) DE SEGURANÇA DO TRABALHO - CBA
+catho-36002302	1	Catho	0	estagiarioa comercial atendimento e suporte ao cliente
+solides-825908	1	Sólides	1	Estagio - Pré-Vendas (SDR/BDR) e Suporte Comercial
+catho-38266430	1	Catho	1	Estagio Administrativo /Suporte Cliente - Jundiaí(SP)
+catho-38805420	1	Catho	2	ESTAGIO AUTOMAÇAO
+solides-911428	1	Sólides	1	Estagio de Gente & Gestão – Comunicação e Desenvolvimento
+catho-38719211	1	Catho	0	estagio de seguranca do trabalho
+catho-38568376	1	Catho	0	Estagio de Técnico de segurança do trabalho
+catho-35781254	1	Catho	0	estagio em engenharia de automacao
+infojobs-12086089	2	Catho/InfoJobs	1	Estagio Em Segurança Do Trabalho - COPO DO BRASIL
+catho-37755649	1	Catho	1	Estagio em TI e Marketing Digital
+infojobs-12145810	3	Catho/InfoJobs	0	Estagio Marketing Digital
+catho-38903534	1	Catho	0	estagio Segurança do Trabalho
+infojobs-11928338	1	InfoJobs	0	Estagio Técnico De Segurança Do Trabalho
+catho-38067003	1	Catho	0	Estagiária (Engenharia de Produto) - Sacomã - São Paulo
+infojobs-12050070	2	InfoJobs	0	ESTAGIÁRIA - MODA/VENDAS/ATENDIMENTO/REDES SOCIAIS
+gupy-11256112	1	Gupy	0	ESTAGIÁRIA EM ATENDIMENTO E SUPORTE CLINÍCO - CEMI
+infojobs-12104945	2	Catho/InfoJobs	0	Estagiária Segurança De Trabalho
+gupy-12738856	1	Gupy	0	Estagiária/Estagiário Inteligência de Mercado e Produto
+catho-37827759	1	Catho	4	Estagiário
+gupy-11540594	1	Gupy	0	Estagiário (a) Comercial - Desenvolvimento Nutrição Humana
+gupy-12667150	1	Gupy	1	Estagiário (a) de Conhecimento e Desenvolvimento - Passo Fundo
+gupy-12770857	1	Gupy	0	ESTAGIÁRIO (A) DE DESENVOLVIMENTO DE PRODUTO - PLCWB
+solides-927080	1	Sólides	0	Estagiário (a) de Engenharia ou Arquitetura – Desenvolvimento de Produto – RMS (Híbrido)
+gupy-12197393	1	Gupy	0	Estagiário (a) de Obra - Programa de estágio 2026 2o semestre
+solides-928657	1	Sólides	0	Estagiário (a) de Segurança do Trabalho - CADILLAC
+gupy-12678942	1	Gupy	0	Estagiário (a) Desenvolvimento Analítico (Portfólio)
+infojobs-12011064	1	InfoJobs	0	Estagiário (A) Em Segurança Do Trabalho
+gupy-12739564	2	Gupy	5	Estagiário (a) Superior - Eqtl MA
+gupy-12472058	3	Gupy	0	ESTAGIÁRIO - BU AUTOMAÇÃO
+solides-935167	1	Sólides	0	Estagiário - Engenharia de Controle e Automação / Mecatrônica
+infojobs-12023341	2	InfoJobs	0	Estagiário - Marketing Digital
+infojobs-12086687	1	InfoJobs	0	Estagiário - Marketing Digital E Conteudo
+infojobs-12053606	1	InfoJobs	0	Estagiário - Marketing Digital E Social Media
+infojobs-11934942	1	InfoJobs	0	Estagiário - Programa De Estágio – Ciências Contábeis, Administração E Ec
+gupy-12714957	1	Gupy	1	Estagiário - Segurança
+gupy-12650556	2	Gupy	1	Estagiário - Segurança do Trabalho
+solides-922291	1	Sólides	1	Estagiário /Assistente / Analista Júnior de CRM & Automação
+solides-867276	1	Sólides	3	Estagiário Administrativo
+solides-508188	1	Sólides	1	Estagiário Administrativo / Suporte Operacional
+catho-38200893	1	Catho	1	Estagiário administrativo ou TI
+solides-403138	1	Sólides	0	Estagiário Ambiental (DESENVOLVIMENTO DE NEGÓCIOS)
+gupy-12649756	1	Gupy	0	Estagiário Automação - Lorena/SP
+infojobs-11919066	1	InfoJobs	0	Estagiário De Comunicação - Fazer Posts, Vídeos E Edições De Vídeos Para Rede Social
+infojobs-12102751	1	InfoJobs	0	Estagiário De Criação De Conteúdo Digital
+gupy-11783993	1	Gupy	1	Estagiário de CRM (Foco em Campanhas e Dados)
+solides-924855	1	Sólides	0	Estagiário de Desenvolvimento
+catho-38504433	1	Catho	0	Estagiário de desenvolvimento de produto inbetta
+solides-907324	1	Sólides	3	Estagiário de Desenvolvimento de Suporte
+catho-38648747	1	Catho	0	Estagiário de Direito para Contratos e Infraestrutura
+solides-848066	1	Sólides	1	Estagiário de Documentação de Sistemas
+solides-5Nd4Zmo1Rw	1	Sólides	0	Estagiário de Enfermagem ( Sistemas de Saúde) - Liv Saúde
+solides-867211	1	Sólides	5	Estagiário de Engenharia
+catho-38765945	1	Catho	0	Estagiário de engenharia civil - Infraestrutura rodoviária
+solides-849471	1	Sólides	2	Estagiário de Engenharia de Automação
+infojobs-11952162	1	InfoJobs	0	Estagiário De Engenharia De Produtos
+solides-883686	1	Sólides	0	Estagiário de Engenharia Elétrica/Automação em São Luís
+infojobs-11965131	1	InfoJobs	0	Estagiário De Farmácia - Suporte E Desenvolvimento
+solides-940962	1	Sólides	4	Estagiário de Finanças (FP&A)
+gupy-11583867	1	Gupy	1	Estagiário de Logística - Suporte
+gupy-11863737	1	Gupy	2	Estagiário de Manutenção e Automação
+gupy-12692531	1	Gupy	1	Estagiário de Marketing - Produtos
+solides-930039	4	Catho/InfoJobs/Sólides	1	Estagiário de Marketing Digital
+catho-38442628	1	Catho	1	Estagiário de Marketing Digital - Santos, Vila Belmiro
+solides-909888	1	Sólides	4	ESTAGIÁRIO DE MECATRÔNICA
+solides-777201	1	Sólides	0	Estagiário de Musculação - Rede Stronger
+gupy-12542416	1	Gupy	4	Estagiário de Novos Negócios
+catho-38352553	1	Catho	0	Estagiário de Pesquisa e Desenvolvimento
+gupy-12736806	1	Gupy	1	Estagiário de Privacidade e Proteção de Dados - DPO
+solides-916536	1	Sólides	1	Estagiário de Produtos (Engenharia de Automação, Engenharia Elétrica ou Engenharia Eletrônica)
+solides-796394	1	Sólides	2	Estagiário de Programação
+solides-846859	4	Catho/InfoJobs/Sólides	0	Estagiário de redes sociais
+solides-411375	10	Catho/InfoJobs/Sólides	1	Estagiário de Segurança do Trabalho
+gupy-12683268	2	Catho/Gupy	0	ESTAGIÁRIO DE SEGURANÇA DO TRABALHO (CÂNDIDO MOTA-SP)
+gupy-12545236	1	Gupy	0	Estagiário de Segurança do Trabalho | Now Alameda das Águas
+infojobs-12099208	1	InfoJobs	0	Estagiário De Tecnologia E Inteligência Comercial - IA, Automação E Prospecção B2B
+gupy-12304228	1	Gupy	1	Estagiário de WoW e Segurança
+solides-906881	1	Sólides	2	Estagiário Desenvolvimento de Vendas
+catho-37691957	1	Catho	0	Estagiário em Desenvolvimento de Projetos (Máquinas e Moldes)
+solides-An1rOpLloL	1	Sólides	0	ESTAGIÁRIO EM ENGENHARIA (ELÉTRICA/AUTOMAÇÃO/MECATRÔNICA)
+infojobs-12117222	4	Catho/InfoJobs	0	Estagiário Em Engenharia Mecânica, Elétrica, Automotiva, Controle E Automação, Produção Ou Civil
+infojobs-12024965	1	InfoJobs	1	Estagiário Em Processos E Automação
+gupy-12589226	8	Catho/Gupy/InfoJobs/Sólides	1	Estagiário em Segurança do Trabalho
+solides-640825	1	Sólides	1	Estagiário em Sistema de Gestão
+infojobs-12078760	1	InfoJobs	0	Estagiário Enfermagem - Medicina Ocupacional E Segurança Do Trabalho
+infojobs-12112185	2	Catho/InfoJobs	1	Estagiário Engenharia Ambiental, Técnico Em Segurança Do Trabalho
+infojobs-12077741	3	Catho/InfoJobs	1	Estagiário Engenharia Mecânica, Elétrica Ou Automação
+catho-38257630	1	Catho	1	Estagiário Financeiro (Automação)
+gupy-12377893	1	Gupy	0	ESTAGIÁRIO INDUSTRIAL PESQUISA E DESENVOLVIMENTO
+solides-112743	1	Sólides	5	Estagiário Inovação
+solides-931428	1	Sólides	6	Estagiário Inovação Jr
+solides-860701	1	Sólides	0	Estagiário na Area de Dados
+gupy-12667729	1	Gupy	1	Estagiário RH - Foco em Treinamento e Desenvolvimento - Lorena/SP
+infojobs-12144425	2	Catho/InfoJobs	0	ESTAGIÁRIO SEGURANÇA ALIMENTAR - CARREFOUR CABRAL
+infojobs-12146296	2	Catho/InfoJobs	0	ESTAGIÁRIO SEGURANÇA ALIMENTAR - CARREFOUR PAROLIN
+solides-829658	1	Sólides	1	Estagiário Segurança Do Trabalho
+gupy-4840064	1	Gupy	1	ESTAGIÁRIO SISTEMA DE MONITORAÇÃO
+solides-731338	1	Sólides	5	Estagiário Suporte ao Cliente
+catho-38810877	1	Catho	0	Estagiário Técnico de Automação
+solides-942925	2	InfoJobs/Sólides	0	Estagiário Técnico de Segurança do Trabalho
+solides-910696	7	Catho/InfoJobs/Sólides	1	Estagiário técnico em segurança do trabalho
+gupy-12682788	3	Catho/Gupy	1	Estagiário Técnico Segurança do Trabalho
+gupy-11617193	1	Gupy	1	Estagiário | Estagiária de Segurança do Trabalho
+gupy-12574782	1	Gupy	1	Estagiário(a) - Desenvolvimento de Negócios – Seguros - Curitiba/PR - Sicredi Integração PR/SC
+gupy-12391617	1	Gupy	0	Estagiário(a) - Engenharia de Vendas (Aplicações, Produtos e Registros Técnicos)
+gupy-12676654	1	Gupy	0	Estagiário(a) - Financiamento de Projetos de Infraestrutura (RJ)
+solides-78ZtMnJ1o3	1	Sólides	0	ESTAGIÁRIO(A) - MUSEU DE TECNOLOGIA
+solides-jAyPthh3QW	1	Sólides	1	Estagiário(a) - Segurança do Trabalho
+solides-YSDnj4bhTF	1	Sólides	0	Estagiário(a) - Técnico(a) Segurança do Trabalho
+solides-937722	1	Sólides	1	Estagiário(a) Cível/servidor
+gupy-12393860	1	Gupy	1	Estagiário(a) de Administração – Suporte Jurídico
+infojobs-12124733	2	Catho/InfoJobs	0	ESTAGIÁRIO(A) DE AUTOMAÇÃO INDUSTRIAL
+gupy-12736903	1	Gupy	0	Estagiário(a) de Campo de Desenvolvimento de Mercado (PR, RS, GO, MT e BA)
+gupy-12730020	1	Gupy	0	Estagiário(a) de Campo de Desenvolvimento de Produtos - Jaboticabal/SP
+gupy-12730525	1	Gupy	0	Estagiário(a) de Campo de Desenvolvimento de Produtos - Luís Eduardo Magalhães/BA
+solides-902543	2	Catho/Sólides	0	Estagiário(a) de Desenvolvimento de Produtos
+solides-96719	1	Sólides	0	Estagiário(a) de Design Digital #102021
+gupy-12739042	1	Gupy	1	Estagiário(a) de DPO — Privacidade e Proteção de Dados
+gupy-12426006	1	Gupy	0	Estagiário(a) de Engenharia (Automação/Instrumentação)
+solides-940630	1	Sólides	0	Estagiário(a) de Engenharia de Automação
+gupy-12572796	1	Gupy	1	Estagiário(a) de Gente e Gestão Docente (Dados e Operações) | Núcleo Elite (RJ)
+infojobs-12017798	1	InfoJobs	0	Estagiário(A) De Marketing - Marketing Digital / Social Media
+solides-939943	2	Sólides	1	Estagiário(a) de Marketing Digital
+catho-38337203	1	Catho	0	ESTAGIÁRIO(A) DE MARKETING DIGITAL E LANÇAMENTOS MUSICAIS
+gupy-12505755	1	Gupy	0	ESTAGIÁRIO(A) DE PESQUISA E DESENVOLVIMENTO
+catho-38273327	2	Catho	4	Estagiário(a) de Planejamento & Dados
+solides-913293	1	Sólides	1	Estagiário(a) de Prospecção e Suporte Administrativo
+solides-887647	1	Sólides	1	Estagiário(a) de Pré-Vendas (SDR) – Softwares e-paper
+solides-930610	1	Sólides	0	Estagiário(a) de Redes Sociais
+infojobs-12070933	1	InfoJobs	0	Estagiário(A) De Segurança Alimentar
+solides-829539	9	Catho/InfoJobs/Sólides	1	ESTAGIÁRIO(A) DE SEGURANÇA DO TRABALHO
+solides-928334	1	Sólides	0	Estagiário(a) de Segurança do Trabalho - CE | Moura Dubeux
+gupy-12376062	1	Gupy	1	Estagiário(a) de Segurança do Trabalho - Colégio Damas
+gupy-12508554	1	Gupy	1	Estagiário(a) de Treinamento e Desenvolvimento – Comercial (Sorocaba/SP)
+gupy-12435719	1	Gupy	2	Estagiário(a) Desenvolvimento - (Recife/PE)
+solides-1qAcWSi9VK	1	Sólides	1	Estagiário(a) em Administração (Segurança do Trabalho)
+gupy-12334537	1	Gupy	1	Estagiário(a) em Segurança de Alimentos - Uberlândia
+solides-sNF9TVxCkq	3	Sólides	1	ESTAGIÁRIO(A) EM SEGURANÇA DO TRABALHO
+solides-936064	1	Sólides	0	ESTAGIÁRIO(A) EM SEGURANÇA DO TRABALHO - (Cópia)
+solides-941051	1	Sólides	0	ESTAGIÁRIO(A) EM SEGURANÇA DO TRABALHO | TERESINA-PI
+gupy-12399374	3	Gupy	1	Estagiário(a) Especialista de Produto Automotivo (Carros)
+gupy-12733088	1	Gupy	1	Estagiário(a) Especialista de Produto Automotivo (Motocicletas)
+gupy-12628398	1	Gupy	1	Estagiário(a) Especialista de Produto Automotivo (Shopping Partage Lago Sul)
+solides-922574	1	Sólides	0	Estagiário(a) Natação Rede Fibratech
+gupy-11588387	1	Gupy	2	Estagiário(a) Serviços de Rede
+infojobs-11667150	1	InfoJobs	0	Estagiário(A) Suporte Administrativo De Vendas
+gupy-12666572	1	Gupy	1	Estagiário(a) Técnico - Manutenção AT e Automação Norte
+gupy-12684148	1	Gupy	1	Estagiário(a) Técnico de Segurança do Trabalho - Fazenda Piracema
+gupy-12501426	1	Gupy	1	Estagiário/a Jurídico | Tecnologia Privacidade e Proteção de Dados (SP) - Contencioso
+catho-38850830	1	Catho	5	Estagiários
+infojobs-12129827	1	InfoJobs	0	Estamos Ampliando Nossa Rede De Parceiros| Sem Experiencia
+catho-38533941	1	Catho	0	Estamos Contratando | Analista de Marketing Digital
+solides-917489	1	Sólides	0	Estamos em busca de um jovem aprendiz para integrar nosso time. O programa tem como objetivo proporcionar um aprendizado teórico e prático, permitindo que você adquira experiência e conhecimentos.
+infojobs-11624714	1	InfoJobs	0	Esteticista Especialista Em Tecnologias Dermatológicas - Asa Sul - DF
+solides-900595	1	Sólides	0	ESTETICISTA | APLICADORA DE TECNOLOGIAS
+gupy-12497586	1	Gupy	0	ESTILISTA — DESENVOLVIMENTO DE COLEÇÃO: Magé / RJ
+catho-38577314	1	Catho	0	Estoquista - Distribuidora de Embalagens Descartáveis e Produtos de Limpeza
+infojobs-12062954	1	InfoJobs	0	Estoquista - Expedição Produtos Oleo Hidraulicos - Peças Tratores
+infojobs-12075356	2	InfoJobs	0	Estoquista - Informática
+infojobs-12018605	1	InfoJobs	0	Estoquista - Sistema E Controle De Estoque
+gupy-12555185	2	Gupy	0	Estoquista de Loja - Beleza na Web Pantanal Shopping | Cuiabá/MT
+catho-38436452	1	Catho	0	Estrategista de Conteúdo IA Generativa & Creative Automation
+solides-936418	1	Sólides	0	Estrategista de Marketing - Infoprodutos - PRESENCIAL
+infojobs-12120426	1	InfoJobs	0	Estrategista De Marketing Digital E Conteudo
+solides-628922	1	Sólides	0	Estrategista de Marketing Digital Pleno
+solides-916690	1	Sólides	1	Estrategista de Produto & Gestor(a) de Projetos
+solides-930279	3	Catho/Sólides	1	Estrategista digital
+solides-830041	1	Sólides	0	Estrategista Digital e Growth (Banco de Talentos)
+infojobs-12142350	1	InfoJobs	0	Estrategista Digital | Remoto (PJ)
+solides-i6fkRia0l3	1	Sólides	1	Estágiario (a) da Qualidade - Rede ICC Saúde
+solides-839652	1	Sólides	0	Estágiario de Segurança do Trabalho
+gupy-12217798	1	Gupy	2	ESTÁGIARIO EM SISTEMAS DE OPERAÇÕES
+catho-38220109	1	Catho	1	Estágiario Treinamento e Desenvolvimento
+gupy-12623984	1	Gupy	0	Estágiario(a) em Pesquisa e Desenvolvimento
+infojobs-12121030	2	Catho/InfoJobs	1	Estágio - Análise De Dados
+infojobs-11944850	1	InfoJobs	0	Estágio - Atendimento Digital
+infojobs-12097691	2	Catho/InfoJobs	1	Estágio - Automação
+catho-38947131	1	Catho	0	ESTÁGIO - AUXILIAR DE LOJA - PRODUTOS NATURAIS
+gupy-12753070	1	Gupy	0	Estágio - Centro de Desenvolvimento de Produtos e Sistemas da Facens (CEDEPS) / WEC CABOS OPTICOS
+infojobs-11898435	1	InfoJobs	0	Estágio - Desenvolvimento De Produtos Educacionais E Inovação
+gupy-11939965	1	Gupy	0	Estágio - Engenharia de Produtos e Processos
+gupy-12767999	1	Gupy	0	Estágio - Jornalismo Digital Portal ND
+catho-38333327	1	Catho	0	Estágio - Laboratório de Ensaios de Produtos
+solides-927157	1	Sólides	3	Estágio - Mesa de Operações BTC
+infojobs-12094764	1	InfoJobs	0	ESTÁGIO - PEDAGOGIA / AUXILIAR DE DESENVOLVIMENTO INFANTIL (COD 46478)
+gupy-12324112	1	Gupy	0	ESTÁGIO - Pesquisa e Desenvolvimento em Engenharia
+solides-803303	1	Sólides	0	Estágio - Produção de Programa
+solides-761253	1	Sólides	0	Estágio - Produção Digital (Transmissão)
+solides-6798	1	Sólides	0	Estágio - Programação
+catho-38250939	1	Catho	0	ESTÁGIO - PUBLICIDADE, AUDIOVISUAL OU T.I - ATUAÇÃO CENTRAL CAST
+gupy-12554560	1	Gupy	0	Estágio - Redes Sociais
+infojobs-12137252	1	InfoJobs	0	ESTÁGIO - SEGURANÇA DO TRABALHO (COD 46527)
+gupy-6685791	1	Gupy	0	ESTÁGIO - SEGURANÇA E INFRAESTRUTURA
+solides-6796	1	Sólides	0	Estágio - Suporte
+gupy-12634726	1	Gupy	1	Estágio - Suporte ao Cliente - JUNDIAÍ
+solides-846379	1	Sólides	0	Estágio - Suporte Comercial - Fortaleza
+catho-38329460	1	Catho	0	Estágio - Suporte Operacional / Atendente de Copa
+gupy-12742938	1	Gupy	1	Estágio - Tecnologia Industrial (Belo Horizonte)
+gupy-12724768	1	Gupy	0	ESTÁGIO - TI LOGÍSTICA
+solides-10434	2	Catho/Sólides	0	Estágio - Técnico em segurança do trabalho
+solides-765862	1	Sólides	1	Estágio ADM Link Web
+solides-890598	1	Sólides	1	Estágio ADM Link Web São João da Barra
+gupy-11779558	1	Gupy	0	Estágio Administrativo (Foco em Segurança do Trabalho)
+catho-38604510	1	Catho	1	Estágio Administrativo - Suporte ao Cliente
+catho-38951320	1	Catho	1	Estágio Administrativo - Treinamento e Desenvolvimento (RH)
+solides-934629	1	Sólides	1	Estágio Administrativo de Infraestrutura
+gupy-12666169	1	Gupy	1	Estágio Administrativo em Segurança Corporativa
+gupy-12685275	1	Gupy	1	Estágio Administrativo | Sistemas Jurídicos
+infojobs-12144165	1	InfoJobs	1	Estágio Administrativo – Treinamento E Desenvolvimento (RH)
+catho-38029626	1	Catho	1	Estágio Administrativo/Tecnologia
+solides-829222	1	Sólides	1	Estágio Administração e Controle de Estoque - Empresa de Segurança Patrimonial e Controle de Acessos
+catho-38784359	1	Catho	0	Estágio apresentador lives redes sociais
+solides-874127	1	Sólides	0	Estágio Arquitetura | Setor de produtos CE | MDNE
+catho-38097899	1	Catho	1	Estágio Atendimento Digital
+catho-38740639	1	Catho	1	Estágio Automação
+gupy-5088700	1	Gupy	1	Estágio Comercial - Rede de Agências | Vagas em todo o Brasil 🤝🏽🚀
+catho-38028991	8	Catho	1	Estágio Comercial Desenvolvimento Profissional
+gupy-6447712	1	Gupy	0	Estágio Comercial REDE | Itaú Unibanco - VAGAS PARA TODO O BRASIL
+catho-38907335	2	Catho	0	Estágio Comercial | Produtos Bancários | Segunda a Sexta
+catho-38963153	1	Catho	3	Estágio DAS Capital Advisory Securitization, São Paulo, SP
+catho-38733058	1	Catho	0	Estágio de Almoxarifado TI Hardware
+infojobs-11430681	1	InfoJobs	0	Estágio De Automação
+solides-932863	1	Sólides	0	ESTÁGIO DE AUTOMAÇÃO - RIO DE JANEIRO/RJ
+solides-875027	1	Sólides	2	Estágio de Automação - Uberlândia
+solides-857567	1	Sólides	0	Estágio de Automação Industrial
+solides-699396	1	Sólides	1	Estágio de Cobrança Link Web
+solides-908923	1	Sólides	0	ESTÁGIO DE COMUNICAÇÃO - PROGRAMA EVOLUÇÃO 360o
+gupy-12694290	1	Gupy	1	Estágio de desenvolvimento
+solides-KJqAs4AyY3	1	Sólides	0	Estágio de Desenvolvimento de Produtos

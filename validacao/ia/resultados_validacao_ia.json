@@ -1,0 +1,146 @@
+{
+ "R1": {
+  "tamanho": 5874,
+  "lidas": 300,
+  "ti": 9,
+  "limitrofes": 10,
+  "estimativa": 176
+ },
+ "R2": {
+  "tamanho": 1615,
+  "lidas": 250,
+  "ti": 19,
+  "limitrofes": 36,
+  "estimativa": 123
+ },
+ "R3": {
+  "tamanho": 80430,
+  "lidas": 400,
+  "ti": 2,
+  "limitrofes": 1,
+  "estimativa": 402
+ },
+ "R4": {
+  "tamanho": 396525,
+  "lidas": 800,
+  "ti": 1,
+  "limitrofes": 2,
+  "estimativa": 496
+ },
+ "aceitas": {
+  "lidas": 300,
+  "ti": 264,
+  "limitrofes": 28,
+  "nao_ti": 8,
+  "precisao": 88.0,
+  "ic": "83.8–91.2",
+  "precisao_com_limitrofes": 97.3,
+  "ic_com_limitrofes": "94.8–98.6"
+ },
+ "revocacao_filtro": {
+  "perdidas": 1197,
+  "perdidas_min": 370,
+  "perdidas_max": 4761,
+  "revocacao": 89.5,
+  "revocacao_min": 68.1,
+  "revocacao_max": 96.5,
+  "perdidas_com_limitrofes": 2818,
+  "aceitas_total": 11571
+ },
+ "trechos": {
+  "lidos": 642,
+  "corretos": 604,
+  "precisao": 94.1,
+  "ic": "92.0–95.7",
+  "competencias": 81,
+  "abaixo_de_80": {
+   "Machine Learning": {
+    "trechos": 38,
+    "corretos": 29,
+    "precisao": 76,
+    "ic": "61–87"
+   },
+   "Oracle": {
+    "trechos": 38,
+    "corretos": 30,
+    "precisao": 79,
+    "ic": "64–89"
+   },
+   "UX/UI": {
+    "trechos": 38,
+    "corretos": 27,
+    "precisao": 71,
+    "ic": "55–83"
+   }
+  },
+  "hard": {
+   "lidos": 554,
+   "corretos": 527,
+   "precisao": 95.1,
+   "ic": "93.0–96.6"
+  },
+  "soft": {
+   "lidos": 88,
+   "corretos": 77,
+   "precisao": 87.5,
+   "ic": "79.0–92.9"
+  }
+ },
+ "completa": {
+  "vagas": 100,
+  "tecnicas": {
+   "concordancias": 317,
+   "so_leitura": 37,
+   "so_regra": 15,
+   "revocacao": 89.5,
+   "ic_revocacao": "85.9–92.3",
+   "precisao": 95.5
+  },
+  "comportamentais": {
+   "concordancias": 111,
+   "so_leitura": 68,
+   "so_regra": 10,
+   "revocacao": 62.0,
+   "ic_revocacao": "54.7–68.8",
+   "precisao": 91.7
+  }
+ },
+ "experiencia": {
+  "taxa_mencao_junior": 60.4,
+  "marcadas": 100,
+  "contagem": {
+   "EXIGE": 74,
+   "DESEJAVEL": 16,
+   "OUTRO": 8,
+   "OFERECE": 2
+  },
+  "exige": 74,
+  "pct_exige": 74.0,
+  "ic_exige": "64.6–81.6",
+  "sem_marca": 60,
+  "sem_marca_exige": 2,
+  "pct_sem_marca_exige": 3.3,
+  "ic_sem_marca": "0.9–11.4",
+  "estimativa_junior_exige": 46.0
+ },
+ "requisitos": {
+  "Diploma concluído": {
+   "lidos": 50,
+   "corretos": 45,
+   "precisao": 90.0,
+   "ic": "78.6–95.7"
+  },
+  "Graduação em andamento": {
+   "lidos": 50,
+   "corretos": 49,
+   "precisao": 98.0,
+   "ic": "89.5–99.6"
+  },
+  "Inglês": {
+   "lidos": 50,
+   "corretos": 48,
+   "precisao": 96.0,
+   "ic": "86.5–98.9"
+  }
+ }
+}

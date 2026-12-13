@@ -1,0 +1,958 @@
+﻿item;correta;area_sugerida;obs
+956;SIM;;
+957;SIM;;
+958;SIM;;
+959;SIM;;
+960;SIM;;
+961;SIM;;
+962;SIM;;
+963;SIM;;
+964;SIM;;
+965;SIM;;
+966;SIM;;
+967;SIM;;
+968;SIM;;
+969;SIM;;
+970;SIM;;
+971;NAO;Varejo e lojas;aprendiz de varejo
+972;SIM;;
+973;SIM;;
+974;SIM;;
+975;SIM;;
+976;SIM;;
+977;SIM;;
+978;NAO;Administrativo, financeiro, contábil e jurídico;estágio administrativo
+979;NAO;Administrativo, financeiro, contábil e jurídico;patrimônio é administrativo
+980;SIM;;
+981;SIM;;
+982;SIM;;
+983;SIM;;
+984;NAO;Manutenção, elétrica, mecânica e telecom de campo;eletrônica é técnica
+985;NAO;Administrativo, financeiro, contábil e jurídico;estágio administrativo
+986;NAO;Administrativo, financeiro, contábil e jurídico;estágio administrativo
+987;NAO;Administrativo, financeiro, contábil e jurídico;estágio jurídico
+988;SIM;;
+989;NAO;Limpeza, conservação, segurança patrimonial e serviços gerais;resíduos sólidos
+990;SIM;;
+991;NAO;Administrativo, financeiro, contábil e jurídico;estágio jurídico
+992;SIM;;
+993;SIM;;
+994;NAO;Saúde, bem-estar e beleza;esporte/tênis
+995;SIM;;
+996;SIM;;
+997;NAO;Assistência social, pesquisa e outros serviços técnicos;antropologia é pesquisa
+998;SIM;;
+999;NAO;Administrativo, financeiro, contábil e jurídico;finanças
+1000;NAO;Alimentação, hotelaria e eventos;gastronomia
+1001;NAO;Marketing, e-commerce, design e comunicação;google ads é marketing
+1002;NAO;Educação;letras
+1003;NAO;Assistência social, pesquisa e outros serviços técnicos;P&D é pesquisa
+1004;NAO;Administrativo, financeiro, contábil e jurídico;seguridade/previdência
+1005;NAO;Logística, estoque e transporte;supply chain
+1006;SIM;;
+1007;SIM;;
+1008;SIM;;
+1009;SIM;;
+1010;NAO;Assistência social, pesquisa e outros serviços técnicos;serviço social
+1011;SIM;;
+1012;SIM;;
+1013;SIM;;
+1014;NAO;Vendas e comercial;plantão de vendas
+1015;NAO;Vendas e comercial;plantão de vendas
+1016;SIM;;
+1017;SIM;;
+1018;SIM;;
+1019;SIM;;
+1020;SIM;;
+1021;NAO;Alimentação, hotelaria e eventos;aprendiz de hotelaria
+1022;SIM;;
+1023;SIM;;
+1024;SIM;;
+1025;SIM;;
+1026;SIM;;
+1027;SIM;;
+1028;SIM;;
+1029;SIM;;
+1030;SIM;;
+1031;NAO;Manutenção, elétrica, mecânica e telecom de campo;eletrônica
+1032;SIM;;
+1033;SIM;;
+1034;SIM;;
+1035;SIM;;
+1036;SIM;;
+1037;SIM;;
+1038;SIM;;
+1039;SIM;;
+1040;SIM;;
+1041;SIM;;
+1042;SIM;;
+1043;SIM;;
+1044;SIM;;
+1045;SIM;;
+1046;SIM;;
+1047;SIM;;
+1048;SIM;;
+1049;SIM;;
+1050;SIM;;
+1051;SIM;;
+1052;SIM;;
+1053;SIM;;
+1054;SIM;;
+1055;SIM;;
+1056;SIM;;
+1057;SIM;;
+1058;SIM;;
+1059;SIM;;
+1060;SIM;;
+1061;SIM;;
+1062;SIM;;
+1063;SIM;;
+1064;SIM;;
+1065;SIM;;
+1066;SIM;;
+1067;SIM;;
+1068;SIM;;
+1069;SIM;;
+1070;SIM;;
+1071;SIM;;
+1072;SIM;;
+1073;SIM;;
+1074;SIM;;
+1075;SIM;;
+1076;SIM;;
+1077;SIM;;
+1078;SIM;;
+1079;SIM;;
+1080;SIM;;
+1081;SIM;;
+1082;SIM;;
+1083;SIM;;
+1084;SIM;;
+1085;SIM;;
+1086;SIM;;
+1087;SIM;;
+1088;SIM;;
+1089;SIM;;
+1090;SIM;;
+1091;SIM;;
+1092;SIM;;
+1093;SIM;;
+1094;SIM;;
+1095;SIM;;
+1096;SIM;;
+1097;SIM;;
+1098;SIM;;
+1099;SIM;;
+1100;SIM;;
+1101;SIM;;
+1102;NAO;Automotivo, posto e estacionamento;estacionamento
+1103;SIM;;
+1104;SIM;;
+1105;SIM;;
+1106;NAO;Varejo e lojas;crediarista de loja
+1107;SIM;;
+1108;SIM;;
+1109;SIM;;
+1110;SIM;;
+1111;SIM;;
+1112;SIM;;
+1113;SIM;;
+1114;SIM;;
+1115;NAO;Alimentação, hotelaria e eventos;lavador de pratos é cozinha
+1116;SIM;;
+1117;SIM;;
+1118;SIM;;
+1119;SIM;;
+1120;SIM;;
+1121;SIM;;
+1122;NAO;Automotivo, posto e estacionamento;manobrista
+1123;SIM;;
+1124;SIM;;
+1125;SIM;;
+1126;SIM;;
+1127;SIM;;
+1128;SIM;;
+1129;SIM;;
+1130;SIM;;
+1131;SIM;;
+1132;NAO;Construção, engenharia e segurança do trabalho;prevenção de incêndio
+1133;SIM;;
+1134;SIM;;
+1135;SIM;;
+1136;SIM;;
+1137;SIM;;
+1138;SIM;;
+1139;SIM;;
+1140;SIM;;
+1141;SIM;;
+1142;SIM;;
+1143;SIM;;
+1144;SIM;;
+1145;SIM;;
+1146;SIM;;
+1147;NAO;Indústria e produção;serralheria é indústria
+1148;NAO;Gestão e operações (cargo genérico, sem área no título);ajudante geral genérico
+1149;SIM;;
+1150;SIM;;
+1151;SIM;;
+1152;SIM;;
+1153;SIM;;
+1154;SIM;;
+1155;SIM;;
+1156;SIM;;
+1157;SIM;;
+1158;SIM;;
+1159;SIM;;
+1160;SIM;;
+1161;SIM;;
+1162;SIM;;
+1163;SIM;;
+1164;SIM;;
+1165;SIM;;
+1166;SIM;;
+1167;SIM;;
+1168;SIM;;
+1169;SIM;;
+1170;SIM;;
+1171;SIM;;
+1172;SIM;;
+1173;SIM;;
+1174;SIM;;
+1175;SIM;;
+1176;SIM;;
+1177;SIM;;
+1178;SIM;;
+1179;SIM;;
+1180;SIM;;
+1181;SIM;;
+1182;SIM;;
+1183;SIM;;
+1184;SIM;;
+1185;SIM;;
+1186;SIM;;
+1187;SIM;;
+1188;SIM;;
+1189;SIM;;
+1190;SIM;;
+1191;SIM;;
+1192;SIM;;
+1193;SIM;;
+1194;SIM;;
+1195;SIM;;
+1196;SIM;;
+1197;SIM;;
+1198;SIM;;
+1199;SIM;;
+1200;SIM;;
+1201;SIM;;
+1202;SIM;;
+1203;SIM;;
+1204;SIM;;
+1205;SIM;;
+1206;SIM;;
+1207;SIM;;
+1208;SIM;;
+1209;SIM;;
+1210;SIM;;
+1211;SIM;;
+1212;SIM;;
+1213;SIM;;
+1214;SIM;;
+1215;SIM;;
+1216;SIM;;
+1217;SIM;;
+1218;SIM;;
+1219;NAO;Administrativo, financeiro, contábil e jurídico;office-boy é administrativo
+1220;SIM;;
+1221;SIM;;
+1222;SIM;;
+1223;SIM;;
+1224;SIM;;
+1225;SIM;;
+1226;SIM;;
+1227;SIM;;
+1228;SIM;;
+1229;SIM;;
+1230;SIM;;
+1231;SIM;;
+1232;SIM;;
+1233;SIM;;
+1234;SIM;;
+1235;SIM;;
+1236;SIM;;
+1237;SIM;;
+1238;SIM;;
+1239;SIM;;
+1240;SIM;;
+1241;SIM;;
+1242;SIM;;
+1243;NAO;Indústria e produção;controle de qualidade industrial
+1244;SIM;;
+1245;SIM;;
+1246;SIM;;
+1247;SIM;;
+1248;SIM;;
+1249;SIM;;
+1250;SIM;;
+1251;SIM;;
+1252;SIM;;
+1253;SIM;;
+1254;SIM;;
+1255;SIM;;
+1256;SIM;;
+1257;SIM;;
+1258;SIM;;
+1259;SIM;;
+1260;NAO;Automotivo, posto e estacionamento;eletricista de autos
+1261;SIM;;
+1262;SIM;;
+1263;SIM;;
+1264;SIM;;
+1265;SIM;;
+1266;SIM;;
+1267;SIM;;
+1268;SIM;;
+1269;SIM;;
+1270;SIM;;
+1271;SIM;;
+1272;SIM;;
+1273;SIM;;
+1274;SIM;;
+1275;SIM;;
+1276;SIM;;
+1277;SIM;;
+1278;SIM;;
+1279;SIM;;
+1280;SIM;;
+1281;SIM;;
+1282;SIM;;
+1283;SIM;;
+1284;SIM;;
+1285;SIM;;
+1286;SIM;;
+1287;SIM;;
+1288;SIM;;
+1289;SIM;;
+1290;SIM;;
+1291;SIM;;
+1292;SIM;;
+1293;SIM;;
+1294;SIM;;
+1295;SIM;;
+1296;SIM;;
+1297;SIM;;
+1298;SIM;;
+1299;SIM;;
+1300;SIM;;
+1301;SIM;;
+1302;SIM;;
+1303;NAO;Indústria e produção;montador industrial
+1304;SIM;;
+1305;SIM;;
+1306;SIM;;
+1307;SIM;;
+1308;SIM;;
+1309;NAO;Indústria e produção;montagem mecânica industrial
+1310;SIM;;
+1311;SIM;;
+1312;SIM;;
+1313;SIM;;
+1314;NAO;Construção, engenharia e segurança do trabalho;edificações é construção
+1315;SIM;;
+1316;SIM;;
+1317;SIM;;
+1318;SIM;;
+1319;SIM;;
+1320;SIM;;
+1321;SIM;;
+1322;SIM;;
+1323;NAO;Construção, engenharia e segurança do trabalho;edificações é construção
+1324;SIM;;
+1325;SIM;;
+1326;SIM;;
+1327;SIM;;
+1328;SIM;;
+1329;SIM;;
+1330;SIM;;
+1331;SIM;;
+1332;SIM;;
+1333;SIM;;
+1334;SIM;;
+1335;SIM;;
+1336;SIM;;
+1337;SIM;;
+1338;SIM;;
+1339;SIM;;
+1340;SIM;;
+1341;SIM;;
+1342;SIM;;
+1343;SIM;;
+1344;SIM;;
+1345;SIM;;
+1346;SIM;;
+1347;SIM;;
+1348;SIM;;
+1349;SIM;;
+1350;SIM;;
+1351;SIM;;
+1352;SIM;;
+1353;SIM;;
+1354;SIM;;
+1355;SIM;;
+1356;SIM;;
+1357;SIM;;
+1358;SIM;;
+1359;SIM;;
+1360;SIM;;
+1361;SIM;;
+1362;SIM;;
+1363;SIM;;
+1364;SIM;;
+1365;NAO;Logística, estoque e transporte;expedição é logística
+1366;SIM;;
+1367;SIM;;
+1368;SIM;;
+1369;SIM;;
+1370;SIM;;
+1371;SIM;;
+1372;SIM;;
+1373;SIM;;
+1374;SIM;;
+1375;SIM;;
+1376;SIM;;
+1377;SIM;;
+1378;SIM;;
+1379;SIM;;
+1380;SIM;;
+1381;SIM;;
+1382;SIM;;
+1383;SIM;;
+1384;SIM;;
+1385;SIM;;
+1386;SIM;;
+1387;SIM;;
+1388;SIM;;
+1389;NAO;Construção, engenharia e segurança do trabalho;CAD/CAE engenharia
+1390;NAO;Logística, estoque e transporte;logística e e-commerce
+1391;SIM;;
+1392;SIM;;
+1393;SIM;;
+1394;SIM;;
+1395;SIM;;
+1396;SIM;;
+1397;SIM;;
+1398;SIM;;
+1399;SIM;;
+1400;SIM;;
+1401;SIM;;
+1402;SIM;;
+1403;SIM;;
+1404;NAO;Indústria e produção;impressor é industrial
+1405;NAO;Indústria e produção;impressor é industrial
+1406;NAO;Logística, estoque e transporte;inspetor de tráfego/transporte
+1407;SIM;;
+1408;SIM;;
+1409;SIM;;
+1410;SIM;;
+1411;SIM;;
+1412;SIM;;
+1413;SIM;;
+1414;SIM;;
+1415;SIM;;
+1416;SIM;;
+1417;SIM;;
+1418;SIM;;
+1419;SIM;;
+1420;SIM;;
+1421;SIM;;
+1422;SIM;;
+1423;NAO;Limpeza, conservação, segurança patrimonial e serviços gerais;vigilância patrimonial
+1424;NAO;Administrativo, financeiro, contábil e jurídico;cálculo judicial
+1425;NAO;Logística, estoque e transporte;abastecedor é logística
+1426;NAO;Logística, estoque e transporte;abastecedor é logística
+1427;NAO;Logística, estoque e transporte;abastecedor de sacaria
+1428;NAO;Vendas e comercial;angariador é vendas
+1429;SIM;;
+1430;NAO;Alimentação, hotelaria e eventos;entretenimento/eventos
+1431;NAO;Marketing, e-commerce, design e comunicação;apresentador de lives
+1432;NAO;Marketing, e-commerce, design e comunicação;live commerce
+1433;NAO;Alimentação, hotelaria e eventos;arrumadeira de hotel
+1434;NAO;Limpeza, conservação, segurança patrimonial e serviços gerais;ASG é serviços gerais
+1435;NAO;Administrativo, financeiro, contábil e jurídico;assessor de condomínio
+1436;SIM;;
+1437;NAO;Administrativo, financeiro, contábil e jurídico;investimentos é financeiro
+1438;NAO;Administrativo, financeiro, contábil e jurídico;atuário é financeiro
+1439;NAO;Limpeza, conservação, segurança patrimonial e serviços gerais;serviços gerais
+1440;NAO;Atendimento, telemarketing e recepção;bilheteiro é atendimento
+1441;NAO;Indústria e produção;bobinador industrial
+1442;NAO;Assistência social, pesquisa e outros serviços técnicos;bolsista pesquisador
+1443;NAO;Vendas e comercial;desenvolvimento de negócios
+1444;NAO;Alimentação, hotelaria e eventos;cantineiro
+1445;NAO;Logística, estoque e transporte;carreteiro é motorista
+1446;NAO;Atendimento, telemarketing e recepção;central de agendamento
+1447;NAO;Indústria e produção;classificador industrial
+1448;SIM;;
+1449;SIM;;
+1450;SIM;;
+1451;SIM;;
+1452;NAO;Administrativo, financeiro, contábil e jurídico;assistente administrativo
+1453;SIM;;
+1454;NAO;Manutenção, elétrica, mecânica e telecom de campo;duteiro de ar condicionado
+1455;NAO;Logística, estoque e transporte;CT-e é transporte
+1456;NAO;Educação;professor de inglês
+1457;NAO;Construção, engenharia e segurança do trabalho;esquadria de alumínio
+1458;NAO;Indústria e produção;estampador têxtil
+1459;NAO;Saúde, bem-estar e beleza;esterilização hospitalar
+1460;SIM;;
+1461;NAO;Vendas e comercial;executivo de contas é vendas
+1462;SIM;;
+1463;NAO;Varejo e lojas;florista é loja
+1464;NAO;Manutenção, elétrica, mecânica e telecom de campo;gasista
+1465;NAO;Construção, engenharia e segurança do trabalho;greidista é obra
+1466;NAO;Limpeza, conservação, segurança patrimonial e serviços gerais;guarda-vidas é segurança
+1467;SIM;;
+1468;NAO;Logística, estoque e transporte;inventariante de estoque
+1469;NAO;Administrativo, financeiro, contábil e jurídico;tax assistant é contábil
+1470;NAO;Saúde, bem-estar e beleza;lactarista é saúde
+1471;NAO;Saúde, bem-estar e beleza;lactarista é saúde
+1472;NAO;Indústria e produção;laqueador de móveis
+1473;NAO;Limpeza, conservação, segurança patrimonial e serviços gerais;lavadeira
+1474;NAO;Manutenção, elétrica, mecânica e telecom de campo;mantenedor
+1475;NAO;Manutenção, elétrica, mecânica e telecom de campo;mantenedor de edificações
+1476;NAO;Indústria e produção;marmorista
+1477;SIM;;
+1478;SIM;;
+1479;NAO;Logística, estoque e transporte;motofretista
+1480;NAO;Administrativo, financeiro, contábil e jurídico;precatório é jurídico
+1481;SIM;;
+1482;NAO;Marketing, e-commerce, design e comunicação;estilista é design
+1483;NAO;Indústria e produção;operador de corte
+1484;NAO;Indústria e produção;impressão flexo
+1485;NAO;Manutenção, elétrica, mecânica e telecom de campo;sistema de esgoto
+1486;NAO;Saúde, bem-estar e beleza;depilação a laser
+1487;SIM;;
+1488;NAO;Automotivo, posto e estacionamento;orientador de pátio
+1489;NAO;Automotivo, posto e estacionamento;orientador de pátio
+1490;NAO;Automotivo, posto e estacionamento;orientador de pátio
+1491;NAO;Saúde, bem-estar e beleza;ortodontista
+1492;NAO;Varejo e lojas;PAS é loja
+1493;NAO;Alimentação, hotelaria e eventos;parrileiro
+1494;NAO;Indústria e produção;pesador industrial
+1495;NAO;Assistência social, pesquisa e outros serviços técnicos;serviço social
+1496;NAO;Saúde, bem-estar e beleza;tecnóloga oftálmica
+1497;NAO;Limpeza, conservação, segurança patrimonial e serviços gerais;porteira
+1498;NAO;Manutenção, elétrica, mecânica e telecom de campo;manutenção preditiva
+1499;SIM;;
+1500;NAO;Alimentação, hotelaria e eventos;cenografia de eventos
+1501;NAO;Recursos humanos;recursos humanos
+1502;SIM;;
+1503;NAO;Saúde, bem-estar e beleza;resgate pré-hospitalar
+1504;SIM;;
+1505;NAO;Indústria e produção;retífica
+1506;NAO;Construção, engenharia e segurança do trabalho;sinaleiro de grua
+1507;NAO;Alimentação, hotelaria e eventos;snack bar
+1508;NAO;Marketing, e-commerce, design e comunicação;social media
+1509;NAO;Construção, engenharia e segurança do trabalho;sondador
+1510;NAO;Gestão e operações (cargo genérico, sem área no título);supervisor genérico
+1511;SIM;;
+1512;NAO;Saúde, bem-estar e beleza;transfusionista
+1513;NAO;Indústria e produção;trançador de cabos
+1514;NAO;Administrativo, financeiro, contábil e jurídico;vistoria de imóveis
+1515;NAO;Administrativo, financeiro, contábil e jurídico;vistoria de imóveis
+1516;SIM;;
+1517;NAO;Recursos humanos;recruiter
+1518;NAO;Recursos humanos;talent acquisition
+1519;NAO;Recursos humanos;talent sourcing
+1520;NAO;Varejo e lojas;inauguração de loja
+1521;SIM;;
+1522;SIM;;
+1523;SIM;;
+1524;SIM;;
+1525;SIM;;
+1526;SIM;;
+1527;SIM;;
+1528;SIM;;
+1529;SIM;;
+1530;SIM;;
+1531;SIM;;
+1532;SIM;;
+1533;SIM;;
+1534;SIM;;
+1535;SIM;;
+1536;SIM;;
+1537;SIM;;
+1538;SIM;;
+1539;SIM;;
+1540;SIM;;
+1541;SIM;;
+1542;SIM;;
+1543;SIM;;
+1544;SIM;;
+1545;SIM;;
+1546;SIM;;
+1547;SIM;;
+1548;SIM;;
+1549;SIM;;
+1550;SIM;;
+1551;SIM;;
+1552;SIM;;
+1553;SIM;;
+1554;SIM;;
+1555;SIM;;
+1556;SIM;;
+1557;SIM;;
+1558;SIM;;
+1559;SIM;;
+1560;SIM;;
+1561;SIM;;
+1562;SIM;;
+1563;SIM;;
+1564;SIM;;
+1565;SIM;;
+1566;SIM;;
+1567;SIM;;
+1568;SIM;;
+1569;SIM;;
+1570;SIM;;
+1571;SIM;;
+1572;SIM;;
+1573;SIM;;
+1574;SIM;;
+1575;SIM;;
+1576;SIM;;
+1577;NAO;Administrativo, financeiro, contábil e jurídico;contas a pagar/receber
+1578;SIM;;
+1579;SIM;;
+1580;SIM;;
+1581;SIM;;
+1582;SIM;;
+1583;SIM;;
+1584;SIM;;
+1585;SIM;;
+1586;SIM;;
+1587;SIM;;
+1588;SIM;;
+1589;SIM;;
+1590;NAO;Vendas e comercial;consultor comercial B2B
+1591;NAO;Vendas e comercial;consultor de vendas
+1592;SIM;;
+1593;SIM;;
+1594;SIM;;
+1595;SIM;;
+1596;SIM;;
+1597;SIM;;
+1598;SIM;;
+1599;SIM;;
+1600;SIM;;
+1601;SIM;;
+1602;SIM;;
+1603;SIM;;
+1604;SIM;;
+1605;SIM;;
+1606;SIM;;
+1607;SIM;;
+1608;SIM;;
+1609;SIM;;
+1610;SIM;;
+1611;SIM;;
+1612;SIM;;
+1613;SIM;;
+1614;SIM;;
+1615;SIM;;
+1616;SIM;;
+1617;SIM;;
+1618;SIM;;
+1619;SIM;;
+1620;SIM;;
+1621;SIM;;
+1622;SIM;;
+1623;SIM;;
+1624;NAO;Administrativo, financeiro, contábil e jurídico;assistente administrativo
+1625;SIM;;
+1626;SIM;;
+1627;SIM;;
+1628;SIM;;
+1629;SIM;;
+1630;SIM;;
+1631;SIM;;
+1632;SIM;;
+1633;SIM;;
+1634;SIM;;
+1635;SIM;;
+1636;SIM;;
+1637;SIM;;
+1638;SIM;;
+1639;SIM;;
+1640;SIM;;
+1641;SIM;;
+1642;SIM;;
+1643;SIM;;
+1644;SIM;;
+1645;SIM;;
+1646;SIM;;
+1647;SIM;;
+1648;SIM;;
+1649;SIM;;
+1650;SIM;;
+1651;SIM;;
+1652;SIM;;
+1653;SIM;;
+1654;SIM;;
+1655;SIM;;
+1656;SIM;;
+1657;SIM;;
+1658;SIM;;
+1659;SIM;;
+1660;SIM;;
+1661;SIM;;
+1662;SIM;;
+1663;SIM;;
+1664;SIM;;
+1665;SIM;;
+1666;SIM;;
+1667;SIM;;
+1668;SIM;;
+1669;SIM;;
+1670;SIM;;
+1671;SIM;;
+1672;SIM;;
+1673;SIM;;
+1674;SIM;;
+1675;SIM;;
+1676;NAO;Marketing, e-commerce, design e comunicação;growth marketing
+1677;SIM;;
+1678;SIM;;
+1679;SIM;;
+1680;NAO;Construção, engenharia e segurança do trabalho;laboratório de solos
+1681;SIM;;
+1682;SIM;;
+1683;SIM;;
+1684;SIM;;
+1685;SIM;;
+1686;SIM;;
+1687;SIM;;
+1688;SIM;;
+1689;SIM;;
+1690;NAO;Educação;professor de robótica
+1691;SIM;;
+1692;SIM;;
+1693;SIM;;
+1694;NAO;Atendimento, telemarketing e recepção;recepcionista
+1695;NAO;Atendimento, telemarketing e recepção;recepcionista
+1696;NAO;Atendimento, telemarketing e recepção;recepcionista
+1697;NAO;Atendimento, telemarketing e recepção;recepcionista
+1698;NAO;Vendas e comercial;representante de vendas
+1699;SIM;;
+1700;SIM;;
+1701;NAO;Manutenção, elétrica, mecânica e telecom de campo;manutenção de equipamentos
+1702;SIM;;
+1703;SIM;;
+1704;SIM;;
+1705;SIM;;
+1706;SIM;;
+1707;SIM;;
+1708;SIM;;
+1709;SIM;;
+1710;SIM;;
+1711;SIM;;
+1712;SIM;;
+1713;SIM;;
+1714;NAO;Manutenção, elétrica, mecânica e telecom de campo;manutenção de equipamentos
+1715;NAO;Vendas e comercial;vendedor interno
+1716;NAO;Vendas e comercial;vendedor interno
+1717;NAO;Vendas e comercial;vendedor em ótica
+1718;SIM;;
+1719;SIM;;
+1720;SIM;;
+1721;SIM;;
+1722;SIM;;
+1723;SIM;;
+1724;SIM;;
+1725;SIM;;
+1726;SIM;;
+1727;SIM;;
+1728;SIM;;
+1729;SIM;;
+1730;SIM;;
+1731;SIM;;
+1732;SIM;;
+1733;NAO;Logística, estoque e transporte;logística
+1734;SIM;;
+1735;SIM;;
+1736;SIM;;
+1737;SIM;;
+1738;SIM;;
+1739;SIM;;
+1740;SIM;;
+1741;SIM;;
+1742;SIM;;
+1743;SIM;;
+1744;SIM;;
+1745;SIM;;
+1746;SIM;;
+1747;SIM;;
+1748;NAO;Assistência social, pesquisa e outros serviços técnicos;pesquisador de mercado
+1749;SIM;;
+1750;SIM;;
+1751;SIM;;
+1752;SIM;;
+1753;SIM;;
+1754;SIM;;
+1755;SIM;;
+1756;SIM;;
+1757;SIM;;
+1758;SIM;;
+1759;SIM;;
+1760;SIM;;
+1761;SIM;;
+1762;SIM;;
+1763;SIM;;
+1764;SIM;;
+1765;SIM;;
+1766;SIM;;
+1767;NAO;Logística, estoque e transporte;empilhadeira logística
+1768;SIM;;
+1769;SIM;;
+1770;SIM;;
+1771;SIM;;
+1772;SIM;;
+1773;SIM;;
+1774;SIM;;
+1775;SIM;;
+1776;SIM;;
+1777;SIM;;
+1778;NAO;Logística, estoque e transporte;operador logístico
+1779;NAO;Logística, estoque e transporte;operador logístico
+1780;NAO;Logística, estoque e transporte;operador logístico
+1781;NAO;Logística, estoque e transporte;operador logístico
+1782;SIM;;
+1783;SIM;;
+1784;SIM;;
+1785;SIM;;
+1786;SIM;;
+1787;SIM;;
+1788;SIM;;
+1789;SIM;;
+1790;SIM;;
+1791;SIM;;
+1792;SIM;;
+1793;SIM;;
+1794;NAO;Atendimento, telemarketing e recepção;recepcionista de loja
+1795;SIM;;
+1796;SIM;;
+1797;SIM;;
+1798;SIM;;
+1799;SIM;;
+1800;SIM;;
+1801;SIM;;
+1802;SIM;;
+1803;SIM;;
+1804;SIM;;
+1805;SIM;;
+1806;SIM;;
+1807;SIM;;
+1808;SIM;;
+1809;SIM;;
+1810;NAO;Vendas e comercial;vendedor interno atacado
+1811;SIM;;
+1812;SIM;;
+1813;NAO;Varejo e lojas;vendedora de loja/shopping
+1814;SIM;;
+1815;SIM;;
+1816;SIM;;
+1817;SIM;;
+1818;SIM;;
+1819;SIM;;
+1820;SIM;;
+1821;SIM;;
+1822;SIM;;
+1823;SIM;;
+1824;SIM;;
+1825;SIM;;
+1826;SIM;;
+1827;SIM;;
+1828;SIM;;
+1829;SIM;;
+1830;SIM;;
+1831;SIM;;
+1832;SIM;;
+1833;SIM;;
+1834;SIM;;
+1835;SIM;;
+1836;SIM;;
+1837;SIM;;
+1838;NAO;Alimentação, hotelaria e eventos;turismo/viagens
+1839;SIM;;
+1840;NAO;Varejo e lojas;consultora de loja
+1841;SIM;;
+1842;SIM;;
+1843;SIM;;
+1844;SIM;;
+1845;SIM;;
+1846;SIM;;
+1847;SIM;;
+1848;SIM;;
+1849;SIM;;
+1850;SIM;;
+1851;SIM;;
+1852;SIM;;
+1853;SIM;;
+1854;SIM;;
+1855;SIM;;
+1856;NAO;Varejo e lojas;vendedor de loja
+1857;SIM;;
+1858;SIM;;
+1859;SIM;;
+1860;SIM;;
+1861;NAO;Varejo e lojas;consultora de loja
+1862;SIM;;
+1863;SIM;;
+1864;SIM;;
+1865;SIM;;
+1866;SIM;;
+1867;SIM;;
+1868;SIM;;
+1869;SIM;;
+1870;SIM;;
+1871;SIM;;
+1872;SIM;;
+1873;SIM;;
+1874;SIM;;
+1875;SIM;;
+1876;SIM;;
+1877;SIM;;
+1878;NAO;Varejo e lojas;supervisor de loja
+1879;NAO;Varejo e lojas;supervisor de loja
+1880;SIM;;
+1881;SIM;;
+1882;SIM;;
+1883;SIM;;
+1884;SIM;;
+1885;SIM;;
+1886;SIM;;
+1887;SIM;;
+1888;SIM;;
+1889;SIM;;
+1890;NAO;Varejo e lojas;comércio varejista
+1891;SIM;;
+1892;SIM;;
+1893;SIM;;
+1894;SIM;;
+1895;SIM;;
+1896;SIM;;
+1897;SIM;;
+1898;SIM;;
+1899;SIM;;
+1900;SIM;;
+1901;SIM;;
+1902;SIM;;
+1903;NAO;Varejo e lojas;vendedor de shopping
+1904;SIM;;
+1905;NAO;Varejo e lojas;vendedora de moda/loja
+1906;SIM;;
+1907;NAO;Varejo e lojas;vendedor de shopping
+1908;SIM;;
+1909;NAO;Varejo e lojas;comércio varejista
+1910;NAO;Varejo e lojas;vendedora de loja
+1911;NAO;Varejo e lojas;vendedora de shopping
+1912;SIM;;

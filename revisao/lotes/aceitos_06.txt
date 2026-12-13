@@ -1,0 +1,1131 @@
+id_exemplo	anuncios	plataformas	grupos_ti_na_descricao	titulo
+catho-38117832	1	Catho	2	Trabalhe de Casa Desenvolvedor Frontend - Next.js
+catho-38117809	1	Catho	2	Trabalhe de Casa Desenvolvedor Frontend - TypeScript
+catho-38117820	1	Catho	2	Trabalhe de Casa Desenvolvedor Frontend - Vue.js
+catho-38117777	1	Catho	3	Trabalhe de Casa Desenvolvedor Frontend Junior
+catho-38117173	1	Catho	4	Trabalhe de Casa Desenvolvedor Fullstack (.NET + Angular) / Pesquisa + Desenvolvimento
+catho-38117510	1	Catho	4	Trabalhe de Casa Desenvolvedor Fullstack .NET + Angular
+catho-38117171	1	Catho	4	Trabalhe de Casa Desenvolvedor Fullstack .NET / P + D
+catho-38117239	1	Catho	4	Trabalhe de Casa Desenvolvedor Golang
+catho-38117247	1	Catho	1	Trabalhe de Casa Desenvolvedor iOS
+catho-38118144	1	Catho	0	Trabalhe de Casa Desenvolvedor iOS Júnior na BairesDev
+catho-38117257	1	Catho	2	Trabalhe de Casa Desenvolvedor Java
+catho-38117254	1	Catho	2	Trabalhe de Casa Desenvolvedor Java Backend
+catho-38118097	1	Catho	2	Trabalhe de Casa Desenvolvedor Java Pleno
+catho-38117259	1	Catho	1	Trabalhe de Casa Desenvolvedor Javascript
+catho-38117178	1	Catho	5	Trabalhe de Casa Desenvolvedor Junior/MidLevel .NET / P + D
+catho-38117262	1	Catho	2	Trabalhe de Casa Desenvolvedor Junior/MidLevel Java
+catho-38118161	1	Catho	1	Trabalhe de Casa Desenvolvedor Mobile Android
+catho-38117269	1	Catho	4	Trabalhe de Casa Desenvolvedor Mobile NativeScript Sênior
+catho-38118145	1	Catho	1	Trabalhe de Casa Desenvolvedor Mobile Sênior (Android) na BairesDev
+catho-38117271	1	Catho	2	Trabalhe de Casa Desenvolvedor Next.js
+catho-38118066	1	Catho	2	Trabalhe de Casa Desenvolvedor Node
+catho-38117272	1	Catho	2	Trabalhe de Casa Desenvolvedor Node Backend
+catho-38117263	1	Catho	2	Trabalhe de Casa Desenvolvedor Node Junior/MidLevel
+catho-38118069	1	Catho	1	Trabalhe de Casa Desenvolvedor PHP
+catho-38117591	1	Catho	3	Trabalhe de Casa Desenvolvedor Pleno Python Backend / Pesquisa + Desenvolvimento
+catho-38118072	1	Catho	2	Trabalhe de Casa Desenvolvedor Python
+catho-38117851	1	Catho	1	Trabalhe de Casa Desenvolvedor Python (Júnior)
+catho-38117182	1	Catho	3	Trabalhe de Casa Desenvolvedor Python / Pesquisa + Desenvolvimento
+catho-38117181	1	Catho	3	Trabalhe de Casa Desenvolvedor Python Backend / Pesquisa e Desenvolvimento
+catho-38118439	1	Catho	1	Trabalhe de Casa Desenvolvedor Python Trainee na BairesDev
+catho-38118076	1	Catho	2	Trabalhe de Casa Desenvolvedor React
+catho-38118079	1	Catho	2	Trabalhe de Casa Desenvolvedor React Frontend
+catho-38118164	1	Catho	2	Trabalhe de Casa Desenvolvedor React Junior
+catho-38117264	1	Catho	2	Trabalhe de Casa Desenvolvedor React Junior/MidLevel
+catho-38118082	1	Catho	2	Trabalhe de Casa Desenvolvedor React Native
+catho-38118099	1	Catho	2	Trabalhe de Casa Desenvolvedor React Pleno
+catho-38117480	1	Catho	2	Trabalhe de Casa Desenvolvedor React Senior
+catho-38118163	1	Catho	0	Trabalhe de Casa Desenvolvedor React Trainee
+catho-38118088	1	Catho	2	Trabalhe de Casa Desenvolvedor Ruby on Rails
+catho-38117824	1	Catho	0	Trabalhe de Casa Desenvolvedor Rust Semi Senior
+catho-38118091	1	Catho	1	Trabalhe de Casa Desenvolvedor Salesforce
+catho-38117790	1	Catho	1	Trabalhe de Casa Desenvolvedor Salesforce Apex Junior
+catho-38118094	1	Catho	0	Trabalhe de Casa Desenvolvedor Scala
+catho-38117793	1	Catho	2	Trabalhe de Casa Desenvolvedor SQL Junior
+catho-38117795	1	Catho	4	Trabalhe de Casa Desenvolvedor SQL Server Junior
+catho-38117193	1	Catho	5	Trabalhe de Casa Desenvolvedor Sênior .NET / P + D
+catho-38118166	1	Catho	1	Trabalhe de Casa Desenvolvedor Trainee Node.js
+catho-38117829	1	Catho	2	Trabalhe de Casa Desenvolvedor WebRTC Júnior
+catho-38117503	1	Catho	0	Trabalhe de Casa Desenvolvedor Wordpress
+catho-38118156	1	Catho	3	Trabalhe de Casa Desenvolvedora/Engenheira Python
+catho-38118151	1	Catho	2	Trabalhe de Casa Desenvolvedora/Engenheira React
+catho-38117509	1	Catho	1	Trabalhe de Casa DevOps / P+D
+catho-38117478	1	Catho	1	Trabalhe de Casa DevOps Sênior
+catho-38118438	1	Catho	0	Trabalhe de Casa Diretor de Engenharia Node.js
+catho-38118071	1	Catho	0	Trabalhe de Casa Dono do Produto (Product Owner)
+catho-38117230	1	Catho	0	Trabalhe de Casa Drupal Tech Lead
+catho-38117519	1	Catho	3	Trabalhe de Casa Engenheiro .NET Core
+catho-38117523	1	Catho	0	Trabalhe de Casa Engenheiro Android
+catho-38117856	1	Catho	3	Trabalhe de Casa Engenheiro de Automação de QA (Júnior)
+catho-38118073	1	Catho	3	Trabalhe de Casa Engenheiro de Automação QA
+catho-38117185	1	Catho	4	Trabalhe de Casa Engenheiro de Automação QA / Pesquisa e Desenvolvimento
+catho-38117526	1	Catho	3	Trabalhe de Casa Engenheiro de Big Data
+catho-38117783	1	Catho	5	Trabalhe de Casa Engenheiro de Big Data Junior
+catho-38117484	1	Catho	2	Trabalhe de Casa Engenheiro de Confiabilidade de Site
+catho-38117539	1	Catho	0	Trabalhe de Casa Engenheiro de Dados
+catho-38117834	1	Catho	2	Trabalhe de Casa Engenheiro de Data Solutions
+catho-38117169	1	Catho	4	Trabalhe de Casa Engenheiro de Plataforma de Dados
+catho-38118075	1	Catho	1	Trabalhe de Casa Engenheiro de QA
+catho-38117806	1	Catho	5	Trabalhe de Casa Engenheiro de QA - Automação
+catho-38117844	1	Catho	0	Trabalhe de Casa Engenheiro de QA Automation Júnior
+catho-38117845	1	Catho	1	Trabalhe de Casa Engenheiro de QA Automation Sênior
+catho-38117808	1	Catho	0	Trabalhe de Casa Engenheiro de Segurança da Informação
+catho-38117803	1	Catho	3	Trabalhe de Casa Engenheiro de Software Angular
+catho-38117805	1	Catho	3	Trabalhe de Casa Engenheiro de Software AngularJS
+catho-38117840	1	Catho	2	Trabalhe de Casa Engenheiro de Software Node.js
+catho-38117841	1	Catho	2	Trabalhe de Casa Engenheiro de Software Node.js Júnior
+catho-38117836	1	Catho	2	Trabalhe de Casa Engenheiro de Software Python
+catho-38117852	1	Catho	2	Trabalhe de Casa Engenheiro de Software Python (Sênior)
+catho-38117848	1	Catho	2	Trabalhe de Casa Engenheiro de Software Sênior (.NET)
+catho-38117481	1	Catho	2	Trabalhe de Casa Engenheiro de Software Sênior (Node)
+catho-38117482	1	Catho	2	Trabalhe de Casa Engenheiro de Software Sênior (React)
+catho-38117226	1	Catho	1	Trabalhe de Casa Engenheiro DevOps
+catho-38117550	1	Catho	2	Trabalhe de Casa Engenheiro Frontend
+catho-38117837	1	Catho	2	Trabalhe de Casa Engenheiro Frontend React
+catho-38117240	1	Catho	4	Trabalhe de Casa Engenheiro Golang
+catho-38117248	1	Catho	1	Trabalhe de Casa Engenheiro iOS
+catho-38117557	1	Catho	2	Trabalhe de Casa Engenheiro Java
+catho-38117842	1	Catho	1	Trabalhe de Casa Engenheiro Java Júnior
+catho-38117849	1	Catho	2	Trabalhe de Casa Engenheiro Java Sênior
+catho-38117563	1	Catho	2	Trabalhe de Casa Engenheiro Node
+catho-38118070	1	Catho	1	Trabalhe de Casa Engenheiro PHP
+catho-38117567	1	Catho	2	Trabalhe de Casa Engenheiro React
+catho-38117568	1	Catho	2	Trabalhe de Casa Engenheiro React Native
+catho-38117572	1	Catho	1	Trabalhe de Casa Engenheiro Salesforce
+catho-38117847	1	Catho	0	Trabalhe de Casa Engenheiro Staff de DevOps
+catho-38117846	1	Catho	1	Trabalhe de Casa Engenheiro Sênior de Infraestrutura & DevOps
+catho-38117818	1	Catho	0	Trabalhe de Casa Especialista em Aquisição de Talentos de TI
+catho-38117236	1	Catho	1	Trabalhe de Casa Frontend Tech Lead
+catho-38117170	1	Catho	4	Trabalhe de Casa Fullstack .NET + Angular Tech Lead / Pesquisa + Desenvolvimento
+catho-38117163	1	Catho	0	Trabalhe de Casa Gerente de Engenharia de TI
+catho-38117241	1	Catho	0	Trabalhe de Casa Golang Tech Lead
+catho-38117255	1	Catho	1	Trabalhe de Casa Java Backend Tech Lead
+catho-38118441	1	Catho	1	Trabalhe de Casa Java Senior Tech Lead
+catho-38117258	1	Catho	1	Trabalhe de Casa Java Team Lead
+catho-38117592	1	Catho	0	Trabalhe de Casa Jovens Desenvolvedores Jr para Pesquisa and Desenvolvimento
+catho-38118462	1	Catho	2	Trabalhe de Casa Junior Angular Developer
+catho-38118453	1	Catho	4	Trabalhe de Casa Junior Data Engineer
+catho-38118445	1	Catho	2	Trabalhe de Casa Junior Java Developer
+catho-38117176	1	Catho	4	Trabalhe de Casa Junior QA Automation / Pesquisa + Desenvolvimento
+catho-38118458	1	Catho	1	Trabalhe de Casa Junior Scrum Master
+catho-38118461	1	Catho	1	Trabalhe de Casa Junior Tester
+catho-38117771	1	Catho	0	Trabalhe de Casa Junior UX/UI Designer
+catho-38118459	1	Catho	0	Trabalhe de Casa Lead Scrum Master
+catho-38117188	1	Catho	4	Trabalhe de Casa Líder de QA Automation / Pesquisa + Desenvolvimento
+catho-38117772	1	Catho	1	Trabalhe de Casa Líder Técnico Python + Golang + Bazel
+catho-38118092	1	Catho	1	Trabalhe de Casa Líder Técnico Salesforce
+catho-38117273	1	Catho	0	Trabalhe de Casa Node Backend Tech Lead
+catho-38118067	1	Catho	0	Trabalhe de Casa Node Team Lead
+catho-38118167	1	Catho	0	Trabalhe de Casa Node.js Senior Tech Lead
+catho-38118153	1	Catho	3	Trabalhe de Casa Pessoa Desenvolvedora .NET
+catho-38118155	1	Catho	2	Trabalhe de Casa Pessoa Desenvolvedora Node
+catho-38118157	1	Catho	3	Trabalhe de Casa Pessoa Desenvolvedora Python
+catho-38118152	1	Catho	2	Trabalhe de Casa Pessoa Desenvolvedora React
+catho-38117511	1	Catho	0	Trabalhe de Casa Product Manager / P+D
+catho-38117513	1	Catho	0	Trabalhe de Casa Product Owner / P+D
+catho-38117183	1	Catho	3	Trabalhe de Casa Python Tech Lead / Pesquisa + Desenvolvimento
+catho-38117189	1	Catho	3	Trabalhe de Casa QA Automação Sênior / Pesquisa e Desenvolvimento
+catho-38117566	1	Catho	2	Trabalhe de Casa Quality Assurance Engineer
+catho-38118080	1	Catho	0	Trabalhe de Casa React Frontend Tech Lead
+catho-38118081	1	Catho	1	Trabalhe de Casa React Native Architect
+catho-38118083	1	Catho	1	Trabalhe de Casa React Native Tech Lead
+catho-38118165	1	Catho	0	Trabalhe de Casa React Senior Tech Lead
+catho-38118448	1	Catho	2	Trabalhe de Casa Ruby Junior Developer
+catho-38118449	1	Catho	0	Trabalhe de Casa Ruby Senior Developer
+catho-38118451	1	Catho	0	Trabalhe de Casa Ruby Senior Tech Lead
+catho-38118450	1	Catho	0	Trabalhe de Casa Ruby Tech Lead
+catho-38118095	1	Catho	0	Trabalhe de Casa Scala Tech Lead
+catho-38117514	1	Catho	0	Trabalhe de Casa Scrum Master / P+D - Trabalho Remoto
+catho-38118460	1	Catho	0	Trabalhe de Casa Scrum Master Senior Manager
+catho-38117770	1	Catho	0	Trabalhe de Casa Senior Angular Tech Lead
+catho-38118454	1	Catho	1	Trabalhe de Casa Senior Data Engineer
+catho-38117515	1	Catho	1	Trabalhe de Casa Senior DevOps / P+D
+catho-38118446	1	Catho	0	Trabalhe de Casa Senior DevOps Tech Lead
+catho-38118457	1	Catho	1	Trabalhe de Casa Senior Tech Lead de Engenharia de Dados
+catho-38117485	1	Catho	3	Trabalhe de Casa Software Development Engineer in Test
+catho-38117495	1	Catho	5	Trabalhe de Casa Talent Data Analytics
+catho-38117194	1	Catho	4	Trabalhe de Casa Testador de Garantia de Qualidade de Software / P + D
+catho-38117195	1	Catho	1	Trabalhe de Casa Testador de Software (QA) / P + D
+catho-38117516	1	Catho	1	Trabalhe de Casa Tester de Software (QA) / Pesquisa e Desenvolvimento
+catho-38118146	1	Catho	1	Trabalhe de Casa Trabalhe de Casa Desenvolvedor Android (Kotlin)
+catho-38118159	1	Catho	1	Trabalhe de Casa Trabalhe de Casa Desenvolvedor Fullstack Android
+catho-38118443	1	Catho	1	Trabalhe de Casa Trainee de Automação QA na BairesDev
+catho-38118444	1	Catho	1	Trabalhe de Casa Trainee Java Developer
+catho-38118447	1	Catho	0	Trabalhe de Casa Trainee Ruby Developer
+catho-38117517	1	Catho	0	Trabalhe de Casa UI Designer / P+D
+catho-38117819	1	Catho	0	Trabalhe de Casa UI/UX Designer
+catho-38117518	1	Catho	0	Trabalhe de Casa UX Designer / P+D
+catho-38117502	1	Catho	2	Trabalhe de Casa Vue.js Developer
+solides-33565	1	Sólides	0	Trainee - Suporte Técnico (T.I.)
+gupy-12670092	1	Gupy	0	Trainee 2026 Tecnologia da Informação
+solides-918349	1	Sólides	1	Trainee AI
+solides-902089	1	Sólides	0	Trainee de Desenvolvimento - Progress 4GL — TOTVS Datasul
+solides-868850	1	Sólides	1	Trainee de Operações - Tecnologia
+solides-836160	1	Sólides	0	Trainee de Pré-Vendas – Infraestrutura e Segurança da Informação (Storage, HCI, Backup e Cybersecurity)
+solides-7687	1	Sólides	1	Trainee na área de tecnologia da informação
+gupy-11543366	1	Gupy	5	Treinamento - Especialista em Sistemas II (Treinamento e Consultoria)
+solides-873510	1	Sólides	0	Técnica de Suporte em Telecom
+infojobs-11967706	1	InfoJobs	3	Técnica De Suporte Especialista - Atibaia
+catho-37818600	1	Catho	0	Técnica em Informática (Vaga Afirmativa para Mulheres)
+gupy-12380131	1	Gupy	0	Técnica/Técnico Sistemas de Pesagem
+gupy-12195783	1	Gupy	0	Técnica/Técnico Sistemas de Pesagem - Residir em Balsas/MA
+gupy-11444903	1	Gupy	0	Técnica/Técnico Sistemas de Pesagem | Residir em Campo Novo do Parecis/MT
+gupy-12071152	1	Gupy	0	Técnica/Técnico Sistemas de Pesagem | Residir em Osasco/SP
+gupy-11444699	1	Gupy	0	Técnica/Técnico Sistemas de Pesagem | Residir em Pontes e Lacerda ou Cáceres/MT
+gupy-11468684	1	Gupy	0	Técnica/Técnico Sistemas de Pesagem | Residir em Querência/MT
+gupy-11445723	1	Gupy	0	Técnica/Técnico Sistemas de Pesagem | Residir em Rondonópolis/MT
+solides-869313	1	Sólides	6	Técnico (a) de Suporte em TI
+infojobs-12002400	2	Catho/InfoJobs	2	Técnico (A) De Suporte NOC
+gupy-12458941	1	Gupy	0	TÉCNICO (A) SERVIÇOS TI I
+infojobs-11333415	1	InfoJobs	3	Técnico - Suporte TI
+infojobs-12148050	1	InfoJobs	1	Técnico Auxiliar De Suporte
+solides-901922	1	Sólides	0	Técnico de Apoio ao Usuário de Informática
+solides-843522	1	Sólides	0	Técnico de Automação e Suporte Técnico (Simulação Médica)
+catho-38504550	1	Catho	0	Técnico de Cabeamento DataCenter Jr | Campinas
+catho-38504570	1	Catho	0	Técnico de Cabeamento DataCenter Pleno | Campinas
+catho-38504621	1	Catho	0	Técnico de Cabeamento DataCenter Sênior | Campinas
+catho-38765867	1	Catho	0	Técnico de Cabeamento Estruturado e Infraestrutura de Redes
+infojobs-11975263	1	InfoJobs	0	Técnico De Campo - Infraestrutura De TI - Técnico Cabeamento Estruturado Nivel Pleno
+infojobs-12147128	1	InfoJobs	0	Técnico De Campo - TI
+infojobs-12127575	3	Catho/InfoJobs	1	Técnico De Campo Em TI
+infojobs-12106663	1	InfoJobs	8	Técnico De Ensino Pl (Desenvolvimento De Sistemas) (Tecnologia Da Informação) - RP 20695
+catho-38772423	1	Catho	7	Técnico de Ensino Pl (Desenvolvimento de Sistemas) (Tecnologia da Informação) RP 20695
+gupy-12746153	1	Gupy	1	Técnico de Gestão de Custos de TI
+infojobs-12101930	2	Catho/InfoJobs	1	Técnico De Hardware E Firmware
+solides-930123	5	Catho/InfoJobs/Sólides	1	TÉCNICO DE HELP DESK
+solides-904806	1	Sólides	1	Técnico de Helpdesk
+infojobs-12049338	2	Catho/InfoJobs	0	Técnico De Impressora/Técnico Em Informática - #0109
+infojobs-11778787	1	InfoJobs	0	Técnico De Impressoras E Informática - Especialista E Auxiliar
+infojobs-12139822	1	InfoJobs	0	Técnico De Informatica
+gupy-12740480	61	Catho/Gupy/InfoJobs/Sólides	4	Técnico de Informática
+solides-741295	2	Sólides	0	TÉCNICO DE INFORMÁTICA (Banco de Talentos)
+gupy-12685607	2	Gupy	2	TÉCNICO DE INFORMÁTICA (Field Service)
+gupy-12758931	1	Gupy	2	TÉCNICO DE INFORMÁTICA (Field Service) - CAMPO GRANDE ( MS)
+gupy-12760378	1	Gupy	2	TÉCNICO DE INFORMÁTICA (Field Service) Rio Verde (GO)
+solides-688613	1	Sólides	0	TÉCNICO DE INFORMÁTICA (SUPORTE EXTERNO) - Banco de Talentos
+catho-37818572	12	Catho	3	Técnico de Informática - Banco de Talentos
+infojobs-12117960	1	InfoJobs	0	Técnico De Informática - Computadores, Notebooks E Videogames
+solides-928819	1	Sólides	0	Técnico de Informática - Help Desk
+infojobs-12063180	3	Catho/InfoJobs	1	Técnico De Informática - Itapevi - SP
+infojobs-12094190	1	InfoJobs	1	Técnico De Informática - Júnior
+infojobs-11881228	1	InfoJobs	2	Técnico De Informática - N1
+infojobs-11997764	1	InfoJobs	0	Técnico De Informática - Nogueiras -SOCORRO (INTERIOR DE SÃO PAULO)
+solides-91299	1	Sólides	0	Técnico de informática - RC Designer World
+catho-38638879	1	Catho	0	Técnico de Informática - Redes e Servidores
+infojobs-12150917	1	InfoJobs	0	Técnico De Informática - Tecnico (A) Em Informática E Redes
+infojobs-11008400	1	InfoJobs	0	Técnico De Informática - Técnico De Informática Em Geral
+gupy-12755433	1	Gupy	1	TÉCNICO DE INFORMÁTICA - UPA FEIRA
+gupy-12747283	1	Gupy	0	TÉCNICO DE INFORMÁTICA - UPA VALERIA
+catho-36512800	1	Catho	3	Técnico de Informática / Hardware e Suporte em Sistemas ERP
+infojobs-12010610	1	InfoJobs	2	Técnico De Informática / Suporte De TI N
+infojobs-11573781	1	InfoJobs	0	Técnico De Informática BILÍNGUE
+catho-38254559	1	Catho	0	Técnico de Informática e Equipamentos
+solides-941278	1	Sólides	1	Técnico de Informática e Impressoras
+infojobs-11638326	1	InfoJobs	0	Técnico De Informática E Segurança Eletrônica
+infojobs-12085766	8	Catho/InfoJobs	1	Técnico De Informática Em Campo
+catho-37840231	1	Catho	2	TÉCNICO DE INFORMÁTICA EXTERNO
+gupy-11985389	3	Catho/Gupy/InfoJobs	2	Técnico de Informática I
+infojobs-12062381	3	Catho/InfoJobs	4	Técnico De Informática I - Joinville
+infojobs-12144749	2	Catho/InfoJobs	1	TÉCNICO DE INFORMÁTICA II (COBERTURA DE FÉRIAS)
+infojobs-12142249	2	Catho/InfoJobs	0	TÉCNICO DE INFORMÁTICA II (TEMPORÁRIO)
+catho-38400193	1	Catho	0	TÉCNICO DE INFORMÁTICA JR ( SUPORTE TÉCNICO)
+infojobs-11883005	1	InfoJobs	0	Técnico De Informática Jr.
+catho-38909587	1	Catho	0	Técnico de Informática Junior
+infojobs-12032033	2	Catho/InfoJobs	1	TÉCNICO DE INFORMÁTICA JÚNIOR - INTERMITENTE
+infojobs-11853175	1	InfoJobs	1	TÉCNICO DE INFORMÁTICA JÚNIOR - TEMPORÁRIO
+gupy-12756148	1	Gupy	2	Técnico de Informática N1 - Bebedouro
+gupy-12756181	1	Gupy	2	Técnico de Informática N1 - Itatiba
+gupy-12756211	1	Gupy	2	Técnico de Informática N1 - Marília
+catho-38562340	1	Catho	3	Técnico de Informática N1 - Noturno
+gupy-12756261	1	Gupy	2	Técnico de Informática N1 - Presidente Prudente
+gupy-12756233	1	Gupy	2	Técnico de Informática N1 - Rio Claro
+gupy-12756274	1	Gupy	2	Técnico de Informática N1 - Taquaritinga
+catho-38562333	1	Catho	0	Técnico de Informática N1 escala 5x2 (trabalho aos finais de semana).
+solides-39815	1	Sólides	0	Técnico de Informática N2 Campo
+infojobs-11711055	1	InfoJobs	0	Técnico De Informática NI - Vaga Exclusiva Para PCD
+catho-38611320	1	Catho	1	Técnico de informática ou eletrônica
+infojobs-11948427	1	InfoJobs	1	Técnico De Informática Para Suporte
+gupy-12574019	1	Gupy	3	Técnico de Informática | Campos do Jordão
+infojobs-11580220	1	InfoJobs	0	Técnico De Informática | Field Service | Ganho Por Chamado
+solides-938112	1	Sólides	1	Técnico de Informática.
+gupy-12729633	11	Catho/Gupy/InfoJobs	1	Técnico de Infraestrutura
+solides-742569	1	Sólides	0	TÉCNICO DE INFRAESTRUTURA (Banco de Talentos)
+solides-938566	1	Sólides	0	Técnico de Infraestrutura - PRESIDENTE FIGUEIREDO
+catho-38768869	1	Catho	3	Técnico de Infraestrutura de Data Center
+solides-870626	1	Sólides	0	Técnico de Infraestrutura de Rede I - Maricá
+infojobs-11974628	3	Catho/InfoJobs	0	Técnico De Infraestrutura De Redes
+gupy-12623801	1	Gupy	0	Técnico de Infraestrutura de Redes (FIELD) - Cuiabá e Região MT 🚀
+gupy-12623728	1	Gupy	0	Técnico De Infraestrutura De Redes (Field)- Cuiabá MT
+solides-831085	2	Sólides	0	Técnico de Infraestrutura de Redes I
+infojobs-12141564	1	InfoJobs	1	Técnico De Infraestrutura De TI
+catho-38862905	1	Catho	0	Técnico de Infraestrutura de TI Pleno
+infojobs-12129455	1	InfoJobs	0	Técnico De Infraestrutura E Cabeamento (Datacenter TI)
+infojobs-11836909	6	Catho/InfoJobs	0	Técnico De Infraestrutura E Cabeamento Estruturado
+infojobs-12016319	2	Catho/InfoJobs	0	Técnico De Infraestrutura E Cabeamento Estruturado GM SÃO CAETANO DO SUL
+catho-38950835	1	Catho	0	Técnico de Infraestrutura e Controle de Acesso
+gupy-12623797	1	Gupy	1	Técnico de Infraestrutura e Suporte (FIELD) Rio Verde de Mato Grosso e Região MS 🚀
+catho-37924325	1	Catho	3	Técnico de Infraestrutura e Suporte de TI
+catho-38318399	1	Catho	0	Técnico de Infraestrutura para Manutenção Field - SP
+gupy-4639996	3	Catho/Gupy/InfoJobs	1	Técnico de Infraestrutura Pleno
+catho-37927919	1	Catho	1	Técnico de Infraestrutura RJ (Niterói e São Gonçalo)
+gupy-12374062	1	Gupy	0	TÉCNICO DE INFRAESTRUTURA | SANTA MARIA - DF
+catho-36569437	1	Catho	0	Técnico de Instalações Externo (Data Center)
+infojobs-11983363	1	InfoJobs	1	Técnico De Manutenção (TI)
+catho-38254644	1	Catho	1	Técnico de Manutenção (TI) (PCD)
+gupy-12453453	1	Gupy	0	TÉCNICO DE MANUTENÇÃO DE (TI) - APOIO DE LOGISTICA - (Divinópolis)
+infojobs-12047077	1	InfoJobs	0	Técnico De Manutenção De Computadores
+infojobs-12000639	1	InfoJobs	2	Técnico De Manutenção De Equipamentos De Informática
+gupy-11265616	1	Gupy	0	Técnico de Manutenção de Equipamentos de TI Junior - Manutenção | São Paulo
+infojobs-12010144	2	Catho/InfoJobs	1	Técnico De Manutenção De Notebook
+infojobs-12054992	2	Catho/InfoJobs	1	Técnico De Microinformática JR
+catho-38772860	1	Catho	2	Técnico de NOC - Monitoramento de Redes
+infojobs-12104699	1	InfoJobs	3	Técnico De NOC – Monitoramento De Redes
+solides-kn1xlmrkdT	1	Sólides	0	Técnico de Obras de Infraestrutura de rede
+gupy-12498382	1	Gupy	0	Técnico de Operação - NOC
+solides-761879	1	Sólides	0	TÉCNICO DE PROCESSAMENTO DE NUVEM DE PONTOS - BELO HORIZONTE - MG
+solides-932343	13	Catho/InfoJobs/Sólides	2	Técnico de Redes
+gupy-12709174	1	Gupy	1	Técnico de Redes (Porto Alegre/RS)
+infojobs-12142523	2	Catho/InfoJobs	0	Técnico De Redes - 1119
+catho-38316767	1	Catho	0	Técnico de Redes - Alto Tiete
+solides-863390	1	Sólides	0	TÉCNICO DE REDES - CANAÃ DOS CARAJÁS/PA - S11D
+solides-814248	1	Sólides	2	TÉCNICO DE REDES - N1.1 (JR) - 100% Presencial | Alphaville, SP
+solides-525815	1	Sólides	1	TÉCNICO DE REDES - N1.2 (PL)
+solides-814251	1	Sólides	2	TÉCNICO DE REDES - N1.3 (SR) - 100% Presencial | Alphaville, SP
+gupy-12546018	1	Gupy	1	Técnico de Redes - PCD
+infojobs-11880201	2	Catho/InfoJobs	0	TÉCNICO DE REDES BACKBONE
+infojobs-12045793	2	Catho/InfoJobs	1	Técnico De Redes Bilingue (Espanhol)
+catho-38254251	2	Catho	2	Técnico de Redes e CFTV
+catho-38704234	1	Catho	0	Técnico de Redes e Telecom
+catho-38316739	1	Catho	0	Técnico de Redes Guarulhos
+catho-38891893	1	Catho	0	Técnico de Redes Júnior
+solides-433391	1	Sólides	0	Técnico de Redes Nível II
+infojobs-11861124	2	Catho/InfoJobs	6	Técnico De Redes TI
+infojobs-11995587	3	Catho/InfoJobs	0	Técnico De Segurança Eletrônica E Informática
+infojobs-11649677	2	Catho/InfoJobs	1	Técnico De Segurança Ofensiva - PJ
+infojobs-12057388	4	Catho/InfoJobs	1	Técnico De Service Desk
+catho-38623387	1	Catho	0	Técnico de Service Desk (PCD)
+gupy-12591722	1	Gupy	0	Técnico de Serviço de Suporte 1N
+gupy-12733624	1	Gupy	4	Técnico de Serviço de Suporte IV
+gupy-11204002	1	Gupy	0	Técnico de serviços III (Data Center)
+catho-38847074	1	Catho	0	Técnico de Sistema de Alarme de Incêndio Jr
+catho-35943434	1	Catho	0	Técnico de Sistema de Automação
+solides-a8TXm0x568	2	Sólides	0	TÉCNICO DE SISTEMA DE SEGURANÇA
+infojobs-12104659	2	Catho/InfoJobs	0	TÉCNICO DE SISTEMA ELETRÔNICO
+infojobs-11996073	6	Catho/InfoJobs	1	Técnico De Sistemas
+infojobs-12112363	1	InfoJobs	0	Técnico De Sistemas - Pleno
+solides-tJGVvRf1O1	1	Sólides	0	TÉCNICO DE SISTEMAS DE SEGURANÇA
+infojobs-12054756	2	Catho/InfoJobs	0	TÉCNICO De Sistemas Eletrônicos CFTV E ALARMES
+infojobs-12135986	2	Catho/InfoJobs	0	Técnico De Sistemas Eletrônicos Prediais
+gupy-12505254	1	Gupy	0	Técnico de Sistemas III | Grupo Autoglass
+infojobs-12051366	1	InfoJobs	0	Técnico De Sistemas JRI - Rio De Janeiro
+infojobs-12054779	1	InfoJobs	0	Técnico De Sistemas JRI - Sorocaba
+catho-38549824	1	Catho	0	Técnico de Sistemas JRI Rio de Janeiro
+catho-38562836	1	Catho	0	Técnico de Sistemas JRI Sorocaba
+infojobs-12133481	2	Catho/InfoJobs	1	Técnico De Sistemas Pleno
+catho-37891008	1	Catho	0	TÉCNICO DE SISTEMAS | CABEAMENTO ESTRUTURADO
+gupy-12546061	91	Catho/Gupy/InfoJobs/Sólides	3	TÉCNICO DE SUPORTE
+infojobs-12119828	2	Catho/InfoJobs	0	Técnico De Suporte (EXCLUSIVA PCD)
+infojobs-12097244	2	Catho/InfoJobs	2	Técnico De Suporte (Impressoras)
+gupy-12472729	1	Gupy	1	Técnico de Suporte (Infraestrutura de TI)
+catho-38670306	2	Catho	1	Técnico de Suporte (PCD)
+gupy-12730980	1	Gupy	1	Técnico de Suporte (Solução Imobiliária)
+gupy-12705482	1	Gupy	2	TÉCNICO DE SUPORTE (TI) P/103- TIC - DF
+gupy-12678259	1	Gupy	4	TÉCNICO DE SUPORTE (TI) P/203- TIC
+gupy-12323061	1	Gupy	4	TÉCNICO DE SUPORTE (TI) P/203- TIC - MG
+gupy-12689413	1	Gupy	4	TÉCNICO DE SUPORTE (TI) P/203- TIC - RS
+infojobs-12020890	2	Catho/InfoJobs	1	Técnico De Suporte (Ticket Manager)
+infojobs-12108072	3	Catho/InfoJobs	3	Técnico De Suporte (VAGA TEMPORÁRIA)
+infojobs-12146438	2	Catho/InfoJobs	0	Técnico De Suporte (Volante)
+solides-941060	1	Sólides	2	Técnico de suporte - (Cópia)
+catho-38517292	1	Catho	1	TÉCNICO DE SUPORTE - AUTOMAÇÃO COMERCIAL / RESTAURANTES
+solides-930028	1	Sólides	2	Técnico de Suporte - Catanduva - PRESENCIAL - Outubro 2026
+infojobs-12036388	1	InfoJobs	0	Técnico De Suporte - CNH B
+solides-30780	1	Sólides	0	Técnico de Suporte - Contábil
+infojobs-12116966	4	Catho/InfoJobs	0	Técnico De Suporte - Externo
+gupy-12640239	1	Gupy	4	TÉCNICO DE SUPORTE - FACULDADE MOINHOS DE VENTO
+solides-789734	1	Sólides	1	Técnico de Suporte - Folha de Pagamentto
+gupy-12299526	2	Gupy	1	Técnico de Suporte - Fortaleza/CE
+infojobs-12024712	1	InfoJobs	0	Técnico De Suporte - Híbrido
+catho-38521854	1	Catho	0	Técnico de Suporte - Impressoras
+infojobs-11942189	1	InfoJobs	3	Técnico De Suporte - Junior
+gupy-12694907	1	Gupy	2	Técnico de Suporte - Natal RN
+gupy-12684060	1	Gupy	1	Técnico de Suporte - Nível 2 Presencial Brasília
+gupy-12753177	1	Gupy	0	Técnico de Suporte - Nível 2 Presencial São Paulo
+infojobs-12092618	1	InfoJobs	1	Técnico De Suporte - Santos/SP
+catho-38967767	1	Catho	1	TÉCNICO DE SUPORTE - SC
+infojobs-11986873	2	Catho/InfoJobs	0	TÉCNICO DE SUPORTE - TEMPORÁRIO
+catho-37954488	1	Catho	1	Técnico de Suporte / Field (Júnior)
+solides-822829	1	Sólides	0	Técnico de Suporte 1( NOC)
+gupy-12744629	1	Gupy	1	Técnico de Suporte 2N (Cerejeiras/RO)
+gupy-12037803	1	Gupy	3	Técnico de Suporte 2N (Corumbiara/GO)
+gupy-11377063	1	Gupy	2	Técnico de Suporte 2N - ITAITUBA / PA
+gupy-12423822	1	Gupy	2	Técnico de Suporte 2N - Pleno - Ferista
+gupy-12700792	1	Gupy	2	Técnico de Suporte 2o nível (Temporária) - (Manaus/AM)
+gupy-12299935	1	Gupy	1	Técnico de Suporte 2o Nível - Itaguaí RJ (Temporário)
+gupy-12453488	1	Gupy	2	Técnico de Suporte 2o Nível - Presencial
+gupy-12680663	1	Gupy	8	Técnico de Suporte 3o Nível - Temporária (Manaus/AM)
+catho-37995340	1	Catho	0	Técnico de Suporte a Campo Júnior
+solides-851743	1	Sólides	1	Técnico de Suporte ao Produto Externo Júnior | Automação para Máquinas Pesada
+catho-38713039	1	Catho	0	Técnico de Suporte ao Usuário - N1 Pleno
+solides-851757	3	Catho/InfoJobs/Sólides	2	TÉCNICO DE SUPORTE AO USUÁRIO DE TECNOLOGIA DA INFORMAÇÃO
+solides-939575	1	Sólides	0	Técnico de suporte ao usuário de tecnologia da informação (Helpdesk)
+infojobs-11936873	2	Catho/InfoJobs	0	TÉCNICO DE SUPORTE AO USUÁRIO DE TECNOLOGIA DA INFORMAÇÃO PLENO
+solides-883027	1	Sólides	1	Técnico de Suporte ao Usuário de Tecnologia da Informação Pleno - RJ
+infojobs-12143007	2	Catho/InfoJobs	2	Técnico De Suporte Ao Usuário De TI Pleno (N1)
+solides-657437	1	Sólides	1	Técnico de suporte ao usuário N1 - 12x36
+solides-757417	1	Sólides	0	Técnico de Suporte ao Usuário Pleno - Rio de Janeiro
+infojobs-12087999	1	InfoJobs	0	Técnico De Suporte Ao Usuário – N1 Pleno
+catho-37793344	4	Catho	0	Técnico de Suporte Contábil e Escrita Fiscal - 1023
+gupy-12634305	1	Gupy	2	Técnico de Suporte de 2o nível - Feira de Santana
+gupy-12658328	1	Gupy	2	Técnico de Suporte de 2o nível - Temporário (Salvador/BA)
+solides-917194	1	Sólides	1	Técnico de Suporte de Administração e Controle
+gupy-11826249	1	Gupy	0	TÉCNICO DE SUPORTE DE CENTRAL DE SERVIÇOS DE TIC (SENIOR) - BANCO DE TALENTOS
+gupy-11956312	3	Catho/Gupy	1	Técnico de Suporte de Informática
+gupy-11970230	1	Gupy	0	Técnico de Suporte de Informática (Teresina Shopping)
+gupy-12605897	1	Gupy	0	Técnico de Suporte de Informática - Ferista (Exclusivo PcD)
+gupy-11970151	1	Gupy	0	Técnico de Suporte de Informática - Ferista (Teresina)
+infojobs-12137028	2	Catho/InfoJobs	1	TÉCNICO DE SUPORTE DE INFORMÁTICA - INTERMITENTE
+catho-38113527	1	Catho	0	Técnico de Suporte de Informática em Campo
+infojobs-12101548	4	Catho/InfoJobs	1	TÉCNICO DE SUPORTE DE INFORMÁTICA I - INTERMITENTE
+catho-38711111	1	Catho	2	Técnico de Suporte de Sistemas - Atendimento ao Cliente
+gupy-11724688	9	Catho/Gupy/InfoJobs/Sólides	5	Técnico de Suporte de TI
+solides-HIk26Ptuzb	1	Sólides	1	TÉCNICO DE SUPORTE DE TI (RONDONÓPOLIS - MT)
+catho-37998425	1	Catho	3	Técnico de Suporte de TI - Campo e Remoto
+solides-915442	1	Sólides	2	TÉCNICO DE SUPORTE DE TI - MG - BH e Nova Lima
+solides-917921	1	Sólides	3	TÉCNICO DE SUPORTE DE TI - MG - Juatuba
+solides-915407	1	Sólides	2	TÉCNICO DE SUPORTE DE TI - SP - Região de Osasco, Oeste ou Z
+solides-941847	1	Sólides	0	Técnico de Suporte e Atendimento ao Cliente
+infojobs-12100077	2	Catho/InfoJobs	0	TÉCNICO DE SUPORTE E AUTOMAÇÃO
+gupy-12739397	4	Gupy/InfoJobs	1	Técnico de Suporte e Cabeamento Pleno
+infojobs-12046824	2	Catho/InfoJobs	0	Técnico De Suporte E Infraestrutura (TI /CFTVE E Alarme)
+solides-889089	3	Catho/Sólides	5	Técnico de Suporte e Infraestrutura de TI
+infojobs-12113140	1	InfoJobs	4	Técnico De Suporte E Infraestrutura De TI Jr.
+solides-kyI7ePLKkj	1	Sólides	0	Técnico de Suporte e Instalação Junior I
+gupy-12678815	1	Gupy	0	Técnico de Suporte e Reparos - Litoral/RS
+catho-38060280	1	Catho	0	Técnico de Suporte e Sistemas Folguista
+infojobs-12152253	24	Catho/InfoJobs	0	Técnico De Suporte Em Campo
+infojobs-12111940	2	Catho/InfoJobs	0	Técnico De Suporte Em Campo - Bauru, SP
+catho-38224789	1	Catho	0	Técnico de Suporte em Campo - Dourados/MS
+infojobs-11451014	1	InfoJobs	0	Técnico De Suporte Em Campo - Lucas Do Rio Verde/MT
+solides-892285	1	Sólides	0	Técnico de Suporte em Equipamentos Biomédicos Jr.
+infojobs-12009590	2	Catho/InfoJobs	1	TÉCNICO DE SUPORTE EM MICROINFORMÁTICA N2 - INTERMITENTE
+catho-38537162	1	Catho	1	Técnico de Suporte em Redes/ Telecomunicações
+catho-38397202	1	Catho	2	TÉCNICO DE SUPORTE EM SISTEMAS ERP (AUTOMAÇÃO COMERCIAL) ERP - PDV - NF-e - Banco de Dados
+catho-38254228	1	Catho	4	Técnico de Suporte em T.I
+catho-38862617	1	Catho	2	TÉCNICO DE SUPORTE EM T.I.
+solides-709403	1	Sólides	0	Técnico de suporte em telecom
+infojobs-11881822	2	Catho/InfoJobs	0	Técnico De Suporte Em TI
+catho-38532999	1	Catho	1	Técnico de Suporte em TI (Presencial em Piracicaba - SP)
+gupy-12745278	1	Gupy	1	Técnico de Suporte em TI 1N (Manaus/AM)
+infojobs-11675555	1	InfoJobs	0	Técnico De Suporte Em TI — Júnior - Presencial - Brasília-DF
+gupy-12694887	1	Gupy	2	Técnico de Suporte Especializado – Redes, Servidores e Segurança - Natal RN
+solides-822748	1	Sólides	0	TÉCNICO DE SUPORTE EXTERNO
+solides-T61aty6ATc	1	Sólides	1	TÉCNICO DE SUPORTE EXTERNO (CAMPO) - Estância Velha
+solides-867568	1	Sólides	0	Técnico de Suporte Externo - Rondonopolis/MT
+infojobs-11979560	2	Catho/InfoJobs	1	TÉCNICO DE SUPORTE FIELD SERVICES
+gupy-12747688	1	Gupy	0	Técnico de Suporte Fiscal e Contábil – Sistema Domínio
+infojobs-12047334	25	Catho/InfoJobs	4	Técnico De Suporte I
+infojobs-12143469	1	InfoJobs	0	Técnico De Suporte I - Curitiba
+catho-38946589	1	Catho	0	Técnico de Suporte I Curitiba
+catho-38367414	2	Catho	3	Técnico de Suporte I Field
+infojobs-12039736	6	Catho/InfoJobs	1	TÉCNICO DE SUPORTE II (INTERMITENTE)
+infojobs-12137120	1	InfoJobs	2	Técnico De Suporte III - Cobertura De Férias
+catho-38920435	1	Catho	2	Técnico de Suporte III Cobertura de férias
+gupy-12432724	1	Gupy	0	Técnico de Suporte Imp (Cirrus)
+gupy-12640227	1	Gupy	0	TÉCNICO DE SUPORTE INFRAESTRUTURA
+gupy-12058623	1	Gupy	1	Técnico de Suporte interno (Solução Departamento Pessoal)
+gupy-5271436	1	Gupy	1	Técnico de Suporte interno (Solução DP/Folha de pagamento)
+gupy-12672029	1	Gupy	1	Técnico de Suporte interno (Solução Fiscal)
+catho-38613140	1	Catho	0	Técnico de suporte Interno - Escrita Fiscal
+solides-809361	1	Sólides	0	técnico de suporte interno e externo
+solides-846976	2	Sólides	0	Técnico de Suporte Interno N3
+gupy-12492072	34	Catho/Gupy/InfoJobs	4	Técnico de Suporte JR
+infojobs-12033653	1	InfoJobs	0	Técnico De Suporte JR (Informática/Hardware)
+gupy-12470514	1	Gupy	0	Técnico de Suporte JR - 12x36 (07h as 19h)
+gupy-12470470	1	Gupy	0	Técnico de Suporte JR - 13h as 22h
+infojobs-11981069	1	InfoJobs	1	Técnico De Suporte Jr - Aracruz/ES
+infojobs-12018496	1	InfoJobs	0	Técnico De Suporte Jr - Cajamar/SP
+gupy-12597605	1	Gupy	0	Técnico de Suporte JR - Noturno
+infojobs-11985742	1	InfoJobs	1	Técnico De Suporte Jr - Santos/SP
+infojobs-11617897	1	InfoJobs	1	Técnico De Suporte Jr - São Francisco Do Conde/BA
+infojobs-12103467	1	InfoJobs	1	Técnico De Suporte Jr -Aracaju/SE
+infojobs-11775933	1	InfoJobs	0	TÉCNICO DE SUPORTE JR -Ribas Do Rio Pardo/MS
+catho-38663174	1	Catho	1	Técnico de Suporte Jr Aracruz/ES
+catho-38419635	1	Catho	0	Técnico de Suporte Jr Cajamar/SP
+catho-38663141	1	Catho	1	Técnico de Suporte Jr Canoas/RS
+infojobs-12108985	6	Catho/InfoJobs	1	Técnico De Suporte Jr I
+infojobs-12074488	1	InfoJobs	1	Técnico De Suporte JR I - Araucária/PR
+infojobs-12074459	1	InfoJobs	1	Técnico De Suporte JR I - Campina Grande Do Sul/PR
+catho-38648304	1	Catho	1	Técnico de Suporte JR I Araucária/PR
+catho-38648286	1	Catho	1	Técnico de Suporte JR I Campina Grande do Sul/PR
+catho-38769611	1	Catho	1	Técnico de Suporte Jr Ipojuca/PE
+catho-38532983	1	Catho	1	Técnico de Suporte Jr Itabuna/BA
+catho-38765752	1	Catho	1	Técnico de Suporte Jr Pituba/BA
+catho-38520275	1	Catho	0	Técnico de Suporte Jr Santo André/SP
+catho-38769617	1	Catho	1	Técnico de Suporte Jr Santos/SP
+catho-38548839	2	Catho	1	Técnico de Suporte Jr São Francisco do Conde/BA
+infojobs-11921739	1	InfoJobs	2	Técnico De Suporte Jr | Arapiraca
+infojobs-11921764	1	InfoJobs	2	Técnico De Suporte Jr | Campina Grande
+infojobs-12066235	10	Catho/InfoJobs	1	Técnico De Suporte Jr.
+infojobs-12038635	1	InfoJobs	1	Técnico De Suporte Jr. I - Cuiabá -Turno 3
+catho-38330633	1	Catho	1	Técnico de suporte jr. i cajamar turno noite/madrugada
+catho-38504459	1	Catho	1	Técnico de Suporte Jr. I Cuiabá Turno 3
+infojobs-11885773	9	Catho/InfoJobs	1	Técnico De Suporte Jr. L
+solides-935962	11	Catho/InfoJobs/Sólides	4	Técnico de Suporte Junior
+solides-884714	1	Sólides	3	Técnico de Suporte Junior - (Cópia)
+gupy-12690111	11	Catho/Gupy/InfoJobs	1	TÉCNICO DE SUPORTE JÚNIOR
+gupy-12203542	1	Gupy	0	Técnico de Suporte Júnior | Field Dedicado | Campinas
+gupy-12204476	1	Gupy	0	Técnico de Suporte l - DF
+gupy-12721198	1	Gupy	0	Técnico de Suporte l - Pinhais/PR
+gupy-12724732	1	Gupy	0	Técnico de Suporte l - Teresina/PI
+gupy-12397759	2	Gupy/InfoJobs	0	Técnico de Suporte N1 - Barueri
+gupy-12426274	1	Gupy	0	Técnico de Suporte N1 - Bilíngue
+gupy-12718978	1	Gupy	0	Técnico de Suporte N1 - Casa Verde
+gupy-11728059	1	Gupy	0	Técnico de Suporte N1 - Deployment
+infojobs-12110852	2	Catho/InfoJobs	1	Técnico De Suporte N1 - Redes (Temporário 3 Meses)
+infojobs-12126915	1	InfoJobs	0	Técnico De Suporte N1 Jr.
+infojobs-12112785	2	Catho/InfoJobs	1	Técnico De Suporte N2 - Palmeira Das Missões/RS
+infojobs-12112748	2	Catho/InfoJobs	3	Técnico De Suporte N2 - Passo Fundo/RS
+catho-37721933	1	Catho	2	Técnico de Suporte N2 - Presencial - São Luís, Calhau (Maranhão)
+gupy-4683386	1	Gupy	0	Técnico de suporte N2 Telecom Internet
+catho-38741159	1	Catho	0	Técnico de Suporte N3
+infojobs-12096969	2	Catho/InfoJobs	0	Técnico De Suporte Operacional Jr
+infojobs-11863882	1	InfoJobs	5	Técnico De Suporte PJ
+gupy-12724156	10	Catho/Gupy/InfoJobs/Sólides	6	TÉCNICO DE SUPORTE PLENO
+gupy-12682821	1	Gupy	2	TÉCNICO DE SUPORTE PLENO - BRASILIA
+solides-643993	1	Sólides	5	Técnico de Suporte Pleno - NOC
+solides-857942	1	Sólides	1	Técnico de Suporte Pleno | 12X36
+gupy-12572670	1	Gupy	1	Técnico de Suporte Pleno | Field Dedicado | Rio de Janeiro
+solides-932439	1	Sólides	0	Técnico de Suporte Remoto
+solides-713070	2	InfoJobs/Sólides	4	Técnico de Suporte Sênior
+catho-38967774	1	Catho	0	Técnico de Suporte Sênior| Presencial |Rio de Janeiro/RJ
+infojobs-12137238	2	Catho/InfoJobs	2	Técnico De Suporte Temporário - Presencial - Florianópolis/SC
+infojobs-12114142	7	Catho/InfoJobs	2	Técnico De Suporte TI
+catho-38400005	1	Catho	0	Técnico de Suporte Topografia
+solides-894175	1	Sólides	1	Técnico de Suporte à Contratação e Diligenciamento
+infojobs-11858750	2	Catho/InfoJobs	1	Técnico De Suporte Às Eleições Informatizadas - TEMPORÁRIO
+infojobs-12129510	1	InfoJobs	1	TÉCNICO DE SUPORTE – SC
+infojobs-12039351	1	InfoJobs	2	Técnico De Suporte — Automação Comercial (PDV/Bares E Restaurantes)
+gupy-12748781	1	Gupy	0	Técnico de Suporte — Telecom/GPON (Rio Grande do Sul)
+solides-857319	1	Sólides	0	Técnico de T.i
+gupy-12770728	1	Gupy	0	TÉCNICO DE T.I (UPA Rodeio)
+gupy-12706773	8	Catho/Gupy/Sólides	2	Técnico de Tecnologia da Informação
+catho-38105006	1	Catho	1	Técnico de Tecnologia e Projeção | Cinépolis Iguatemi Alphaville
+gupy-12533201	14	Catho/Gupy/InfoJobs/Sólides	2	Técnico de TI
+gupy-11875525	1	Gupy	0	Técnico de TI - Centro Administrativo
+infojobs-11991330	1	InfoJobs	1	Técnico De TI - INFRAESTRUTURA
+infojobs-11872171	1	InfoJobs	1	Técnico De TI - Suporte Remoto E Campo
+infojobs-11354296	1	InfoJobs	0	Técnico De TI - Trabalhos Internos E Externos
+infojobs-12134859	2	Catho/InfoJobs	0	TÉCNICO DE TI / SUPORTE DE TI
+infojobs-12110463	1	InfoJobs	2	Técnico De TI Jr
+infojobs-12104953	2	Catho/InfoJobs	2	Técnico De TI Jr (N1) - Service Desk
+catho-38820887	1	Catho	2	Técnico de TI Jr (PCD)
+gupy-12498666	1	Gupy	1	Técnico de TI Júnior – Belo Horizonte/MG
+gupy-12775193	1	Gupy	0	Técnico de TI PL | Cariacica/ES
+infojobs-11662189	1	InfoJobs	3	TÉCNICO DE TI PLENO - CAMPO
+gupy-12671055	1	Gupy	0	Técnico de TI | São Paulo/SP
+infojobs-10830559	1	InfoJobs	0	Técnico De TI – Field Service | Parceria PJ Sob Demanda
+infojobs-11580259	1	InfoJobs	0	Técnico De TI – Field Service | | Flexibilidade + Ganhos Por Chamado
+infojobs-11986131	1	InfoJobs	0	Técnico De TI/Infraestrutura
+gupy-10583120	1	Gupy	2	Técnico de TIC
+infojobs-12110966	2	Catho/InfoJobs	0	Técnico E/Ou Analista De RPA
+catho-37831529	1	Catho	4	Técnico em Desenvolvimento
+solides-932744	1	Sólides	5	Técnico em Desenvolvimento JR
+solides-277754	1	Sólides	0	Técnico em Eletrônica - GTI - Gerência de Infraestrutura de Tecnologia da Informação
+solides-935071	1	Sólides	0	Técnico em Eletrônica - Tecnologia
+catho-38521115	1	Catho	0	Técnico em Eletrônica / Informática | Montagem e Manutenção
+infojobs-12138905	1	InfoJobs	0	Técnico Em Eletrônica E Manutenção De Equipamentos De TI - Laboratório
+infojobs-12091864	1	InfoJobs	4	TÉCNICO EM GERÊNCIA DE REDES – NOC
+infojobs-12027509	2	Catho/InfoJobs	1	Técnico Em Hardware
+infojobs-11960735	1	InfoJobs	0	Técnico Em Hardware - Informática E Celulares
+catho-38950932	1	Catho	0	Técnico em Hardware Externo
+infojobs-12084040	2	Catho/InfoJobs	2	Técnico Em Informatica
+solides-938261	47	Catho/InfoJobs/Sólides	4	Técnico em Informática
+infojobs-12026926	6	Catho/InfoJobs	2	Técnico Em Informática (Campo)
+catho-38138307	1	Catho	1	TÉCNICO EM INFORMÁTICA (PJ)
+solides-931477	2	Sólides	1	Técnico em Informática - (Cópia)
+infojobs-11863703	1	InfoJobs	0	Técnico Em Informática - Campinas
+infojobs-11958649	1	InfoJobs	0	Técnico Em Informática - Canoas/RS
+infojobs-12003125	1	InfoJobs	0	Técnico Em Informática - Curitiba
+infojobs-11859464	1	InfoJobs	0	Técnico Em Informática - Itajaí-SC
+infojobs-12067496	1	InfoJobs	0	Técnico Em Informática - Macapá/AP
+infojobs-11959029	1	InfoJobs	0	Técnico Em Informática - Maringá/PR
+infojobs-11968756	1	InfoJobs	0	Técnico Em Informática - Passo Fundo/RS
+infojobs-11912053	1	InfoJobs	0	Técnico Em Informática - Porto Velho
+infojobs-11976628	1	InfoJobs	0	Técnico Em Informática - Recife/PE
+infojobs-11859508	1	InfoJobs	0	Técnico Em Informática - Ribeirão Preto
+infojobs-11959063	1	InfoJobs	0	Técnico Em Informática - Rio De Janeiro
+infojobs-11901567	1	InfoJobs	0	Técnico Em Informática - Salvador
+infojobs-11912286	1	InfoJobs	0	Técnico Em Informática - São Paulo
+infojobs-12118015	1	InfoJobs	1	Técnico Em Informática - São Paulo (Temporário)
+infojobs-11922800	1	InfoJobs	3	Técnico Em Informática - Técnico De Suporte De TI - Campo E Remoto
+infojobs-11958646	1	InfoJobs	0	Técnico Em Informática - Vitoria Da Conquista/BA
+catho-37725046	1	Catho	0	Técnico em Informática Campinas
+catho-38097318	1	Catho	0	Técnico em Informática Canoas/RS
+catho-38346632	1	Catho	0	Técnico em Informática Curitiba
+infojobs-12055620	6	Catho/InfoJobs	2	Técnico Em Informática De Campo
+infojobs-11927306	2	Catho/InfoJobs	0	TÉCNICO EM INFORMÁTICA E VIDEOGAMES
+catho-38946865	1	Catho	1	Técnico em Informática Jr
+catho-38432445	1	Catho	1	Técnico em Informática Júnior
+catho-38619609	1	Catho	0	Técnico em Informática Macapá/AP
+catho-38148041	1	Catho	0	Técnico em Informática Maringá/PR
+catho-38201378	1	Catho	0	Técnico em Informática Passo Fundo/RS
+catho-37940275	1	Catho	0	Técnico em Informática Porto Velho
+catho-38464383	1	Catho	0	Técnico em Informática PR
+catho-38224129	1	Catho	0	Técnico em Informática Recife/PE
+catho-37708573	1	Catho	0	Técnico em Informática Ribeirão Preto
+catho-38063958	1	Catho	0	Técnico em Informática Rio de Janeiro
+catho-37907124	1	Catho	0	Técnico em Informática Salvador
+catho-37940428	1	Catho	0	Técnico em Informática São Paulo
+catho-38836974	1	Catho	1	Técnico em Informática São Paulo (temporário)
+catho-38147686	1	Catho	0	Técnico em Informática Vitoria da Conquista/BA
+infojobs-12031312	1	InfoJobs	0	Técnico Em Informática | PR
+infojobs-12109544	1	InfoJobs	1	TÉCNICO EM INFORMÁTICA – ASSISTÊNCIA TÉCNICA
+infojobs-12016941	1	InfoJobs	0	Técnico Em Informática, Técnico Em Impressoras - Técnico - Técnico
+catho-38345798	1	Catho	0	Técnico em Infraestrutura
+infojobs-11991648	1	InfoJobs	0	Técnico Em Manutenção - Informática, Impressoras E Controles De Acesso.
+solides-246296	3	Catho/InfoJobs/Sólides	1	Técnico em manutenção de equipamentos de informática
+infojobs-12074968	2	Catho/InfoJobs	0	Técnico Em Manutenção De Equipamentos De Informática Jr
+gupy-12721797	1	Gupy	3	Técnico em manutenção de equipamentos de informática PL
+catho-37814921	1	Catho	2	Técnico em Manutenção De Equipamentos de Informática Pleno
+infojobs-12141034	2	Catho/InfoJobs	3	TÉCNICO EM MANUTENÇÃO DE EQUIPAMENTOS DE INFORMÁTICA SÊNIOR - TEMPORÁRIO
+catho-37287535	1	Catho	0	Técnico em Manutenção Eletrônica/Informática
+infojobs-12144840	1	InfoJobs	0	Técnico Em Microinformática Jr
+solides-3028	2	InfoJobs/Sólides	0	Técnico em Redes
+catho-37793942	1	Catho	0	Técnico em Redes de Dados cod 1031
+catho-37793871	1	Catho	0	Técnico em Redes de Dados cod1031
+catho-37939562	1	Catho	0	Técnico em Sistema de Alarme e Detecção de Incêndio
+catho-37170624	1	Catho	0	Técnico em sistemas de alarme de incêndio
+catho-38949964	1	Catho	0	Técnico em Sistemas de Detecção e Alarme de Incêndio
+infojobs-12139940	7	Catho/InfoJobs	0	Técnico Em Sistemas E Redes
+catho-38937778	1	Catho	0	Técnico em Sistemas e Redes (PCD)
+catho-38269661	1	Catho	0	Técnico em Sistemas Eletrônicos BMS - Automação
+catho-38737543	1	Catho	0	Técnico em Sistemas Eletrônicos BMS - Automação RIO DE JANEIRO/RJ
+gupy-12764270	1	Gupy	1	TÉCNICO EM SUPORTE
+solides-qXzgIW295S	1	Sólides	0	Técnico em Suporte de Service Desk - Rede ICC Saúde
+infojobs-12014182	12	Catho/InfoJobs	7	Técnico Em Tecnologia Da Informação
+solides-377247	1	Sólides	0	Técnico em Tecnologia e Telecom.
+catho-37891334	1	Catho	2	Técnico em Telecomunicações Júnior - NOC
+solides-aYE551qdYf	7	Catho/InfoJobs/Sólides	3	TÉCNICO EM TI
+catho-38669582	1	Catho	1	técnico em Ti foco em Eletrônica
+solides-936589	1	Sólides	1	Técnico em TI Júnior
+catho-38562668	1	Catho	9	Técnico Fullstack Eletrônico
+catho-38615824	1	Catho	1	técnico informática
+infojobs-12011960	2	Catho/InfoJobs	2	Técnico Informática Jr
+infojobs-11813492	1	InfoJobs	0	Técnico Informática Jr- Impressoras
+infojobs-11575547	1	InfoJobs	0	Técnico Interno/Externo - Informática
+gupy-12720038	1	Gupy	0	TÉCNICO JUNIOR EM DADOS E RELATÓRIOS | CAMPINAS E REGIÃO - SP
+gupy-12730940	1	Gupy	0	Técnico Microinformática II (Goiânia/GO)
+gupy-12571194	1	Gupy	0	Técnico Microinformática IV - Goiânia -GO
+gupy-12684347	2	Gupy/InfoJobs	2	Técnico Noc
+solides-264868	1	Sólides	6	Técnico ou Analista de TI (Infraestrutura)
+gupy-12592244	1	Gupy	2	Técnico Pleno em Microinformática - Bacabal/MA
+gupy-12603702	1	Gupy	2	Técnico Pleno em Microinformática - Balsas/MA
+gupy-12669260	1	Gupy	1	Técnico Pleno em Microinformática - Cachoeiro de Itapemirim/ES
+gupy-12592252	1	Gupy	2	Técnico Pleno em Microinformática - Chapadinha/MA
+gupy-12592254	1	Gupy	2	Técnico Pleno em Microinformática - Codó/MA
+gupy-12592270	1	Gupy	2	Técnico Pleno em Microinformática - Grajaú/MA
+gupy-12592150	1	Gupy	2	Técnico Pleno em Microinformática - Imperatriz/MA
+gupy-12592285	1	Gupy	2	Técnico Pleno em Microinformática - São Bernardo/MA
+gupy-12591033	1	Gupy	2	Técnico Pleno em Microinformática - São Luís/MA
+gupy-12433825	2	Gupy	3	Técnico Redes
+infojobs-11913123	1	InfoJobs	0	Técnico Redes CFTV ( SP E RS )
+infojobs-12118331	6	Catho/InfoJobs	0	Técnico Redes Fibra Optica
+infojobs-12137948	2	Catho/InfoJobs	0	Técnico Redes I (Fibra Optica)
+infojobs-12118110	1	InfoJobs	0	Técnico Service Desk I
+gupy-12627654	1	Gupy	2	Técnico Serviço Suporte 2N - REDENÇÃO/PA
+catho-38122243	1	Catho	0	Técnico Sistema de Segurança
+catho-38634498	2	Catho	1	Técnico Suporte
+infojobs-11877156	2	Catho/InfoJobs	1	Técnico Suporte De TI
+catho-37792218	3	Catho	0	Técnico Suporte Folha de Pagamento - 1023
+infojobs-12067678	1	InfoJobs	1	Técnico Suporte I
+infojobs-12058818	2	Catho/InfoJobs	3	Técnico Suporte Informática
+infojobs-12147645	2	Catho/InfoJobs	0	Técnico Suporte Jr
+gupy-12507066	1	Gupy	1	Técnico Suporte Júnior | Tecnologia da Informação | Macaé
+gupy-12437783	1	Gupy	0	Técnico Suporte Operação II - Conceição do Mato Dentro - MG - 12x36
+gupy-12435561	1	Gupy	2	Técnico Suporte Operação Sr
+gupy-12748425	1	Gupy	2	Técnico Suporte Sistemas (Temporário)
+gupy-12725019	1	Gupy	2	Técnico Suporte TI
+catho-38549888	1	Catho	2	Técnico TI
+infojobs-12002820	1	InfoJobs	1	TÉCNICO TI (INFORMÁTICA / SUPORTE) - BARUERI
+catho-38346370	1	Catho	1	Técnico ti (informática / suporte) barueri
+infojobs-12002662	1	InfoJobs	1	TÉCNICO TI (Informática/Suporte) - GUARULHOS
+catho-38346293	1	Catho	1	Técnico ti (informática/suporte) guarulhos
+gupy-12279260	1	Gupy	0	Técnico TI Maple Bear de Vila Velha
+gupy-12553842	1	Gupy	1	Técnico TI – Belo Horizonte/MG
+gupy-12406516	1	Gupy	2	TÉCNICO TIC
+infojobs-11905473	2	Catho/InfoJobs	0	TÉCNICO(A) DE INFORMÁTICA (Manutenção De Impressoras)
+infojobs-12135421	1	InfoJobs	0	Técnico(A) De Informática - Loja Ferraz
+gupy-12699556	1	Gupy	0	Técnico(a) de Informática - Técnico(a) III
+gupy-12762698	1	Gupy	0	Técnico(a) de Informática I
+gupy-12753593	1	Gupy	1	Técnico(a) de Informática JR - Matriz (Joinville/SC)
+catho-38917167	1	Catho	0	Técnico(a) de Informática Loja Ferraz
+infojobs-11928267	2	Catho/InfoJobs	0	Técnico(A) De Microinformática JR
+gupy-12763314	1	Gupy	0	TÉCNICO(A) DE MICROINFORMÁTICA JR - LITORAL SUL
+gupy-11236068	1	Gupy	0	Técnico(a) de Redes | Balneário Camboriu
+gupy-11764456	1	Gupy	0	Técnico(a) de Redes | Barra Velha
+infojobs-11880343	1	InfoJobs	0	Técnico(A) De Redes | Gaspar
+gupy-12160909	1	Gupy	0	Técnico(a) de Redes | Itapema
+gupy-12095719	1	Gupy	0	Técnico(a) de Redes | Júlio de Castilhos
+gupy-12301180	1	Gupy	0	Técnico(a) de Redes | Rio do Sul
+gupy-11681049	1	Gupy	0	Técnico(a) de Redes | São José
+infojobs-11860983	3	Catho/InfoJobs	1	Técnico(A) De Sistemas JR.
+gupy-12693642	1	Gupy	0	Técnico(a) de Suporte
+gupy-11046540	1	Gupy	1	Técnico(a) de Suporte - PCD (Banco de Talentos)
+gupy-12555978	1	Gupy	2	Técnico(a) de Suporte - Pleno (Rondonópolis/MT)
+infojobs-11893621	4	Catho/InfoJobs	0	Técnico(A) De Suporte Ao Produto
+gupy-12615133	1	Gupy	1	Técnico(a) de Suporte ao Produto - Afirmativa PCD
+infojobs-12056650	2	Catho/InfoJobs	1	Técnico(A) De Suporte E Sistemas
+solides-900927	1	Sólides	1	Técnico(a) de Suporte Ext Agro Jr - Geo Agri - Ribeirão Preto/SP
+catho-38916343	1	Catho	2	Técnico(a) de suporte internacional - América latina
+gupy-12603600	1	Gupy	8	Técnico(a) de Suporte Pleno
+solides-937579	1	Sólides	0	Técnico(a) de Suporte Técnico Ext Agro - Formosa - Go
+solides-924777	1	Sólides	0	Técnico(a) de TI | Maringá - PR
+catho-35892987	1	Catho	0	Técnico(a) em Sistemas de Detecção e Alarme de Incêndio (SDAI)
+gupy-12545110	1	Gupy	0	Técnico(a) Infraestrutura TI
+catho-38135527	1	Catho	1	Técnico(a) ou engenheiro(a) Desenvolvedor(a) de Hardware Eletrônico
+infojobs-12023371	2	Catho/InfoJobs	1	Técnico(A) Suporte Sistemas
+catho-38733513	1	Catho	0	Técnico/Especialista de Suporte em Softwares
+infojobs-12088884	1	InfoJobs	2	Ténico Em Tecnologia Da Informação
+solides-2809	1	Sólides	0	UI Designer - ZAG
+solides-889968	1	Sólides	0	UI/UX Designer
+solides-gYQlOr0sUj	1	Sólides	0	UI/UX DESIGNER JÚNIOR/PLENO
+solides-748950	1	Sólides	0	UI/UX Junior
+gupy-12443180	1	Gupy	0	UX CONVERSACIONAL SR
+gupy-3806818	1	Gupy	0	UX Design Senior
+catho-37526109	1	Catho	0	UX Designer
+catho-37907929	1	Catho	0	UX Designer de Marketing e Conversão
+gupy-12731939	1	Gupy	0	UX Designer Especialista | Remoto
+gupy-12441927	1	Gupy	0	UX Designer Jr
+solides-45408	1	Sólides	0	UX Lead
+infojobs-11989100	2	Catho/InfoJobs	0	UX Researcher
+gupy-12661603	1	Gupy	0	UX Researcher Pleno| Hybrid - São Paulo,SP
+solides-21194	3	Catho/InfoJobs/Sólides	0	UX WRITER
+gupy-12519032	1	Gupy	0	UX Writer Júnior
+gupy-12740261	1	Gupy	0	UX Writer PL
+solides-941490	1	Sólides	0	UX/UI Design
+solides-923424	2	Sólides	0	UX/UI Designer
+catho-38316246	1	Catho	2	UX/UI Designer (ServiceNow) - Sênior - Home Office
+gupy-12768263	1	Gupy	1	UX/UI Designer - Pleno
+catho-37811952	1	Catho	0	UX/UI Designer Júnior
+gupy-12716760	2	Gupy/Sólides	0	UX/UI Designer Pleno
+solides-699269	2	Sólides	0	UX/UI Pleno
+solides-940748	1	Sólides	0	Vaga - Auxiliar de Infraestrutura
+solides-15354	1	Sólides	0	Vaga Administrador de Redes
+infojobs-11886073	1	InfoJobs	0	Vaga Afirmativa - Agente De Service Desk - 100% Remoto
+catho-37834101	1	Catho	1	Vaga Afirmativa - Agente de Service Desk - 100% Remoto (PCD)
+infojobs-11916161	1	InfoJobs	0	Vaga Afirmativa - Técnico De Suporte
+catho-37958661	1	Catho	0	Vaga Afirmativa - Técnico de Suporte (PCD)
+infojobs-12041690	1	InfoJobs	0	Vaga Afirmativa - Técnico De Suporte - Audio E Video (Pcds E Reabilitados)
+catho-38521286	1	Catho	0	Vaga Afirmativa - Técnico de Suporte - Audio e Video (PcDs e Reabilitados) (PCD)
+gupy-12501573	1	Gupy	0	Vaga afirmativa para PCD - Especialista Suporte Atendimento I - Unidade São José dos Campos (Home Office - 90 primeiros dias presencial)
+infojobs-11882650	2	Catho/InfoJobs	0	Vaga Afirmativa | Tecnologia | 100% Remoto | Pcds E Reabilitados
+solides-776527	1	Sólides	0	VAGA ANALISTA DE TESTES / QA - PLENO
+solides-933748	1	Sólides	0	Vaga Atendente de suporte técnico Junior
+gupy-4871209	1	Gupy	3	Vaga Banco de Talentos - Tecnologia
+solides-783834	1	Sólides	1	Vaga de Analista / Atendente de Suporte
+infojobs-11936331	2	Catho/InfoJobs	1	Vaga De Estágio - Administração, Estatística, Economia, Ciência De Dados Ou Áreas Correlatas
+catho-37682084	1	Catho	0	Vaga de Estágio - TIC | Inteligência Artificial
+infojobs-12035064	1	InfoJobs	0	VAGA DE ESTÁGIO — UI/UX DESIGN | PRETO NO BRANCO
+solides-776533	1	Sólides	5	VAGA DESENVOLVEDOR BACK-END - PLENO/SÊNIOR
+solides-776540	1	Sólides	3	VAGA DESENVOLVEDOR FRONT-END - PLENO/SÊNIOR
+catho-38970018	1	Catho	4	Vaga disponível: DESENVOLVEDOR(A) DE SISTEMAS E AUTOMAÇÃO - Canoas, RS
+infojobs-12044813	2	Catho/InfoJobs	1	Vaga Exclusiva Pcd E Reabilitados - Técnico De Manutenção (TI)
+catho-38527091	6	Catho	1	Vaga Exclusiva PcD e Reabilitados - Técnico de Suporte
+infojobs-12075767	2	Catho/InfoJobs	0	Vaga Exclusiva Pcd E Reabilitados - Técnico De Suporte (Reparo De Celulares)
+infojobs-12047591	2	Catho/InfoJobs	0	Vaga Exclusiva Pcd E Reabilitados - Técnico De Suporte (Volante)
+infojobs-12047516	2	Catho/InfoJobs	0	Vaga Exclusiva Pcd E Reabilitados - Técnico De Suporte (Volante) - Campo
+infojobs-12047264	2	Catho/InfoJobs	2	Vaga Exclusiva Pcd E Reabilitados - Técnico De Suporte De TI (Áudio E Vídeo)
+infojobs-12044056	1	InfoJobs	0	Vaga Exclusiva Pcd E Reabilitados – Técnico De Suporte
+solides-722839	1	Sólides	8	Vaga para Analista em Devops, Automação e Agentes de IA
+solides-58548	1	Sólides	0	Vaga para Coordenador de Suporte
+solides-10486	1	Sólides	0	Vaga para TI
+solides-2547	1	Sólides	0	Vaga para área de TI
+infojobs-12130140	2	Catho/InfoJobs	0	Vaga Produtor Audiovisual - FULLSTACK
+catho-38196775	1	Catho	0	Vaga sem expêriencia: atendente suporte receptivo via voz osasco
+solides-250003	1	Sólides	2	Vaga: Desenvolvedor Senior
+catho-38266865	1	Catho	4	VAGA: DESENVOLVEDOR(A) .NET / C# - SÃO PAULO/SP
+solides-250037	1	Sólides	2	Vaga: Devops
+gupy-5226299	1	Gupy	2	Vagas Exclusiva para Pessoas com Deficiência I Área Big Data (Banco de Talentos)
+gupy-8795577	1	Gupy	0	Vagas Localiza Labs - Tecnologia (Banco de Talentos)
+catho-38831415	1	Catho	0	VALE S.A. - Pesquisador em Modelagem, Simulação e Tecnologias de Concentração Mineral
+infojobs-12111210	2	Catho/InfoJobs	0	VALE S.A. - VALE S.A. - Pesquisador Em Inteligência Artificial E Big Data Para Indústria 4.0
+infojobs-12113632	1	InfoJobs	0	VALE S.A. – Pesquisador Em Modelagem, Simulação E Tecnologias De Concentração Mineral
+gupy-2936155	1	Gupy	6	Vem ser Ituber – Oportunidades direcionadas para Mulheres na Tecnologia 💪🏽
+gupy-12736048	1	Gupy	0	Vendas - Analista de Dados e Produtividade Comercial (Eunápolis/BA)
+solides-520029	1	Sólides	0	Venha ser nosso Parceiro! | Profissionais de Tecnologia
+catho-38734018	1	Catho	0	Videomaker Mobile (Captura Pelo Celular)
+solides-873641	1	Sólides	0	Videomaker | Editor de vídeo (mobile) - Presencial
+gupy-12652225	1	Gupy	3	Visagio Talentos - Estágio: Data Science e IA Generativa RJ
+gupy-12652087	1	Gupy	3	Visagio Talentos - Estágio: Data Science e IA Generativa SP
+gupy-11358187	1	Gupy	4	Visagio Talentos - Estágio: Desenvolvedor(a) Automação / Low-Code NE
+gupy-11358501	1	Gupy	4	Visagio Talentos - Estágio: Desenvolvedor(a) Automação / Low-Code RJ
+gupy-11358642	1	Gupy	4	Visagio Talentos - Estágio: Desenvolvedor(a) Automação / Low-Code SP
+gupy-11357264	1	Gupy	1	Visagio Talentos - Estágio: Desenvolvedor(a) de Software
+gupy-11358068	1	Gupy	3	Visagio Talentos - Estágio: Engenheiro(a) de Dados NE
+gupy-11357558	1	Gupy	3	Visagio Talentos - Estágio: Engenheiro(a) de Dados RJ
+gupy-11357663	1	Gupy	3	Visagio Talentos - Estágio: Engenheiro(a) de Dados SP
+gupy-11422770	1	Gupy	3	Visagio Talentos - Formados: Data Science e IA Generativa RJ
+gupy-11422783	1	Gupy	3	Visagio Talentos - Formados: Data Science e IA Generativa SP
+gupy-11454112	1	Gupy	1	Visagio Talentos - Formados: Desenvolvedor(a) de Software
+gupy-11454116	1	Gupy	0	Visagio Talentos - Formados: Desenvolvedor(a) de Software [Sênior]
+gupy-11454106	1	Gupy	2	Visagio Talentos - Formados: Engenheiro(a) de Dados NE [Sênior]
+gupy-11444336	1	Gupy	2	Visagio Talentos - Formados: Engenheiro(a) de Dados RJ [Sênior]
+gupy-11454103	1	Gupy	2	Visagio Talentos - Formados: Engenheiro(a) de Dados SP [Sênior]
+gupy-11444305	1	Gupy	4	Visagio Talentos - Recém-Formados: Desenvolvedor(a) Automação / Low-Code NE
+gupy-11444306	1	Gupy	4	Visagio Talentos - Recém-Formados: Desenvolvedor(a) Automação / Low-Code RJ
+gupy-11444311	1	Gupy	4	Visagio Talentos - Recém-Formados: Desenvolvedor(a) Automação / Low-Code SP
+gupy-11444327	1	Gupy	3	Visagio Talentos - Recém-Formados: Engenheiro(a) de Dados NE
+gupy-11444322	1	Gupy	3	Visagio Talentos - Recém-Formados: Engenheiro(a) de Dados RJ
+gupy-11444316	1	Gupy	3	Visagio Talentos - Recém-Formados: Engenheiro(a) de Dados SP
+infojobs-12071329	2	Catho/InfoJobs	0	Vox - Analista De Dados Bilingue
+gupy-12461680	19	Catho/Gupy/InfoJobs/Sólides	1	Web Designer
+solides-763086	1	Sólides	1	Web Designer (Presencial) - Banco de Talentos
+infojobs-11876250	1	InfoJobs	0	Web Designer - Eventos
+infojobs-12086824	1	InfoJobs	0	Web Designer - Programador
+solides-90497	1	Sólides	1	Web Designer - RC Designer World
+infojobs-12133640	2	Catho/InfoJobs	1	Web Designer Junior 100% Presencial Perdizes
+infojobs-12107708	2	Catho/InfoJobs	0	Web Designer Júnior
+catho-38604445	1	Catho	1	Web Designer Pleno
+catho-38539886	3	Catho	1	Web Designer Sênior
+catho-36585399	1	Catho	1	Web Designer Trainee
+solides-940041	1	Sólides	0	Web Designer | PRESENCIAL ALPHAVILLE
+gupy-4034848	1	Gupy	1	Web Developer - Drupal - UX Designer Senior
+solides-765967	1	Sólides	1	Web Developer Pleno
+infojobs-11913868	2	Catho/InfoJobs	6	WEG TINTAS - Analista De Dados E Transformação Digital
+infojobs-11678642	1	InfoJobs	3	Women+ | Banco De Talentos Para (Mulheres Em Tecnologia)
+gupy-11445528	1	Gupy	3	Wordpress Engineering Lead
+catho-38118403	1	Catho	4	Work From Home .NET + Angular Tech Lead / R + D
+catho-38118362	1	Catho	6	Work From Home .NET + Azure + ETL Senior Developer
+catho-38118404	1	Catho	5	Work From Home .NET Backend Developer / Research + Development
+catho-38118405	1	Catho	5	Work From Home .NET Backend Tech Lead / Research + Development
+catho-38118418	1	Catho	3	Work From Home .NET Core Developer
+catho-38114575	1	Catho	3	Work From Home .NET Core Engineer
+catho-38114753	1	Catho	2	Work From Home .NET Junior Engineer
+catho-38116867	1	Catho	3	Work From Home .NET Software Engineer
+catho-38114750	1	Catho	1	Work From Home .NET Trainee Developer
+catho-38116915	1	Catho	2	Work From Home AEM Developer
+catho-38116977	1	Catho	2	Work From Home AI Engineer (Agents)
+catho-38116971	1	Catho	1	Work From Home AI Learning Solutions (TGHD)
+catho-38116979	1	Catho	3	Work From Home AI Platform Engineer
+catho-38118419	1	Catho	2	Work From Home Analytics Engineering Manager
+catho-38118364	1	Catho	3	Work From Home Android + Kotlin Senior Developer
+catho-38116644	1	Catho	0	Work From Home Android + Kotlin Senior Tech Lead
+catho-38118420	1	Catho	0	Work From Home Android Developer
+catho-38114744	1	Catho	0	Work From Home Android Developer (Kotlin)
+catho-38117888	1	Catho	0	Work From Home Android Engineer
+catho-38114748	1	Catho	1	Work From Home Android Mobile Developer
+catho-38118421	1	Catho	0	Work From Home Android Tech Lead
+catho-38116651	1	Catho	1	Work From Home Android Trainee
+catho-38118423	1	Catho	3	Work From Home Angular Developer
+catho-38114558	1	Catho	3	Work From Home Angular Developer / R+D
+catho-38114559	1	Catho	3	Work From Home Angular Tech Lead / R+D
+catho-38118424	1	Catho	4	Work From Home AngularJS Developer
+catho-38117867	2	Catho	0	Work From Home Application Security Engineer
+catho-38118398	1	Catho	1	Work From Home Application Security Engineer (.NET)
+catho-38117862	1	Catho	1	Work From Home Artificial Intelligence + Python Engineer
+catho-38118425	1	Catho	0	Work From Home Associate Product Manager
+catho-38118137	1	Catho	3	Work From Home Big Data Engineer
+catho-38118426	1	Catho	1	Work From Home Big Data Tech Lead
+catho-38118108	1	Catho	0	Work From Home Business and Data Science Analyst
+catho-38116956	1	Catho	0	Work From Home Business Intelligence Partner (TGHD)
+catho-38114710	1	Catho	1	Work From Home Business Intelligence Specialist
+catho-38118431	1	Catho	0	Work From Home C++ Tech Lead
+catho-38118380	1	Catho	1	Work From Home Cloud Engineer (AWS)
+catho-38114747	1	Catho	1	Work From Home Cypress QA Automation Engineer
+catho-38118367	1	Catho	1	Work From Home Data Analyst
+catho-38116653	1	Catho	3	Work From Home Data Analyst Trainee
+catho-38118435	1	Catho	5	Work From Home Data Analytics Developer
+catho-38118381	1	Catho	3	Work From Home Data Architect (Databricks + Python)
+catho-38117871	1	Catho	1	Work From Home Data Assurance Analyst
+catho-38118119	1	Catho	0	Work From Home Data Engineer
+catho-38116958	1	Catho	5	Work From Home Data Engineer (TGHD) 2
+catho-38118121	1	Catho	0	Work From Home Data Scientist / Data Engineer
+catho-38118437	1	Catho	1	Work From Home DBA SQL Developer
+catho-38114560	1	Catho	1	Work From Home DevOps / R+D
+catho-38114465	2	Catho	4	Work From Home DevOps Engineer
+catho-38114713	1	Catho	4	Work From Home DevOps Infrastructure Engineer
+catho-38114775	1	Catho	1	Work From Home DevOps Intern
+catho-38114780	1	Catho	0	Work From Home DevOps Senior Engineering Manager
+catho-38114466	1	Catho	0	Work From Home Drupal Developer
+catho-38114467	1	Catho	0	Work From Home Drupal Tech Lead
+catho-38118396	1	Catho	2	Work From Home Embedded Security Engineer
+catho-38114469	1	Catho	0	Work From Home Engineering Manager
+catho-38114782	1	Catho	0	Work From Home Entry-Level Ruby Developer
+catho-38118123	1	Catho	2	Work From Home ERP / CRM Data Analyst
+catho-38118124	1	Catho	3	Work From Home ETL Developer
+catho-38116635	1	Catho	3	Work From Home ETL/Data Engineer
+catho-38114471	1	Catho	2	Work From Home Flutter Developer
+catho-38114472	1	Catho	2	Work From Home Frontend Developer
+catho-38118366	1	Catho	3	Work From Home Full Stack Developer (Rails) (Fronter TGHD)
+catho-38117159	1	Catho	1	Work From Home Full Stack Engineer (Go & React)
+catho-38116974	1	Catho	4	Work From Home Full Stack JavaScript Developer
+catho-38116975	1	Catho	5	Work From Home Full Stack Python Developer
+catho-38116906	1	Catho	5	Work From Home Full-stack Angular Developer
+catho-38117864	1	Catho	3	Work From Home Full-Stack Delphi Developer
+catho-38116980	2	Catho	3	Work From Home Full-Stack Developer (React + NestJS)
+catho-38117868	1	Catho	2	Work From Home Full-Stack Ruby + TypeScript Developer
+catho-38118406	1	Catho	4	Work From Home Fullstack .NET + Angular Tech Lead / Research + Development
+catho-38114736	1	Catho	4	Work From Home Fullstack Node + Nest + React Developer
+catho-38114739	1	Catho	4	Work From Home Fullstack Node + Nest + React Engineer
+catho-38114738	1	Catho	4	Work From Home Fullstack Node + Nest + React Tech Lead
+catho-38114473	1	Catho	1	Work From Home Golang Architect
+catho-38114474	1	Catho	4	Work From Home Golang Developer
+catho-38114475	1	Catho	4	Work From Home Golang Engineer
+catho-38117160	1	Catho	1	Work From Home Golang React Developer
+catho-38114476	1	Catho	0	Work From Home Golang Tech Lead
+catho-38117866	1	Catho	1	Work From Home HubSpot + Node Engineer
+catho-38114480	1	Catho	0	Work From Home Hyperledger Fabric Developer
+catho-38114481	1	Catho	1	Work From Home iOS Developer
+catho-38114482	1	Catho	1	Work From Home iOS Engineer
+catho-38114741	1	Catho	0	Work From Home iOS Mobile Developer
+catho-38114740	1	Catho	1	Work From Home iOS Software Engineer
+catho-38116657	1	Catho	0	Work From Home iOS Trainee
+catho-38114483	1	Catho	0	Work From Home IT Recruiter
+catho-38116637	1	Catho	0	Work From Home IT Recruiter (TGHD)
+catho-38116613	1	Catho	0	Work From Home IT Recruiter Trainee
+catho-38118382	1	Catho	3	Work From Home Java & Kotlin Developer - Spring Framework
+catho-38114485	1	Catho	4	Work From Home Java Backend Architect
+catho-38114486	1	Catho	2	Work From Home Java Backend Developer
+catho-38114487	1	Catho	2	Work From Home Java Developer
+catho-38114765	1	Catho	1	Work From Home Java Developer Intern
+catho-38114766	1	Catho	1	Work From Home Java Developer Trainee
+catho-38114680	1	Catho	2	Work From Home Java Engineer
+catho-38114767	1	Catho	2	Work From Home Java Junior Developer
+catho-38114768	1	Catho	2	Work From Home Java Junior Engineer
+catho-38114770	1	Catho	1	Work From Home Java Senior Engineering Manager
+catho-38114771	1	Catho	1	Work From Home Java Senior Team Lead
+catho-38114769	1	Catho	1	Work From Home Java Senior Tech Lead
+catho-38116877	1	Catho	2	Work From Home Java Software Engineer
+catho-38114488	1	Catho	1	Work From Home Java Team Lead
+catho-38114489	1	Catho	1	Work From Home Javascript Developer
+catho-38116623	1	Catho	3	Work From Home JavaScript Software Developer
+catho-38116648	1	Catho	5	Work From Home Junior .NET Core Developer
+catho-38116650	1	Catho	3	Work From Home Junior Android Developer
+catho-38114756	1	Catho	3	Work From Home Junior Backend Developer (Node.js)
+catho-38116616	1	Catho	2	Work From Home Junior Data Analyst
+catho-38114561	1	Catho	1	Work From Home Junior Data Analytics / R+D
+catho-38114757	1	Catho	2	Work From Home Junior Developer (Python)
+catho-38114778	1	Catho	3	Work From Home Junior DevOps
+catho-38118361	1	Catho	3	Work From Home Junior DevOps Engineer
+catho-38116914	1	Catho	1	Work From Home Junior Elixir Developer
+catho-38114758	1	Catho	2	Work From Home Junior Front End React Developer
+catho-38116669	1	Catho	3	Work From Home Junior Fullstack React + Node Developer
+catho-38114735	1	Catho	0	Work From Home Junior iOS Developer
+catho-38116670	1	Catho	1	Work From Home Junior iOS Developer (Swift)
+catho-38114714	2	Catho	1	Work From Home Junior IT Recruiter
+catho-38116672	1	Catho	1	Work From Home Junior Kotlin Developer
+catho-38116674	1	Catho	1	Work From Home Junior PHP Developer
+catho-38118407	1	Catho	1	Work From Home Junior QA Analyst / R + D
+catho-38118408	1	Catho	4	Work From Home Junior QA Automation / Research + Development
+catho-38116671	2	Catho	2	Work From Home Junior QA Automation Engineer
+catho-38114749	1	Catho	2	Work From Home Junior React Developer
+catho-38116682	1	Catho	2	Work From Home Junior React Native Developer
+catho-38114562	1	Catho	0	Work From Home Junior Scrum Master / R+D
+catho-38116619	1	Catho	4	Work From Home Junior ServiceNow Developer
+catho-38116919	1	Catho	1	Work From Home Junior Shopify Developer
+catho-38114563	1	Catho	3	Work From Home Junior Software Development Engineer in Test / R+D
+catho-38118179	1	Catho	1	Work From Home Junior Tester
+catho-38116712	1	Catho	3	Work From Home Junior TypeScript Developer
+catho-38114565	1	Catho	0	Work From Home Junior UI Designer / R+D
+catho-38118181	1	Catho	0	Work From Home Junior UX/UI Designer
+catho-38114491	1	Catho	2	Work From Home Junior/MidLevel Java Developer
+catho-38114492	1	Catho	2	Work From Home Junior/MidLevel Node Developer
+catho-38114493	1	Catho	2	Work From Home Junior/MidLevel React Developer
+catho-38117869	1	Catho	1	Work From Home Kafka + Java Staff Engineer
+catho-38114494	1	Catho	1	Work From Home Kafka Developer
+catho-38114725	1	Catho	2	Work From Home Kotlin Developer
+catho-38114727	1	Catho	2	Work From Home Kotlin Tech Lead
+catho-38118388	1	Catho	2	Work From Home Kubernetes Platform Engineer
+catho-38114759	1	Catho	0	Work From Home Lead React Engineer
+catho-38118172	1	Catho	0	Work From Home Lead Ruby Developer
+catho-38116967	1	Catho	0	Work From Home Learning Content Developer (TGHD)
+catho-38116978	1	Catho	1	Work From Home LLM Engineer (RAG)
+catho-38116972	1	Catho	4	Work From Home Machine Learning Engineer (TGHD)
+catho-38114553	1	Catho	5	Work From Home Microsoft Azure SQL Developer
+catho-38114497	1	Catho	1	Work From Home Network Engineer
+catho-38114499	1	Catho	2	Work From Home Node Backend Developer
+catho-38114500	1	Catho	2	Work From Home Node Developer
+catho-38114532	1	Catho	2	Work From Home Node Developer Pleno
+catho-38114684	1	Catho	2	Work From Home Node Engineer
+catho-38114501	1	Catho	0	Work From Home Node Team Lead
+catho-38114760	1	Catho	3	Work From Home Node.js Junior Developer
+catho-38117162	1	Catho	0	Work From Home PHP CMS Engineer - EN
+catho-38116677	1	Catho	1	Work From Home PHP Trainee
+catho-38114503	1	Catho	2	Work From Home Power BI
+catho-38116715	1	Catho	0	Work From Home Principal Machine Learning Engineer
+catho-38118389	1	Catho	1	Work From Home Principal Platform Engineer
+catho-38114504	1	Catho	0	Work From Home Product Owner
+catho-38114566	1	Catho	0	Work From Home Product Owner / R+D
+catho-38116678	1	Catho	0	Work From Home Product Owner Lead
+catho-38118402	1	Catho	0	Work From Home Project Engineering Manager (IT)
+catho-38116681	1	Catho	3	Work From Home Python + Django Junior Developer
+catho-38116878	1	Catho	2	Work From Home Python Application Developer
+catho-38118409	1	Catho	3	Work From Home Python Backend Developer / R + D
+catho-38117158	1	Catho	3	Work From Home Python Backend Engineer (REST APIs)
+catho-38118410	1	Catho	3	Work From Home Python Backend Tech Lead / R + D
+catho-38114506	1	Catho	2	Work From Home Python Developer
+catho-38116866	1	Catho	2	Work From Home Python Developer (Senior)
+catho-38118411	1	Catho	3	Work From Home Python Developer / Research + Development
+catho-38117157	1	Catho	2	Work From Home Python Generative AI Engineer (Amazon Bedrock)
+catho-38114761	1	Catho	2	Work From Home Python Junior Developer
+catho-38116865	1	Catho	2	Work From Home Python Software Engineer
+catho-38116880	1	Catho	2	Work From Home Python Software Engineer (Senior)
+catho-38117161	1	Catho	2	Work From Home Python Vue.js Developer
+catho-38117861	1	Catho	2	Work From Home QA Automation + Appium Engineer
+catho-38118363	1	Catho	1	Work From Home QA Automation + JavaScript Senior Engineer
+catho-38114773	1	Catho	1	Work From Home QA Automation Developer Trainee
+catho-38114507	1	Catho	3	Work From Home QA Automation Engineer
+catho-38118412	1	Catho	4	Work From Home QA Automation Engineer / R + D
+catho-38114772	1	Catho	1	Work From Home QA Automation Intern
+catho-38114508	1	Catho	1	Work From Home QA Automation Leader
+catho-38118413	1	Catho	3	Work From Home QA Automation Senior / Research + Development
+catho-38114777	1	Catho	1	Work From Home QA Automation Senior Engineering Manager
+catho-38114776	1	Catho	1	Work From Home QA Automation Senior Lead
+catho-38114686	1	Catho	2	Work From Home Quality Assurance Engineer
+catho-38116887	1	Catho	1	Work From Home R&D Commercial Full-Stack Developer
+catho-38114509	1	Catho	2	Work From Home React Developer
+catho-38114687	1	Catho	2	Work From Home React Engineer
+catho-38114510	1	Catho	2	Work From Home React Frontend Developer
+catho-38114511	1	Catho	0	Work From Home React Frontend Tech Lead
+catho-38114512	1	Catho	1	Work From Home React Native Architect
+catho-38114513	1	Catho	2	Work From Home React Native Developer
+catho-38114688	1	Catho	2	Work From Home React Native Engineer
+catho-38114514	1	Catho	1	Work From Home React Native Tech Lead
+catho-38116684	1	Catho	0	Work From Home React Native Trainee
+catho-38116621	1	Catho	1	Work From Home React Software Developer
+catho-38114515	1	Catho	0	Work From Home React Team Lead
+catho-38114516	1	Catho	0	Work From Home React Tech Lead
+catho-38114746	1	Catho	2	Work From Home RPA QA Automation Engineer
+catho-38114701	1	Catho	1	Work From Home Ruby Developer
+catho-38118171	1	Catho	0	Work From Home Ruby Engineering Manager
+catho-38114783	1	Catho	2	Work From Home Ruby Junior Developer
+catho-38114520	1	Catho	2	Work From Home Ruby on Rails Developer
+catho-38114523	1	Catho	0	Work From Home Ruby on Rails Tech Lead
+catho-38118169	1	Catho	0	Work From Home Ruby Senior Developer
+catho-38118175	1	Catho	0	Work From Home Ruby Senior Engineering Manager
+catho-38118174	1	Catho	0	Work From Home Ruby Senior Tech Lead
+catho-38114524	1	Catho	0	Work From Home Rust Developer
+catho-38118376	1	Catho	3	Work From Home Salesforce Architect
+catho-38114525	1	Catho	3	Work From Home Salesforce Commerce Cloud Developer
+catho-38114527	1	Catho	1	Work From Home Salesforce Developer
+catho-38118377	1	Catho	2	Work From Home Salesforce Life Sciences Consultant
+catho-38114528	1	Catho	1	Work From Home Salesforce Tech Lead
+catho-38114529	1	Catho	0	Work From Home Scala Developer
+catho-38114551	1	Catho	0	Work From Home Scrum Master
+catho-38114567	1	Catho	0	Work From Home Scrum Master / R+D
+catho-38116688	1	Catho	0	Work From Home SDET Tech Lead
+catho-38114530	1	Catho	2	Work From Home Security Engineer
+catho-38116690	1	Catho	2	Work From Home Semi Senior .NET Developer
+catho-38116658	1	Catho	1	Work From Home Semi Senior Android Developer
+catho-38116691	1	Catho	1	Work From Home Semi Senior Angular Developer
+catho-38116693	1	Catho	1	Work From Home Semi Senior DevOps
+catho-38116694	1	Catho	2	Work From Home Semi Senior ETL / Data Engineering
+catho-38116662	1	Catho	1	Work From Home Semi Senior Golang Developer
+catho-38116664	1	Catho	1	Work From Home Semi Senior iOS Developer
+catho-38114531	1	Catho	2	Work From Home Semi Senior Java Developer
+catho-38116673	1	Catho	1	Work From Home Semi Senior Kotlin Developer
+catho-38116676	1	Catho	1	Work From Home Semi Senior PHP Developer
+catho-38116695	1	Catho	2	Work From Home Semi Senior Python Developer
+catho-38116696	1	Catho	1	Work From Home Semi Senior QA Automation Engineer
+catho-38114533	1	Catho	2	Work From Home Semi Senior React Developer
+catho-38116683	1	Catho	1	Work From Home Semi Senior React Native Developer
+catho-38116697	1	Catho	1	Work From Home Semi Senior Ruby Developer
+catho-38116698	1	Catho	0	Work From Home Semi Senior Scrum Master
+catho-38116713	1	Catho	2	Work From Home Semi Senior TypeScript Developer
+catho-38114569	1	Catho	3	Work From Home SemiSenior Angular Developer / R+D
+catho-38114570	1	Catho	2	Work From Home SemiSenior Data Analytics / R+D
+catho-38114571	1	Catho	1	Work From Home SemiSenior DevOps / R+D
+catho-38114572	1	Catho	0	Work From Home SemiSenior Product Owner / R+D
+catho-38114568	1	Catho	0	Work From Home SemiSenior Scrum Master / R+D
+catho-38116700	1	Catho	0	Work From Home Senior Android + Kotlin Developer
+catho-38116701	1	Catho	1	Work From Home Senior Android Developer
+catho-38118180	1	Catho	0	Work From Home Senior Angular Tech Lead
+catho-38114554	1	Catho	4	Work From Home Senior AWS Engineer
+catho-38116921	1	Catho	2	Work From Home Senior Azure SQL Engineer
+catho-38116645	1	Catho	0	Work From Home Senior C++ Developer
+catho-38116646	1	Catho	1	Work From Home Senior Data Analyst
+catho-38114573	1	Catho	1	Work From Home Senior Data Analytics / R+D
+catho-38118176	1	Catho	1	Work From Home Senior Data Engineer
+catho-38116611	1	Catho	2	Work From Home Senior DevOps Engineer
+catho-38114779	1	Catho	0	Work From Home Senior DevOps Tech Lead
+catho-38118371	1	Catho	1	Work From Home Senior DevSecOps Engineer
+catho-38114762	1	Catho	0	Work From Home Senior Engineering Manager (Node.js)
+catho-38116864	1	Catho	2	Work From Home Senior Frontend Developer (React)
+catho-38116703	1	Catho	1	Work From Home Senior Fullstack React + Node Developer
+catho-38116704	1	Catho	0	Work From Home Senior iOS Developer
+catho-38116705	1	Catho	0	Work From Home Senior iOS Developer (Swift)
+catho-38114535	1	Catho	0	Work From Home Senior IT Recruiter
+catho-38114712	1	Catho	1	Work From Home Senior Java + Scala Developer
+catho-38116876	1	Catho	2	Work From Home Senior Java Engineer
+catho-38116706	1	Catho	0	Work From Home Senior Kotlin Developer
+catho-38114763	1	Catho	0	Work From Home Senior Lead React Engineer
+catho-38116900	1	Catho	2	Work From Home Senior Linux Engineer
+catho-38114743	1	Catho	1	Work From Home Senior Mobile Developer (Android)
+catho-38114742	1	Catho	0	Work From Home Senior Mobile Developer (iOS)
+catho-38116707	1	Catho	0	Work From Home Senior PHP Developer
+catho-38116708	1	Catho	1	Work From Home Senior QA Automation Engineer
+catho-38116609	1	Catho	0	Work From Home Senior React Developer
+catho-38116709	1	Catho	0	Work From Home Senior Scrum Master
+catho-38114574	1	Catho	0	Work From Home Senior Scrum Master / R+D
+catho-38118374	1	Catho	3	Work From Home Senior Security Data Scientist (Python)
+catho-38116710	1	Catho	1	Work From Home Senior Security Engineering Manager
+catho-38118373	1	Catho	0	Work From Home Senior Security Scrum Master
+catho-38117858	1	Catho	2	Work From Home Senior ServiceNow Engineer
+catho-38116920	1	Catho	2	Work From Home Senior Shopify Developer
+catho-38118375	1	Catho	1	Work From Home Senior Site Reliability Engineer (SRE)
+catho-38116717	1	Catho	0	Work From Home Senior Software Developer
+catho-38114537	1	Catho	2	Work From Home Senior Software Engineer (React)
+catho-38116711	1	Catho	1	Work From Home Senior Tech Lead (Java + Spring Boot)
+catho-38118386	1	Catho	3	Work From Home Senior Technical Lead (Node.js, NestJS & TypeScript)
+catho-38116714	1	Catho	1	Work From Home Senior TypeScript Developer
+catho-38117872	1	Catho	0	Work From Home Senior UX Designer
+catho-38118401	1	Catho	0	Work From Home Senior UX/UI Designer - AI-First
+catho-38117857	1	Catho	0	Work From Home Software Developer
+catho-38114752	1	Catho	1	Work From Home Software Development Trainee ( .NET)
+catho-38118379	1	Catho	5	Work From Home Software Engineer (Python/React)
+catho-38117860	1	Catho	1	Work From Home Software Engineer - Python + C++
+catho-38118414	1	Catho	4	Work From Home Software Quality Assurance Tester / R + D
+catho-38118416	1	Catho	1	Work From Home Software Tester (QA) / R + D
+catho-38116889	1	Catho	1	Work From Home Sr. Marketing Automation & QA Specialist
+catho-38116643	1	Catho	0	Work From Home Staff Cybersecurity Specialist
+catho-38116641	1	Catho	1	Work From Home Staff Data Engineer
+catho-38116666	1	Catho	2	Work From Home Staff DevOps Enginee
+catho-38116716	1	Catho	0	Work From Home Staff Machine Learning Engineer
+catho-38116640	1	Catho	2	Work From Home Staff Node.js Engineer
+catho-38118391	1	Catho	1	Work From Home Staff Platform Engineer
+catho-38116639	1	Catho	0	Work From Home Staff React Engineer
+catho-38117859	1	Catho	1	Work From Home Staff Software Engineer - Python + C++
+catho-38114697	1	Catho	0	Work From Home Staffing Solution Architect
+catho-38116973	1	Catho	1	Work From Home Swift Developer (Fronter TGHD)
+catho-38116892	1	Catho	1	Work From Home Technical Content Writer (Backend)
+catho-38116883	1	Catho	1	Work From Home Technical Content Writer (Frontend)
+catho-38114764	1	Catho	1	Work From Home Trainee Java Developer
+catho-38114781	1	Catho	0	Work From Home Trainee Ruby Developer
+catho-38114557	2	Catho	1	Work From Home TypeScript Developer
+catho-38114731	1	Catho	1	Work From Home TypeScript Tech Lead
+catho-38114754	1	Catho	0	Work From Home UX/UI Engineer
+catho-38114549	1	Catho	2	Work From Home Vue.js Developer
+catho-38114550	1	Catho	0	Work From Home WebRTC Tech Lead
+catho-38114745	1	Catho	1	Work From Home Work From Home Fullstack Android Developer
+catho-38116939	1	Catho	1	Work From Home Young Professional - IT Recruiter
+gupy-11202995	1	Gupy	1	Zé Delivery | Banco de Talentos - Desenvolvedor(a) Back-end
+gupy-12574588	1	Gupy	6	Zé Delivery | Machine Learning Engineer
+gupy-12744724	1	Gupy	0	Zé Delivery | Product Manager
+gupy-12718529	1	Gupy	4	Zé Delivery | Sr Cloud Security Engineer (São Paulo - SP)
+infojobs-12119917	2	Catho/InfoJobs	0	Área De Tecnologia
+gupy-10527243	1	Gupy	0	Área de Tecnologia da Informação - Oportunidades Futuras
+gupy-12507250	1	Gupy	2	Âmbar Energia - Analista de TI Pleno
+gupy-12546703	1	Gupy	2	Âmbar Energia - Analista SR de BI e Performance – O&M, SSMA e Gestão
+gupy-12306215	1	Gupy	0	✩ Talentos Clinicorp | Assistente de Suporte
+gupy-5622021	1	Gupy	0	🌟 Banco de Talentos - Tecnologia
+gupy-11663774	1	Gupy	3	👨🏽‍💻💡Estagiário(a) em Desenvolvimento de Software - Multiprojetos Time de Produtos Criptográficos (CÓD.5789)
+gupy-10446436	1	Gupy	0	👩‍💻 Banco de Talentos - Mulheres em Tecnologia
+gupy-12699269	1	Gupy	5	🟠Analista de Testes - Sistemas Embarcados e Redes Seguras| CAMPINAS/SP
+gupy-12719940	1	Gupy	0	🟠Analista de Testes | PRESENCIAL-CAMPINAS/SP
+gupy-12584966	1	Gupy	0	🟡Desenvolvedor de Hardware / CAMPINAS/SP - (09.26)
+gupy-12725570	1	Gupy	5	🟡Desenvolvedor de Software JR/PL | CAMPINAS/SP
+gupy-12725368	1	Gupy	2	🟡Desenvolvedor de Software SR. / Especialista | HÍBRIDO-CAMPINAS/SP
+gupy-12766891	1	Gupy	2	🟡Desenvolvedor(a) de FPGA - Criptografia e Redes de Alto Desempenho | HÍBRIDO-CAMPINAS/SP
+gupy-12725060	1	Gupy	3	🟡Desenvolvedor(a) de Software Embarcado — Defesa | PRESENCIAL-CAMPINAS/SP

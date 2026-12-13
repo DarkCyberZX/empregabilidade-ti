@@ -26,6 +26,9 @@ from pathlib import Path
 
 import pandas as pd
 
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from rotulos import troca  # noqa: E402
 AQUI = Path(__file__).parent
 ORIGEM = AQUI.parent / "saida" / "vagas_ti_multifontes.xlsx"
 SAIDA = AQUI / "modelo_vagas_ti.xlsx"
@@ -41,7 +44,8 @@ ENTRADA = {"Aprendiz", "Estágio", "Trainee", "Júnior"}        # mesma definiç
 ORDEM_MODELO = ["Presencial", "Híbrido", "Remoto", "Não informado"]
 PLATAFORMA = {"gupy": ("Gupy", "API do portal público de vagas"),
               "solides": ("Sólides", "API do portal público de vagas"),
-              "infojobs": ("InfoJobs", "Páginas públicas de listagem e de vaga")}
+              "infojobs": ("InfoJobs", "Páginas públicas de listagem e de vaga"),
+              "catho": ("Catho", "Sitemap e páginas públicas de vaga")}
 
 
 def dimensao(valores: pd.Series, nome: str, ordem: list | None = None) -> pd.DataFrame:
@@ -54,6 +58,8 @@ def main():
     x = pd.ExcelFile(ORIGEM)
     v = x.parse("vagas")
     comp = x.parse("competencias")
+    comp["competencia"] = comp["competencia"].map(troca)   # nomes de exibição (rotulos.py)
+    v["competencias"] = v["competencias"].fillna("").map(troca)
     resumo = x.parse("resumo_fontes")
     kpis = x.parse("kpis").set_index("kpi")["valor"]
 

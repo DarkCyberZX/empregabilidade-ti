@@ -1,0 +1,1401 @@
+id_exemplo	anuncios	plataformas	grupos_ti_na_descricao	titulo
+infojobs-12124739	2	Catho/InfoJobs	1	TECNICO DE SEGURANCA DO TRABALHO SR
+infojobs-11960773	1	InfoJobs	0	TECNICO DE SEGURANCA DO TRABALHO SR - V027658
+catho-38151347	1	Catho	0	Tecnico de seguranca do trabalho sr v027658
+infojobs-11978150	2	Catho/InfoJobs	0	TECNICO DE SEGURANCA ELETRONICA
+catho-36097398	1	Catho	0	tecnico de seguranca eletronica 12x36
+gupy-12046383	1	Gupy	0	TECNICO DE SEGURANCA TRABALHO - HOSPITAL GERAL DE TAIPAS
+solides-711219	4	InfoJobs/Sólides	1	TECNICO DE SEGURANÇA
+catho-38657398	1	Catho	0	TECNICO DE SEGURANÇA DO TRABALHAO
+gupy-12468175	71	Catho/Gupy/InfoJobs/Sólides	1	TECNICO DE SEGURANÇA DO TRABALHO
+gupy-12704274	1	Gupy	1	TECNICO DE SEGURANÇA DO TRABALHO - CAJAMAR
+infojobs-11989005	2	Catho/InfoJobs	1	TECNICO DE SEGURANÇA DO TRABALHO - CAJAMAR-PERUS-FRANCO DA ROCHA-FRANCISCO MORATO
+solides-345679	1	Sólides	0	TECNICO DE SEGURANÇA DO TRABALHO - CASCAVÉL
+solides-775031	1	Sólides	1	TECNICO DE SEGURANÇA DO TRABALHO - CONSTRUÇÃO CIVIL
+infojobs-11850497	1	InfoJobs	0	TECNICO DE SEGURANÇA DO TRABALHO - CUMBICA
+gupy-12525397	1	Gupy	0	TECNICO DE SEGURANÇA DO TRABALHO - HOSPITAL MUNICIPAL PEDRO II
+infojobs-12087333	1	InfoJobs	0	TECNICO DE SEGURANÇA DO TRABALHO - ITAPETININGA/SP
+gupy-11507047	1	Gupy	1	Tecnico de segurança do trabalho - JBS Couros
+infojobs-11900277	2	Catho/InfoJobs	0	TECNICO DE SEGURANÇA DO TRABALHO - OBRAS
+infojobs-11953662	2	Catho/InfoJobs	0	TECNICO DE SEGURANÇA DO TRABALHO - SAO PAULO SP - #1108
+gupy-12509140	1	Gupy	0	TECNICO DE SEGURANÇA DO TRABALHO - SESMT - HOSPITAL GERAL TAIPAS
+solides-917522	1	Sólides	0	TECNICO DE SEGURANÇA DO TRABALHO - TAUÁ/IGUATU CE
+solides-930136	1	Sólides	0	Tecnico de Segurança do Trabalho - Vespasiano
+gupy-12744847	1	Gupy	0	TECNICO DE SEGURANÇA DO TRABALHO - ênfase Meio Ambiente
+infojobs-11987254	1	InfoJobs	0	TECNICO DE SEGURANÇA DO TRABALHO -CAMPINAS
+catho-38201500	1	Catho	1	Tecnico de segurança do trabalho barueri sp
+catho-38266479	1	Catho	1	Tecnico de segurança do trabalho campinas
+gupy-12740525	9	Catho/Gupy/InfoJobs/Sólides	1	TECNICO DE SEGURANÇA DO TRABALHO I
+infojobs-11948958	2	Catho/InfoJobs	1	TECNICO DE SEGURANÇA DO TRABALHO I (Barueri)
+gupy-12624032	1	Gupy	0	TECNICO DE SEGURANÇA DO TRABALHO I PALMAS- TO
+catho-36984085	1	Catho	1	Tecnico de segurança do Trabalho Intermitente RJ
+catho-38707850	1	Catho	0	Tecnico de segurança do trabalho itapetininga/sp
+infojobs-12035572	1	InfoJobs	0	Tecnico De Segurança Do Trabalho Jr - (Diurno)
+catho-38254667	1	Catho	0	TECNICO DE SEGURANÇA DO TRABALHO JR - COZINHA INDÚSTRIAL
+gupy-12373257	1	Gupy	0	TECNICO DE SEGURANÇA DO TRABALHO JÚNIOR
+gupy-12305689	4	Catho/Gupy/InfoJobs	0	TECNICO DE SEGURANÇA DO TRABALHO PLENO
+gupy-12751130	1	Gupy	0	TECNICO DE SEGURANÇA DO TRABALHO SÊNIOR - GOIANÁPOLIS
+catho-38551935	1	Catho	0	Tecnico de Segurança do Trabalho | Ibiuna/São Roque
+gupy-12484296	1	Gupy	0	TECNICO DE SEGURANÇA DO TRABALHO- PROJETO EXPLORAÇÃO BRASIL - CARAJAS
+infojobs-12101616	2	Catho/InfoJobs	0	Tecnico De Segurança Do Traballho -- Jandira
+solides-BzWBZGSJP9	1	Sólides	0	TECNICO DE SEGURANÇA E TECNICO DE ENFERMAGEM - ITINERANTE
+catho-38615578	1	Catho	0	tecnico de segurança eletronico
+catho-38920010	1	Catho	0	tecnico de segurança eletrônica
+catho-38663926	1	Catho	1	TECNICO DE SEGURANÇA NO TRABALHO EM ARMAZEM
+gupy-12672487	1	Gupy	1	TECNICO DE SISTEMAS DE SEGURANÇA ELETRÔNICA
+infojobs-12122931	1	InfoJobs	0	TECNICO ELETRONICA (INFORMATICA) - SÃO PAULO/SP
+gupy-12481342	1	Gupy	0	TECNICO EM AUTOMACAO II
+catho-38623391	1	Catho	0	tecnico em automacao subestacao de alta tensao
+infojobs-11901223	1	InfoJobs	0	Tecnico Em Automação
+infojobs-11975852	2	Catho/InfoJobs	0	Tecnico Em Automação Industrial
+catho-38662966	1	Catho	0	tecnico em eletronica sistema segurança
+solides-934982	1	Sólides	0	TECNICO EM FIBRA E REDE OPTICA NA CIDADE DE SAO JOAO DO CARU
+solides-931374	1	Sólides	0	TECNICO EM FIBRA E REDE OPTICA NA CIDADE DE ZE DOCA - MA
+gupy-12092208	1	Gupy	0	TECNICO EM MANUTENÇÃO ELETRICA E AUTOMACAO SENIOR - GOIANÁPOLIS - GO
+catho-38148736	1	Catho	0	tecnico em manutenção sistema de segurança
+solides-o4jjQjNSH8	1	Sólides	1	TECNICO EM SAUDE E SEGURANÇA DO TRABALHO
+gupy-12335877	9	Catho/Gupy/Sólides	1	TECNICO EM SEGURANCA DO TRABALHO
+solides-884740	1	Sólides	1	TECNICO EM SEGURANCA DO TRABALHO - JOÃO PESSOA/PB
+solides-919388	1	Sólides	0	TECNICO EM SEGURANCA DO TRABALHO - MANAUS/AM
+solides-933599	1	Sólides	0	TECNICO EM SEGURANCA DO TRABALHO - RECIFE/PE
+catho-36343084	1	Catho	0	tecnico em seguranca do trabalho e meio ambiente
+solides-8JsAexLykQ	1	Sólides	0	TECNICO EM SEGURANCA DO TRABALHO II
+gupy-12456506	3	Gupy	0	TECNICO EM SEGURANCA DO TRABALHO PL
+gupy-12586121	1	Gupy	0	TECNICO EM SEGURANCA DO TRABALHO PL - TPSL
+catho-36317273	1	Catho	0	tecnico em seguranca do trabalho pl ou sr
+solides-xIfxEyihQb	1	Sólides	0	TECNICO EM SEGURANCA OCUPACIONAL
+gupy-12503506	26	Catho/Gupy/InfoJobs/Sólides	1	TECNICO EM SEGURANÇA DO TRABALHO
+infojobs-12063153	1	InfoJobs	0	TECNICO EM SEGURANÇA DO TRABALHO - ENGENHARIA ELÉTRICA
+solides-912953	1	Sólides	1	TECNICO EM SEGURANÇA DO TRABALHO - FORTALEZA/CE
+solides-901893	1	Sólides	1	TECNICO EM SEGURANÇA DO TRABALHO - LAVRAS MG
+catho-37958316	1	Catho	1	TECNICO EM SEGURANÇA DO TRABALHO - PAULÍNIA/SP
+catho-38753507	1	Catho	0	Tecnico em Segurança do Trabalho - Resgatista ( HIRATA)
+solides-818029	1	Sólides	0	TECNICO EM SEGURANÇA DO TRABALHO - RJ
+solides-920920	1	Sólides	1	TECNICO EM SEGURANÇA DO TRABALHO - SP
+solides-938214	1	Sólides	0	TECNICO EM SEGURANÇA DO TRABALHO EXTERNO
+gupy-12511415	1	Gupy	1	TECNICO EM SEGURANÇA DO TRABALHO I
+solides-933326	1	Sólides	1	Tecnico em Segurança do Trabalho Jr
+solides-938040	1	Sólides	0	TECNICO EM SEGURANÇA DO TRABALHO PL
+solides-933718	1	Sólides	0	Tecnico em segurança eletronica
+catho-38317759	1	Catho	0	TECNICO EM SEGURANÇA ELETRONICO
+infojobs-12062561	1	InfoJobs	0	Tecnico Em Segurança Eletrônica
+infojobs-11912503	1	InfoJobs	0	TECNICO EM SEGURANÇA ELETÔNICA
+solides-NLIGNXOTuo	1	Sólides	1	TECNICO I DE SEGURANCA TRABALHO
+solides-wV5xev6ATi	1	Sólides	0	TECNICO II DE AUTOMACAO
+catho-38562469	1	Catho	0	tecnico instalador equipamentos de segurança eletronica
+catho-37746938	1	Catho	0	TECNICO INSTALADOR SEGURANÇA ELETRONICA
+gupy-11750501	8	Gupy	0	TECNICO MULTISKILL REDE
+infojobs-12139731	1	InfoJobs	0	TECNICO PLANEJ. PROGRAMACAO MANUTENCAO
+solides-919668	1	Sólides	0	TECNICO RESIDENTE - Suporte na Prefeitura de Pinheiral/RJ
+gupy-12728078	12	Catho/Gupy/InfoJobs/Sólides	1	TECNICO SEGURANCA DO TRABALHO
+solides-803851	1	Sólides	1	TECNICO SEGURANCA DO TRABALHO - PROLIFE NOVA LIMA (JARDIM CANADÁ)
+gupy-11139599	2	Gupy	0	TECNICO SEGURANCA DO TRABALHO PL
+infojobs-12121028	2	Catho/InfoJobs	1	TECNICO SEGURANCA DO TRABALHO PL - OURO PRETO - MG - ID: 26000LQA
+solides-8GD3KufPdv	1	Sólides	0	TECNICO SEGURANCA DO TRABALHO SENIOR
+gupy-12629787	8	Gupy/Sólides	1	TECNICO SEGURANCA TRABALHO
+gupy-12749580	2	Gupy	0	TECNICO SEGURANCA TRABALHO II
+solides-903916	1	Sólides	0	Tecnico Seguranca Trabalho Jr
+solides-8uuA9xQZ1E	1	Sólides	1	TECNICO SEGURANCA TRABALHO PL
+catho-38848179	1	Catho	1	TECNICO SEGURANCA TRABALHO VA INTERMITENTE - BELO HORIZONTE - MG - ID: 26000K3M
+gupy-12479628	1	Gupy	1	TECNICO SEGURANCA TRABALHO- VAGA AFIRMATIVA PARA PESSOA COM DEFICIÊNCIA - CUIABÁ/MT
+catho-38464834	1	Catho	1	TECNICO SEGURANÇA
+solides-931424	10	Catho/InfoJobs/Sólides	1	TECNICO SEGURANÇA DO TRABALHO
+gupy-11445334	1	Gupy	1	TECNICO SEGURANÇA DO TRABALHO (Campo Grande/MS)
+gupy-11277103	1	Gupy	1	TECNICO SEGURANÇA DO TRABALHO (Gravataí/RS)
+solides-917352	1	Sólides	0	TECNICO SEGURANÇA DO TRABALHO - (Cópia)
+infojobs-12084352	2	Catho/InfoJobs	1	Tecnico Segurança Do Trabalho - 1014
+catho-38138639	1	Catho	1	TECNICO SEGURANÇA DO TRABALHO - ADM
+solides-747639	1	Sólides	0	TECNICO SEGURANÇA DO TRABALHO - SENADOR CANEDO - GO
+infojobs-11646140	1	InfoJobs	0	Tecnico Segurança Do Trabalho - Área Segurança Do Trabalho
+infojobs-12065908	2	Catho/InfoJobs	1	Tecnico Segurança Do Trabalho ARAÇARIGUAMA-SP
+gupy-12628147	1	Gupy	0	TECNICO SEGURANÇA DO TRABALHO I - ARAÇATUBA SP
+gupy-12666482	1	Gupy	0	TECNICO SEGURANÇA DO TRABALHO I BAURU- SP
+gupy-12706266	1	Gupy	0	TECNICO SEGURANÇA DO TRABALHO I BLUMENAU - SC
+gupy-12702679	1	Gupy	0	TECNICO SEGURANÇA DO TRABALHO I CEARÁ
+gupy-12438479	1	Gupy	0	TECNICO SEGURANÇA DO TRABALHO I MARINGÁ
+gupy-12630073	1	Gupy	0	TECNICO SEGURANÇA DO TRABALHO I SALVADOR-BA
+gupy-12689853	1	Gupy	0	TECNICO SEGURANÇA DO TRABALHO I SAO JOSE DOS CAMPOS- SP
+gupy-12716252	1	Gupy	0	TECNICO SEGURANÇA DO TRABALHO I SERRAI ES
+gupy-12689812	1	Gupy	0	TECNICO SEGURANÇA DO TRABALHO I TAUBATE - SP
+gupy-12690071	1	Gupy	0	TECNICO SEGURANÇA DO TRABALHO I VARGEM GRANDE PAULISTA I SP
+gupy-12623629	1	Gupy	0	TECNICO SEGURANÇA DO TRABALHO JUNIOR - GUARULHOS - SP
+infojobs-12043016	1	InfoJobs	0	TECNICO SEGURANÇA DO TRABALHO PLENO
+infojobs-11991023	2	Catho/InfoJobs	1	Tecnico Segurança Do Trabalho | Cajamar E Região
+gupy-12679181	1	Gupy	0	TECNICO SEGURANÇA DO TRABALHO- MACAÉ- RJ
+solides-3RsxwayMOr	1	Sólides	0	TECNICO SEGURANÇA JR
+gupy-12479733	2	Catho/Gupy	1	TECNICO SEGURANÇA TRABALHO JR
+gupy-12746200	2	Gupy	0	TECNICO SEGURANÇA TRABALHO PL
+gupy-12334840	1	Gupy	0	TECNICO SEGURANÇA TRABALHO SR
+infojobs-12108118	2	Catho/InfoJobs	1	Tecnico(A) De Operação De Sistema
+gupy-12535711	1	Gupy	0	Tecnico(A) Manut Equip Sistemas
+gupy-12757155	1	Gupy	0	Tecnocold | Suporte de Vendas | São Paulo
+infojobs-12059317	2	Catho/InfoJobs	0	Tecnólogo / Engenheiro Desenvolvimento
+catho-38416620	1	Catho	0	Tecnólogo em automação
+solides-926326	1	Sólides	0	Tecnólogo em Automação/Elétrica (LITORAL NORTE SP)
+infojobs-12122459	2	Catho/InfoJobs	0	Tele Atendimento - Suporte Telecom
+infojobs-12138538	4	Catho/InfoJobs	0	Teleatendimento Sac - Marketplace Digital
+catho-38920155	2	Catho	0	Teleatendimento Sac Marketplace Digital
+infojobs-11714263	1	InfoJobs	0	Telemarketing - Vendas / Suporte (Receptivo)
+infojobs-11965477	1	InfoJobs	0	Telemarketing Ativo, Receptivo Ou Suporte Técnico
+catho-38616195	4	Catho	0	Telemarketing Sac - Marketplace Digital
+infojobs-12053607	2	Catho/InfoJobs	0	TELEMARKETING VENDAS - PRODUTO VIVO
+infojobs-11992158	2	Catho/InfoJobs	0	Televendas Produtos Naturais | Início Em Janeiro 2027
+gupy-12704642	2	Gupy	0	Template Novo de testes
+gupy-12718382	1	Gupy	0	Template Testes - São Paulo - Webhook
+gupy-12769378	1	Gupy	0	Template Testes - São Paulo v3
+gupy-12763336	1	Gupy	0	Template Testes2 - São Paulo
+catho-38850864	1	Catho	1	Temporário tecnico(a) segurança trabalho
+infojobs-12121796	1	InfoJobs	0	TEMPORÁRIO | Tecnico(A) Segurança Trabalho
+solides-5uP4LmD7kW	1	Sólides	0	TERAPEUTA OCUPACIONAL - CENTRO INFANTIL DE NEURODESENVOLVIMENTO (CIN)
+gupy-5364548	2	Gupy	0	TERAPEUTA OCUPACIONAL - PROGRAMAS
+catho-38433430	1	Catho	0	Terapeutas de todas as areas de desenvolvimento
+gupy-12774867	37	Gupy/InfoJobs/Sólides	1	Teste
+solides-491240	1	Sólides	0	Teste - Desbloqueio de Profiler
+solides-700538	1	Sólides	1	TESTE 01
+solides-768687	2	Sólides	4	Teste 02
+solides-612732	1	Sólides	0	teste 04
+solides-612741	1	Sólides	0	teste 04 - (Cópia)
+solides-6407	1	Sólides	0	teste 2
+solides-6408	1	Sólides	0	teste 4
+solides-478033	1	Sólides	0	TESTE ADICIONAR
+solides-116286	1	Sólides	0	Teste apenas
+solides-122134	1	Sólides	0	teste as
+solides-482847	1	Sólides	0	Teste consumers phases utils
+gupy-6514358	1	Gupy	0	Teste correcao 21-12-23 (CÓPIA)
+solides-477787	1	Sólides	3	Teste de Aderência
+solides-477808	1	Sólides	4	Teste de Aderência - 2
+solides-17610	1	Sólides	0	TESTE DE ANALISTA
+solides-667541	1	Sólides	1	Teste de Componentes Automotivos - Analista de Desenvolvimento do produto
+gupy-6201087	1	Gupy	0	Teste de Perfil Comportamental - Big 5
+solides-453299	1	Sólides	0	Teste de Publicação
+solides-40336	1	Sólides	0	teste de vaga
+infojobs-12110799	2	Catho/InfoJobs	0	Teste DISC
+gupy-12670183	1	Gupy	0	Teste docente 2 - 02/10 15:08 000073
+solides-156544	1	Sólides	0	Teste JR
+solides-456871	1	Sólides	0	teste loom
+solides-47708	1	Sólides	0	teste oculta 2
+solides-923455	1	Sólides	0	Teste para liberar mais profiler
+solides-795143	2	Sólides	0	Teste PCD
+solides-871917	1	Sólides	0	Teste Pedro
+solides-296903	1	Sólides	0	Teste Primeira Vaga Steve PROD NOVO
+infojobs-12134413	1	InfoJobs	0	TESTE PUBLICACAO ROBO
+solides-484806	1	Sólides	0	Teste SQS Phases no Vacancy I
+solides-290421	2	Sólides	0	TESTE SUPORTE V3
+solides-794947	1	Sólides	0	Teste todos os campos WhatsApp - 19/02
+solides-146437	1	Sólides	0	TESTE VAGA DA ANA
+solides-147071	1	Sólides	0	TESTE VAGA DA ANA - Cópia
+solides-702976	1	Sólides	0	Teste vaga externa
+gupy-11253763	1	Gupy	0	Teste vaga n8n - Enfermeiro (não usar)
+gupy-12412528	1	Gupy	0	Teste Vaga Presencial
+solides-892128	1	Sólides	0	Teste vagaaaa
+solides-491382	1	Sólides	0	teste weslley
+infojobs-11911174	1	InfoJobs	0	TESTES DE PAINÉIS ELÉTRICOS – BT E MT
+gupy-12755228	1	Gupy	0	TISCOSKI - Assistente Trade Digital - Forquilhinha/SC
+catho-38906417	2	Catho	0	Topógrafo infraestrutura rodoviária
+catho-38604211	1	Catho	0	Torneiro CNC Programador e Operador
+catho-38117213	1	Catho	0	Trabalhe de Casa Analista de Operações de Desenvolvimento de Negócios
+catho-38117250	1	Catho	0	Trabalhe de Casa Analista de Recrutamento e Seleção - TI
+catho-38117810	1	Catho	1	Trabalhe de Casa Data Entry
+catho-38117191	1	Catho	0	Trabalhe de Casa Designer de Produto Sênior
+catho-38118096	1	Catho	2	Trabalhe de Casa Engenheiro de Segurança
+catho-38117544	1	Catho	3	Trabalhe de Casa Engenheiro ETL
+catho-38118068	1	Catho	4	Trabalhe de Casa Engenheiro Oracle ATG
+catho-38117266	1	Catho	1	Trabalhe de Casa Especialista em Aprendizagem e Desenvolvimento
+catho-38117224	1	Catho	0	Trabalhe de Casa Especialista em Data Entry
+catho-38117531	1	Catho	0	Trabalhe de Casa Gestor de Desenvolvimento de Marca
+catho-38117792	1	Catho	0	Trabalhe de Casa Junior SEO Analyst
+catho-38118074	1	Catho	1	Trabalhe de Casa Líder de Automação de Controle de Qualidade
+catho-38118138	1	Catho	0	Trabalhe de Casa Programa Jovens Profissionais de Marketing
+catho-38117479	1	Catho	0	Trabalhe de Casa Recrutadores de TI Sênior
+catho-38118090	1	Catho	1	Trabalhe de Casa Sales Data Entry
+catho-38117245	1	Catho	0	Trabalhe de Casa Suporte de Treinamento de RH
+catho-38111313	1	Catho	0	Tradutor/Intérprete de Libras (Apoio à Pesquisa e Desenvolvimento de Processos)
+gupy-12283991	1	Gupy	0	Tradutor/Intérprete de Libras (Apoio à Pesquisa e Desenvolvimento) - Campinas/SP
+solides-906670	1	Sólides	0	Trainee - Engenharia de Segurança
+solides-928992	1	Sólides	3	Trainee de Dados
+solides-901572	1	Sólides	0	Trainee de Desenvolvimento - Fluig
+gupy-12512344	1	Gupy	1	Trainee em Controladoria e Sistemas
+infojobs-11928668	2	Catho/InfoJobs	1	Trainer Especialista Em Desenvolvimento E Performance
+gupy-12661175	1	Gupy	0	Treinador de Subprodutos - Friboi
+gupy-12412772	1	Gupy	0	Treinador(a) de Produtos - Farmácia e Nutrição
+gupy-12706668	1	Gupy	3	TRILHOS I ANALISTA ENGENHARIA CONFIABILIDADE SR
+gupy-12453419	1	Gupy	1	TRILHOS I SUPERVISOR DE INTELIGÊNCIA E SEGURANÇA
+gupy-11247925	1	Gupy	0	TRILHOS l AGENTE DE ATENDIMENTO E SEGURANÇA
+gupy-12459822	1	Gupy	1	TRILHOS l ANALISTA DE INTELIGÊNCIA E SEGURANÇA PLENO
+gupy-10248618	1	Gupy	0	TRILHOS l BANCO DE TALENTOS - TÉCNICO(A) DE MANUTENÇÃO EM REDE ÁEREA E SINALIZAÇÃO
+gupy-10249211	1	Gupy	0	TRILHOS l BANCO DE TALENTOS - TÉCNICO(A) DE MANUTENÇÃO EM SISTEMA DE ENERGIA
+gupy-10686728	1	Gupy	0	TRILHOS | AGENTE DE ATENDIMENTO E SEGURANÇA
+gupy-12441656	1	Gupy	3	TRILHOS | ANALISTA DE ATENDIMENTO JÚNIOR
+gupy-12656271	1	Gupy	0	Tutor Curso Técnico de Informática - Unidade Alphaville - Nova Lima/MG
+catho-36810776	1	Catho	0	Tutor EAD - Ciência da Computação
+infojobs-12075662	1	InfoJobs	0	TÉC DE APOIO REDES COMP JR (CALL CENTER) - PORTO ALEGRE/RS
+catho-38650992	1	Catho	0	Téc de apoio redes comp jr (call center) porto alegre/rs
+infojobs-11056573	1	InfoJobs	0	Téc. De Enfermagem - UI Oncologia | Banco De Talentos
+solides-908271	1	Sólides	1	Téc. de Segurança do Trabalho
+catho-38122532	1	Catho	0	Téc. de Segurança do Trabalho Jr
+infojobs-12054916	2	Catho/InfoJobs	1	Téc. Segurança Do Trabalho Pleno
+catho-38163265	1	Catho	0	Técn. de Sistemas Audiovisuais
+infojobs-12144004	4	Catho/InfoJobs	1	Técnica De Segurança Do Trabalho
+infojobs-11865864	2	Catho/InfoJobs	1	Técnica De Segurança Do Trabalho (Afirmativa Para Mulheres) - CD ABC
+gupy-12721319	2	Gupy	1	Técnica de Segurança do Trabalho Pleno - Afirmativa para Mulheres
+catho-38451867	1	Catho	1	Técnica Segurança do Trabalho
+solides-557837	1	Sólides	0	TÉCNICA(O) DE SEGURANÇA DO TRABALHO - JUNDIAÍ (SP)
+gupy-11259437	1	Gupy	0	Técnica(o) Rede I
+gupy-12595831	1	Gupy	0	Técnico (a) de Desenvolvimento de Linhas de Transmissão Júnior
+gupy-6809122	1	Gupy	1	Técnico (a) de Proteção e Automação– CHESF – 6809122
+solides-910922	4	Catho/InfoJobs/Sólides	1	Técnico (a) de Segurança do Trabalho
+solides-890716	1	Sólides	0	Técnico (a) de Segurança do Trabalho - Ribas do Rio Pardo/MS
+solides-929250	1	Sólides	1	Técnico (a) de Segurança do Trabalho - Rio Claro
+solides-941633	1	Sólides	1	Técnico (a) de Segurança do Trabalho - Volta Redonda/RJ
+gupy-12751932	1	Gupy	0	Técnico (a) de Segurança do Trabalho [Projeto para 06 meses]
+gupy-12285154	1	Gupy	0	Técnico (a) de Segurança do Trabalho I Corporativo
+gupy-11880270	1	Gupy	1	Técnico (a) de Segurança do Trabalho l Hospital São Luiz Morumbi
+gupy-11880662	1	Gupy	1	Técnico (a) de Segurança do Trabalho l Maternidade Star
+gupy-11262243	1	Gupy	0	TÉCNICO (A) DE SEGURANÇA DO TRABALHO PLENO | CONTAGEM/MG
+infojobs-11871323	1	InfoJobs	0	Técnico (A) De Segurança Do Trabalho, Alto Araguaia - MT
+infojobs-11873757	1	InfoJobs	0	Técnico (A) De Segurança Do Trabalho, Santa Rita Do Araguaia - GO
+gupy-12686202	2	Gupy/Sólides	0	Técnico (a) em Segurança do Trabalho
+solides-909504	1	Sólides	0	TÉCNICO (A) EM SEGURANÇA DO TRABALHO (CAMARAGIBE)
+gupy-12762973	1	Gupy	0	Técnico (a) em Segurança do Trabalho - Blumenau
+gupy-11282485	1	Gupy	0	Técnico (a) em Segurança do Trabalho - Controle e Riscos
+gupy-11282628	1	Gupy	0	Técnico (a) em Segurança do Trabalho - Integração e Treinamentos
+solides-GbsXGZ8smx	1	Sólides	1	TÉCNICO (A) SEGURANCA DO TRABALHO
+solides-j4HLLWDfIg	2	InfoJobs/Sólides	1	Técnico (a) Segurança do Trabalho
+gupy-12283380	1	Gupy	1	Técnico (a) Segurança do Trabalho l SESMT l Santa Isabel
+gupy-12376180	1	Gupy	1	Técnico (a) Segurança do Trabalho l SESMT l Vila Nova Star
+infojobs-11978483	2	Catho/InfoJobs	0	Técnico (A) Segurança Do Trabalho SR
+gupy-12147224	1	Gupy	1	TÉCNICO (A) SEGURANÇA TRABALHO
+gupy-12752896	1	Gupy	1	TÉCNICO (A) SEGURANÇA TRABALHO - PREFERENCIALMENTE MULHERES
+gupy-12752821	1	Gupy	1	TÉCNICO (A) SEGURANÇA TRABALHO - PREFERENCIALMENTE MULHERES (
+gupy-12495343	1	Gupy	1	TÉCNICO (A) SEGURANÇA TRABALHO II
+gupy-11594768	7	Gupy	1	TÉCNICO (A) SEGURANÇA TRABALHO II - PREFERENCIALMENTE MULHERES
+infojobs-12053774	1	InfoJobs	0	TÉCNICO / AUXILIAR TÉCNICO EM SEGURANÇA ELETRÔNICA
+gupy-12747626	1	Gupy	0	Técnico Administrativo (Telecom / Rede Óptica e Fiscalização) - Recife
+gupy-12747204	1	Gupy	0	Técnico Administrativo (Telecom / Rede Óptica e Fiscalização) RJ
+solides-H15OWL5zXA	2	Catho/Sólides	0	TÉCNICO AUTOMAÇÃO
+gupy-11090082	1	Gupy	0	TÉCNICO AUTOMAÇÃO (ROCKWELL) - BELA VISTA DE GOIAS/GO
+infojobs-11866077	1	InfoJobs	0	Técnico Automação De Gerador
+catho-38704682	1	Catho	0	Técnico Automação e Monitoramento
+catho-38641720	2	Catho	0	Técnico Automação Industrial
+infojobs-12113668	2	Catho/InfoJobs	0	Técnico Automação Junior/Pleno
+catho-38725090	1	Catho	0	Técnico Computador
+solides-836535	1	Sólides	0	Técnico de Aplicação / Suporte – Área Veterinária
+catho-37790629	2	Catho	0	Técnico de Aplicações JR Automação Industrial (BF) Curitiba
+infojobs-11591761	1	InfoJobs	0	Técnico De Assistência Técnica Pós-Venda – Automação Industrial
+gupy-12503155	1	Gupy	1	Técnico de Atendimento a Rede - Afirmativa PCD
+catho-38923938	1	Catho	2	Técnico de Atendimento e Suporte Pleno (N2) - Blumenau/SC
+infojobs-12135540	1	InfoJobs	2	Técnico De Atendimento E Suporte Pleno (N2) – Blumenau/SC
+catho-38166404	1	Catho	3	Técnico de Atendimento N1
+solides-798322	1	Sólides	3	Técnico de Atendimento N1 - São Paulo (SP) - Presencial
+gupy-12490516	2	Gupy	0	Técnico De Ativação E Suporte em Campo (FIELD) / Santana de Parnaíba e Região
+gupy-12726898	1	Gupy	0	Técnico De Ativação E Suporte em Campo (FIELD) | GARIBALDI/RS 🚀💙
+gupy-12501889	1	Gupy	0	Técnico De Ativação E Suporte em Campo (FIELD) | LAJEADO/RS 🚀💙
+gupy-12373873	1	Gupy	0	Técnico De Ativação E Suporte Telecom- Santa Cruz do Sul RS 🚀💙
+gupy-12593965	1	Gupy	0	Técnico De Ativação E Suporte Telecom- Três Coroas RS 🚀💙
+gupy-12727166	38	Catho/Gupy/InfoJobs/Sólides	1	Técnico de Automação
+infojobs-12118638	2	Catho/InfoJobs	0	TÉCNICO DE AUTOMAÇÃO (INSTRUMENTAÇÃO INDUSTRIAL)
+solides-644082	1	Sólides	0	Técnico de Automação (Programação)
+infojobs-12017695	1	InfoJobs	0	Técnico De Automação - BANCO DE TALENTOS
+gupy-12627405	1	Gupy	0	Técnico de Automação - Barreiro
+catho-34922783	1	Catho	0	Técnico de Automação - BMS
+catho-38204433	1	Catho	0	Técnico de automação - Manutenção / Implantação
+solides-797583	1	Sólides	0	Técnico de automação - R260230- Banco de Talentos
+infojobs-12133130	1	InfoJobs	1	Técnico De Automação - Volante
+infojobs-12124882	2	Catho/InfoJobs	0	Técnico De Automação Bancária
+infojobs-12140699	16	Catho/InfoJobs	0	Técnico De Automação Bancária Setor Máquinas E Peças
+catho-38349126	1	Catho	0	Técnico de Automação de Portões e Serralheria
+infojobs-12134534	1	InfoJobs	0	Técnico De Automação De Portões, Cerca Elétrica, CFTV E Cabeamento
+gupy-12761891	1	Gupy	0	Técnico de Automação e Controle I
+solides-841981	1	Sólides	0	Técnico de automação e sistemas simuladores médicos
+gupy-12762062	1	Gupy	0	Técnico de Automação II
+solides-934276	23	Catho/InfoJobs/Sólides	1	TÉCNICO DE AUTOMAÇÃO INDUSTRIAL
+solides-868749	1	Sólides	0	TÉCNICO DE AUTOMAÇÃO INDUSTRIAL/PRESENCIAL/ AMPÉRE - PR
+catho-38508198	1	Catho	0	Técnico de Automação Jr
+solides-796149	1	Sólides	0	TÉCNICO DE AUTOMAÇÃO JR NO ESTADO DO PA - (Cópia)
+solides-830065	2	Sólides	0	TÉCNICO DE AUTOMAÇÃO JR. EM GO
+solides-941717	1	Sólides	0	Técnico de Automação Junior
+solides-936751	1	Sólides	0	Técnico de Automação Junior - BH
+catho-38829967	1	Catho	0	Técnico de Automação Júnior
+solides-860989	1	Sólides	0	Técnico de Automação no RS
+infojobs-12124972	2	Catho/InfoJobs	0	Técnico De Automação Para Manutenção
+infojobs-12144534	1	InfoJobs	0	Técnico De Automação PL
+solides-919423	1	Sólides	0	Técnico de Automação Pleno - Presencial (Sorocaba/SP)
+infojobs-12124912	2	Catho/InfoJobs	0	Técnico De Automação Predial
+infojobs-12032598	2	Catho/InfoJobs	0	Técnico De Automação Predial / SP-1009
+solides-887829	1	Sólides	1	Técnico de Automação Sr.
+catho-38906846	1	Catho	0	Técnico de Automação Volante
+catho-38616189	1	Catho	0	Técnico de Automação | Campo
+catho-38269531	1	Catho	0	Técnico de Automação | Foco em manutenção CLPs, inversores, sensores e comandos elétricos
+catho-38520169	1	Catho	0	TÉCNICO DE AUTOMAÇÃO | IMPLANTAÇÃO, COMISSIONAMENTO E STARTUP
+infojobs-12118391	2	Catho/InfoJobs	0	Técnico De Automação | Recife/PE
+solides-n3c45HLurh	1	Sólides	0	TÉCNICO DE AUTOMAÇÃO/INSTRUMENTAÇÃO (TEMPORÁRIO)
+catho-38648496	1	Catho	0	Técnico de Cabeamento - CFTV FIBRAS SDAI AUTOMAÇÃO
+solides-674680	1	Sólides	0	Técnico de Cabeamento de Redes
+solides-674679	1	Sólides	0	Técnico de Cabeamento de Redes - Londrina/PR
+solides-725055	1	Sólides	0	Técnico de Cabeamento de Redes - Maringá/PR
+infojobs-11886754	3	Catho/InfoJobs	1	Técnico De Campo (Sistemas E Equipamentos PDV) - Campinas - São Paulo
+infojobs-12031474	1	InfoJobs	0	Técnico De Campo - CFTV/REDES - Tatuapé/SP
+catho-38410375	2	Catho	0	Técnico de Campo - Suporte e Manutenção
+infojobs-12121591	1	InfoJobs	0	Técnico De CFTV - Cabeamento E Infraestrutura
+catho-37749530	1	Catho	0	TÉCNICO DE COMISSIONAMENTO E START-UP DE SISTEMAS ELÉTRICOS
+infojobs-12133865	2	Catho/InfoJobs	0	Técnico De Controle E Automação #1103
+solides-936123	1	Sólides	1	Técnico de Controle e Automação - Arábia Saudita
+catho-38236439	1	Catho	0	Técnico de Desenvolvimento (serralheiro)
+catho-36711052	1	Catho	0	Técnico de Desenvolvimento de Produto
+solides-940388	1	Sólides	0	Técnico de Desenvolvimento Industrial
+infojobs-12126763	1	InfoJobs	0	Técnico De Eletrônica - Segurança Eletrônica
+gupy-10386873	1	Gupy	0	Técnico de Enfermagem (UI) - Hospital Unimed Ferj
+gupy-12699829	1	Gupy	0	Técnico De Enfermagem - Telemonitoramento - Programa De Atenção A Saúde
+gupy-12196044	1	Gupy	0	Técnico de Enfermagem - UI Adulto - HSI
+infojobs-12130057	1	InfoJobs	0	Técnico De Enfermagem Centro Cirúrgico - Grande Rede Hospitalar - Asa Sul/Brasília
+catho-38106980	1	Catho	0	Técnico de enfermagem pediátrico ui
+infojobs-12034136	1	InfoJobs	1	Técnico De Ensino Jr (Horista) (Automação) - RP 20536
+catho-38470618	1	Catho	1	Técnico de Ensino Jr (Horista) (Automação) RP 20536
+infojobs-12017494	1	InfoJobs	0	Técnico De Ensino Jr (Mensalista) (Automação E Elétrica) - RP 19762
+catho-38417109	1	Catho	1	Técnico de Ensino Jr (Mensalista) (Automação e Elétrica) RP 19762
+infojobs-11978961	1	InfoJobs	0	Técnico De Ensino Jr (Mensalista) (Elétrica E Automação) - RP 20426 - 20426
+catho-38233828	1	Catho	1	Técnico de Ensino Jr (Mensalista) (Elétrica e Automação) RP 20426 20426
+infojobs-12034026	1	InfoJobs	1	Técnico De Ensino Jr (Mensalista) (TI) - RP 20495
+infojobs-12069975	1	InfoJobs	1	Técnico De Ensino Jr (Mensalista) (TI) - RP 20573
+catho-38470546	1	Catho	1	Técnico de Ensino Jr (Mensalista) (TI) RP 20495
+catho-38632003	1	Catho	1	Técnico de Ensino Jr (Mensalista) (TI) RP 20573
+infojobs-12075831	1	InfoJobs	1	Técnico De Ensino Pl (Mensalista) (TI) - RP 20413
+catho-38651113	1	Catho	1	Técnico de Ensino Pl (Mensalista) (TI) RP 20413
+catho-38122447	1	Catho	0	Técnico de equipamentos automação bancária
+infojobs-11910252	1	InfoJobs	0	Técnico De Equipamentos E Suporte - Eventos
+infojobs-11986460	2	Catho/InfoJobs	0	Técnico De Fibra E Redes
+solides-935771	1	Sólides	0	TÉCNICO DE FIBRA ÓPTICA JÚNIOR - INFRAESTRUTURA - N1 - ( CAJATI - SP )
+solides-935758	1	Sólides	0	TÉCNICO DE FIBRA ÓPTICA JÚNIOR - REDES - N1 (CAJATI/SP)
+infojobs-11991004	3	Catho/InfoJobs	1	Técnico De Implantação De Campo (Automação De PDV Varejista) - Casa Verde - São Paulo
+solides-880883	1	Sólides	1	Técnico de Implantação de Rede GPON (Backbone) – Claro Fibra
+catho-38520074	1	Catho	0	Técnico de Implantação de Redes e CFTV IP
+solides-838803	1	Sólides	3	Técnico de Implantação MES
+catho-37914903	1	Catho	0	Técnico de Impressora Digital
+infojobs-11978549	2	Catho/InfoJobs	0	Técnico De Infraestrutura - Ar Condicionado
+solides-892547	2	InfoJobs/Sólides	0	Técnico de Infraestrutura e Segurança Eletrônica
+gupy-12502114	1	Gupy	0	Técnico de Infraestrutura e Suporte Telecom (FIELD) | GRAVATAÍ/RS 🚀💙
+gupy-12437294	1	Gupy	0	TÉCNICO DE INFRAESTRUTURA ELÉTRICA JR.
+infojobs-12133596	23	Catho/InfoJobs	0	Técnico De Infraestrutura Refrigeração
+infojobs-12135439	1	InfoJobs	0	Técnico De Instalação - Segurança Eletrônica
+infojobs-12126640	1	InfoJobs	0	Técnico De Instalação De CFTV - C/Experiência CFTV E SEGURANÇA ELETRONICA
+infojobs-11877080	2	Catho/InfoJobs	0	Técnico De Instalação De Segurança Eletrônica
+catho-38423479	1	Catho	0	TÉCNICO DE INSTALAÇÃO DE SISTEMAS DE COMBATE A INCÊNDIO*
+infojobs-11800049	1	InfoJobs	0	Técnico De Instalação De Sistemas De Combate Ao Incêndio
+catho-38266091	1	Catho	0	Técnico de instalação de sistemas de segurança
+catho-38549635	1	Catho	0	Técnico de instalação de Sistemas de segurança eletrônica
+catho-37476687	1	Catho	0	Técnico de Instalação e Manutenção (CFTV, Redes, Controle de Acesso e PABX)
+catho-38817488	1	Catho	1	Técnico de Instalação e Manutenção de Redes/Telecom
+catho-38862762	1	Catho	1	Técnico de Instalação e Manutenção de Segurança Eletrônica - Externo
+catho-38970429	1	Catho	0	Técnico de Instalação e Manutenção de Sistemas de Segurança
+solides-941128	1	Sólides	0	TÉCNICO DE INSTALAÇÃO/MANUTENÇÃO DE SISTEMA DE SEGURANÇA
+infojobs-12049024	1	InfoJobs	0	Técnico De Instrumentação E Automação
+gupy-12734896	1	Gupy	0	Técnico de Laboratório - Desenvolvimento Farmacotécnico
+catho-36883245	1	Catho	0	Técnico de Laboratório - Ensaios Mecânicos e de Produtos
+gupy-12629689	1	Gupy	0	Técnico de Laboratório de Ensaios - Pré-teste T2
+gupy-12629595	1	Gupy	0	Técnico de Laboratório de Ensaios - Pré-teste T3
+gupy-12632177	1	Gupy	0	Técnico de Laboratório de Ensaios - Suporte Cliente
+infojobs-12125194	3	Catho/InfoJobs	0	Técnico De Laboratório De Testes
+catho-36518651	1	Catho	0	Técnico de Manutenção (Sem Experiência) | A Verisure quer desenvolver e formar você!
+catho-38016471	1	Catho	0	Técnico de Manutenção - Máquinas Vending Machine
+catho-38063830	1	Catho	0	TÉCNICO DE MANUTENÇÃO - SISTEMAS DE UPS
+infojobs-11927847	1	InfoJobs	0	Técnico De Manutenção De Celular, Computador E Eletrônicos
+catho-38615910	1	Catho	0	TÉCNICO DE MANUTENÇÃO DE INSTALAÇÃO DE SISTEMA DE SEGURANÇA
+infojobs-11964109	2	Catho/InfoJobs	0	Técnico De Manutenção De Máquinas E Suporte (Ind. De Máquinas Para Alimentos) - Sacomã - São Paulo
+catho-38141221	2	Catho	0	Técnico de Manutenção de Máquinas e Suporte (Indústria de Máquinas para Alimentos) - Sacomã - São Paulo
+infojobs-12004778	2	Catho/InfoJobs	0	Técnico De Manutenção De Sistemas De Aquecimento
+infojobs-12116927	2	Catho/InfoJobs	1	Técnico De Manutenção De Sistemas De Automação Predial
+infojobs-11945828	1	InfoJobs	0	Técnico De Manutenção De Sistemas Prediais - SP
+catho-38100541	1	Catho	0	Técnico de Manutenção de Sistemas Prediais SP
+solides-932040	2	Sólides	0	Técnico de Manutenção e Automação Industrial
+gupy-12523310	1	Gupy	0	Técnico de Manutenção e Automação | CD Raposo Tavares
+catho-38504097	1	Catho	0	Técnico de Manutenção e Suporte
+catho-38120268	1	Catho	0	Técnico de manutenção e suporte operacional (PCD)
+infojobs-12092584	1	InfoJobs	0	Técnico De Manutenção Elétrica SR (Foco Em Automação) - Nova Santa Rita/RS
+catho-38724990	1	Catho	0	Técnico de manutenção elétrica SR (Foco em automação) Nova Santa Rita/RS
+infojobs-12092620	2	Catho/InfoJobs	0	Técnico De Manutenção Em Automação
+infojobs-11876470	1	InfoJobs	0	Técnico De Manutenção Industrial (Automação)
+gupy-12380801	1	Gupy	0	Técnico de Manutenção PL | Manutenção Predial e Infraestrutura
+gupy-12745836	1	Gupy	0	Técnico de Manutenção Teste
+solides-934162	1	Sólides	0	TÉCNICO DE MONITORAMENTO DE CÂMERAS DE SEGURANÇA
+infojobs-12105894	2	Catho/InfoJobs	0	TÉCNICO DE MONITORAMENTO E AUTOMAÇÃO
+catho-38724748	1	Catho	0	Técnico de Montagem e Automação Industrial
+catho-38947691	1	Catho	0	Técnico de Montagem e Comissionamento de Sistemas de Tratamento de Água e esgoto
+catho-38044573	1	Catho	0	Técnico de máquinas Vending Machine
+infojobs-12095248	2	InfoJobs	0	Técnico De Obras E Manutenção De Redes De Distribuição
+infojobs-12091642	1	InfoJobs	0	Técnico De Obras E Manutenção De Redes De Distribuição - Ponta Grossa
+catho-38722059	1	Catho	0	Técnico de Obras e Manutenção de Redes de Distribuição I
+infojobs-11948103	2	InfoJobs	0	Técnico De Obras E Manutenção De Redes I
+infojobs-11900845	1	InfoJobs	0	TÉCNICO DE OBRAS | SISTEMAS DE COMBATE A INCÊNDIO - Técnico Edificações
+catho-38028985	1	Catho	0	Técnico de Operação e Programação - CNC
+catho-38028913	1	Catho	0	Técnico de Operação e Programação CNC
+infojobs-12139090	2	Catho/InfoJobs	1	Técnico De Operação Em Sistemas
+solides-935582	1	Sólides	1	TÉCNICO DE PESQUISA, DESENVOLVIMENTO E INOVAÇÃO
+catho-37784219	1	Catho	0	Técnico de Planejamento e Programação da Manutenção
+solides-708902	1	Sólides	0	Técnico de Planejamento e Programação da Manutenção Região de Fortaleza / CE
+solides-873820	1	Sólides	0	Técnico de Planejamento e Programação da Manutenção – Fortaleza/CE
+infojobs-12110931	2	Catho/InfoJobs	1	TÉCNICO DE PLANEJAMENTO PROGRAMAÇÃO E CONTROLE
+infojobs-11923569	3	Catho/InfoJobs	0	Técnico De Produto
+infojobs-12136104	2	Catho/InfoJobs	0	Técnico De Produto Júnior
+catho-37792863	1	Catho	0	Técnico de Produtos JR Automação Industrial (BF) Curitiba
+catho-37790613	1	Catho	0	Técnico de Produtos JR Automação Industrial (BF) Novo Hamburgo
+catho-37792963	1	Catho	0	Técnico de Produtos SR
+catho-37915250	1	Catho	0	TÉCNICO DE PRODUTOS SR P/ LAPA
+infojobs-11902814	1	InfoJobs	0	TÉCNICO DE PRODUTOS SR P/ LAPA DE BAIXO
+solides-899785	1	Sólides	0	Técnico de Programação
+solides-903398	1	Sólides	0	Técnico de Proteção, Controle e Automação - Prestador de Serviços (PJ)
+solides-929227	2	Catho/Sólides	1	TÉCNICO DE REDE
+catho-38623112	1	Catho	0	Técnico de rede (Fibra óptica )
+solides-925115	1	Sólides	0	TÉCNICO DE REDE - CRATEÚS
+solides-934802	1	Sólides	0	Técnico de rede - Cubatão - SP
+infojobs-12063706	1	InfoJobs	0	Técnico De Rede - Instalador Telecom
+solides-941136	1	Sólides	0	TÉCNICO DE REDE - PIRIPIRI
+solides-91301	1	Sólides	3	Técnico de Rede - RC Designer World
+solides-803238	1	Sólides	0	TÉCNICO DE REDE - URANDI
+solides-930970	1	Sólides	0	Técnico de Rede de Telecomunições - R260944
+solides-883634	1	Sólides	0	TÉCNICO DE REDE I - BACKBONE E INFRAESTRUTURA
+catho-38608356	1	Catho	0	Técnico de rede Instalador telecom
+gupy-12587244	1	Gupy	0	Técnico de Refrigeração e Climatização Pleno - Sistemas VRV (São Paulo/SP)
+solides-697291	1	Sólides	0	Técnico de Refrigeração Volante – Data Center
+infojobs-11859954	1	InfoJobs	0	Técnico De Rodagem - (Motorista De Teste Categoria E)
+solides-4hKwlNlS0K	3	Catho/InfoJobs/Sólides	1	TÉCNICO DE SAÚDE E SEGURANÇA DO TRABALHO
+solides-788249	2	Sólides	0	TÉCNICO DE SEGURANCA DO TRABALHO
+solides-761831	1	Sólides	0	TÉCNICO DE SEGURANCA DO TRABALHO - ANCHIETA - PONTA DE UBU - ES
+solides-830791	1	Sólides	0	TÉCNICO DE SEGURANCA DO TRABALHO - CONTRATOS VALE - ITABIRITO - MG
+solides-761838	1	Sólides	0	TÉCNICO DE SEGURANCA DO TRABALHO - MARIANA - MG
+infojobs-12110060	1	InfoJobs	0	TÉCNICO DE SEGURANCA DO TRABALHO - RODOVIA
+gupy-12476899	1	Gupy	0	TÉCNICO DE SEGURANCA DO TRABALHO | ITAQUAQUECETUBA/SP
+gupy-12503522	1	Gupy	1	TÉCNICO DE SEGURANCA DO TRABALHO | MARINGÁ
+gupy-12503550	1	Gupy	1	TÉCNICO DE SEGURANCA DO TRABALHO | TOLEDO
+gupy-12479013	22	Catho/Gupy/InfoJobs/Sólides	2	Técnico de Segurança
+gupy-11545845	1	Gupy	1	Técnico de Segurança (ANHANGUERA)
+solides-U9zkBprUG0	1	Sólides	1	Técnico de Segurança - Araçariguama/SP
+solides-JBfvQ4mAg2	1	Sólides	1	TÉCNICO DE SEGURANÇA - BANCO DE TALENTOS
+gupy-12701690	1	Gupy	1	Técnico de Segurança - Divisão Logística de Construção
+solides-oKO3QWRD59	1	Sólides	0	Técnico de Segurança - Júnior
+catho-37831319	2	Catho	1	Técnico de Segurança - Obras Industriais
+solides-814434	1	Sólides	0	TÉCNICO DE SEGURANÇA - TST
+infojobs-11980603	2	Catho/InfoJobs	0	Técnico De Segurança De Logística
+solides-DG4DdbiIch	1	Sólides	0	Técnico de Segurança de Obras de Subestações e Linha de transmissão | Banco de Talentos
+catho-38044070	2	Catho	1	Técnico de Segurança de Trabalho
+catho-38204038	1	Catho	1	TÉCNICO DE SEGURANÇA DE TRABALHO - ZONA NORTE/RJ
+infojobs-12067577	2	Catho/InfoJobs	0	Técnico De Segurança De Trabalho Itaguaí
+gupy-12325148	907	Catho/Gupy/InfoJobs/Sólides	1	Técnico de Segurança do Trabalho
+infojobs-11900226	2	Catho/InfoJobs	1	Técnico De Segurança Do Trabalho #1180
+infojobs-12025762	2	Catho/InfoJobs	1	Técnico De Segurança Do Trabalho #1192
+catho-37796023	1	Catho	1	Técnico de Segurança do trabalho (1039)
+infojobs-11935514	2	Catho/InfoJobs	0	Técnico De Segurança Do Trabalho (Araucária/PR)
+solides-819059	1	Sólides	1	Técnico de Segurança do Trabalho (BANCO DE TALENTOS)
+catho-38257688	1	Catho	1	Técnico de Segurança do Trabalho (Candelária)
+solides-934998	1	Sólides	1	Técnico de Segurança do Trabalho (Contagem/MG)
+catho-38663929	1	Catho	1	Técnico de Segurança do Trabalho (Cotia-SP)
+catho-38491475	1	Catho	0	Técnico de Segurança do Trabalho (diurno)
+infojobs-12016510	1	InfoJobs	0	Técnico De Segurança Do Trabalho (Experiência Em Industria) - Jaraguá
+catho-38414350	1	Catho	0	Técnico de Segurança do Trabalho (Experiência em Industria) Jaraguá
+infojobs-11999874	1	InfoJobs	0	Técnico De Segurança Do Trabalho (Fábrica) - Lapa/SP
+catho-38334333	1	Catho	1	Técnico de Segurança do Trabalho (Fábrica) Lapa/SP
+catho-37955268	1	Catho	1	Técnico de Segurança do Trabalho (Goiânia/GO)
+gupy-12411705	1	Gupy	1	Técnico de Segurança do Trabalho (Higiene ocupacional)
+solides-927170	1	Sólides	1	Técnico de Segurança do Trabalho (Ipatinga/MG)
+gupy-12622818	1	Gupy	0	Técnico de Segurança do Trabalho (Iracemápolis/Limeira)
+solides-926364	1	Sólides	0	Técnico de Segurança do Trabalho (LITORAL NORTE SP)
+gupy-12731924	1	Gupy	1	Técnico de Segurança do Trabalho (Mauá)
+infojobs-12054457	1	InfoJobs	0	Técnico De Segurança Do Trabalho (Obra) - Botucatu/SP
+infojobs-11999951	1	InfoJobs	0	Técnico De Segurança Do Trabalho (Obra) - Zona Oeste/SP
+catho-38334381	1	Catho	1	Técnico de Segurança do Trabalho (Obra) Zona Oeste/SP
+infojobs-11999797	1	InfoJobs	0	Técnico De Segurança Do Trabalho (Obras) - Barueri
+infojobs-11999833	1	InfoJobs	0	Técnico De Segurança Do Trabalho (Obras) - Osasco
+infojobs-11999998	1	InfoJobs	0	Técnico De Segurança Do Trabalho (Obras) - Santana De Parnaíba
+catho-38334266	1	Catho	1	Técnico de Segurança do Trabalho (Obras) Barueri
+catho-38334299	1	Catho	1	Técnico de Segurança do Trabalho (Obras) Osasco
+catho-38334403	1	Catho	1	Técnico de Segurança do Trabalho (Obras) Santana de Parnaíba
+infojobs-12043688	4	Catho/InfoJobs	0	Técnico De Segurança Do Trabalho (Pleno)
+gupy-12664293	1	Gupy	0	Técnico de Segurança do Trabalho (Recife/PE)
+catho-38254834	1	Catho	1	Técnico de Segurança do Trabalho (SESMT - Saúde Ocupacional)
+infojobs-11853186	1	InfoJobs	0	Técnico De Segurança Do Trabalho (Transportes)
+infojobs-12148315	2	Catho/InfoJobs	0	Técnico De Segurança Do Trabalho (TST)
+catho-38963123	1	Catho	0	Técnico de Segurança do Trabalho (TST) (Exclusivo PCD)
+infojobs-12148343	1	InfoJobs	0	Técnico De Segurança Do Trabalho (TST) - (Exclusivo PCD)
+gupy-12706263	1	Gupy	0	Técnico de Segurança do Trabalho (Vaga temporária)
+solides-932945	1	Sólides	1	Técnico de Segurança do Trabalho (Varginha/MG)
+catho-38537021	2	Catho	0	TÉCNICO DE SEGURANÇA DO TRABALHO (VOLANTE)
+catho-38533892	1	Catho	0	Técnico de segurança do trabalho (zona oeste)
+solides-921356	1	Sólides	1	Técnico de Segurança do Trabalho -
+solides-942644	1	Sólides	1	TÉCNICO DE SEGURANÇA DO TRABALHO - (Cópia)
+infojobs-11916377	1	InfoJobs	0	Técnico De Segurança Do Trabalho - (Goiânia/GO)
+gupy-12676795	1	Gupy	0	Técnico de Segurança do Trabalho - (Nuporanga/SP) - Seara
+catho-37832110	1	Catho	1	Técnico de Segurança do Trabalho - 1023
+solides-921174	1	Sólides	1	Técnico de Segurança do Trabalho - 3° turno
+catho-37926764	1	Catho	0	Técnico de Segurança do Trabalho - 6154
+gupy-11301595	1	Gupy	0	Técnico de Segurança do Trabalho - [SUAPE/PE]
+infojobs-11906866	1	InfoJobs	0	TÉCNICO DE SEGURANÇA DO TRABALHO - ALMIRANTE TAMANDARÉ
+catho-37734130	1	Catho	1	Técnico de Segurança do Trabalho - Angra dos Reis
+gupy-12613594	1	Gupy	1	Técnico de Segurança do Trabalho - Araucária
+solides-920217	1	Sólides	0	Técnico de Segurança do Trabalho - Araucária/PR
+catho-38049547	1	Catho	0	Técnico de Segurança do Trabalho - Araxá e Uberaba / MG
+infojobs-11878938	1	InfoJobs	0	Técnico De Segurança Do Trabalho - Area De Lojistica
+solides-926991	1	Sólides	0	TÉCNICO DE SEGURANÇA DO TRABALHO - ARIQUEMES
+catho-38834855	1	Catho	1	Técnico de Segurança do Trabalho - Assessoria Ocupacional
+infojobs-12014918	1	InfoJobs	0	Técnico De Segurança Do Trabalho - Atuação Em Campo
+solides-865614	1	Sólides	0	Técnico de Segurança do Trabalho - Atuação em Pato Branco - PR
+solides-xs4WEQu3gM	2	InfoJobs/Sólides	0	TÉCNICO DE SEGURANÇA DO TRABALHO - BANCO DE TALENTOS
+solides-918486	1	Sólides	0	Técnico de Segurança do Trabalho - Belo Horizonte / Nova Lima
+gupy-12650099	1	Gupy	1	Técnico de Segurança do Trabalho - Brasilia
+solides-940205	1	Sólides	0	TÉCNICO DE SEGURANÇA DO TRABALHO - CAMAÇARI
+solides-835466	1	Sólides	0	Técnico de Segurança do Trabalho - Campina Grande/PB
+infojobs-12105055	3	Catho/InfoJobs	0	Técnico De Segurança Do Trabalho - Campinas
+solides-880599	1	Sólides	1	Técnico de Segurança do Trabalho - Campos de Jordão
+solides-920216	1	Sólides	0	Técnico de Segurança do Trabalho - Canoas/RS
+gupy-12418512	1	Gupy	1	Técnico de Segurança do Trabalho - Centro Administrativo
+infojobs-11976304	2	Catho/InfoJobs	1	Técnico De Segurança Do Trabalho - Centro De Distribuição Barueri
+catho-38837415	1	Catho	0	Técnico de Segurança do Trabalho - Cidade de Jarinú
+solides-894121	1	Sólides	1	TÉCNICO DE SEGURANÇA DO TRABALHO - COLATINA/ES
+solides-847251	5	Catho/InfoJobs/Sólides	1	Técnico de segurança do trabalho - Construção Civil
+gupy-12733207	1	Gupy	1	Técnico de Segurança do Trabalho - Contagem - MG
+solides-732495	1	Sólides	0	TÉCNICO DE SEGURANÇA DO TRABALHO - CONTRATOS VALE - ITABIRITO - MG
+gupy-12749296	1	Gupy	1	Técnico de Segurança do Trabalho - Cuiabá/MT
+solides-898252	1	Sólides	1	Técnico de Segurança do Trabalho - Curtiba/PR (Obras)
+gupy-12596063	1	Gupy	0	Técnico de Segurança do Trabalho - EcoFor -
+gupy-12722320	1	Gupy	1	Técnico de Segurança do Trabalho - Economia Circular
+gupy-12747128	1	Gupy	1	Técnico de Segurança do Trabalho - Embu das Artes - SP
+infojobs-12097415	3	Catho/InfoJobs	0	Técnico De Segurança Do Trabalho - Exclusiva Para PCD
+solides-ifKm4oxWvp	1	Sólides	1	TÉCNICO DE SEGURANÇA DO TRABALHO - EXTREMA/MG
+catho-38871968	1	Catho	1	TÉCNICO DE SEGURANÇA DO TRABALHO - FACILITIES
+gupy-10103515	1	Gupy	1	Técnico de Segurança do Trabalho - Fazenda Ribeirão
+gupy-12600994	1	Gupy	1	Técnico de Segurança do Trabalho - Feira de Santana/BA
+gupy-12756808	1	Gupy	0	TÉCNICO DE SEGURANÇA DO TRABALHO - FILIAL FORTALEZA
+gupy-12723063	1	Gupy	1	Técnico de Segurança do Trabalho - Foco em Documentação e Treinamentos
+infojobs-12123794	1	InfoJobs	0	Técnico De Segurança Do Trabalho - Formado Com Experiencia
+infojobs-11878611	1	InfoJobs	0	Técnico De Segurança Do Trabalho - Freelancer
+solides-877177	1	Sólides	0	Técnico de Segurança do Trabalho - Freguesia do Ó, São Paulo (SP)
+gupy-12332046	2	Gupy	1	Técnico de Segurança do Trabalho - Friboi
+catho-38722660	1	Catho	1	Técnico de Segurança do Trabalho - Goiânia
+infojobs-12147848	1	InfoJobs	0	Técnico De Segurança Do Trabalho - Gravataí
+infojobs-12146559	2	Catho/InfoJobs	0	Técnico De Segurança Do Trabalho - Guarulhos
+gupy-12771863	1	Gupy	0	TÉCNICO DE SEGURANÇA DO TRABALHO - HGPCS
+infojobs-12102939	1	InfoJobs	0	Técnico De Segurança Do Trabalho - HOSPITAL
+gupy-12321007	1	Gupy	0	TÉCNICO DE SEGURANÇA DO TRABALHO - HRBA
+infojobs-11977930	1	InfoJobs	0	Técnico De Segurança Do Trabalho - IBITINGA
+infojobs-12105288	2	Catho/InfoJobs	1	Técnico De Segurança Do Trabalho - Ilhéus
+infojobs-11959596	1	InfoJobs	0	Técnico De Segurança Do Trabalho - Industrial
+infojobs-11597874	1	InfoJobs	0	Técnico De Segurança Do Trabalho - Intermitente
+infojobs-12133878	2	Catho/InfoJobs	0	Técnico De Segurança Do Trabalho - Ipiranga - São Paulo
+solides-922306	1	Sólides	0	Técnico de Segurança do Trabalho - Itabirito
+infojobs-12079473	2	Catho/InfoJobs	0	Técnico De Segurança Do Trabalho - Itabirito MG
+gupy-12752491	1	Gupy	1	Técnico de Segurança do Trabalho - Itupeva/SP
+gupy-12553864	1	Gupy	0	Técnico de Segurança do Trabalho - Jandira ou Guarulhos/SP
+solides-Xf0jRE5ScQ	1	Sólides	1	Técnico de Segurança do Trabalho - JR
+solides-1Gtk5KMf7U	1	Sólides	1	Técnico de Segurança do Trabalho - Jundiai
+solides-928010	1	Sólides	0	Técnico de Segurança do Trabalho - Jundiaí/SP
+infojobs-12094361	2	InfoJobs	0	Técnico De Segurança Do Trabalho - Júnior
+gupy-12732741	1	Gupy	0	Técnico de segurança do trabalho - Lagarto/SE
+infojobs-12103521	2	Catho/InfoJobs	1	Técnico De Segurança Do Trabalho - Londrina
+gupy-12478486	2	Gupy	1	Técnico de Segurança do Trabalho - Louveira/SP
+solides-933424	1	Sólides	1	Técnico de Segurança do trabalho - Macaé
+infojobs-12094778	1	InfoJobs	0	Técnico De Segurança Do Trabalho - Macaé/RJ
+infojobs-12074372	1	InfoJobs	0	Técnico De Segurança Do Trabalho - MANAUS - AM
+solides-916142	1	Sólides	1	Técnico de Segurança do Trabalho - Maringá
+infojobs-12111141	1	InfoJobs	0	Técnico De Segurança Do Trabalho - Medicina E Segurança Do Trabalho
+catho-38049558	1	Catho	0	Técnico de Segurança do Trabalho - Minas Gerais
+infojobs-11999769	1	InfoJobs	0	Técnico De Segurança Do Trabalho - Mineração
+catho-38718860	1	Catho	1	Técnico de Segurança do Trabalho - Mobilização
+infojobs-12076420	1	InfoJobs	0	TÉCNICO DE SEGURANÇA DO TRABALHO - MOGI GUAÇU
+infojobs-11853659	1	InfoJobs	0	Técnico De Segurança Do Trabalho - Navegantes - Porto Alegre
+gupy-12040752	1	Gupy	1	Técnico de Segurança do Trabalho - Nivel Brasil
+gupy-12438857	1	Gupy	0	Técnico de Segurança do Trabalho - Nova Lima/MG
+infojobs-12133825	1	InfoJobs	0	Técnico De Segurança Do Trabalho - Obra / Construção Civil
+infojobs-11960798	2	Catho/InfoJobs	1	Técnico De Segurança Do Trabalho - Obras
+gupy-12183625	1	Gupy	1	Técnico de Segurança do Trabalho - Obras de Infraestrutura
+infojobs-11656083	1	InfoJobs	0	Técnico De Segurança Do Trabalho - Paraná
+solides-903311	1	Sólides	0	Técnico de Segurança do Trabalho - PB
+solides-903329	1	Sólides	0	Técnico de Segurança do Trabalho - PE
+infojobs-12028777	1	InfoJobs	0	Técnico De Segurança Do Trabalho - PJ
+catho-36463548	2	Catho	1	Técnico de Segurança do Trabalho - Pleno
+infojobs-11900364	1	InfoJobs	0	Técnico De Segurança Do Trabalho - Pleno/Sênior
+solides-908250	1	Sólides	1	Técnico de Segurança do Trabalho - Porto Alegre
+gupy-12584195	1	Gupy	0	Técnico de Segurança do Trabalho - Porto de Santos/SP
+solides-691165	1	Sólides	0	TÉCNICO DE SEGURANÇA DO TRABALHO - PORTO DE TUBARÃO - VITÓRIA - ES
+gupy-12535819	1	Gupy	1	Técnico de Segurança do Trabalho - Porto Velho/RO
+infojobs-11906893	1	InfoJobs	0	Técnico De Segurança Do Trabalho - Raposo Tavares
+solides-892325	1	Sólides	0	TÉCNICO DE SEGURANÇA DO TRABALHO - REGIÃO CONGONHAS - CONTRATOS CSN
+gupy-11356851	1	Gupy	0	Técnico de Segurança do Trabalho - Região Sul/BR - Seara
+catho-38813112	1	Catho	0	Técnico de Segurança do Trabalho - Ribeirão Preto/SP
+infojobs-11853761	1	InfoJobs	0	Técnico De Segurança Do Trabalho - Rio De Janeiro
+infojobs-12091478	1	InfoJobs	0	Técnico De Segurança Do Trabalho - Saneamento
+gupy-12272914	1	Gupy	1	Técnico de Segurança do Trabalho - Santa Maria/DF
+solides-927741	1	Sólides	1	Técnico de Segurança do Trabalho - Santo André
+solides-927746	1	Sólides	1	Técnico de Segurança do Trabalho - Santos
+gupy-12744159	1	Gupy	1	Técnico de Segurança do Trabalho - Seara Osasco
+gupy-12695072	1	Gupy	0	Técnico de Segurança do Trabalho - SESMT - Ribeirão D'Or
+gupy-12749241	1	Gupy	1	Técnico de Segurança do Trabalho - SINOP/MT
+gupy-12767178	1	Gupy	0	TÉCNICO DE SEGURANÇA DO TRABALHO - SOROCABA
+solides-841960	2	Catho/Sólides	1	Técnico de Segurança do Trabalho - SP
+gupy-12628354	1	Gupy	1	Técnico de Segurança do Trabalho - SP e Campinas | Banco de Talentos
+infojobs-12093613	2	Catho/InfoJobs	0	TÉCNICO DE SEGURANÇA DO TRABALHO - SYLVAMO
+catho-38119787	1	Catho	1	Técnico de Segurança do Trabalho - São Caetano do Sul
+gupy-12455052	1	Gupy	0	Técnico de Segurança do Trabalho - São Carlos/SP
+gupy-12597258	1	Gupy	1	Técnico de Segurança do Trabalho - São Luís
+infojobs-12123053	2	Catho/InfoJobs	1	Técnico De Segurança Do Trabalho - São Paulo/SP
+solides-941179	1	Sólides	0	Técnico de Segurança do Trabalho - Tamandaré (PE) | MDNE
+infojobs-12105245	2	Catho/InfoJobs	1	Técnico De Segurança Do Trabalho - Teixeira De Freitas
+infojobs-12036462	3	Catho/InfoJobs	0	Técnico De Segurança Do Trabalho - Temporário
+infojobs-12098998	2	Catho/InfoJobs	0	Técnico De Segurança Do Trabalho - Tora Logística
+solides-921453	1	Sólides	1	Técnico de Segurança do Trabalho - TST
+solides-860050	1	Sólides	1	Técnico de Segurança do trabalho - Uberlandia
+solides-194480	1	Sólides	0	Técnico de Segurança do Trabalho - Ubá/MG (Cadastro Reserva)
+gupy-12767987	1	Gupy	1	Técnico de Segurança do Trabalho - Unidade Del Castilho
+gupy-12657161	1	Gupy	0	Técnico de Segurança do Trabalho - Vaga Afirmativa para Pessoa com Deficiência
+solides-814649	1	Sólides	1	Técnico de Segurança do Trabalho - Vagas Abertas - Salvador, Recife e João Pessoa
+infojobs-12134423	1	InfoJobs	0	Técnico De Segurança Do Trabalho - Vargem Grande Paulista - SP
+solides-927756	1	Sólides	1	Técnico de Segurança do Trabalho - Vitra Paraiso
+infojobs-12134408	1	InfoJobs	0	Técnico De Segurança Do Trabalho - Zona Oeste - SP
+infojobs-12093571	1	InfoJobs	0	Técnico De Segurança Do Trabalho - Águas Claras (Brasília DF)
+infojobs-12035220	1	InfoJobs	0	TÉCNICO DE SEGURANÇA DO TRABALHO -SÃO BERNARDO DO CAMPO/ EMPRESA DE GRANDE PORTE CONTRATA
+infojobs-12144419	1	InfoJobs	0	TÉCNICO DE SEGURANÇA DO TRABALHO -ZONA SUL DE SÃO PAULO
+gupy-12729629	1	Gupy	0	TÉCNICO DE SEGURANÇA DO TRABALHO / Safety Technician
+catho-38749074	1	Catho	0	Técnico de Segurança do Trabalho / Supervisor de Manutenção
+infojobs-11799120	2	Catho/InfoJobs	1	Técnico De Segurança Do Trabalho 1272
+solides-828753	1	Sólides	1	Técnico de Segurança do Trabalho abril 2026
+catho-37924140	1	Catho	0	Técnico de segurança do trabalho almirante tamandaré
+catho-38698357	1	Catho	0	Técnico de Segurança do Trabalho Araraquara
+solides-742249	1	Sólides	0	TÉCNICO DE SEGURANÇA DO TRABALHO B
+catho-38417147	1	Catho	1	Técnico de segurança do trabalho banco de talentos
+catho-38900227	1	Catho	0	Técnico de Segurança do Trabalho Construção Civil
+solides-897294	1	Sólides	0	Técnico de Segurança do Trabalho e Meio Ambiente
+gupy-12696517	1	Gupy	1	Técnico de Segurança do Trabalho e Meio Ambiente PL
+catho-38613205	1	Catho	1	Técnico de Segurança do Trabalho e Qualidade
+solides-933417	1	Sólides	0	Técnico de Segurança do Trabalho em Campo
+catho-37911869	1	Catho	1	Técnico de Segurança do Trabalho em Obras - Embu das Artes
+catho-38708511	1	Catho	1	Técnico de Segurança do Trabalho Escritório Villa Lobos
+gupy-12662476	1	Gupy	1	Técnico de Segurança do Trabalho Externo
+catho-38563581	1	Catho	0	Técnico de Segurança do Trabalho Externo Almaviva
+catho-38833742	1	Catho	1	Técnico de Segurança do Trabalho Foco em Higiene Ocupacional
+catho-38167372	1	Catho	0	Técnico de Segurança do Trabalho Foco em Saúde Ocupacional
+catho-38666738	1	Catho	1	Técnico de Segurança do Trabalho Guarulhos SP
+catho-38721068	1	Catho	0	Técnico de segurança do trabalho guindaste e içamento
+catho-38765305	1	Catho	0	Técnico de segurança do trabalho hospital
+gupy-12557716	23	Catho/Gupy/InfoJobs/Sólides	1	Técnico de Segurança do Trabalho I
+gupy-12756676	1	Gupy	1	Técnico de Segurança do Trabalho I - Frasle Mobility - Site Caxias do Sul
+gupy-12672884	1	Gupy	1	Técnico de Segurança do Trabalho I - Mobilizações
+catho-38439966	1	Catho	1	Técnico de Segurança do Trabalho I - Porto Trombetas-PA
+gupy-12627434	1	Gupy	0	TÉCNICO DE SEGURANÇA DO TRABALHO I Esteio/RS
+catho-38233058	1	Catho	1	Técnico de segurança do trabalho ibitinga
+gupy-12718396	20	Gupy/Sólides	1	TÉCNICO DE SEGURANÇA DO TRABALHO II
+gupy-12724517	1	Gupy	1	Técnico de Segurança do Trabalho III
+catho-38148557	1	Catho	0	Técnico de Segurança do Trabalho Industrial
+gupy-12458955	15	Catho/Gupy/InfoJobs/Sólides	1	Técnico de Segurança do Trabalho Jr
+infojobs-11844901	1	InfoJobs	0	Técnico De Segurança Do Trabalho Jr - (Noturno)
+gupy-12693544	1	Gupy	1	Técnico de Segurança do Trabalho JR - EXPRESSO CASCAVEL CD
+gupy-12657509	1	Gupy	1	Técnico de Segurança do Trabalho JR - SESMT (VAGA EXCLUSIVA PARA PESSOAS COM DEFICIÊNCIA)
+infojobs-11683369	1	InfoJobs	0	TÉCNICO DE SEGURANÇA DO TRABALHO JR - SP
+gupy-12700789	1	Gupy	1	TÉCNICO DE SEGURANÇA DO TRABALHO JR | RONDONÓPOLIS-MT
+solides-866096	4	Catho/InfoJobs/Sólides	0	Técnico de Segurança do Trabalho Jr.
+infojobs-11869959	2	Catho/InfoJobs	0	Técnico De Segurança Do Trabalho Junior
+solides-883657	1	Sólides	1	TÉCNICO DE SEGURANÇA DO TRABALHO JUNIOR - JUNDIAÍ SP
+infojobs-12089768	1	InfoJobs	0	TÉCNICO DE SEGURANÇA DO TRABALHO JUNIOR - SÃO CAETANO DO SUL - SP
+catho-38717927	1	Catho	0	Técnico de segurança do trabalho junior são caetano do sul sp
+gupy-12777215	18	Catho/Gupy/InfoJobs/Sólides	1	Técnico de Segurança do Trabalho Júnior
+solides-BPL19Y5sAv	1	Sólides	1	TÉCNICO DE SEGURANÇA DO TRABALHO l 84 - INFRA l ANCHIETA/ES
+gupy-12772023	1	Gupy	1	Técnico de Segurança do Trabalho l SESMT l SANTA ISABEL
+catho-38733990	1	Catho	1	Técnico de Segurança do Trabalho Macaé/RJ
+catho-38648216	1	Catho	0	Técnico de segurança do trabalho manaus am
+gupy-12494283	1	Gupy	0	Técnico de Segurança do Trabalho Mobilizador III
+catho-38651617	1	Catho	1	Técnico de segurança do trabalho mogi guaçu
+solides-897684	1	Sólides	0	TÉCNICO DE SEGURANÇA DO TRABALHO O PORTO ALEGRE
+catho-38650796	1	Catho	1	Técnico de segurança do trabalho Obra - Temporário
+gupy-12721500	1	Gupy	1	TÉCNICO DE SEGURANÇA DO TRABALHO ONSHORE / Onshore Safety Technician
+solides-867176	1	Sólides	1	Técnico de Segurança do Trabalho P
+solides-753872	1	Sólides	1	Técnico de Segurança do Trabalho para Obra
+gupy-12776855	11	Catho/Gupy/InfoJobs/Sólides	1	TÉCNICO DE SEGURANÇA DO TRABALHO PL
+gupy-12301950	1	Gupy	1	Técnico de Segurança do Trabalho PL - Itatiba
+gupy-12737019	1	Gupy	1	Técnico de Segurança do Trabalho PL - Tamanduateí
+gupy-12678856	1	Gupy	1	TÉCNICO DE SEGURANÇA DO TRABALHO PL - TEMPORÁRIO
+gupy-12738039	1	Gupy	1	Técnico de Segurança do Trabalho PL - Vila Velha – ES
+solides-904877	1	Sólides	1	TÉCNICO DE SEGURANÇA DO TRABALHO PL.
+gupy-12734067	21	Catho/Gupy/InfoJobs/Sólides	1	Técnico de Segurança do Trabalho Pleno
+gupy-12219624	1	Gupy	1	TÉCNICO DE SEGURANÇA DO TRABALHO PLENO (CONFIDENCIAL)
+gupy-12586493	1	Gupy	1	Técnico de Segurança do Trabalho Pleno (Prazo Determinado)
+gupy-12538589	1	Gupy	0	TÉCNICO DE SEGURANÇA DO TRABALHO PLENO - CANAÃ DOS CARAJÁS
+infojobs-11995640	1	InfoJobs	0	Técnico De Segurança Do Trabalho Pleno - Voltado A Área Adm
+catho-38096830	2	Catho	1	Técnico de Segurança do Trabalho Pleno Voltado a área Adm
+gupy-12755656	1	Gupy	1	Técnico de Segurança do Trabalho Pleno | Fortaleza
+catho-37924150	1	Catho	0	Técnico de Segurança do Trabalho Raposo Tavares
+solides-865610	1	Sólides	1	Técnico de Segurança do Trabalho S
+catho-38721833	1	Catho	0	Técnico de Segurança do Trabalho Saneamento
+infojobs-12098064	9	Catho/InfoJobs	0	Técnico De Segurança Do Trabalho SE E LT
+catho-37783891	1	Catho	0	Técnico de segurança do trabalho seg. a sex. c/ sab. alternados são bernardo do campo
+infojobs-11872797	1	InfoJobs	0	TÉCNICO DE SEGURANÇA DO TRABALHO SEG. A SEX. C/ SAB. ALTERNADOS | SÃO BERNARDO DO CAMPO
+gupy-12590884	2	Gupy/Sólides	1	TÉCNICO DE SEGURANÇA DO TRABALHO SR
+gupy-12605349	1	Gupy	1	Técnico de Segurança do Trabalho SR - Corporativo
+catho-38119788	1	Catho	1	Técnico de Segurança do Trabalho Sr - São Caetano do Sul
+infojobs-11859889	2	Catho/InfoJobs	0	Técnico De Segurança Do Trabalho SR - Área Agrícola
+catho-38035798	1	Catho	0	Técnico de Segurança do Trabalho SR - Área Industrial
+gupy-12767072	1	Gupy	1	Técnico de Segurança do Trabalho Sr. - ANASTÁCIO/MS
+catho-38491487	1	Catho	0	Técnico de segurança do trabalho são bernardo do campo/ empresa de grande porte contrata
+gupy-12778490	4	Catho/Gupy/Sólides	1	Técnico de Segurança do Trabalho Sênior
+infojobs-12135040	1	InfoJobs	0	Técnico De Segurança Do Trabalho SÊNIOR - EXPERIENCIA EM HIGIENE OCUPACIONAL
+gupy-12688418	1	Gupy	0	Técnico de Segurança do Trabalho Sênior - Nutrição e Saúde Animal
+catho-38916354	1	Catho	0	Técnico de Segurança do Trabalho Vargem Grande Paulista SP
+catho-38916339	1	Catho	0	Técnico de Segurança do Trabalho Zona Oeste SP
+catho-38947208	1	Catho	0	Técnico de segurança do trabalho zona sul de são paulo
+gupy-11724880	1	Gupy	0	Técnico de Segurança do Trabalho | Araraquara
+gupy-5218482	1	Gupy	0	Técnico de Segurança do Trabalho | Banco de Talentos RJ
+gupy-12733788	1	Gupy	1	Técnico de Segurança do Trabalho | Barra D'or
+gupy-12483630	1	Gupy	1	Técnico de Segurança do Trabalho | Campinas
+gupy-12579005	1	Gupy	1	Técnico de Segurança do Trabalho | CD - Raposo Tavares
+gupy-12484673	1	Gupy	1	Técnico de Segurança do Trabalho | CD Navegantes - Santa Catarina
+gupy-12716520	1	Gupy	1	Técnico de Segurança do Trabalho | Central Sul
+gupy-12044190	1	Gupy	0	TÉCNICO DE SEGURANÇA DO TRABALHO | CURITIBA/PR
+infojobs-12055659	1	InfoJobs	0	Técnico De Segurança Do Trabalho | Externo Almaviva
+infojobs-12116077	1	InfoJobs	0	Técnico De Segurança Do Trabalho | Foco Em Higiene Ocupacional
+infojobs-12080506	1	InfoJobs	0	Técnico De Segurança Do Trabalho | Guarulhos - SP
+gupy-12042998	1	Gupy	0	TÉCNICO DE SEGURANÇA DO TRABALHO | GUARULHOS/SP
+gupy-12774020	1	Gupy	1	Técnico de Segurança do Trabalho | Gávea - RJ
+gupy-12495731	1	Gupy	0	Técnico de Segurança do Trabalho | Hospital Biocor MG
+gupy-12649910	1	Gupy	1	Técnico de Segurança do trabalho | Hospital Copa D'Or
+gupy-12754854	1	Gupy	1	Técnico de Segurança do Trabalho | Hospital Quinta D'Or
+gupy-12717789	1	Gupy	1	Técnico de Segurança do Trabalho | Interlagos - SP
+catho-38424006	1	Catho	1	Técnico de Segurança do Trabalho | JUNDIAI/SP
+gupy-12432911	1	Gupy	0	Técnico de Segurança do Trabalho | Matão
+infojobs-12128316	1	InfoJobs	0	Técnico De Segurança Do Trabalho | Mossoró
+gupy-12506636	1	Gupy	0	Técnico de Segurança do Trabalho | Onshore | Niterói/RJ
+gupy-12262667	1	Gupy	0	Técnico de Segurança do Trabalho | Onshore | Rio das Ostras/RJ
+gupy-12726811	1	Gupy	1	Técnico de Segurança do Trabalho | Parauapebas | PA
+gupy-12336913	1	Gupy	1	Técnico de Segurança do Trabalho | Recife/PE
+catho-37889060	1	Catho	1	TÉCNICO DE SEGURANÇA DO TRABALHO | RESIDENTE
+gupy-12505308	1	Gupy	0	Técnico de Segurança do Trabalho | Ribeirão Preto | Urba
+gupy-12044270	3	Catho/Gupy/InfoJobs	1	TÉCNICO DE SEGURANÇA DO TRABALHO | RIO DE JANEIRO/RJ
+solides-938318	1	Sólides	0	TÉCNICO DE SEGURANÇA DO TRABALHO | VALE DO PARAÍBA-SP
+gupy-12737549	1	Gupy	1	TÉCNICO DE SEGURANÇA DO TRABALHO | VW LIMEIRAS
+gupy-12597874	1	Gupy	0	Técnico de Segurança do Trabalho | Água Clara - MS
+catho-38733016	1	Catho	0	Técnico de Segurança do Trabalho Águas Claras (Brasília DF)
+infojobs-12127139	1	InfoJobs	0	TÉCNICO DE SEGURANÇA DO TRABALHO – FACILITIES
+infojobs-12141722	1	InfoJobs	0	Técnico De Segurança Do Trabalho – Logística | Barueri/SP
+solides-905512	1	Sólides	0	Técnico de Segurança do Trabalho(Igarapé - MG)
+solides-920627	1	Sólides	0	Técnico de Segurança do Trabalho(Pouso Alegre - MG)
+gupy-12663777	1	Gupy	0	Técnico de Segurança do Trabalho- Araguaína-TO
+solides-915267	1	Sólides	0	Técnico de Segurança do Trabalho- Uberlândia/MG
+infojobs-12151295	1	InfoJobs	0	TÉCNICO DE SEGURANÇA DO TRABALHO-GUARAPIRANGA
+infojobs-12070444	1	InfoJobs	0	Técnico De Segurança Do Trabalho-Junior
+catho-38969821	1	Catho	1	Técnico de segurança do trabalhoguarapiranga
+catho-38632414	1	Catho	1	Técnico de Segurança do TrabalhoJunior
+gupy-11631188	1	Gupy	1	Técnico de Segurança e Meio Ambiente
+solides-939952	1	Sólides	0	Técnico de Segurança e Saúde no Trabalho - BELO HORIZONTE/MG
+solides-910130	17	Catho/InfoJobs/Sólides	1	Técnico de Segurança Eletrônica
+catho-37999199	1	Catho	0	Técnico de Segurança Eletrônica CFTV
+infojobs-11931280	1	InfoJobs	0	Técnico De Segurança Eletrônica E Portaria Remota
+infojobs-11947630	1	InfoJobs	0	Técnico De Segurança Eletrônica E Sistemas De CFTV
+catho-38501894	1	Catho	0	Técnico de Segurança Eletrônica Pleno
+catho-38501892	1	Catho	0	Técnico de Segurança Eletrônica Sênior
+catho-38949618	1	Catho	0	técnico de segurança eletrônico
+gupy-12553851	10	Catho/Gupy/Sólides	1	TÉCNICO DE SEGURANÇA NO TRABALHO
+solides-CybeS7zQEf	1	Sólides	0	TÉCNICO DE SEGURANÇA NO TRABALHO - ABRAÃO SC
+gupy-12719211	1	Gupy	1	Técnico de Segurança no Trabalho - Swift (CD- RJ)
+gupy-12588420	1	Gupy	1	Técnico de Segurança no Trabalho - Swift (CDA)
+catho-38535924	1	Catho	0	Técnico de Segurança Patrimonial
+solides-895698	1	Sólides	1	TÉCNICO DE SEGURANÇA TRABALHO
+gupy-12410469	1	Gupy	0	Técnico de segurança trabalho- Administrativo
+gupy-11973025	1	Gupy	0	Técnico de Segurança | Araras
+gupy-12611396	1	Gupy	0	Técnico de Segurança | Ribeirão Preto
+gupy-12669520	1	Gupy	0	Técnico de Segurança, Saúde, Meio Ambiente e Qualidade - SHEQ (Exclusiva para Pessoa com Deficiência)
+infojobs-11873174	1	InfoJobs	0	Técnico De Serviços De Infraestrutura
+infojobs-11948513	1	InfoJobs	0	Técnico De Serviços De Infraestrutura III
+infojobs-11955545	2	InfoJobs	0	Técnico De Sistema Elétrico Campo
+solides-523105	1	Sólides	0	Técnico de Sistema Fotovoltaico
+infojobs-12140980	2	Catho/InfoJobs	0	TÉCNICO DE SISTEMAS (PORTARIA REMOTA) 5X2
+gupy-12630120	1	Gupy	0	Técnico de Sistemas - Pleno | Automação Predial
+catho-38601096	1	Catho	1	Técnico de Sistemas Audiovisuais
+infojobs-11491517	1	InfoJobs	0	Técnico De Sistemas De Incêndio
+infojobs-11956507	1	InfoJobs	0	TÉCNICO DE SISTEMAS DE SEGURANÇA - SEGURANÇA ELETRONICA
+infojobs-12025924	3	Catho/InfoJobs	0	Técnico De Sistemas De Segurança Eletrônica
+catho-38268883	1	Catho	0	TÉCNICO DE SSMA - SEGURANÇA, SAÚDE E MEIO AMBIENTE
+infojobs-11908983	1	InfoJobs	0	Técnico De Suporte (Elétrica/Eletrônica) - Curitiba, PR
+catho-37927601	1	Catho	0	Técnico de Suporte (elétrica/eletrônica) Curitiba, PR
+solides-30777	1	Sólides	0	Técnico de Suporte - Departamento Pessoal/Folha de Pagamento
+catho-37792843	1	Catho	0	Técnico de Suporte Automação Industrial (BF) Curitiba
+infojobs-12141088	2	Catho/InfoJobs	0	Técnico De Suporte Automação Industrial (BF) Curitiba-PR
+infojobs-11793637	3	Catho/InfoJobs	0	Técnico De Suporte Automação Industrial (BF) Joinville
+catho-37790625	2	Catho	0	Técnico de Suporte Automação Industrial (BF) Novo Hamburgo
+infojobs-12141137	2	Catho/InfoJobs	0	Técnico De Suporte Automação Industrial (BF) Novo Hamburgo - RS
+solides-909475	1	Sólides	0	Técnico de Suporte de projetos elétricos - SPDA
+gupy-12528998	1	Gupy	0	Técnico de Suporte Departamento Pessoal/Folha de Pagamento - Júnior
+solides-924340	1	Sólides	1	TÉCNICO DE SUPORTE III (ESPECIALISTA EM RAIOS X)
+gupy-4202881	1	Gupy	1	Técnico de Suporte Industrial Jr.
+infojobs-12125097	1	InfoJobs	1	Técnico De Suporte_BH/MG - Temporário
+catho-38863112	1	Catho	1	Técnico de SuporteBH/MG Temporário
+solides-636377	1	Sólides	0	Técnico de Teste AT (eletrônico)
+infojobs-11984946	1	InfoJobs	0	Técnico De Teste De Equipamentos
+gupy-12468931	1	Gupy	0	Técnico de Testes - Português de Portugal/Europeu Nativo
+catho-38414519	1	Catho	0	Técnico de Testes Automotivos (linha pesada/caminhões)
+catho-37998708	1	Catho	0	Técnico de testes Elétricos
+infojobs-12127295	1	InfoJobs	0	Técnico De TI - Hardware, Software E Manutenção De Equipamentos
+infojobs-11941846	1	InfoJobs	0	Técnico Do Sistema Elétrico Pleno
+catho-38118064	1	Catho	0	TÉCNICO E AUX. TECNICO EM INSTALAÇÃO DE SISTEMAS DE AUTOMAÇÃO PREDIAL
+solides-655888	1	Sólides	0	TÉCNICO E SEGURANÇA DO TRABALHO- BANCO DE TALENTOS
+infojobs-11862997	1	InfoJobs	0	Técnico Eletroeletrônico - Eletrônica Analógica E Digital
+infojobs-11978580	1	InfoJobs	0	Técnico Eletrotécnico /Eletromecânico /Automação
+infojobs-12146525	2	Catho/InfoJobs	0	Técnico Eletrônico Automação Sênior
+catho-38734230	1	Catho	1	Técnico Eletrônico, Automação industrial ou Tecnólogo
+gupy-12655522	19	Catho/Gupy/InfoJobs/Sólides	0	Técnico em Automação
+infojobs-11501691	2	Catho/InfoJobs	0	TÉCNICO EM AUTOMAÇÃO (DESENVOLVIMENTO) #1040
+infojobs-12124044	1	InfoJobs	0	Técnico Em Automação - Automação Industrial
+infojobs-12150528	2	Catho/InfoJobs	0	Técnico Em Automação - Com Tec Em Segurança Do Trabalho
+solides-219001	1	Sólides	0	Técnico em Automação - Em manutenção
+solides-937155	1	Sólides	0	técnico em automação - Gestamp Taubaté SP
+gupy-12687797	1	Gupy	0	TÉCNICO EM AUTOMAÇÃO - PARA ATUAÇÃO EM CAMPO - TURNO ADM
+solides-932466	1	Sólides	1	TÉCNICO EM AUTOMAÇÃO - TICKET MANAGER PARAUAPEBAS/PA
+infojobs-11971956	1	InfoJobs	1	Técnico Em Automação - Usina Rasgão
+solides-942137	1	Sólides	1	TÉCNICO EM AUTOMAÇÃO -BELO HORIZONTE/NOVA LIMA
+infojobs-12136540	45	Catho/InfoJobs	0	Técnico Em Automação Bancária
+catho-37957967	1	Catho	1	Técnico em Automação Comercial
+gupy-12448502	1	Gupy	0	Técnico em Automação de Campo I (Rio de Janeiro/RJ)
+infojobs-12095277	1	InfoJobs	0	Técnico Em Automação Elétrica SR - Nova Santa Rita/RS
+catho-38736198	1	Catho	0	Técnico em automação elétrica SR Nova Santa Rita/RS
+infojobs-12121343	2	Catho/InfoJobs	0	Técnico Em Automação FFO
+solides-940999	1	Sólides	0	Técnico em Automação I
+solides-940464	1	Sólides	0	Técnico em Automação III - Gestamp SJP
+gupy-11811418	19	Catho/Gupy/InfoJobs/Sólides	0	TÉCNICO EM AUTOMAÇÃO INDUSTRIAL
+infojobs-11908774	1	InfoJobs	0	Técnico Em Automação Industrial - 1o Turno
+infojobs-11908772	1	InfoJobs	0	Técnico Em Automação Industrial - 2o Turno
+catho-37927425	1	Catho	0	Técnico em Automação Industrial 1o turno
+catho-37927423	1	Catho	0	Técnico em Automação Industrial 2o turno
+infojobs-12113437	1	InfoJobs	0	Técnico Em Automação Júnior
+gupy-12701601	2	Catho/Gupy	0	Técnico em Automação Pleno
+catho-38147610	2	Catho	0	Técnico em Automação Predial
+catho-36430619	1	Catho	4	Técnico em Automação Predial (implantação)
+catho-37895856	3	Catho	0	TÉCNICO EM AUTOMAÇÃO RESIDENCIAL
+catho-38210653	1	Catho	1	Técnico em Automação Usina Rasgão
+infojobs-12030725	2	Catho/InfoJobs	0	Técnico Em Automação | CD Raposo Tavares
+infojobs-11862990	1	InfoJobs	0	Técnico Em CFTV E Segurança Eletrônica
+catho-37721940	1	Catho	0	Técnico em Controle e Automação
+catho-37793416	1	Catho	1	Técnico em Conversão de Dados - 1023
+catho-38916000	1	Catho	0	Técnico em Desenvolvimento
+gupy-10623063	1	Gupy	0	Técnico em Edificações - PROGRAMA DE TRAINEE
+infojobs-11495622	1	InfoJobs	0	Técnico Em Eletrotécnica – Ensaios E Testes Elétricos
+solides-893961	1	Sólides	0	TÉCNICO EM ELETROTÉCNICA/ TÉCNICO EM ELETRÔNICA COM CONHECIMENTO DA INFORMÁTICA | JI-PARANÁ
+infojobs-12102119	1	InfoJobs	0	Técnico Em Eletrônica - Conhecimento Em Segurança Eletrônica
+catho-38389985	1	Catho	0	Técnico em Eletrônica ou Eletrotecnico ou Instalador de Sistemas de Segurança Eletrônica
+catho-38122219	1	Catho	0	Técnico em Elétrica, Eletrotécnica, Eletromecânica, Mecatrônica ou Automação Industrial
+gupy-12407343	1	Gupy	0	TÉCNICO EM ENSAIOS ELÉTRICOS - SISTEMA DAIMER (SERVIÇO DE CAMPO - MOTOR)
+infojobs-12011259	2	Catho/InfoJobs	0	Técnico Em Fibra Óptica | Infraestrutura
+infojobs-11978862	1	InfoJobs	1	Técnico Em Instalações De Sistemas De Segurança
+solides-914038	1	Sólides	0	Técnico em Instalações/Sistemas
+infojobs-12114234	2	Catho/InfoJobs	0	Técnico Em Manutenção De Eletrodomésticos - Testes E Triagem
+infojobs-12060326	2	Catho/InfoJobs	0	Técnico Em Manutenção Em Sistemas Eletroeletrônicos E Raios X
+catho-38352180	2	Catho	1	Técnico em Manutenção Segurança Eletrônica
+catho-38954415	1	Catho	0	Técnico em Manutenção Segurança Eletrônica CFTV
+solides-806304	1	Sólides	0	Técnico em Mecânica - Que tenha experiência com Válvulas de segurança PSV
+solides-924530	1	Sólides	0	TÉCNICO EM PANIFICAÇÃO E CONFEITARIA (Foco: Produção em Rede de Supermercado) Região: Araguari/MG
+solides-910166	1	Sólides	0	TÉCNICO EM PANIFICAÇÃO E CONFEITARIA (Foco: Produção em Rede de Supermercado) Região: Barretos, Colina, Jaborandi, Olimpia
+solides-937068	1	Sólides	0	TÉCNICO EM PANIFICAÇÃO E CONFEITARIA (Foco: Produção em Rede de Supermercado) Região: Dois Córregos e Brotas
+solides-829627	2	Sólides	0	TÉCNICO EM PANIFICAÇÃO E CONFEITARIA (Foco: Produção em Rede de Supermercado) Região: Ibitinga/SP e Taquaritinga/SP
+solides-937049	1	Sólides	0	TÉCNICO EM PANIFICAÇÃO E CONFEITARIA (Foco: Produção em Rede de Supermercado) Região: Itaí e Itatinga
+solides-863880	1	Sólides	0	TÉCNICO EM PANIFICAÇÃO E CONFEITARIA (Foco: Produção em Rede de Supermercado) Região: São José do Rio Pardo, Mococa, São João da Boa Vista e Poços de Caldas
+gupy-11598693	1	Gupy	0	Técnico em Pesquisa e Desenvolvimento
+solides-909317	1	Sólides	1	Técnico em Planejamento - Programação
+infojobs-10930413	1	InfoJobs	0	Técnico Em Portão Automático - CFTV E Segurança Eletrônica Em Geral
+solides-914413	1	Sólides	0	TÉCNICO EM REDE DE TELECOMUNICAÇÕES
+solides-919722	1	Sólides	0	Técnico em Rede Externa 1
+solides-908787	2	Sólides	1	Técnico em Saúde e Segurança do Trabalho
+infojobs-11897047	2	Catho/InfoJobs	0	Técnico Em Saúde E Segurança Do Trabalho - Itinerante
+solides-GZ0K57MC3n	1	Sólides	0	TÉCNICO EM SEGURANCA DO TRABALHO (MATRIZ)
+solides-936807	1	Sólides	0	Técnico em Segurança
+catho-37787913	1	Catho	1	Técnico em Segurança de Trabalho
+gupy-11063652	279	Catho/Gupy/InfoJobs/Sólides	1	Técnico em Segurança do Trabalho
+catho-37793404	1	Catho	0	Técnico em Segurança do Trabalho #1048
+solides-779312	1	Sólides	1	TÉCNICO EM SEGURANÇA DO TRABALHO ( Banco de talentos / cadastro para futuras vagas)
+catho-38104031	1	Catho	0	TÉCNICO EM SEGURANÇA DO TRABALHO (CONSULTORIA DE SAÚDE E SEGURANÇA)
+catho-37933362	1	Catho	1	Técnico em Segurança do Trabalho (Consultoria de SST)
+catho-37689186	1	Catho	1	Técnico em Segurança do Trabalho (Fernão Dias - BR-381)
+gupy-12774191	1	Gupy	1	Técnico em Segurança do Trabalho (Fortaleza/CE)
+catho-38727340	1	Catho	0	Técnico em Segurança do Trabalho (Obras)
+catho-38516743	1	Catho	1	Técnico em Segurança do Trabalho (Porto Alegre RS)
+catho-38164188	1	Catho	1	Técnico em Segurança do Trabalho (Presencial)
+gupy-12679712	1	Gupy	0	Técnico em Segurança do Trabalho (Turno da Madrugada)
+solides-938029	1	Sólides	1	Técnico em Segurança do Trabalho (Usina Celulose Arauco - Inocência) - (Cópia)
+catho-37858253	1	Catho	1	Técnico em Segurança do Trabalho - Adm - PJ
+solides-904669	1	Sólides	1	Técnico em Segurança do Trabalho - Agosto
+gupy-6481709	1	Gupy	0	Técnico em Segurança do Trabalho - Atendimentos Individuais e/ou em Grupo
+gupy-12613084	1	Gupy	0	Técnico em Segurança do Trabalho - Banco de Talentos
+solides-242426	1	Sólides	1	Técnico em Segurança do Trabalho - BANCO RESERVA
+solides-685482	1	Sólides	1	Técnico em Segurança do Trabalho - Caldas Novas
+catho-38865646	1	Catho	0	Técnico em Segurança do Trabalho - Campinas/SP
+solides-928911	1	Sólides	0	Técnico em Segurança do Trabalho - Construção civil
+infojobs-11952703	1	InfoJobs	0	Técnico Em Segurança Do Trabalho - Fort Erechim RS
+solides-933427	1	Sólides	0	Técnico em Segurança do Trabalho - Fortaleza
+catho-37828333	1	Catho	1	Técnico em Segurança do Trabalho - Ijuí/RS
+solides-923545	1	Sólides	0	TÉCNICO EM SEGURANÇA DO TRABALHO - ITAGUAÍ
+infojobs-12081613	1	InfoJobs	0	Técnico Em Segurança Do Trabalho - Ivaiporã
+catho-38119246	1	Catho	1	Técnico em Segurança do Trabalho - Londrina
+catho-38866402	1	Catho	1	TÉCNICO EM SEGURANÇA DO TRABALHO - Morro da Glória, Juiz de Fora - MG
+infojobs-12131067	1	InfoJobs	0	TÉCNICO EM SEGURANÇA DO TRABALHO - NOVA ODESSA SP
+infojobs-12051151	2	Catho/InfoJobs	0	TÉCNICO EM SEGURANÇA DO TRABALHO - OBRA VIÁRIA
+solides-940747	1	Sólides	1	Técnico em Segurança do Trabalho - Offshore
+solides-931100	1	Sólides	0	Técnico em Segurança do Trabalho - Operacional
+gupy-6481723	1	Gupy	0	Técnico em Segurança do Trabalho - Palestrante
+solides-920829	1	Sólides	1	Técnico em Segurança do Trabalho - Petrolina
+gupy-12196001	1	Gupy	1	Técnico em Segurança do Trabalho - Piracicaba/SP
+solides-65489	1	Sólides	0	Técnico em Segurança do Trabalho - Porto Alegre
+catho-36556796	1	Catho	0	Técnico em Segurança do Trabalho - Pouso Alegre / MG
+solides-939818	1	Sólides	0	Técnico em Segurança do Trabalho - PRJ 10/03
+solides-813522	1	Sólides	0	Técnico em Segurança do Trabalho - Rótula Metalúrgica Ltda
+infojobs-12008558	1	InfoJobs	0	Técnico Em Segurança Do Trabalho - Santo André
+catho-38862168	1	Catho	0	Técnico em Segurança do Trabalho - Sapucaia do Sul
+catho-38002769	1	Catho	0	Técnico em Segurança do Trabalho - SCS
+solides-902955	1	Sólides	0	Técnico em Segurança do Trabalho - SE
+solides-TWI43ZaSN0	1	Sólides	0	TÉCNICO EM SEGURANÇA DO TRABALHO - SR
+solides-935523	1	Sólides	0	TÉCNICO EM SEGURANÇA DO TRABALHO - SUZANO
+gupy-12556690	1	Gupy	1	Técnico em Segurança do Trabalho - São Luís
+solides-941901	1	Sólides	1	Técnico em Segurança do Trabalho - Sênior
+solides-941624	1	Sólides	1	Técnico em Segurança do Trabalho - UAA - Nova Marilândia/MT
+infojobs-12143331	2	Catho/InfoJobs	0	TÉCNICO EM SEGURANÇA DO TRABALHO -JABOATÃO DOS GUARARAPES
+catho-38235924	1	Catho	0	Técnico em Segurança do Trabalho / Assistente de Higiene Ocupacional
+catho-38635399	1	Catho	0	Técnico em Segurança do Trabalho Campo Grande
+catho-38333361	1	Catho	0	Técnico em Segurança do Trabalho e Meio Ambiente
+gupy-12619584	1	Gupy	1	Técnico em Segurança do Trabalho e Meio Ambiente Pleno
+solides-585939	1	Sólides	1	Técnico em Segurança do Trabalho em Janaúba - MG.
+gupy-12141943	2	Catho/Gupy	1	TÉCNICO EM SEGURANÇA DO TRABALHO I
+gupy-12505174	1	Gupy	1	Técnico em Segurança do Trabalho I - Belo Oriente MG - Vaga também para PcD
+gupy-12495304	4	Catho/Gupy/InfoJobs	1	Técnico em Segurança do Trabalho II
+gupy-12699673	1	Gupy	1	Técnico em Segurança do Trabalho II | Grupo Autoglass
+gupy-12695224	1	Gupy	1	TÉCNICO EM SEGURANÇA DO TRABALHO III
+solides-940217	2	Sólides	0	Técnico em Segurança do Trabalho Jr
+gupy-12733948	1	Gupy	0	Técnico em Segurança do Trabalho JR (444311)
+gupy-12553835	1	Gupy	0	TÉCNICO EM SEGURANÇA DO TRABALHO JR. (ANÁPOLIS)
+gupy-12601653	1	Gupy	0	Técnico em Segurança do Trabalho Jr. – Guarulhos/SP
+infojobs-11925955	1	InfoJobs	0	Técnico Em Segurança Do Trabalho Junior (PJ)
+gupy-12690764	1	Gupy	1	TÉCNICO EM SEGURANÇA DO TRABALHO JUNIOR - SOROCABA
+catho-37016221	7	Catho	1	Técnico em Segurança do Trabalho Júnior
+solides-760843	1	Sólides	0	Técnico em Segurança do Trabalho no Grupo JAN - Água Mineral Imperatriz e Da Guarda (Santo Amaro da Imperatriz/SC)
+gupy-8482069	1	Gupy	1	Técnico em Segurança do Trabalho Palestrante - Palestras em Espanhol
+gupy-12418865	2	Gupy/Sólides	0	Técnico em Segurança do Trabalho Pl
+catho-37733556	10	Catho	1	Técnico em Segurança do Trabalho Pleno
+gupy-12489425	1	Gupy	1	Técnico em Segurança do Trabalho Pleno SS
+infojobs-12008755	2	Catho/InfoJobs	0	Técnico Em Segurança Do Trabalho Sr
+solides-941920	10	Catho/InfoJobs/Sólides	1	Técnico em Segurança do Trabalho Sênior
+solides-XCHOg9eMdq	1	Sólides	1	Técnico em Segurança do Trabalho | Brasa DF
+gupy-12563166	1	Gupy	1	Técnico em Segurança do Trabalho | Brasília
+solides-849596	1	Sólides	0	TÉCNICO EM SEGURANÇA DO TRABALHO | FAZENDA
+solides-920731	1	Sólides	1	Técnico em Segurança do Trabalho | Macapá
+solides-813904	1	Sólides	0	Técnico em segurança do Trabalho | Maringá | PR
+catho-38906472	1	Catho	0	Técnico em Segurança do Trabalho | Piraquara - PR
+catho-38973067	1	Catho	1	Técnico em Segurança do Trabalho | Salvador - BA
+infojobs-12151151	1	InfoJobs	0	Técnico Em Segurança Do Trabalho | Salvador – BA
+gupy-12748084	1	Gupy	1	Técnico em Segurança do Trabalho | SESMT| Hospital Santa Cruz
+infojobs-11818029	1	InfoJobs	0	Técnico Em Segurança Do Trabalho | São Bernardo Dos Campos/SP
+infojobs-11884666	1	InfoJobs	0	Técnico Em Segurança Do Trabalho – Rodovia / CAMPO GRANDE
+solides-799854	1	Sólides	0	Técnico em Segurança do Trabalho, presencial em Lassance Minas Gerais
+infojobs-12066937	1	InfoJobs	0	Técnico Em Segurança Do Trabalho, Qualidade E SGI
+gupy-11709461	1	Gupy	0	Técnico em Segurança do Trabalho- Campo Novo do Parecis MT
+infojobs-11899717	1	InfoJobs	0	Técnico Em Segurança Do Trabalho- Palmeirante -TO
+solides-817243	1	Sólides	0	Técnico em Segurança do Trabalho- Posto de Combustível
+solides-114597	1	Sólides	0	Técnico em segurança e do trabalho - ARCOS
+solides-941803	1	Sólides	0	TÉCNICO EM SEGURANÇA E MEDICINA DO TRABALHO - SESMT (241/2026)
+solides-940141	2	Sólides	0	Técnico em Segurança Eletronica
+solides-6534	16	Catho/InfoJobs/Sólides	0	TÉCNICO EM SEGURANÇA ELETRÔNICA
+infojobs-11934254	2	Catho/InfoJobs	0	TÉCNICO EM SEGURANÇA ELETRÔNICA - ATUAR EXTERNO
+catho-38339729	1	Catho	3	Técnico em Segurança Eletrônica - Pleno
+infojobs-12076645	1	InfoJobs	0	Técnico Em Segurança Eletrônica E Controle De Acesso
+gupy-12764108	1	Gupy	1	Técnico em segurança eletrônica e rede
+infojobs-12103703	1	InfoJobs	0	Técnico Em Segurança Eletrônica – CFTV, Alarmes E Controle De Acesso
+solides-917219	1	Sólides	0	Técnico em Segurança Jr
+solides-924151	6	Catho/Sólides	1	TÉCNICO EM SEGURANÇA NO TRABALHO
+catho-37954787	1	Catho	1	Técnico em Segurança no Trabalho - Envios [telefone]
+gupy-12703956	1	Gupy	1	Técnico em Segurança no Trabalho - TST (temporário)
+solides-782614	1	Sólides	1	TÉCNICO EM SEGURANÇA TRABALHO
+solides-930824	1	Sólides	1	TÉCNICO EM SEGURANÇA | TERESINA-PI
+infojobs-11944103	1	InfoJobs	0	Técnico Em Sistema Elétrico De Campo Senior
+gupy-12767446	1	Gupy	0	TÉCNICO EM SISTEMAS AUDIOVISUAIS
+solides-778735	1	Sólides	0	Técnico em sistemas de Segurança - eletrônica/elétrica/cftv
+infojobs-12128328	2	Catho/InfoJobs	0	Técnico Em Sistemas De Segurança Eletrônica
+infojobs-11955935	1	InfoJobs	0	Técnico Em Telecom E Segurança Eletrônica
+solides-924746	1	Sólides	1	Técnico Especialista de Manutenção Elétrica / Automação
+solides-853288	1	Sólides	0	Técnico Externo de Infraestrutura TELECOM - Tijucas/SC
+solides-921662	1	Sólides	0	Técnico Externo de Redes
+gupy-12776877	1	Gupy	0	TÉCNICO FARMACIA - PROGRAMAS
+gupy-12433960	1	Gupy	3	Técnico Field Júnior | Atendimento Field SP - Motofield | São Paulo
+catho-37931584	1	Catho	0	Técnico Instalador (AUTOMAÇÃO RESIDENCIAL)- para Bombinhas SC
+catho-37792078	2	Catho	0	TÉCNICO INSTALADOR CFTV, REDES E EQUIPAMENTOS DE SOM
+infojobs-11598056	1	InfoJobs	0	Técnico Instalador De Segurança Eletrônica - CFTV, Controle De Acesso, Portões Eletrônicos E Redes
+infojobs-11883624	1	InfoJobs	0	Técnico Instalador De Segurança Eletrônica – Controle De Acesso, CFTV E Redes - Instalador
+infojobs-12051257	1	InfoJobs	0	TÉCNICO INSTALADOR DE SISTEMAS DE SEGURANÇA ELETRÔNICA
+infojobs-12091286	1	InfoJobs	0	Técnico Instalador E Reparador De Redes - Em Cachoeiro De Itapemirim ES/ Italva / Cardoso Moreira RJ
+solides-899941	1	Sólides	0	Técnico Instalador e Reparador de Redes II
+catho-35780854	1	Catho	0	Técnico Instalador em Segurança Eletrônica
+solides-661213	1	Sólides	1	Técnico Instalador Link Web
+gupy-11558001	1	Gupy	0	Técnico Instalador Sênior de CFTV e Segurança Eletrônica | São Paulo
+infojobs-12082684	1	InfoJobs	0	TÉCNICO INSTALADOR – ELÉTRICA / AUTOMAÇÃO / SEGURANÇA ELETRÔNICA
+solides-701316	1	Sólides	0	Técnico Instalador/Reparador de Redes
+catho-37787560	1	Catho	0	técnico instalações - Automação
+infojobs-12133432	1	InfoJobs	0	Técnico Júnior Em Sistemas De CFTV E Controle De Acesso
+gupy-12704195	1	Gupy	3	Técnico Manutenção em CFTV
+catho-38028564	1	Catho	0	Técnico multiskill rede externa
+solides-818705	1	Sólides	0	TÉCNICO PESQUISA E DESENVOLVIMENTO
+catho-38540028	1	Catho	1	Técnico Pleno em Manutenção de Máquina (Vending Machines)
+infojobs-12073739	1	InfoJobs	0	TÉCNICO REDE - Bauru - SP
+infojobs-12073819	1	InfoJobs	0	TÉCNICO REDE - BOTUCATU - SP
+solides-924818	1	Sólides	0	TÉCNICO SEGURANCA DO TRABALHO - BELÉM/PA -
+gupy-12413275	1	Gupy	0	Técnico Segurança de Trabalho
+gupy-12766361	166	Catho/Gupy/InfoJobs/Sólides	1	Técnico Segurança do Trabalho
+gupy-12692253	1	Gupy	1	Técnico Segurança do Trabalho (São Miguel do Oeste/SC)- Seara
+catho-38089561	1	Catho	0	Técnico Segurança do Trabalho (Trecho)
+gupy-12713740	1	Gupy	1	Técnico Segurança do Trabalho - COJ
+gupy-12762944	1	Gupy	1	Técnico Segurança do Trabalho - Dourados/MS - Seara
+gupy-12373665	1	Gupy	0	Técnico Segurança do Trabalho - Franca/SP
+gupy-12711557	1	Gupy	0	Técnico Segurança Do Trabalho - Goiânia/GO
+infojobs-12131428	1	InfoJobs	0	Técnico Segurança Do Trabalho - Passa Quatro/MG
+infojobs-12118198	1	InfoJobs	0	Técnico Segurança Do Trabalho - PJ
+solides-857947	1	Sólides	1	Técnico Segurança do Trabalho - Santa Bárbara - (Cópia)
+solides-QbjvZghHWl	3	Catho/Sólides	1	Técnico Segurança do Trabalho I
+infojobs-12075364	1	InfoJobs	0	Técnico Segurança Do Trabalho I - RP 20466
+infojobs-12141584	1	InfoJobs	0	Técnico Segurança Do Trabalho I - RP 20696
+catho-38650749	1	Catho	1	Técnico Segurança do Trabalho I RP 20466
+catho-38937180	1	Catho	0	Técnico Segurança do Trabalho I RP 20696
+catho-37915648	1	Catho	0	Técnico Segurança do Trabalho II
+gupy-12457145	4	Catho/Gupy/InfoJobs	0	Técnico Segurança do Trabalho Jr
+infojobs-12004497	2	Catho/InfoJobs	0	Técnico Segurança Do Trabalho Jr.
+gupy-12479138	1	Gupy	1	Técnico Segurança do Trabalho Jr| Itapevi
+catho-38947266	1	Catho	1	Técnico Segurança do Trabalho Júnior
+catho-38902991	1	Catho	1	Técnico Segurança do Trabalho Passa Quatro/MG
+gupy-12574323	5	Catho/Gupy/InfoJobs	1	Técnico Segurança do Trabalho Pl
+gupy-12757078	1	Gupy	1	TÉCNICO SEGURANÇA DO TRABALHO PLENO - GUARULHOS
+gupy-11976175	1	Gupy	1	Técnico Segurança do Trabalho Sr
+infojobs-12129146	2	Catho/InfoJobs	0	Técnico Segurança Do Trabalho SR - PCD
+gupy-12765021	1	Gupy	0	Técnico Segurança do Trabalho – Offshore | Temporário
+infojobs-11960705	2	Catho/InfoJobs	0	Técnico Segurança Do Trabalho- Unidade Salto- SP
+gupy-12688214	1	Gupy	0	Técnico Segurança dos Alimentos
+infojobs-11905600	7	Catho/InfoJobs	0	Técnico Segurança Eletrônica
+infojobs-12136682	2	Catho/InfoJobs	0	TÉCNICO SEGURANÇA ELETRÔNICA - NIVEL I
+solides-895550	1	Sólides	0	TÉCNICO SEGURANÇA NO TRABALHO
+infojobs-11970385	2	Catho/InfoJobs	0	TÉCNICO SEGURANÇA NO TRABALHO - OBRAS - INTERLAGOS
+solides-830656	1	Sólides	1	Técnico Segurança no Trabalho(Externo)
+solides-924191	1	Sólides	1	Técnico Segurança no Trabalho(Interno)
+catho-38930014	1	Catho	1	Técnico Segurança Senior
+catho-38933294	1	Catho	0	Técnico Segurança Senior Volante
+gupy-12731648	9	Catho/Gupy/InfoJobs/Sólides	1	Técnico Segurança Trabalho
+gupy-12521838	1	Gupy	1	TÉCNICO SEGURANÇA TRABALHO I - JOINVILE
+catho-38899829	1	Catho	0	técnico SEGURANÇA TRABALHO INTERMITENTE
+gupy-12721681	1	Gupy	0	TÉCNICO SEGURANÇA TRABALHO JÚNIOR - ANTÔNIO CARLOS/MG
+catho-38733215	1	Catho	1	Técnico Segurança Trabalho Pleno
+gupy-12664198	1	Gupy	0	Técnico Segurança Trabalho Sr.
+gupy-12634625	1	Gupy	0	Técnico Serviço Ao Cliente REDE - Porto Alegre /RS
+infojobs-11941817	1	InfoJobs	0	Técnico Sistema Elétrico Campo Jr
+infojobs-11951808	1	InfoJobs	0	Técnico Sistema Elétrico Campo Júnior
+infojobs-11851855	1	InfoJobs	0	Técnico Sistema Elétrico Pleno Campo
+catho-38641478	1	Catho	1	Técnico Sistema Elétrico Sênior
+catho-38011813	1	Catho	0	Técnico Sistema Segurança Eletrônico - Técnico Portaria
+solides-870532	1	Sólides	0	Técnico SSMA (Saúde, Segurança e Meio Ambiente)
+catho-37790609	1	Catho	0	TÉCNICO SUPORTE AUTOMAÇÃO INDUSTRIAL (BF) JOINVILLE
+gupy-12622624	1	Gupy	0	Técnico Vistoriador De Redes - Telecom - Cuiabá MT
+gupy-12160621	1	Gupy	0	Técnico Vistoriador De Redes- Telecom- Novo Hamburgo RS 🚀💙
+gupy-12771112	1	Gupy	0	Técnico | Técnica de Telecomunicações e Redes Pleno
+gupy-12771271	1	Gupy	1	Técnico | Técnica de Telecomunicações e Redes Sênior
+gupy-12707477	1	Gupy	0	TÉCNICO(A) AUTOMAÇÃO VIVEIRO
+gupy-12519925	22	Gupy	0	Técnico(a) de Automação
+gupy-12700478	1	Gupy	0	Técnico(a) de Automação Industrial I - São José da Lapa (MG)
+catho-38856409	1	Catho	0	Técnico(a) de Enfermagem - Coleta, Vacinação e Teste do Pezinho
+catho-38856419	1	Catho	1	Técnico(a) de Enfermagem - Coleta, Vacinação e Teste do Pezinho Méier/R
+gupy-10967781	1	Gupy	0	Técnico(a) de Enfermagem - UI - Vaga Exclusiva PCD
+infojobs-12123200	1	InfoJobs	0	Técnico(A) De Enfermagem – Coleta, Vacinação E Teste Do Pezinho
+infojobs-12123208	1	InfoJobs	0	Técnico(A) De Enfermagem – Coleta, Vacinação E Teste Do Pezinho | Méier/R
+gupy-12557929	3	Gupy	0	Técnico(a) de Manutenção de Automação
+gupy-12562347	1	Gupy	1	Técnico(a) de Operação do Sistema I
+gupy-12734317	1	Gupy	1	Técnico(a) de Segurança - Ponta Grossa/PR
+solides-789011	1	Sólides	1	Técnico(a) de Segurança de do Trabalho
+gupy-11168113	51	Catho/Gupy/InfoJobs/Sólides	1	Técnico(a) de Segurança do Trabalho
+catho-37789698	1	Catho	0	TÉCNICO(A) DE SEGURANÇA DO TRABALHO #1310
+gupy-12031771	1	Gupy	0	Técnico(a) de Segurança do Trabalho (O&M) - Nova Alvorada do Sul/MS
+gupy-12466534	1	Gupy	0	Técnico(a) de Segurança do Trabalho (São Paulo/SP)
+gupy-12643397	1	Gupy	0	Técnico(a) de Segurança do Trabalho (Temporária)
+solides-920321	1	Sólides	0	Técnico(a) de Segurança do Trabalho - AL | Mood
+solides-909947	1	Sólides	0	Técnico(a) de Segurança do Trabalho - BA | Moura Dubeux
+solides-934597	1	Sólides	0	Técnico(a) de Segurança do Trabalho - CE | MDNE
+infojobs-11943367	2	Catho/InfoJobs	0	Técnico(A) De Segurança Do Trabalho - CIC
+infojobs-11986475	2	Catho/InfoJobs	0	Técnico(A) De Segurança Do Trabalho - Cristo Rei
+infojobs-12122540	1	InfoJobs	0	TÉCNICO(A) DE SEGURANÇA DO TRABALHO - Ferraz De Vasconcelos - SP
+solides-851593	1	Sólides	1	Técnico(a) de Segurança do Trabalho - Ferraz Vasconcelos
+gupy-11195974	1	Gupy	0	Técnico(a) de Segurança do Trabalho - Garanhuns-PE
+catho-38923146	1	Catho	1	Técnico(a) de Segurança do Trabalho - Garuva/SC
+gupy-12549356	1	Gupy	1	Técnico(a) de Segurança do Trabalho - Goiânia/GO
+gupy-12679085	1	Gupy	1	Técnico(a) de Segurança do Trabalho - Guarulhos
+solides-dyxkS3VAcQ	1	Sólides	1	Técnico(a) de Segurança do trabalho - Júnior
+gupy-12028015	1	Gupy	1	Técnico(a) de Segurança do Trabalho - Obra Jardim das Oliveiras
+solides-937674	1	Sólides	1	Técnico(a) de Segurança do Trabalho - Pleno
+gupy-12716063	1	Gupy	0	TÉCNICO(A) DE SEGURANÇA DO TRABALHO - RIO GRANDE/RS
+gupy-12615283	1	Gupy	1	Técnico(a) de Segurança do Trabalho - Temporário (SÃO MANUEL)
+gupy-12690650	1	Gupy	1	Técnico(a) de Segurança do Trabalho - Temporário(a)
+gupy-12557843	1	Gupy	1	Técnico(a) de Segurança do Trabalho - Treze Tílias/SC
+gupy-11972451	2	Gupy/Sólides	1	Técnico(a) de Segurança do Trabalho - Uberlândia
+gupy-12622344	1	Gupy	1	Técnico(a) de Segurança do Trabalho - Água Boa/MT
+catho-38851495	1	Catho	1	Técnico(a) de segurança do trabalho ferraz de vasconcelos sp
+catho-38672311	2	Catho	0	Técnico(a) de Segurança do Trabalho Hospital Mater Dei Nova Lima
+catho-38827244	1	Catho	0	Técnico(a) de Segurança do Trabalho Hospital Mater Dei Santo Agostinho
+gupy-12720123	2	Gupy	1	Técnico(a) de Segurança do Trabalho I
+gupy-4559521	1	Gupy	0	Técnico(a) de Segurança do Trabalho I (Banco de Talentos)
+gupy-11523657	1	Gupy	1	Técnico(a) de Segurança do Trabalho I (Sinop-MT)
+gupy-12561730	1	Gupy	1	Técnico(a) de Segurança do Trabalho I | Randon Caxias - Unidade Caxias do Sul/RS (Turno 1)
+gupy-12669576	2	Gupy	2	TÉCNICO(A) DE SEGURANÇA DO TRABALHO II
+gupy-12733465	1	Gupy	1	Técnico(a) de Segurança do Trabalho II - Castertech Schroeder/SC (Turno 2)
+gupy-12392807	1	Gupy	0	Técnico(a) de Segurança do Trabalho III - Regional Vó Luzia
+gupy-12618587	4	Catho/Gupy/InfoJobs	1	Técnico(a) de Segurança do Trabalho Jr
+infojobs-12135913	2	Catho/InfoJobs	0	Técnico(A) De Segurança Do Trabalho Jr - São Caetano Do Sul
+infojobs-12149071	1	InfoJobs	0	TÉCNICO(A) DE SEGURANÇA DO TRABALHO JÚNIOR
+gupy-11937728	1	Gupy	1	Técnico(a) de Segurança do Trabalho Júnior| Vaga Confidencial
+infojobs-12141198	2	Catho/InfoJobs	0	Técnico(A) De Segurança Do Trabalho Operacional
+gupy-12659858	1	Gupy	0	Técnico(a) de Segurança do Trabalho PL
+gupy-11338227	6	Catho/Gupy/InfoJobs/Sólides	1	Técnico(a) de Segurança do Trabalho Pleno
+gupy-12767194	1	Gupy	1	Técnico(a) de Segurança do Trabalho Pleno - Goiânia/GO
+gupy-10697239	1	Gupy	0	Técnico(a) de Segurança do Trabalho Sênior
+gupy-12443055	1	Gupy	0	Técnico(a) de Segurança do Trabalho Sênior | Vaga Confidencial
+gupy-12493852	1	Gupy	1	Técnico(a) de Segurança do Trabalho | Arapiraca - AL
+infojobs-12054345	4	Catho/InfoJobs	0	Técnico(A) De Segurança Do Trabalho | ATACADÃO
+solides-IMLUovP6HH	1	Sólides	0	Técnico(a) de Segurança do Trabalho | Banco de Talentos
+gupy-12737041	1	Gupy	0	Técnico(a) de segurança do trabalho | Campina Grande-PB
+gupy-12669569	1	Gupy	0	Técnico(a) de Segurança do Trabalho | Cremer | Blumenau/SC - Vaga Afirmativa PCD
+gupy-12698480	1	Gupy	1	Técnico(a) de Segurança do Trabalho | Hospital Aeroporto
+gupy-11605936	1	Gupy	0	Técnico(a) de Segurança do Trabalho | Hospital Cardio Pulmonar
+gupy-11613595	1	Gupy	0	Técnico(a) de Segurança do Trabalho | Hospital Memorial
+gupy-12776680	1	Gupy	1	Técnico(a) de Segurança do Trabalho | Paulínia/SP
+gupy-11746413	1	Gupy	0	Técnico(a) de Segurança do Trabalho | Regional Pernambuco
+gupy-12746208	1	Gupy	1	Técnico(a) de Segurança do Trabalho | Temporário
+infojobs-12137283	1	InfoJobs	0	Técnico(A) De Segurança Do Trabalho – Garuva/SC
+infojobs-12112678	2	Catho/InfoJobs	1	Técnico(A) De Segurança E Meio Ambiente
+catho-38521896	1	Catho	0	Técnico(a) de Segurança no Trabalho
+gupy-12716905	1	Gupy	0	Técnico(a) de Segurança no Trabalho - Maceió/AL
+solides-838520	1	Sólides	0	Técnico(a) em Proteção de Sistemas Elétricos de Potência
+gupy-12745359	10	Catho/Gupy/InfoJobs/Sólides	1	Técnico(a) em Segurança do Trabalho
+solides-ObGYG2GSGS	1	Sólides	0	TÉCNICO(A) EM SEGURANÇA DO TRABALHO (CAMPO) - PL
+solides-hWbJZ3p9Zw	1	Sólides	1	TÉCNICO(A) EM SEGURANÇA DO TRABALHO (OBRAS)
+solides-Anj1bUVmtu	1	Sólides	1	TÉCNICO(A) EM SEGURANÇA DO TRABALHO (OBRAS) - PL
+solides-R5YE5mTfAl	2	Sólides	1	TÉCNICO(A) EM SEGURANÇA DO TRABALHO (OBRAS) - PL / SR
+solides-DEyfpANprP	2	Sólides	1	TÉCNICO(A) EM SEGURANÇA DO TRABALHO (PROJETOS) - PL/SR
+solides-WV8j1uLIH6	1	Sólides	1	TÉCNICO(A) EM SEGURANÇA DO TRABALHO - 004/2026 (CADASTRO DE RESERVA)
+solides-822129	1	Sólides	1	Técnico(a) em Segurança do Trabalho - Itapecerica da Serra
+solides-zx2bGMsWO6	1	Sólides	0	TÉCNICO(A) EM SEGURANÇA DO TRABALHO - JR/PL
+solides-822133	1	Sólides	1	Técnico(a) em Segurança do Trabalho - Obra Baixo Rio Jacu em Itaqueri
+solides-924622	1	Sólides	1	Técnico(a) em Segurança do Trabalho - Pelotas/RS
+solides-ppOpqjV7nd	5	Sólides	0	TÉCNICO(A) EM SEGURANÇA DO TRABALHO - PL
+gupy-12490409	1	Gupy	1	Técnico(a) em Segurança do Trabalho - Santa Casa BH -12x36 Noturno
+solides-1lgT5QCbGX	1	Sólides	0	TÉCNICO(A) EM SEGURANÇA DO TRABALHO - SR
+solides-934320	1	Sólides	0	Técnico(a) em Segurança do Trabalho - TELECOM
+gupy-11939258	1	Gupy	0	Técnico(a) em Segurança do Trabalho - Temporário
+gupy-12767925	1	Gupy	1	Técnico(a) em Segurança do Trabalho - Três Lagoas - MS
+gupy-12688556	1	Gupy	1	Técnico(a) em Segurança do Trabalho - Vinhedo/SP
+gupy-12666476	1	Gupy	1	Técnico(a) em Segurança do Trabalho II - Yplastic
+gupy-12546966	1	Gupy	1	Técnico(a) em Segurança do Trabalho Pleno
+gupy-12683847	1	Gupy	1	Técnico(a) em Segurança do Trabalho Sênior
+gupy-12674802	1	Gupy	1	Técnico(a) em Segurança do Trabalho | Afya Centro Universitário de Teresina
+solides-930796	1	Sólides	0	Técnico(a) em Segurança do Trabalho – Mineração (em Minas Gerais)
+gupy-12633896	1	Gupy	0	Técnico(a) Operações e Análise de Produtos Jr
+gupy-12448368	1	Gupy	1	Técnico(a) Rede Fixa Torre I
+gupy-12542030	6	Catho/Gupy/InfoJobs/Sólides	1	Técnico(a) Segurança do Trabalho
+infojobs-11970009	1	InfoJobs	0	Técnico(A) Segurança Do Trabalho - Antônio Carlos/SC
+gupy-12181887	1	Gupy	1	Técnico(a) Segurança do Trabalho 200h - Assistencial
+infojobs-12059112	1	InfoJobs	0	Técnico(A) Segurança Do Trabalho 3T - Armazém FEMSA
+catho-38551979	1	Catho	0	Técnico(a) segurança do trabalho 3t armazém femsa
+catho-38204124	1	Catho	0	Técnico(a) Segurança do Trabalho Antônio Carlos/SC
+gupy-12590363	1	Gupy	1	Técnico(a) Segurança do Trabalho Pleno - Temporário
+infojobs-12151182	2	Catho/InfoJobs	1	Técnico(A) Segurança Meio Ambiente
+gupy-12705653	1	Gupy	1	TÉCNICO(A) SEGURANÇA TRABALHO I
+infojobs-12028580	2	Catho/InfoJobs	1	Técnico(A) Segurança Trabalho Sr.
+gupy-12776187	1	Gupy	0	Técnico(a) Sistema Embalagens Júnior | Itapetinga/BA
+infojobs-11912390	1	InfoJobs	0	TÉCNICOS DE REDES - BANCO DE TALENTOS
+infojobs-11859443	2	Catho/InfoJobs	1	TÉCNICOS DE SUPORTE ÀS ELEIÇÕES INFORMATIZADAS (Temporário)
+solides-379240	1	Sólides	0	Ténico em Segurança do Trabalho
+catho-37811638	1	Catho	1	Vaga - Especialista em Desenvolvimento de Destinos Turísticos
+catho-37810317	1	Catho	0	VAGA - PROGRAMADOR E OPERADOR DE CENTRO DE USINAGEM CNC
+gupy-12697452	1	Gupy	1	Vaga - Supervisor de Atendimento e Relacionamento - Educação Básica | Claretiano - Rede de Educação
+solides-926982	1	Sólides	1	Vaga - Técnico de Segurança do Trabalho - Rio de Janeiro
+solides-911555	1	Sólides	0	VAGA - VENDEDOR DE SOFTWARE/HARDWARE E ITENS
+catho-38740645	1	Catho	0	Vaga 100 home office - produtos digitais
+infojobs-12097698	1	InfoJobs	0	VAGA 100% HOME OFFICE — Produtos Digitais
+solides-568110	1	Sólides	0	vaga 20/02 - outro teste
+infojobs-12119900	2	Catho/InfoJobs	0	VAGA ABERTA | Suporte Pós Vendas
+catho-37691998	1	Catho	0	Vaga Afirmativa para Mulheres | Assistente Comercial B2B | Tecnologia | São Paulo
+gupy-12582313	1	Gupy	0	Vaga afirmativa para PCD - Especialista Relacionamento Cliente I - SAC/Suporte Técnico (Telefonia) Possibilidade HO após 90 dias - Unidade São Caetano
+solides-39438	1	Sólides	1	Vaga Atendimento ao Cliente / Processamento de Dados
+catho-38464541	1	Catho	0	Vaga bilíngue suporte vila prudente sem experiência.
+infojobs-12031529	1	InfoJobs	0	VAGA BILÍNGUE | SUPORTE| VILA PRUDENTE - SEM EXPERIÊNCIA.
+infojobs-12035205	2	Catho/InfoJobs	1	VAGA DE ASSISTENTE DE MESA OPERACIONAL COM EXPERIENCIA EM SEGURANÇA PARA TRABALHAR EM BARUERI
+infojobs-12022031	2	Catho/InfoJobs	0	VAGA DE ASSISTENTE OU SUPERVISOR DE MESA( EM SEGURANÇA)SEGURANÇA) PARA TRABALHAR EM BARUERI!!
+infojobs-12014900	2	Catho/InfoJobs	1	VAGA DE COORDENADOR FINANCEIRO DO SEXO MASCULINO PARA TRABALHAR EM EMPRESA DE SEGURANÇA EM BARUERI
+infojobs-12096703	2	Catho/InfoJobs	0	VAGA DE COORDENADOR OPERACIONAL EM SEGURANÇA PARA TRABALHAR EM BARUERI(SÓ DO SEXO MASCULINO)
+catho-38404892	1	Catho	0	VAGA DE EMPREGO | ATENDIMENTO SUPORTE AO CLIENTE| SAC
+catho-38701212	1	Catho	0	Vaga de Estágio - Lives e Conteúdo para Redes Sociais
+catho-37917764	1	Catho	0	VAGA DE ESTÁGIO - MARKETING DIGITAL
+infojobs-11941424	1	InfoJobs	0	Vaga De Estágio - Redes Sociais E Conteúdo Audiovisual
+catho-38916834	1	Catho	1	VAGA DE ESTÁGIO Comercial e Marketing Digital
+catho-37685189	1	Catho	1	Vaga de Estágio em Direito: Contencioso Regulatório, Digital e Consumidor
+catho-38203965	1	Catho	0	Vaga de estágio Manutenção Técnica e Vending Machines
+infojobs-11259231	1	InfoJobs	1	VAGA DE EXECUTIVOS DE VENDAS(SEGURANÇA E FACILITIES)
+catho-38367736	1	Catho	0	vaga de fluxo digital para estudante de odontologia
+catho-38138746	1	Catho	0	Vaga de supervisor operacional de mesa para trabalhar na empresa de segurança em barueri
+solides-38597	1	Sólides	0	Vaga de Suporte - Teste de utilização
+solides-129128	1	Sólides	0	Vaga de teste
+infojobs-11939969	2	Catho/InfoJobs	0	VAGA DE VENDEDOR FACILITIES DE SEGURANÇA PARA REGIÃO DE BARUERI
+infojobs-12035215	2	Catho/InfoJobs	0	VAGA DE/// SUPERVISOR OPERACIONAL DE SEGURANÇA PARA REGIÃO DE BARUERI/////
+catho-38444357	2	Catho	0	Vaga em osasco: suporte receptivo osasco
+gupy-12622345	1	Gupy	1	Vaga Exclusiva PCD- Assistente Administrativo De Operações De Rede- Cuiabá MT 🚀♾️🌈
+catho-38851246	1	Catho	0	Vaga na área Comercial | Startup de Tecnologia - Educação
+solides-789628	1	Sólides	1	Vaga nova teste
+solides-480494	1	Sólides	0	VAGA PARA FINALIDADE DE TESTE - NÃO SE CANDIDATAR.
+solides-818224	1	Sólides	0	Vaga para Técnico em Segurança do Trabalho
+solides-714448	1	Sólides	1	Vaga para Web Designer Agência de Marketing
+catho-38423940	1	Catho	0	VAGA PRESENCIAL | ATENDIMENTO AO CLIENTE (SAC) | IMOBILIÁRIA DIGITAL |VAGA TAMBÉM DESTINADA A PCD
+catho-38423968	1	Catho	0	VAGA PRESENCIAL | ESPECIALISTA EM ATENDIMENTO - IMOBILIÁRIA DIGITAL| VAGA TAMBÉM DESTINADA A PCD
+solides-437447	2	Sólides	0	Vaga sem workflow teste lentidão I
+solides-437467	1	Sólides	0	Vaga sem workflow teste lentidão II
+solides-437556	1	Sólides	0	Vaga sem workflow teste lentidão III
+solides-437559	1	Sólides	0	Vaga sem workflow teste lentidão IV
+solides-776585	1	Sólides	0	VAGA SUPORTE DE IMPLANTAÇÃO / CHANGE MANAGEMENT - PLENO
+gupy-12690479	10	Catho/Gupy/InfoJobs/Sólides	1	VAGA TESTE
+gupy-12696997	1	Gupy	0	Vaga teste - AFD
+gupy-12697047	1	Gupy	0	Vaga Teste - OSD
+gupy-12705448	1	Gupy	0	Vaga teste - qualificação
+gupy-12697161	1	Gupy	0	Vaga teste - simulação final
+solides-134170	1	Sólides	0	Vaga teste da Mariana
+gupy-12693813	1	Gupy	0	Vaga teste Digitação
+gupy-12774051	1	Gupy	0	Vaga teste Nai
+solides-704499	1	Sólides	1	Vaga teste para Analista de RH Teste
+solides-705042	1	Sólides	1	Vaga teste para Analista de RH Teste - (Cópia)
+catho-38654431	1	Catho	1	VAGA VOLUNTÁRIA NA PRODUTORA - SUPERVISÃO
+solides-794837	1	Sólides	0	Vaga whats - Teste (19/02)
+infojobs-11967116	1	InfoJobs	0	VAGA | ANALISTA DE PROSPECÇÃO | BDR | TECNOLOGIA
+solides-934065	1	Sólides	1	Vaga: Jovem Aprendiz (Desenvolvimento de Produto)
+infojobs-11746597	1	InfoJobs	0	VAGA: OPERADOR(A) DE CALL CENTER ATIVO E RECEPTIVO – VENDAS - Produtos Naturais Seg A Sexta
+infojobs-12098317	2	Catho/InfoJobs	0	VAGA: Produtor(A) De Seguros | Butantã
+catho-38218020	1	Catho	0	Vaga: SDR e Vendas - Widya Digital (PJ, Híbrido)
+gupy-12530736	1	Gupy	1	VAGA: TÉCNICO(A) EM SEGURANÇA DO TRABALHO/ HOTEIS E PARQUES
+catho-38150807	1	Catho	0	Vagas Controlador(a) de Acesso e Segurança
+catho-37750107	1	Catho	1	VAGAS PARA INAUGURAÇÃO - REDE DE SUPERMERCADO PREMIUM - REAL PARQUE
+infojobs-12047118	1	InfoJobs	0	VAGAS PCD CAMPSEG: VIGILANTE - OPERADOR DE MONITORAMENTO - INSPETOR DE SEGURANÇA
+catho-38533942	1	Catho	0	Vagas pcd campseg: vigilante operador de monitoramento inspetor de segurança
+catho-38533939	1	Catho	0	Vagas pcd graber: vigilante operador de monitoramento inspetor de segurança
+catho-38533933	1	Catho	0	Vagas pcd: vigilante operador de monitoramento inspetor de segurança
+solides-934498	1	Sólides	0	Vagas | Educação – Rede Salvatoriana
+infojobs-12128175	2	Catho/InfoJobs	0	Vagon - Teste
+catho-38831476	1	Catho	0	VALE S.A. - Pesquisador em Modelagem, Simulação e Sistemas Eletromagnéticos e de Alta Tensão
+infojobs-12113386	1	InfoJobs	0	VALE S.A. – Pesquisador Em Modelagem, Simulação E Sistemas Eletromagnéticos E De Alta Tensão
+solides-912728	2	Sólides	1	VB | Técnico de Segurança do Trabalho
+infojobs-11980908	1	InfoJobs	0	VENDA PRODUTOS QUE VALORIZAM SUA CARREIRA
+infojobs-12032613	3	Catho/InfoJobs	0	Vendas - Produtos Financeiros - Receptivo
+catho-38098060	1	Catho	0	Vendas Automação Industrial
+infojobs-12024943	2	Catho/InfoJobs	0	VENDAS DE PRODUTOS ESTUDANTIS - 5X2 - SEGUNDA A SEXTA
+catho-38123035	1	Catho	0	VENDAS DE PRODUTOS FINANCEIROS - Operador de Relacionamento Jr
+solides-373966	1	Sólides	0	Vendedor (a) de loja - Pipe Content House - Vestuário/Moda- São Paulo - SP - LAPI
+solides-893125	1	Sólides	0	Vendedor (a) de Produtos de Cosméticos
+solides-803367	1	Sólides	0	Vendedor (a) de Sistemas- R260303- Banco de Talentos
+solides-jPLZwRi4j1	1	Sólides	0	Vendedor (a) Digital de Motos
+infojobs-12116000	2	InfoJobs	0	Vendedor (A) Interno - Informática (Tatuapé)
+solides-3znQddgQnl	1	Sólides	0	VENDEDOR (A) VOLANTE DE REDE
+solides-766471	1	Sólides	0	Vendedor (SDR + Closer) Aceleravix Agência de Marketing Digital
+infojobs-11974433	1	InfoJobs	0	Vendedor - Area Produtos Para Laboratorio
+infojobs-11624092	1	InfoJobs	0	Vendedor - Balcão De Teste E Vendas Dentro Da Magazine Luiza
+infojobs-12034776	1	InfoJobs	0	Vendedor - Balcão De Testes E Vendas Dentro Do Magazine Luiza
+infojobs-11682783	3	InfoJobs	0	Vendedor - Balcão De Vendas E Teste Dentro Da Magazine Luiza
+infojobs-12021875	1	InfoJobs	0	Vendedor - De Informatica
+infojobs-11529989	1	InfoJobs	0	Vendedor - DE PRODUTOS MÉDICOS E HOSPITALAR
+solides-863483	1	Sólides	1	Vendedor - Empresa de softwares
+catho-38853862	1	Catho	0	Vendedor - Estética e Produtos Hospitalares
+infojobs-11989287	1	InfoJobs	0	VENDEDOR - LOJA DE TECNOLOGIA - FLORIANÓPOLIS (ESTREITO)
+infojobs-12137481	1	InfoJobs	0	VENDEDOR - LOJA DE TECNOLOGIA CURITIBA SHOPPING PALLADIUM
+infojobs-12132138	1	InfoJobs	0	VENDEDOR - LOJA DE TECNOLOGIA FLORIANÓPOLIS (BAIRRO COSTEIRA)
+infojobs-12003531	1	InfoJobs	0	VENDEDOR - LOJA DE TECNOLOGIA SÃO JOSÉ (BAIRRO AREIAS)
+solides-933961	1	Sólides	0	Vendedor - Mercado Digital (Anel Rodoviario)
+catho-38167274	1	Catho	0	Vendedor - Oferecemos * Regime de trabalho PJ - Sem Fixo * Bonificações por metas, até 3% de comissão * Treinamento e desenvolvimento profissional * Plano de carreira * Ambiente de trabalho dinâmico
+catho-38508389	1	Catho	0	Vendedor - Produtos de Tecnologia
+solides-73327	1	Sólides	0	Vendedor - Produtos Hospitalares
+catho-38834805	1	Catho	0	Vendedor - Produtos Hospitalares (com experiencia)
+infojobs-11969919	1	InfoJobs	0	Vendedor - Saúde Ocupacional E Segurança Do Trabalho
+solides-927722	3	Sólides	0	Vendedor - Segurança Eletrônica
+infojobs-11122945	1	InfoJobs	0	Vendedor - Software De Segurança Da Informação
+infojobs-11940553	1	InfoJobs	0	Vendedor - Técnico (Produtos Navais)
+solides-783541	1	Sólides	1	Vendedor / Closer de Infoprodutos
+solides-930982	1	Sólides	0	Vendedor a pronta-entrega - produtos Mondelez - Brasília DF
+catho-38839541	1	Catho	0	Vendedor Acessórios Telefonia e Informática
+infojobs-12100649	2	Catho/InfoJobs	1	Vendedor Automação Industrial
+catho-38114015	1	Catho	0	Vendedor Automação Residencial e Projetos de Iluminação
+catho-35601774	1	Catho	0	Vendedor B2B (Hunter) - Consultoria de Saúde Ocupacional e Segurança do Trabalho
+catho-38404209	1	Catho	1	Vendedor B2B - TI
+catho-38725039	1	Catho	0	Vendedor B2B produtos para Banho e Tosa
+infojobs-12034984	1	InfoJobs	0	Vendedor Com Experiência Em Redes Sociais
+catho-38345293	1	Catho	0	Vendedor comercial software
+infojobs-12085100	2	InfoJobs	0	VENDEDOR CONSULTIVO B2B - TECNOLOGIA
+catho-38703609	2	Catho	1	Vendedor consultivo b2b tecnologia
+infojobs-12142415	2	Catho/InfoJobs	0	Vendedor De Automação
+infojobs-12004975	1	InfoJobs	0	Vendedor De Consórcio Digital - Setor BDC
+catho-38536630	1	Catho	1	Vendedor de Credito { Produtos financeiros }
+infojobs-12101433	2	Catho/InfoJobs	0	Vendedor De Equipamentos De Ti
+catho-37792484	1	Catho	0	Vendedor de Info Produto Pós Vendas Araxá- MG #1108
+catho-38334858	1	Catho	0	vendedor de informatica
+infojobs-11927810	18	Catho/InfoJobs	0	Vendedor De Informática
+infojobs-11938237	1	InfoJobs	0	Vendedor De Loja - Atendimento Ao Cliente, Vendas, Organização Da Loja, Cadastro No Sistema E Recebimentos.
+infojobs-12077006	1	InfoJobs	0	Vendedor De Loja - Balcão De Vendas E Teste Dentro Da Magazine Luiza
+infojobs-12134737	2	Catho/InfoJobs	0	Vendedor De Loja - Produtos Naturais
+infojobs-11613091	1	InfoJobs	0	Vendedor De Loja - Quiosque De Teste E Vendas Dentro Magazine Luiza
+infojobs-12052537	2	Catho/InfoJobs	0	Vendedor De Loja - Suplementos E Produtos Naturais
+infojobs-11997576	1	InfoJobs	0	VENDEDOR DE LOJA DE TECNOLOGIA - BLUMENAU
+infojobs-12054188	1	InfoJobs	0	VENDEDOR DE LOJA DE TECNOLOGIA - NAVEGANTES
+solides-418216	1	Sólides	0	Vendedor de Produtos
+solides-608277	1	Sólides	0	Vendedor de produtos editoriais
+solides-9546	1	Sólides	0	Vendedor De Produtos Financeiros
+infojobs-11937176	2	Catho/InfoJobs	0	VENDEDOR DE PRODUTOS FINANCEIROS (CAIXA) Iguatemi Campinas 5X2
+catho-38563196	1	Catho	0	Vendedor de Produtos Logísticos
+solides-35734	1	Sólides	0	Vendedor de Produtos Médicos - (Vila Borges) - São Paulo
+solides-35733	1	Sólides	0	Vendedor de produtos para saúde - (Vila Mariana) São Paulo
+solides-32572	1	Sólides	0	Vendedor de produtos para saúde - Resende RJ
+solides-39099	1	Sólides	0	Vendedor de produtos para saúde - Volta Redonda RJ
+infojobs-11869892	2	Catho/InfoJobs	0	Vendedor De Produtos Químicos
+solides-912558	1	Sólides	1	Vendedor de Prospecção Digital - Santana/SP
+infojobs-12077585	1	InfoJobs	0	VENDEDOR DE REDES (A) - CAMPINAS | SP
+infojobs-12122175	2	Catho/InfoJobs	0	VENDEDOR DE SERVIÇO DIGITAL
+solides-528547	2	Sólides	1	Vendedor de Sistema Fotovoltaico
+infojobs-11966778	1	InfoJobs	0	Vendedor De Sistemas - Whats 61.99944-8200 - Remoto
+infojobs-11969462	3	Catho/InfoJobs	0	Vendedor De Sistemas HVAC (Empreendimentos E Obras) - Jaraguá - São Paulo
+gupy-12692286	9	Catho/Gupy/Sólides	0	Vendedor de software
+catho-38850062	1	Catho	1	Vendedor de Software (SaaS B2B) PJ - Híbrido
+infojobs-12024219	2	Catho/InfoJobs	0	Vendedor De Software Em Porto Alegre
+infojobs-12146391	1	InfoJobs	0	Vendedor De Software ERP - Campo Grande/RJ
+solides-9175	1	Sólides	0	Vendedor de Softwares Amapá
+solides-7621	1	Sólides	0	Vendedor de Softwares Amazonas
+solides-7656	1	Sólides	0	Vendedor de Softwares Pernambuco
+catho-37895955	1	Catho	0	Vendedor de Suplementos e Produtos Naturais
+catho-38551952	1	Catho	1	Vendedor de Suporte ao Produto
+solides-889062	7	Catho/InfoJobs/Sólides	1	Vendedor de Tecnologia
+catho-37812028	1	Catho	0	Vendedor de Tecnologia para o Varejo
+infojobs-12089834	1	InfoJobs	0	VENDEDOR DE TECNOLOGIA TUBARÃO
+solides-802439	1	Sólides	1	Vendedor de TI
+infojobs-11894489	1	InfoJobs	0	Vendedor De Tratamento Odontológico - Experiencia Na Area De Vendas E Que Saiba O Basico De Informática
+solides-111839	1	Sólides	0	VENDEDOR DESENVOLVEDOR DE NEGÓCIOS
+solides-920990	5	Catho/Sólides	0	Vendedor digital
+catho-37737551	1	Catho	0	Vendedor Digital (presencial)
+solides-733517	1	Sólides	0	Vendedor Digital - TEIXEIRA DE FREITAS
+solides-903280	1	Sólides	0	VENDEDOR DIGITAL DE CONSÓRCIOS - NICOLA MOTOS - SANTIAGO
+solides-935238	1	Sólides	0	Vendedor Digital | Arezzo - Campo Grande/MS
+infojobs-12082759	1	InfoJobs	0	Vendedor Externo - (Produtos De Alto Giro – Limpeza E Descartáveis)
+solides-770651	1	Sólides	0	Vendedor Externo - (Redes) Salvador
+catho-38148305	1	Catho	0	Vendedor Externo - Empresa de Produtos Alimentícios
+infojobs-12075432	1	InfoJobs	0	Vendedor Externo - Produtos Agricolas
+catho-38016240	2	Catho	0	VENDEDOR EXTERNO - PRODUTOS AUTOMOTIVOS
+infojobs-11850077	1	InfoJobs	0	Vendedor Externo - Produtos Bancários - PJ - Sem Limites De Ganho.
+catho-38201189	1	Catho	0	Vendedor Externo - Produtos de inox
+infojobs-12111166	1	InfoJobs	0	Vendedor Externo - Produtos Salão De Beleza - Jacarepaguá
+catho-38933510	1	Catho	0	VENDEDOR EXTERNO - SISTEMA SOLAR
+infojobs-12132056	4	Catho/InfoJobs	0	VENDEDOR EXTERNO - SISTEMA SOLAR - SOROCABA/SP
+catho-38536576	1	Catho	1	VENDEDOR EXTERNO - TECNOLOGIA E ROBÓTICA
+solides-765459	1	Sólides	0	VENDEDOR EXTERNO -OESTE DA BAHIA -PRODUTOS PARA IRRIGAÇÃO
+catho-38349252	1	Catho	1	Vendedor Externo / Redes - Salvador
+catho-38949800	1	Catho	0	Vendedor Externo B2B Soluções em Informática
+infojobs-12145589	1	InfoJobs	0	Vendedor Externo B2B | Soluções Em Informática
+solides-282057	1	Sólides	0	Vendedor Externo de Automação Industrial
+infojobs-12081483	1	InfoJobs	0	Vendedor Externo De Serviços - Produtos Bancários - Home Offce - PJ
+catho-37927196	1	Catho	0	Vendedor Externo Junior - Produtos Alimentícios (Brooklyn, Santo Amaro, Granja Julieta, Itaim Bibi e Indianópolis)
+catho-38866197	1	Catho	0	Vendedor Externo Junior - Produtos Alimentícios (FRANCISCO MORATO, FRANCO DA ROCHA, MAIRIPORÃ)
+catho-37927117	1	Catho	0	Vendedor Externo Junior - Produtos Alimentícios (TABOÃO, ITAPECERICA, JARDIM ANGELA)
+catho-37924316	1	Catho	0	Vendedor Externo | Óleo Diesel e Sistemas de Filtragem
+infojobs-12133677	2	Catho/InfoJobs	0	VENDEDOR EXTERNO/ PRODUTOS HOSPITALARES #1181
+catho-37784097	1	Catho	1	VENDEDOR FUNDADOR - CONSULTOR DE SEGURANÇA ELETRÔNICA (Ipatinga/MG)
+infojobs-12151926	2	Catho/InfoJobs	0	Vendedor Home Office | Canal Digital Wise Up | #3
+infojobs-12104560	2	Catho/InfoJobs	0	Vendedor Home Office | Desenvolvimento Profissional | # 1.3
+catho-38765249	1	Catho	0	vendedor informatica
+solides-104363	1	Sólides	0	Vendedor Interno - Certificação Digital
+infojobs-11892554	1	InfoJobs	0	Vendedor Interno - Com Esperiencia Em Produtos, Eletronicos.

@@ -7,8 +7,17 @@ Add-Type -Path (Join-Path $bin "Microsoft.AnalysisServices.Server.Core.dll")
 Add-Type -Path (Join-Path $bin "Microsoft.AnalysisServices.Server.Tabular.dll")
 $base = Split-Path -Parent $MyInvocation.MyCommand.Path
 $spec = Get-Content -Raw -Encoding UTF8 (Join-Path $base "medida_painel.json") | ConvertFrom-Json
-$ws = Get-ChildItem "$env:LOCALAPPDATA\Microsoft\Power BI Desktop\AnalysisServicesWorkspaces" | Sort-Object LastWriteTime -Descending | Select-Object -First 1
-$porta = ([System.IO.File]::ReadAllText((Join-Path $ws.FullName "Data\msmdsrv.port.txt"))) -replace '[^0-9]', ''
+# o Power BI deixa pastas de sessões antigas: vale a porta em que há um modelo respondendo agora
+$porta = $null
+foreach ($ws in (Get-ChildItem "$env:LOCALAPPDATA\Microsoft\Power BI Desktop\AnalysisServicesWorkspaces" | Sort-Object LastWriteTime -Descending)) {
+    $arq = Join-Path $ws.FullName "Data\msmdsrv.port.txt"
+    if (-not (Test-Path $arq)) { continue }
+    $cand = ([System.IO.File]::ReadAllText($arq)) -replace '[^0-9]', ''
+    $tcp = New-Object Net.Sockets.TcpClient
+    try { $tcp.Connect('localhost', [int]$cand); $porta = $cand } catch { } finally { $tcp.Close() }
+    if ($porta) { break }
+}
+if (-not $porta) { throw 'Nenhum modelo do Power BI Desktop aberto.' }
 $srv = New-Object Microsoft.AnalysisServices.Tabular.Server
 $srv.Connect("localhost:$porta")
 $m = $srv.Databases[0].Model

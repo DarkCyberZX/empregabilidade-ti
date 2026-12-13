@@ -1,0 +1,305 @@
+id_exemplo	anuncios	plataformas	grupos_ti_na_descricao	titulo
+infojobs-12101535	5	Catho/InfoJobs	0	VENDEDOR INTERNO - PRODUTOS AUTOMOTIVOS
+catho-38936550	1	Catho	0	VENDEDOR INTERNO - PRODUTOS PARA HARMONIZAÇÃO
+infojobs-11859597	1	InfoJobs	0	Vendedor Interno - Prospecção E Desenvolvimento Comercial
+infojobs-12054551	1	InfoJobs	0	Vendedor Interno - SEGURANÇA ELETRÔNICA -CFTV
+catho-38235787	1	Catho	1	Vendedor Interno - Software e Serviços de Topografia
+infojobs-12022885	1	InfoJobs	0	Vendedor Interno - Telemarketing Ativo Produtos Naturais
+infojobs-12136444	1	InfoJobs	0	Vendedor Interno - Vendedor De Produtos De Prevenção Contra Incêndio
+infojobs-12013252	1	InfoJobs	0	Vendedor Interno - Vendedor Interno De Produtos Alimentícios.
+solides-878947	1	Sólides	0	Vendedor Interno _vendas materiais elétricos em áreas classificadas e automação industrial (Macaé)
+catho-38949831	1	Catho	0	Vendedor Interno B2B Soluções em Informática
+catho-38562329	1	Catho	0	Vendedor Interno de Matéria De Produtos Químicos
+infojobs-12136862	1	InfoJobs	0	Vendedor Interno Informática
+solides-938759	1	Sólides	0	Vendedor Interno Jr | Comercial Técnico (Automação Industrial) | BH
+catho-38946785	1	Catho	0	Vendedor Interno Júnior (Produtos de Laboratório)
+catho-38601471	1	Catho	0	Vendedor Interno Televendas (Automação e Certificação Digital) - Zona Leste
+catho-38404472	2	Catho	0	VENDEDOR INTERNO | PRODUTOS AUTOMOTIVOS
+catho-38830973	2	Catho	0	Vendedor Interno | Seg a Sex | Produtos Financeiros
+catho-38148047	1	Catho	0	Vendedor Interno, Inside Sales, Vendedor Produtos Financeiroos, Vendedor consorcio e consignado
+infojobs-12133730	2	Catho/InfoJobs	0	VENDEDOR INTERNO- PRODUTOS HOSPITALARES #1181
+infojobs-12074036	2	Catho/InfoJobs	0	Vendedor Junior (Tecnologia)
+catho-38200500	1	Catho	0	Vendedor Loja de Produtos Naturais e Suplementos
+infojobs-11980189	1	InfoJobs	0	VENDEDOR LOJA TECNOLOGIA - ITAJAÍ (BAIRRO SÃO JOÃO)
+infojobs-12031867	2	Catho/InfoJobs	0	Vendedor Produtos Alimentícios
+catho-38098027	1	Catho	0	vendedor produtos eletronicos
+catho-38604542	1	Catho	0	Vendedor segurança eletronica
+infojobs-11911740	1	InfoJobs	0	Vendedor Software - ERP
+catho-38920760	1	Catho	0	vendedor tecnologia loja zaki narchi zona norte
+catho-38416881	1	Catho	0	Vendedor Trainee - Tecnologia da Informação
+catho-38345308	1	Catho	0	Vendedor Trainee -TECNOLOGIA DA INFORMAÇÃO
+gupy-1000019224	1	Gupy	0	Vendedor Técnico (Máquinas e Automação Industrial)
+catho-38032910	5	Catho	1	Vendedor Técnico - Automação
+catho-38195014	1	Catho	0	Vendedor Técnico - Automação BH
+infojobs-12100256	1	InfoJobs	0	Vendedor Técnico - Automação Industrial
+infojobs-12076152	1	InfoJobs	0	Vendedor Técnico - Medicina Ocupacional E Segurança Do Trabalho
+infojobs-11945027	1	InfoJobs	0	Vendedor Técnico - Voltado A Tecnologia
+solides-757825	1	Sólides	0	Vendedor Técnico / Sales Engineer (B2B - Setor Eletrometalúrgico)
+catho-38700479	1	Catho	0	Vendedor Técnico de Automação Industrial
+catho-38834458	1	Catho	0	VENDEDOR TÉCNICO EXTERNO B2B | PRODUTOS QUÍMICOS
+solides-933200	1	Sólides	0	Vendedor Técnico Externo | Automação Industrial | Vitória - ES
+catho-36993423	1	Catho	0	Vendedor Varejo ( Produtos Iluminação )
+infojobs-12029543	2	Catho/InfoJobs	0	Vendedor Web - Consórcio - RJ
+infojobs-12097640	2	Catho/InfoJobs	0	Vendedor(A) (Produtos Financeiros)
+catho-38330476	1	Catho	0	Vendedor(a) - Crescimento, Desenvolvimento e Prêmios por Vendas
+catho-38862692	1	Catho	0	Vendedor(a) - Loja de Produtos Automotivos.
+infojobs-11897861	1	InfoJobs	0	Vendedor(A) - Loja De Produtos E Acessórios Eletrônicos
+infojobs-11854850	1	InfoJobs	0	Vendedor(A) - Loja De Produtos Para Festas E Decoração
+catho-38847067	1	Catho	0	VENDEDOR(A) - TECNOLOGIA 3D
+catho-38113608	1	Catho	0	Vendedor(a) / Apresentador(a) de Produtos e Conteúdo
+infojobs-12017844	1	InfoJobs	0	Vendedor(A) BB / Executivo(A) De Vendas - Informática E Eletrônicos
+infojobs-11959020	1	InfoJobs	0	Vendedor(A) De Celulares - VENDAS PELO WHATAPP E REDES SOCIAS
+catho-38866803	1	Catho	0	Vendedor(a) de Ferragens e Produtos para Chaveiros
+infojobs-11973427	1	InfoJobs	0	Vendedor(A) De Informática
+catho-37734117	1	Catho	0	Vendedor(a) de Loja - Acessórios de Celular e Informatica
+catho-38930277	1	Catho	0	Vendedor(a) de Loja - Produtos Pet
+infojobs-12092247	2	Catho/InfoJobs	0	VENDEDOR(A) DE PRODUTOS BANCÁRIOS
+catho-38814227	1	Catho	0	Vendedor(a) de Produtos de Tecnologia
+infojobs-12076179	2	Catho/InfoJobs	0	Vendedor(A) De Software
+catho-38780766	1	Catho	0	Vendedor(a) de Software | Comercial B2B | MeoSST
+catho-38416423	1	Catho	1	Vendedor(a) de Soluções de TI - B2B
+infojobs-11753293	1	InfoJobs	0	Vendedor(A) De Suplementação Esportiva E Produtos Naturais
+catho-38932534	1	Catho	0	VENDEDOR(A) DE TECNOLOGIA B2B
+solides-484924	1	Sólides	0	Vendedor(a) Externo - Distribuidora de Produtos Shell
+solides-884770	1	Sólides	0	Vendedor(a) Externo | Produtos de Limpeza
+catho-37790369	1	Catho	0	Vendedor(a) Externo(a) de Software Contábil - 1023
+catho-37223427	1	Catho	0	Vendedor(a) Externo/Interno - Automação Comercial
+catho-38266054	1	Catho	1	Vendedor(a) Inside Sales - Canal Digital
+infojobs-12074259	1	InfoJobs	0	Vendedor(A) Interna De Produtos Hospitalares
+catho-38323611	1	Catho	1	Vendedor(a) Interno - Produtos eletronicos
+catho-38819995	1	Catho	1	Vendedor(a) Interno - Produtos Eletronicos(Valinhos)
+catho-38139213	1	Catho	0	Vendedor(a) Interno e Atendimento Digital - República, SP Envie uma mensagem para [telefone]
+infojobs-11955409	1	InfoJobs	0	Vendedor(A) Interno E Atendimento Digital – República, SP Envie Uma Mensagem Para (11)92194-8740
+catho-38830071	1	Catho	1	Vendedor(a) interno(a) - produtos financeiros clt piedade/sp
+catho-38846311	1	Catho	1	Vendedor(a) Interno(a) - Produtos Financeiros CLT RIO DO SUL SC
+catho-38718376	1	Catho	0	VENDEDOR(A) INTERNO(A) - TECNOLOGIA / CFTV / CABEAMENTO
+catho-38936872	1	Catho	0	Vendedor(a) Interno(a) B2B Prospecção e Desenvolvimento de Carteira
+infojobs-12114736	1	InfoJobs	0	Vendedor(A) Interno(A) – Produtos Financeiros | CLT | PIEDADE/SP
+infojobs-12119250	1	InfoJobs	0	Vendedor(A) Interno(A) – Produtos Financeiros | CLT | RIO DO SUL SC
+gupy-10714645	1	Gupy	0	Vendedor(a) ou Estoque/Suporte Comercial - Lojas Vivo :: Exclusiva para Pessoas com Deficiência :: Porto Alegre
+gupy-10732509	1	Gupy	0	Vendedor(a) ou Estoque/Suporte Comercial - Lojas Vivo :: Exclusiva para Pessoas com Deficiência :: São José do Rio Preto
+gupy-10713535	1	Gupy	0	Vendedor(a) ou Suporte Comercial - Lojas Vivo | Campo Grande
+infojobs-12107263	2	Catho/InfoJobs	0	VENDEDOR(A) PRODUTO DE ALTO PADRÃO- CAMPINAS SP #1264
+infojobs-12067272	2	Catho/InfoJobs	0	Vendedor(A) Pré Venda Digital
+catho-37858482	2	Catho	0	Vendedor(a) Software Jurídico
+catho-38669551	1	Catho	0	Vendedor(a) Treinamento + Desenvolvimento
+infojobs-12126981	2	Catho/InfoJobs	0	Vendedor(A) Técnico De Produtos Agrícolas
+infojobs-12081296	1	InfoJobs	0	Vendedor(A) | Treinamento + Desenvolvimento
+infojobs-11927460	1	InfoJobs	0	Vendedor(A)/Desenvolvedor (A) On Trade (Bares E Retaurantes) - Morar Em Angra Dos Reis - RJ ( Atuação Costa Verde RJ)
+infojobs-11976981	1	InfoJobs	0	Vendedora - De Produtos De Alto Padrão Em Shopping
+infojobs-12043149	1	InfoJobs	0	Vendedora - Produto Enxoval
+catho-38391729	1	Catho	0	Vendedora - quiosque de produto alimentício
+infojobs-12041306	1	InfoJobs	0	VENDEDORA - REDE SEX SHOP
+infojobs-12082468	1	InfoJobs	0	Vendedora - Vendedora De Loja Com Experiência Em Redes Sociais
+infojobs-12148727	1	InfoJobs	0	Vendedora 6Hrs Diárias- Produtos Para Cozinha - Shopping Iguatemi
+solides-572701	1	Sólides	0	VENDEDORA DE LOJA DE TECNOLOGIA
+solides-714666	1	Sólides	0	Vendedora digital em São Cristóvão - Banco de talentos
+infojobs-11854834	1	InfoJobs	0	Vendedora Digital | Atendimento Online
+infojobs-11880510	1	InfoJobs	0	VENDEDORA EM LOJA DE PRODUTOS NATURAIS - Cia Da Saúde Campinas
+infojobs-12127054	4	Catho/InfoJobs	0	VENDEDORA LOJA FEMININA DE PRODUTOS AUTORAIS PINHEIROS ZONA OESTE SP
+infojobs-12003477	1	InfoJobs	0	VENDEDORA ONLINE (VAGA PRESENCIAL) - Atendimento Nas Redes Sociais
+infojobs-12111857	1	InfoJobs	0	Vendedora Produtos Linha Infantil - Vitória - ES |No _(62)_9_8159-7443_
+infojobs-11983602	1	InfoJobs	0	Vendedora – Atendimento Presencial E Digital (Showroom)
+infojobs-11898928	1	InfoJobs	0	Vendedora/Vendedor Externo - Sistemas De Segurança Eletrônica
+infojobs-12049468	1	InfoJobs	0	VENDERORA DE PRODUTOS DE ALTO PADRÃO
+infojobs-11985893	2	Catho/InfoJobs	1	VENHA SER MAMBO - Oportunidades Rede Supermercados Mambo
+gupy-12675896	1	Gupy	0	Via Brasil BR-163 | Técnico em Automação
+gupy-11004843	1	Gupy	1	Vidalink - BANCO DE TALENTOS #ChegaJuntoPRODUTOS
+gupy-11004958	1	Gupy	1	Vidalink - BANCO DE TALENTOS #ChegajuntoTECNOLOGIA
+catho-37782001	1	Catho	0	Videomaker & Criador(a) de Conteúdo para Redes Sociais
+infojobs-12111472	1	InfoJobs	0	Videomaker - Conteúdo Para E-Commerce E Redes Sociais
+catho-38457882	1	Catho	0	Videomaker / Produtor Audiovisual
+catho-38464548	1	Catho	0	Videomaker / Produtor Audiovisual - Manaus (AM) | PJ
+solides-728121	1	Sólides	0	Videomaker em agência de marketing digital - PJ
+gupy-12698341	1	Gupy	0	Videomaker Jr. | Conteúdo e Redes Sociais
+infojobs-11955292	2	Catho/InfoJobs	0	Videomaker | Conteúdo Digital & Social Media- RIO DE JANEIRO
+catho-37944594	1	Catho	0	Vigia - Rede de hotéis
+infojobs-12060799	8	Catho/InfoJobs	0	Vigilante De Segurança Patrinomial
+catho-38097965	2	Catho	0	Vigilante de Segurança Pessoal Privada
+catho-38049052	1	Catho	0	Vigilante de Segurança Pessoal Privada (VSPP) - São Paulo
+catho-38657323	1	Catho	0	Vigilante de Segurança Pessoal Privada(VSPP) 4x2
+catho-37912767	1	Catho	0	Vigilante Patrimonial - Rede de hotéis
+infojobs-12129431	1	InfoJobs	0	VIGILANTE SEGURANÇA PATRIMONIAL PRIVADA - GUAÍBA
+catho-38899481	1	Catho	0	Vigilante segurança patrimonial privada guaíba
+infojobs-12133623	1	InfoJobs	0	VIGILANTE SEGURANÇA PESSOAL - VILA NOVA CONCEIÇÃO
+catho-38066816	1	Catho	0	Vigilante Segurança Pessoal Privada VIP
+catho-38932978	1	Catho	0	Vila-Aux Tec segurança
+gupy-12454675	1	Gupy	0	VITTA| PROGRAMA ESCALADA - ESTÁGIO EM SUPRIMENTOS
+infojobs-11906477	2	Catho/InfoJobs	0	VSPP (Vigilante De Segurança Pessoal Privada) -SANTOS / SP
+solides-803850	1	Sólides	0	Vídeo Maker para Redes Sociais
+solides-869395	1	Sólides	0	Vídeo Maker para Redes Sociais - (Cópia)
+catho-38501768	1	Catho	0	Web Designer & Marketing Digital (Foco em Performance)
+catho-38536982	1	Catho	1	Web Designer / Designer Gráfico
+catho-38114703	1	Catho	0	Work From Home Agile Business Analyst
+catho-38117889	1	Catho	1	Work From Home Benefits Analyst
+catho-38118427	1	Catho	0	Work From Home Brand Communications Analyst
+catho-38118428	1	Catho	0	Work From Home Business Analyst
+catho-38116659	1	Catho	0	Work From Home Business Analyst Lead
+catho-38116660	1	Catho	0	Work From Home Business Analyst Manager
+catho-38116652	1	Catho	0	Work From Home Business Analyst Trainee
+catho-38118429	1	Catho	0	Work From Home Business Development Operations Analyst
+catho-38114704	1	Catho	0	Work From Home Business Management Analyst
+catho-38114706	1	Catho	0	Work From Home Business Operations Analyst
+catho-38118112	1	Catho	0	Work From Home Client Marketing Analyst
+catho-38118116	1	Catho	1	Work From Home Compensations Analyst
+catho-38116960	1	Catho	0	Work From Home Controlling - Strategic Initiatives Analyst (TGHD)
+catho-38114689	1	Catho	0	Work From Home Controlling Sales Audits Analyst
+catho-38118394	1	Catho	0	Work From Home Corporate Travel Analyst (TGHD Generic)
+catho-38116941	1	Catho	2	Work From Home Data Analyst - Growth Marketing
+catho-38118436	1	Catho	0	Work From Home Data Entry Specialist
+catho-38116655	1	Catho	0	Work From Home Data Entry Trainee
+catho-38118385	1	Catho	0	Work From Home Distributed Training Engineer
+catho-38118125	1	Catho	3	Work From Home ETL Engineer
+catho-38118133	1	Catho	0	Work From Home Finance Analyst
+catho-38118134	1	Catho	1	Work From Home Global Administration Analyst
+catho-38118135	1	Catho	1	Work From Home Global Mobility Analyst
+catho-38116944	1	Catho	1	Work From Home Hiring Journey Analyst
+catho-38116954	1	Catho	1	Work From Home Hiring Journey Analyst (TGHD)
+catho-38114478	1	Catho	0	Work From Home HR Training Analyst
+catho-38114676	1	Catho	0	Work From Home Internal Communications and Community Management Analyst
+catho-38116668	1	Catho	0	Work From Home Junior Business Analyst at BairesDev
+catho-38116612	1	Catho	0	Work From Home Junior Data Entry
+catho-38116649	1	Catho	0	Work From Home Junior Marketing Analyst
+catho-38116950	1	Catho	3	Work From Home Junior Palantir Foundry Analyst
+catho-38116685	1	Catho	4	Work From Home Junior SDET
+catho-38114726	1	Catho	2	Work From Home Kotlin Engineer
+catho-38114682	1	Catho	0	Work From Home Logistics Analyst
+catho-38116961	1	Catho	0	Work From Home Logistics Analyst (TGHD)
+catho-38114683	1	Catho	1	Work From Home Marketing / Data Analyst
+catho-38116636	1	Catho	0	Work From Home Marketing Production Designer
+catho-38114552	1	Catho	1	Work From Home Mergers and Acquisitions Analyst
+catho-38116885	2	Catho	1	Work From Home Office of the CEO Analyst
+catho-38116607	1	Catho	0	Work From Home Palantir Foundry Engineer
+catho-38116918	1	Catho	0	Work From Home Product Designer
+catho-38116625	1	Catho	0	Work From Home Recruiting Analyst
+catho-38116957	1	Catho	1	Work From Home Risk & Governance Analyst
+catho-38114702	1	Catho	1	Work From Home Ruby Engineer
+catho-38114784	1	Catho	2	Work From Home Ruby Junior Engineer
+catho-38114521	1	Catho	2	Work From Home Ruby on Rails Engineer
+catho-38118170	1	Catho	0	Work From Home Ruby Senior Engineer
+catho-38114690	1	Catho	0	Work From Home Sales Controlling Pricing Analyst
+catho-38116692	1	Catho	0	Work From Home Semi Senior Business Analyst
+catho-38116661	1	Catho	0	Work From Home Semi Senior Data Entry
+catho-38116686	1	Catho	4	Work From Home Semi Senior SDET
+catho-38116899	1	Catho	0	Work From Home Senior Accounts Payable Analyst
+catho-38114534	1	Catho	1	Work From Home Senior Controlling Analyst
+catho-38118399	1	Catho	1	Work From Home Senior Data Analyst (HealthCare)
+catho-38116702	1	Catho	0	Work From Home Senior Data Entry Operator
+catho-38116929	1	Catho	0	Work From Home Senior Digital Community Manager
+catho-38116888	1	Catho	0	Work From Home Senior Financial Analyst
+catho-38116898	1	Catho	0	Work From Home Senior M&A Analyst
+catho-38116687	1	Catho	3	Work From Home Senior SDET
+catho-38114691	1	Catho	1	Work From Home Social Media Analyst
+catho-38116642	1	Catho	1	Work From Home Staff Database Engineer
+catho-38118390	1	Catho	0	Work From Home Staffing Analyst
+catho-38114540	1	Catho	0	Work From Home Staffing Analyst Lead
+catho-38117878	1	Catho	0	Work From Home Strategic Pricing Analyst
+catho-38116890	2	Catho	1	Work From Home Strategic Proposal Analyst
+catho-38116943	1	Catho	1	Work From Home Talent Acquisition Analyst
+catho-38116964	1	Catho	2	Work From Home Talent Intelligence Analyst (TGHD)
+catho-38114545	1	Catho	0	Work From Home Talent Training Analyst
+catho-38114705	1	Catho	0	Work From Home Technical Business Analyst
+catho-38118365	1	Catho	1	Work From Home Test Automation Engineer (Playwright)
+catho-38116884	1	Catho	1	Work From Home Treasury and Billing Analyst
+catho-38114700	1	Catho	0	Work From Home Work From Home Business Development Operations Analyst
+catho-38116952	1	Catho	2	Work From Home Young Professional - Processes Analyst (TGHD)
+catho-37775068	1	Catho	3	| ANALISTA DE EXPANSÃO
+catho-38704586	1	Catho	0	| PROMOTOR(A) - TECNOLOGIA & ELETROELETRÔNICO
+gupy-12677703	1	Gupy	0	|Inauguração - Renner| Líder de Produtos Financeiros - ANAPOLIS/ GO
+gupy-12586077	1	Gupy	0	|Inauguração - Renner| Líder de Produtos Financeiros - CAMPO LARGO/ PR
+gupy-12437699	1	Gupy	0	|Inauguração - Renner| Líder de Produtos Financeiros - Catarina Fashion Outlet São Roque / SP
+gupy-12454234	1	Gupy	0	|Inauguração - Renner| Líder de Produtos Financeiros - Cianorte/PR
+gupy-12533240	1	Gupy	0	|Inauguração - Renner| Líder de Produtos Financeiros - Jequié/BA
+gupy-11960148	1	Gupy	0	|Inauguração - Renner| Líder de Produtos Financeiros - Outlet Santa Maria | Cravinhos/SP
+gupy-12677797	1	Gupy	0	|Inauguração - Renner| Líder de Produtos Financeiros - PORTO BELO OUTLET/ SC
+gupy-12516113	1	Gupy	0	|Inauguração - Renner| Líder de Produtos Financeiros - Salvador/BA
+gupy-11716873	1	Gupy	0	|Inauguração - Renner| Líder de Produtos Financeiros - Sertãozinho/SP
+gupy-12687268	1	Gupy	0	|Inauguração - Renner| Líder de Produtos Financeiros - Shopping Águas Lindas | Águas Lindas de Goiás/ GO
+gupy-12587284	1	Gupy	0	|Inauguração - Renner| Líder de Produtos Financeiros - Só Marcas | CONTAGEM/ MG
+gupy-12437584	1	Gupy	0	|Inauguração - Renner| Líder de Produtos Financeiros - Tatui/SP
+gupy-12071828	1	Gupy	0	|Inauguração - Renner| Líder de Produtos Financeiros - Venâncio Aires/RS
+gupy-12031522	1	Gupy	0	|Inauguração - Renner| Líder de Produtos Financeiros - Viçosa/MG
+gupy-12424946	1	Gupy	0	|LOJAS CAMICADO| Assistente de Loja Intermitente - Produtos Financeiros Niterói
+gupy-12424921	1	Gupy	0	|LOJAS CAMICADO| Assistente de Loja Intermitente - Produtos Financeiros RIO DESIGN BARRA RJ
+gupy-12686507	2	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros
+gupy-12624007	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - (CREDIÁRIO) Goiânia Shopping- escala 6X1
+gupy-12636583	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - BH SHOOPING - BELO HORIZONTE
+gupy-12665392	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - BLUMENAU/SC Norte Shopping
+gupy-11339746	2	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Bourbon Shopping Wallig
+gupy-12729192	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Catarina Fashion Outlet- São Roque, SP
+gupy-12743084	13	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Coloque o Nome da Loja e Cidade Nesse Formato
+gupy-12671113	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Destinada a Pessoas com Deficiência - Coloque o Nome da Loja e Cidade Nesse Formato
+gupy-12757717	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - FLORIPA SHOPPING / FLORIANÓPOLIS-SC
+gupy-12720290	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Golden Square - São Bernardo do Campo
+gupy-12695610	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Independência Shopping- Juiz de fora/MG
+gupy-12592563	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Itajaí Shopping- Itajaí/ SC.
+gupy-12577380	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Jaraguá do Sul - SC
+gupy-11977298	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Lajeado Shopping - Lajeado/Rs
+gupy-12352069	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Loja 488 Shopping Nações Três lagoas.
+gupy-12679191	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Loja Polo Shopping Indaiatuba
+gupy-12772497	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Lojas Renner / Maceió shopping
+gupy-12319556	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Mooca Plaza Shopping
+gupy-12701978	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Morumbi Town- São paulo
+gupy-12731253	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Novo Shopping (Ribeirão Preto)
+gupy-12765088	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - PARAUAPEBAS
+gupy-12391666	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Patos de Minas - MG
+gupy-12480409	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - PETRÓPOLIS Sh Pátio Petrópolis
+gupy-11526747	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Plaza Avenida Shopping | São José do Rio Preto
+gupy-12494553	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Ponta Grossa- PR
+gupy-12423973	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - PÁTIO SAVASSI
+gupy-12695526	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Recreio Shopping
+gupy-12509025	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Renner 155 - Santa Maria -RS
+gupy-12741787	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Renner Gravataí - Shopping Gravataí
+gupy-12730818	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Renner Iguatemi - São José do Rio Preto
+gupy-12685004	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - RENNER LEBLON -RJ (FECHAMENTO)
+gupy-12282606	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Renner Patos de Minas - MG
+gupy-12187541	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Renner Shopping Gravataí
+gupy-12435169	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Santo Ầngelo
+gupy-12589064	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - SH PLAZA ITU
+gupy-12684223	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - SH Tamboré - Barueri |SP
+gupy-12765564	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - SHOP PLAZA MACAÉ
+gupy-12429581	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Shopping Bougainville - Goiânia / GO
+gupy-12773599	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Shopping Bougainville Goiânia GO
+gupy-12472970	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Shopping Centerlar, Porto Alegre-RS
+gupy-12777155	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Shopping Centro Norte Apucarana
+gupy-12547062	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - SHOPPING CERRADO- GOIÂNIA
+gupy-12220059	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Shopping Cidade Sorocaba
+gupy-12467154	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Shopping Curitiba
+gupy-12472809	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - SHOPPING DE GRAVATAI
+gupy-12713380	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - SHOPPING ESTAÇÃO- CURITIBA
+gupy-12431900	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Shopping Flamboyant (Goiânia)
+gupy-12448286	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - SHOPPING GRANDPLAZA SANTO ANDRÉ-SP
+gupy-12774932	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Shopping Iguatemi Bosque | Fortaleza/CE
+gupy-12769610	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - SHOPPING METROPÓLE ANANINDEUA
+gupy-12711040	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Shopping Mueller Curitiba
+gupy-12533409	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Shopping Pantanal - Cuiabá MT
+gupy-12076813	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Shopping Patio Divinópolis
+gupy-12608333	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - SHOPPING PLAZA SUL - SP
+gupy-12630298	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Shopping Ponta negra Manaus
+gupy-12680069	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Shopping PátioMix Linhares
+gupy-12728257	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Shopping Raposo
+gupy-12624004	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Shopping SP Market
+gupy-12652125	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Shopping Taboão da Serra - Taboão da Serra
+gupy-12538942	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Shopping União Osasco / SP
+gupy-12726039	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Shopping Via Catarina Palhoça
+gupy-12709937	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Shopping Villa Lobos
+gupy-12325040	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - SHOPPING VILLA ROMANA, FLORIANÓPOLIS SC.
+gupy-12621570	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Super Shopping, Osasco
+gupy-12673994	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - São Bernardo Plaza Shopping
+gupy-12350596	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - TERRAZO SH | EUSÉBIO/CE
+gupy-12597747	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - TOLEDO PR
+gupy-12446268	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Venda de cartões, seguros, empréstimos e etc
+gupy-12603944	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros - Vila Mariana/SP
+gupy-12431762	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros -NOVO HAMBURGO (BOURBON SHOPPING)
+gupy-12438117	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros Shopping JK Iguatemi
+gupy-12586838	1	Gupy	0	|LOJAS RENNER| Assistente de Produtos Financeiros- SHOPPING MESTRE ALVARO
+gupy-12743870	1	Gupy	0	|LOJAS RENNER| Líder de Produtos Financeiros (Caixa Treinador) - SHOPPING DELREY
+gupy-12738467	1	Gupy	0	|LOJAS RENNER|ASSISTENTE DE PRODUTOS FINANCEIROS ( LOJAS RENNER UBERLÂNDIA SHOPPING)
+gupy-12469999	1	Gupy	3	|REALIZE| Analista de Gestão de Portfólio III
+gupy-11849857	1	Gupy	3	|REALIZE| Analista Sênior em Riscos de Crédito
+gupy-2725682	1	Gupy	4	“Futuras oportunidades" - Banco de Talentos
+gupy-12569690	1	Gupy	1	📈Gerente de Projetos/Programa - Campinas/SP
+gupy-12729843	1	Gupy	1	🚀 Programa Decolagem - Formação Comercial — Universidade SA
+gupy-11543418	1	Gupy	0	🚀 Vem ser Núclea | Summer Job e Programa de Estágio
+gupy-12699013	1	Gupy	3	🟡Especialista em Criptografia e Segurança/ Produtos Criptográficos - PRESENCIAL|CAMPINAS/SP
+gupy-12767146	1	Gupy	0	🟡Projetista Mecânico(a) - Produtos Criptográficos e de Defesa | PRESENCIAL-CAMPINAS/SP

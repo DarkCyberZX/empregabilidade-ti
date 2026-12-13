@@ -26,7 +26,9 @@ import pandas as pd
 import requests
 from wordcloud import WordCloud, STOPWORDS
 
-API = "https://employability-portal.gupy.io/api/v1/jobs"
+# Em 27/09/2026 a rota era https://employability-portal.gupy.io/api/v1/jobs; em 24/10/2026 passou a responder 404 e o
+# portal migrou para a rota abaixo, com os mesmos parâmetros, campos e limite de 9.900.
+API = "https://portal.gupy.io/api/job-search/jobs"
 PAGE = 100
 MAX_OFFSET = 9900
 PAUSA = 0.35        # segundos entre requisições
@@ -141,7 +143,9 @@ EXCLUI_TI = re.compile(
     # finanças e contabilidade
     r"analista cont[aá]bil|analista fiscal|analista de tesouraria|analista financeiro (?:s[eê]nior - contas|administrativo)|"
     r"assistente (?:administrativo )?financeiro|especialista financeiro|coordenador adm|analista (?:s[eê]nior )?de (?:folha|departamento pessoal)|l[ií]der fiscal|"
-    r"processamento de dados/fiscal|faturamento erp",
+    r"processamento de dados/fiscal|faturamento erp|"
+    # anúncios de teste das próprias plataformas
+    r"\[teste|\[modelo\]|[-–] teste\s*$|\(teste\)|apenas um teste|^dev teste$|teste de ader[eê]ncia|^vaga teste|^teste$",
     re.I,
 )
 
@@ -193,7 +197,7 @@ def n_ti_forte(texto: str) -> int:
 
 # Competências técnicas
 HARD = {
-    "Python": r"\bpython\b", "Java": r"\bjava\b(?!\s*script)", "JavaScript": r"\bjavascript\b|\bjs\b",
+    "Python": r"\bpython\b", "Java": r"\bjava\b(?!\s*script)", "JavaScript": r"\bjavascript\b|(?<![\w.])js\b",   # sem o "js" de Node.js, Vue.js e Next.js
     "TypeScript": r"\btypescript\b", "C#": r"c#|c sharp", ".NET": r"\.net\b|dotnet",
     "PHP": r"\bphp\b", "Go": r"\bgolang\b|\bgo lang\b", "Kotlin": r"\bkotlin\b", "Swift": r"\bswift\b",
     "C/C++": r"\bc\+\+|\bc/c\+\+", "Ruby": r"\bruby\b", "Dart/Flutter": r"\bflutter\b|\bdart\b",
@@ -224,22 +228,41 @@ HARD = {
     "Scrum/Ágil": r"scrum|kanban|\bagile\b|(?:metodologias?|m[eé]todos?|pr[aá]ticas?|frameworks?|cerim[oô]nias?|times?|"
                   r"squads?|gest[aã]o|projetos?) [aá]ge?is\b|(?:metodologia|pr[aá]tica|gest[aã]o|abordagem|framework) [aá]gil\b",
     "Clean Code/SOLID": r"clean code|solid\b|design patterns",
-    "SAP": r"\bsap\b", "Salesforce": r"salesforce", "UX/UI": r"\bux\b|\bui\b|figma",
+    "SAP": r"\bsap\b", "Salesforce": r"salesforce",
+    # sem bibliotecas e ferramentas com "UI" no nome (Material UI, UI Builder, testes de UI); "figma" não casa "configmaps"
+    "UX/UI": r"\bux\b(?! writ)|(?<!material )(?<!material-)(?<!soap )(?<!testes de )(?<!teste de )\bui\b(?! builder| tests?\b)|\bfigma\b",
     "Android/iOS": r"\bandroid\b|\bios\b",
 }
 
 # Competências comportamentais
 SOFT = {
-    "Comunicação": r"(?:boa|excelente|[oó]tima|habilidades? de|capacidade de|facilidade de|facilidade na) comunica[cç][aã]o|"
-                   r"comunica[cç][aã]o (?:verbal|escrita|oral|clara|eficaz|eficiente|assertiva|interpessoal)|comunicativ",
-    "Trabalho em equipe": r"trabalho em equipe|trabalhar em equipe|esp[ií]rito de equipe|(?<!ambiente )(?<!din[aâ]mico e )colaborativ",
-    "Proatividade": r"proativ", "Resolução de problemas": r"resolu[cç][aã]o de problemas|resolver problemas|solu[cç][aã]o de problemas",
+    "Comunicação": r"(?:boa|excelente|[oó]tima|habilidades? de|habilidades? em|capacidade de|facilidade de|facilidade na|facilidade em) comunica[cç][aã]o|"
+                   r"comunica[cç][aã]o (?:verbal|escrita|oral|clara|eficaz|eficiente|assertiva|interpessoal|objetiva)|comunicativ|"
+                   r"(?:capacidade|facilidade|habilidade) (?:de|para|em) se comunicar|comunicar-se (?:bem|com clareza|de forma)",
+    # "colaborativo" só quando qualifica a pessoa ou o modo de trabalhar ("ambiente colaborativo" descreve a empresa)
+    "Trabalho em equipe": r"trabalh(?:o|ar) em (?:equipe|time|conjunto)|esp[ií]rito de (?:equipe|time)|"
+                          r"(?:perfil|postura|atitude|esp[ií]rito|pessoa|profissional|forma|maneira|atua[cç][aã]o|modo) colaborativ[oa]|"
+                          r"relacionamento interpessoal|"
+                          r"colabora[cç][aã]o com (?:o time|a equipe|os times|as equipes|outras [aá]reas|outros times|outras equipes)",
+    "Proatividade": r"proativ",
+    "Resolução de problemas": r"resolu[cç][aã]o de problemas|resolver problemas|solu[cç][aã]o de problemas|solucionar problemas|"
+                              r"capacidade (?:de|para) (?:resolver|solucionar)|problem solving",
     "Organização": r"\borganizad[oa]|senso de organiza|capacidade de organiza|boa organiza|organiza[cç][aã]o (?:pessoal|e planejamento|e gest)",
-    "Autonomia": r"autonom[ií]a(?! para| e protagonismo)|(?:forma|maneira|perfil|profissional) aut[oô]nom[oa]|autodidat", "Liderança": r"lideran[cç]a",
+    "Autonomia": r"autonom[ií]a(?! para| e protagonismo)|(?:forma|maneira|perfil|profissional) aut[oô]nom[oa]|autodidat",
+    # só quando é atributo ou atividade do candidato ("as lideranças" e "a alta liderança" são interlocutores)
+    "Liderança": r"(?:capacidade|habilidades?|perfil|esp[ií]rito|experi[eê]ncia|viv[eê]ncia|compet[eê]ncias?|postura|papel|"
+                 r"fun[cç][aã]o|atua[cç][aã]o|senso) (?:de|em|na|com|como) lideran[cç]a\b(?!s)|"
+                 r"lideran[cç]a (?:de|da|do|das|dos) (?:equipes?|times?|pessoas|projetos?|squads?|profissionais)|"
+                 r"lideran[cç]a (?:t[eé]cnica|situacional|servidora|inspiradora|de pessoas)|"
+                 r"lidera(?:r|ndo) (?:equipes?|times?|pessoas|projetos?|squads?|uma equipe|um time|a equipe|o time)|"
+                 r"gest[aã]o de (?:pessoas|equipes?|times?)",
     "Pensamento analítico": r"(?:pensamento|perfil|vis[aã]o|capacidade|habilidade) anal[ií]tic|racioc[ií]nio (?:l[oó]gico|anal[ií]tico)",
     "Aprendizado contínuo": r"aprendizado cont[ií]nuo|vontade de aprender|curios|autodesenvolv|aprender (?:coisas novas|continuamente|r[aá]pido)",
     "Adaptabilidade": r"adaptabilidade|capacidade de adapta|facilidade de adapta|lidar com mudan",
-    "Foco no cliente": r"foco no cliente|orienta[cç][aã]o ao cliente|relacionamento com (?:o )?cliente",
+    # "gestão de relacionamento com o cliente" é o nome do sistema (CRM), não a competência
+    "Foco no cliente": r"foco (?:no|em|do) clientes?|orienta[cç][aã]o (?:ao|para o) cliente|"
+                       r"(?<!gest[aã]o de )(?<!gest[aã]o do )(?<!sistema de )(?<!sistemas de )(?<!plataforma de )(?<!plataformas de )"
+                       r"relacionamento com (?:o |os )?clientes?(?! \(crm\))",
 }
 
 RE_DIPLOMA = re.compile(
@@ -263,7 +286,16 @@ RE_CURSANDO = re.compile(
     re.I,
 )
 RE_INGLES = re.compile(r"ingl[eê]s|english", re.I)
-RE_EXPERIENCIA = re.compile(r"experi[eê]ncia (?:com|em|pr[aá]tica|comprovada|s[oó]lida|anterior)|viv[eê]ncia (?:com|em)|\d+\+? anos? de experi", re.I)
+# Lista de cursos aceitos ("graduação em Ciência da Computação, Estatística ou áreas correlatas"): o trecho é retirado
+# antes de procurar Estatística, que ali é uma formação possível, e não uma competência pedida.
+RE_LISTA_FORMACAO = re.compile(
+    r"(?:forma[cç][aã]o|gradua[cç][aã]o|graduad[oa]s?|formad[oa]s?|superior|cursando|bacharel\w*|tecn[oó]logo|curso|cursos)"
+    r"[^.;\n]{0,160}?estat[ií]stic\w*(?:[^.;\n]{0,60}?(?:correlat|afins|relacionad|similares)\w*)?", re.I)
+COMPETENCIAS_SO_REQUISITOS = {"IA / LLM"}   # técnicas procuradas só em responsabilidades e requisitos, como as comportamentais
+RE_EXPERIENCIA = re.compile(
+    r"experi[eê]ncia (?:com|em|pr[aá]tica|comprovada|s[oó]lida|anterior|pr[eé]via|m[ií]nima|profissional|na [aá]rea|na fun[cç][aã]o|"
+    r"de (?:\d|um|dois|tr[eê]s|pelo menos|no m[ií]nimo))|viv[eê]ncia (?:com|em|na|pr[eé]via)|\d+\+? anos? de experi|"
+    r"years? of (?:\w+ )?experience|experience (?:with|in|as)|\d+\+? years?", re.I)
 
 NIVEIS_ENTRADA = ["Aprendiz", "Estágio", "Trainee", "Júnior"]
 
@@ -474,11 +506,66 @@ def coleta() -> tuple[pd.DataFrame, pd.DataFrame]:
     return df, cob
 
 
+# Em 24/10/2026 a API do portal da Gupy não informava mais o país do anúncio. As vagas de outros países são
+# reconhecidas pelo idioma (anúncio em espanhol) ou por não terem estado brasileiro e trazerem uma cidade com o
+# anúncio em outro idioma (Santiago, Bogotá, Lima...). Anúncios remotos em inglês e sem cidade continuam na base,
+# como as vagas sem país da coleta de setembro.
+_PAL_ES = re.compile(r"\b(?:el|los|las|con|una|del|y|en|nuestro|nuestra|años|experiencia|conocimientos|equipo|trabajo|"
+                     r"eres|buscamos|habilidades|desarrollo|puesto)\b")
+_PAL_PT = re.compile(r"\b(?:o|os|as|com|uma|do|da|e|em|nosso|nossa|anos|experiência|conhecimentos|equipe|trabalho|você|"
+                     r"buscamos|habilidades|desenvolvimento|não|são|vaga)\b")
+_PAL_EN = re.compile(r"\b(?:the|and|with|our|you|will|years|experience|team|work|are|we|skills|development|is|of|to|in)\b")
+
+
+def idioma(texto: str) -> str:
+    """Idioma predominante do anúncio ('pt', 'es' ou 'en') pela contagem de palavras comuns; 'curto' se não dá para dizer."""
+    t = str(texto or "")[:3000].lower()
+    n = {"es": len(_PAL_ES.findall(t)), "pt": len(_PAL_PT.findall(t)), "en": len(_PAL_EN.findall(t))}
+    if sum(n.values()) < 15:
+        return "curto"
+    return max(n, key=n.get)
+
+
+def exterior_gupy(df: pd.DataFrame) -> pd.Series:
+    """Anúncios da Gupy de outros países, quando a API não informa o país (ver comentário acima)."""
+    e_gupy = df["id"].astype(str).str.startswith("gupy-") if "id" in df else pd.Series(True, index=df.index)
+    sem_pais = df["country"].isna() if "country" in df else pd.Series(True, index=df.index)
+    alvo = e_gupy & sem_pais
+    lingua = pd.Series("pt", index=df.index)
+    lingua[alvo] = (df.loc[alvo, "name"].fillna("") + " . " + df.loc[alvo, "description"].fillna("").map(normaliza)).map(idioma)
+    sem_estado_com_cidade = df["state"].isna() & df["city"].notna()
+    return alvo & ((lingua == "es") | (sem_estado_com_cidade & (lingua != "pt")))
+
+
+ARQ_DECISOES = Path(__file__).parent / "revisao" / "decisoes_titulos.csv"
+
+
+def decisoes_revisao() -> dict[str, set]:
+    """Decisões da leitura dos títulos: retirar (não é TI) ou incluir (é TI), valendo para todos os anúncios com o
+    título (alcance "titulo") ou só para o anúncio lido (alcance "id", quando o título é genérico e há outros iguais)."""
+    vazio = {"retirar_titulo": set(), "incluir_titulo": set(), "retirar_id": set(), "incluir_id": set()}
+    if not ARQ_DECISOES.exists():
+        return vazio
+    d = pd.read_csv(ARQ_DECISOES, sep=";", encoding="utf-8-sig", dtype=str)
+    d["chave"] = d["titulo"].str.lower().str.strip()
+    for decisao in ("retirar", "incluir"):
+        m = d["decisao"] == decisao
+        vazio[f"{decisao}_titulo"] = set(d.loc[m & (d["alcance"] == "titulo"), "chave"])
+        vazio[f"{decisao}_id"] = set(d.loc[m & (d["alcance"] == "id"), "id_exemplo"])
+    return vazio
+
+
 def enriquece(df: pd.DataFrame) -> pd.DataFrame:
     df = df.copy()
     df["name"] = df["name"].map(normaliza)
+    if "country" not in df:
+        df["country"] = None
     no_brasil = df["country"].isna() | (df["country"] == "Brasil")   # sem país = remota anunciada no Brasil
     df = df[no_brasil].copy()
+    exterior = exterior_gupy(df)
+    df.attrs["exterior_gupy"] = int(exterior.sum())
+    print(f"Gupy: {int(exterior.sum())} anúncios de outros países descartados (idioma e cidade)")
+    df = df[~exterior].copy()
     excluido = df["name"].str.contains(EXCLUI_TI)
     generico = df["name"].map(so_termo_generico) & df["name"].str.contains(CARGO_NAO_TI) & ~df["name"].str.contains(TECNICO_TI) & ~df["name"].str.contains(BOLSISTA)
     df["ti_pelo_titulo"] = df["name"].str.contains(FILTRO_TI) & ~excluido & ~generico
@@ -487,8 +574,21 @@ def enriquece(df: pd.DataFrame) -> pd.DataFrame:
     df.loc[candidato, "n_ti_forte"] = [
         n_ti_forte(secoes(normaliza(d).lower())[1]) for d in df.loc[candidato, "description"].fillna("")]
     df["ti_pela_descricao"] = candidato & (df["n_ti_forte"] >= MIN_TI_FORTE)
-    df = df[df["ti_pelo_titulo"] | df["ti_pela_descricao"]].copy()
-    df["criterio_ti"] = df["ti_pelo_titulo"].map({True: "título", False: "descrição (título ambíguo ou genérico)"})
+    # Revisão dos títulos (revisao_filtro.py): títulos lidos um a um que as regras classificavam errado
+    dec = decisoes_revisao()
+    chave, ident = df["name"].str.lower().str.strip(), df["id"].astype(str)
+    df["ti_pela_revisao"] = ((chave.isin(dec["incluir_titulo"]) | ident.isin(dec["incluir_id"]))
+                             & ~df["ti_pelo_titulo"] & ~df["ti_pela_descricao"])
+    retirado = ((chave.isin(dec["retirar_titulo"]) | ident.isin(dec["retirar_id"]))
+                & (df["ti_pelo_titulo"] | df["ti_pela_descricao"]))
+    df.attrs["revisao"] = {"retirados": int(retirado.sum()), "incluidos": int(df["ti_pela_revisao"].sum())}
+    print(f"Revisão dos títulos: {int(retirado.sum())} anúncios retirados e {int(df['ti_pela_revisao'].sum())} incluídos")
+    atributos = dict(df.attrs)
+    df = df[(df["ti_pelo_titulo"] | df["ti_pela_descricao"] | df["ti_pela_revisao"]) & ~retirado].copy()
+    df.attrs.update(atributos)
+    df["criterio_ti"] = "descrição (título ambíguo ou genérico)"
+    df.loc[df["ti_pelo_titulo"], "criterio_ti"] = "título"
+    df.loc[df["ti_pela_revisao"], "criterio_ti"] = "título (incluído na revisão)"
     df["description"] = df["description"].fillna("").map(normaliza)
     df["vinculo"] = df["type"].map(vinculo)
 
@@ -510,8 +610,10 @@ def enriquece(df: pd.DataFrame) -> pd.DataFrame:
     df["exige_ingles"] = texto.str.contains(RE_INGLES)
     df["pede_experiencia"] = texto.str.contains(RE_EXPERIENCIA)
 
+    texto_sem_formacao = texto.str.replace(RE_LISTA_FORMACAO, " ", regex=True)
     for nome, rx in HARD.items():
-        df[f"hard::{nome}"] = texto.str.contains(rx, regex=True)
+        onde = texto_req if nome in COMPETENCIAS_SO_REQUISITOS else (texto_sem_formacao if nome == "Estatística" else texto)
+        df[f"hard::{nome}"] = onde.str.contains(rx, regex=True)
     for nome, rx in SOFT.items():   # só responsabilidades e requisitos, sem a apresentação da empresa
         df[f"soft::{nome}"] = texto_req.str.contains(rx, regex=True)
     hard_cols = [c for c in df if c.startswith("hard::")]

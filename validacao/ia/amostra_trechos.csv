@@ -1,0 +1,983 @@
+﻿chave;id;tipo;competencia;rodada
+catho-38937714|Python;catho-38937714;hard;Python;1
+catho-38117189|Python;catho-38117189;hard;Python;1
+catho-38871887|Python;catho-38871887;hard;Python;1
+solides-931002|Python;solides-931002;hard;Python;1
+solides-877874|Python;solides-877874;hard;Python;1
+infojobs-12050891|Python;infojobs-12050891;hard;Python;1
+gupy-4785166|Python;gupy-4785166;hard;Python;1
+catho-38404279|Python;catho-38404279;hard;Python;1
+catho-38740688|Java;catho-38740688;hard;Java;1
+solides-696405|Java;solides-696405;hard;Java;1
+gupy-10621221|Java;gupy-10621221;hard;Java;1
+solides-887272|Java;solides-887272;hard;Java;1
+catho-38118068|Java;catho-38118068;hard;Java;1
+gupy-12463494|Java;gupy-12463494;hard;Java;1
+solides-913780|Java;solides-913780;hard;Java;1
+infojobs-11928229|Java;infojobs-11928229;hard;Java;1
+gupy-12697434|TypeScript;gupy-12697434;hard;TypeScript;1
+catho-38117868|TypeScript;catho-38117868;hard;TypeScript;1
+solides-916746|TypeScript;solides-916746;hard;TypeScript;1
+gupy-12716396|TypeScript;gupy-12716396;hard;TypeScript;1
+gupy-12722191|TypeScript;gupy-12722191;hard;TypeScript;1
+gupy-12513352|TypeScript;gupy-12513352;hard;TypeScript;1
+gupy-12664442|TypeScript;gupy-12664442;hard;TypeScript;1
+solides-625584|TypeScript;solides-625584;hard;TypeScript;1
+solides-855487|C#;solides-855487;hard;C#;1
+infojobs-11678644|C#;infojobs-11678644;hard;C#;1
+infojobs-11905583|C#;infojobs-11905583;hard;C#;1
+gupy-12601484|C#;gupy-12601484;hard;C#;1
+gupy-12638068|C#;gupy-12638068;hard;C#;1
+gupy-12379483|C#;gupy-12379483;hard;C#;1
+catho-38329406|C#;catho-38329406;hard;C#;1
+gupy-12342398|C#;gupy-12342398;hard;C#;1
+solides-7086|.NET;solides-7086;hard;.NET;1
+infojobs-12130721|.NET;infojobs-12130721;hard;.NET;1
+gupy-12583029|.NET;gupy-12583029;hard;.NET;1
+gupy-10825215|.NET;gupy-10825215;hard;.NET;1
+gupy-10909492|.NET;gupy-10909492;hard;.NET;1
+solides-941558|.NET;solides-941558;hard;.NET;1
+catho-38216974|.NET;catho-38216974;hard;.NET;1
+gupy-12730220|.NET;gupy-12730220;hard;.NET;1
+catho-38104480|PHP;catho-38104480;hard;PHP;1
+solides-909981|PHP;solides-909981;hard;PHP;1
+infojobs-11991196|PHP;infojobs-11991196;hard;PHP;1
+infojobs-11994046|PHP;infojobs-11994046;hard;PHP;1
+catho-38104183|PHP;catho-38104183;hard;PHP;1
+solides-772619|PHP;solides-772619;hard;PHP;1
+solides-799165|PHP;solides-799165;hard;PHP;1
+gupy-9186940|PHP;gupy-9186940;hard;PHP;1
+solides-555601|Go;solides-555601;hard;Go;1
+gupy-12498438|Go;gupy-12498438;hard;Go;1
+catho-38114476|Go;catho-38114476;hard;Go;1
+gupy-12725368|Go;gupy-12725368;hard;Go;1
+gupy-12668014|Go;gupy-12668014;hard;Go;1
+gupy-11247639|Go;gupy-11247639;hard;Go;1
+catho-38114475|Go;catho-38114475;hard;Go;1
+catho-38116662|Go;catho-38116662;hard;Go;1
+catho-38116706|Kotlin;catho-38116706;hard;Kotlin;1
+gupy-2936155|Kotlin;gupy-2936155;hard;Kotlin;1
+solides-887667|Kotlin;solides-887667;hard;Kotlin;1
+catho-38116673|Kotlin;catho-38116673;hard;Kotlin;1
+catho-38638149|Kotlin;catho-38638149;hard;Kotlin;1
+gupy-12683365|Kotlin;gupy-12683365;hard;Kotlin;1
+solides-658877|Kotlin;solides-658877;hard;Kotlin;1
+gupy-11161793|Kotlin;gupy-11161793;hard;Kotlin;1
+gupy-12682086|Swift;gupy-12682086;hard;Swift;1
+gupy-11582537|Swift;gupy-11582537;hard;Swift;1
+infojobs-11828617|Swift;infojobs-11828617;hard;Swift;1
+gupy-234442|Swift;gupy-234442;hard;Swift;1
+catho-38116657|Swift;catho-38116657;hard;Swift;1
+solides-82883|Swift;solides-82883;hard;Swift;1
+catho-38117804|Swift;catho-38117804;hard;Swift;1
+gupy-11628322|Swift;gupy-11628322;hard;Swift;1
+catho-38928180|C/C++;catho-38928180;hard;C/C++;1
+gupy-12690292|C/C++;gupy-12690292;hard;C/C++;1
+gupy-12432248|C/C++;gupy-12432248;hard;C/C++;1
+gupy-12725683|C/C++;gupy-12725683;hard;C/C++;1
+catho-38217404|C/C++;catho-38217404;hard;C/C++;1
+gupy-12646101|C/C++;gupy-12646101;hard;C/C++;1
+gupy-12432247|C/C++;gupy-12432247;hard;C/C++;1
+catho-38118413|C/C++;catho-38118413;hard;C/C++;1
+catho-38118451|Ruby;catho-38118451;hard;Ruby;1
+solides-916347|Ruby;solides-916347;hard;Ruby;1
+catho-38114784|Ruby;catho-38114784;hard;Ruby;1
+catho-38117868|Ruby;catho-38117868;hard;Ruby;1
+gupy-6732406|Ruby;gupy-6732406;hard;Ruby;1
+catho-38118171|Ruby;catho-38118171;hard;Ruby;1
+gupy-11415452|Ruby;gupy-11415452;hard;Ruby;1
+catho-38118366|Ruby;catho-38118366;hard;Ruby;1
+gupy-3688803|Dart/Flutter;gupy-3688803;hard;Dart/Flutter;1
+gupy-12508658|Dart/Flutter;gupy-12508658;hard;Dart/Flutter;1
+catho-37943156|Dart/Flutter;catho-37943156;hard;Dart/Flutter;1
+solides-867725|Dart/Flutter;solides-867725;hard;Dart/Flutter;1
+catho-38316365|Dart/Flutter;catho-38316365;hard;Dart/Flutter;1
+solides-851469|Dart/Flutter;solides-851469;hard;Dart/Flutter;1
+catho-38904224|Dart/Flutter;catho-38904224;hard;Dart/Flutter;1
+catho-38117784|Dart/Flutter;catho-38117784;hard;Dart/Flutter;1
+gupy-11372972|R;gupy-11372972;hard;R;1
+solides-942016|R;solides-942016;hard;R;1
+gupy-12724882|COBOL;gupy-12724882;hard;COBOL;1
+solides-918561|COBOL;solides-918561;hard;COBOL;1
+gupy-12554168|COBOL;gupy-12554168;hard;COBOL;1
+infojobs-11678642|COBOL;infojobs-11678642;hard;COBOL;1
+catho-38399648|COBOL;catho-38399648;hard;COBOL;1
+gupy-12744277|COBOL;gupy-12744277;hard;COBOL;1
+gupy-12747984|COBOL;gupy-12747984;hard;COBOL;1
+infojobs-11678644|COBOL;infojobs-11678644;hard;COBOL;1
+gupy-12506965|ABAP;gupy-12506965;hard;ABAP;1
+catho-38704616|ABAP;catho-38704616;hard;ABAP;1
+solides-12029|ABAP;solides-12029;hard;ABAP;1
+catho-38963058|ABAP;catho-38963058;hard;ABAP;1
+gupy-12534802|ABAP;gupy-12534802;hard;ABAP;1
+gupy-11498665|ABAP;gupy-11498665;hard;ABAP;1
+gupy-12428007|ABAP;gupy-12428007;hard;ABAP;1
+catho-38449383|ABAP;catho-38449383;hard;ABAP;1
+solides-939549|SQL;solides-939549;hard;SQL;1
+solides-521188|SQL;solides-521188;hard;SQL;1
+gupy-12779287|SQL;gupy-12779287;hard;SQL;1
+solides-942821|SQL;solides-942821;hard;SQL;1
+gupy-11841464|SQL;gupy-11841464;hard;SQL;1
+catho-38921131|SQL;catho-38921131;hard;SQL;1
+solides-S7NImTWrc3|SQL;solides-S7NImTWrc3;hard;SQL;1
+catho-38049372|SQL;catho-38049372;hard;SQL;1
+gupy-12772548|NoSQL;gupy-12772548;hard;NoSQL;1
+gupy-12732834|NoSQL;gupy-12732834;hard;NoSQL;1
+gupy-12705700|NoSQL;gupy-12705700;hard;NoSQL;1
+gupy-12397309|NoSQL;gupy-12397309;hard;NoSQL;1
+catho-38114473|NoSQL;catho-38114473;hard;NoSQL;1
+solides-939633|NoSQL;solides-939633;hard;NoSQL;1
+solides-939549|NoSQL;solides-939549;hard;NoSQL;1
+catho-38135365|NoSQL;catho-38135365;hard;NoSQL;1
+gupy-11415452|PostgreSQL;gupy-11415452;hard;PostgreSQL;1
+solides-942510|PostgreSQL;solides-942510;hard;PostgreSQL;1
+catho-35150174|PostgreSQL;catho-35150174;hard;PostgreSQL;1
+gupy-11456509|PostgreSQL;gupy-11456509;hard;PostgreSQL;1
+solides-942016|PostgreSQL;solides-942016;hard;PostgreSQL;1
+catho-38333656|PostgreSQL;catho-38333656;hard;PostgreSQL;1
+solides-64443|PostgreSQL;solides-64443;hard;PostgreSQL;1
+solides-848974|PostgreSQL;solides-848974;hard;PostgreSQL;1
+catho-38118156|MySQL;catho-38118156;hard;MySQL;1
+gupy-12516553|MySQL;gupy-12516553;hard;MySQL;1
+gupy-7131692|MySQL;gupy-7131692;hard;MySQL;1
+catho-38452299|MySQL;catho-38452299;hard;MySQL;1
+infojobs-11854993|MySQL;infojobs-11854993;hard;MySQL;1
+solides-829159|MySQL;solides-829159;hard;MySQL;1
+gupy-12601484|MySQL;gupy-12601484;hard;MySQL;1
+solides-typCJxWicG|MySQL;solides-typCJxWicG;hard;MySQL;1
+gupy-12530964|SQL Server;gupy-12530964;hard;SQL Server;1
+gupy-12735629|SQL Server;gupy-12735629;hard;SQL Server;1
+gupy-12079294|SQL Server;gupy-12079294;hard;SQL Server;1
+catho-38064099|SQL Server;catho-38064099;hard;SQL Server;1
+catho-37704286|SQL Server;catho-37704286;hard;SQL Server;1
+gupy-12400148|SQL Server;gupy-12400148;hard;SQL Server;1
+solides-939630|SQL Server;solides-939630;hard;SQL Server;1
+solides-612521|SQL Server;solides-612521;hard;SQL Server;1
+catho-38891881|Oracle;catho-38891881;hard;Oracle;1
+infojobs-12143301|Oracle;infojobs-12143301;hard;Oracle;1
+gupy-4052216|Oracle;gupy-4052216;hard;Oracle;1
+gupy-12663451|Oracle;gupy-12663451;hard;Oracle;1
+gupy-5034412|Oracle;gupy-5034412;hard;Oracle;1
+gupy-12683985|Oracle;gupy-12683985;hard;Oracle;1
+gupy-12671465|Oracle;gupy-12671465;hard;Oracle;1
+catho-38000068|Oracle;catho-38000068;hard;Oracle;1
+solides-37545|MongoDB;solides-37545;hard;MongoDB;1
+solides-738180|MongoDB;solides-738180;hard;MongoDB;1
+solides-894057|MongoDB;solides-894057;hard;MongoDB;1
+gupy-12470672|MongoDB;gupy-12470672;hard;MongoDB;1
+solides-860968|MongoDB;solides-860968;hard;MongoDB;1
+solides-693213|MongoDB;solides-693213;hard;MongoDB;1
+solides-xcOsdK82wh|MongoDB;solides-xcOsdK82wh;hard;MongoDB;1
+catho-38966370|MongoDB;catho-38966370;hard;MongoDB;1
+solides-158171|React;solides-158171;hard;React;1
+infojobs-12119474|React;infojobs-12119474;hard;React;1
+gupy-4886459|React;gupy-4886459;hard;React;1
+infojobs-12052974|React;infojobs-12052974;hard;React;1
+solides-840432|React;solides-840432;hard;React;1
+catho-38114509|React;catho-38114509;hard;React;1
+solides-840448|React;solides-840448;hard;React;1
+gupy-12730220|React;gupy-12730220;hard;React;1
+catho-38241550|React Native;catho-38241550;hard;React Native;1
+gupy-12397235|React Native;gupy-12397235;hard;React Native;1
+solides-103234|React Native;solides-103234;hard;React Native;1
+solides-158171|React Native;solides-158171;hard;React Native;1
+catho-38750406|React Native;catho-38750406;hard;React Native;1
+solides-913762|React Native;solides-913762;hard;React Native;1
+gupy-12714702|React Native;gupy-12714702;hard;React Native;1
+gupy-12661951|React Native;gupy-12661951;hard;React Native;1
+gupy-9164144|Angular;gupy-9164144;hard;Angular;1
+catho-38616610|Angular;catho-38616610;hard;Angular;1
+gupy-12663711|Angular;gupy-12663711;hard;Angular;1
+catho-38118151|Angular;catho-38118151;hard;Angular;1
+solides-71447|Angular;solides-71447;hard;Angular;1
+gupy-11295781|Angular;gupy-11295781;hard;Angular;1
+catho-38464244|Angular;catho-38464244;hard;Angular;1
+catho-38114687|Angular;catho-38114687;hard;Angular;1
+catho-38122086|Vue;catho-38122086;hard;Vue;1
+solides-936108|Vue;solides-936108;hard;Vue;1
+catho-38117777|Vue;catho-38117777;hard;Vue;1
+gupy-903806|Vue;gupy-903806;hard;Vue;1
+solides-662183|Vue;solides-662183;hard;Vue;1
+solides-xiv08EmCVt|Vue;solides-xiv08EmCVt;hard;Vue;1
+catho-38117809|Vue;catho-38117809;hard;Vue;1
+infojobs-12133949|Vue;infojobs-12133949;hard;Vue;1
+gupy-11494442|Node.js;gupy-11494442;hard;Node.js;1
+gupy-11862709|Node.js;gupy-11862709;hard;Node.js;1
+infojobs-12142991|Node.js;infojobs-12142991;hard;Node.js;1
+gupy-12679187|Node.js;gupy-12679187;hard;Node.js;1
+gupy-12587424|Node.js;gupy-12587424;hard;Node.js;1
+solides-57201|Node.js;solides-57201;hard;Node.js;1
+solides-904246|Node.js;solides-904246;hard;Node.js;1
+catho-38118098|Node.js;catho-38118098;hard;Node.js;1
+solides-913762|Next.js;solides-913762;hard;Next.js;1
+solides-936108|Next.js;solides-936108;hard;Next.js;1
+gupy-11224114|Next.js;gupy-11224114;hard;Next.js;1
+solides-888981|Next.js;solides-888981;hard;Next.js;1
+solides-925771|Next.js;solides-925771;hard;Next.js;1
+catho-38862419|Next.js;catho-38862419;hard;Next.js;1
+catho-37827427|Next.js;catho-37827427;hard;Next.js;1
+solides-936464|Next.js;solides-936464;hard;Next.js;1
+catho-37787097|Spring;catho-37787097;hard;Spring;1
+gupy-12627453|Spring;gupy-12627453;hard;Spring;1
+gupy-12287690|Spring;gupy-12287690;hard;Spring;1
+catho-38016555|Spring;catho-38016555;hard;Spring;1
+gupy-12449848|Spring;gupy-12449848;hard;Spring;1
+catho-38114120|Spring;catho-38114120;hard;Spring;1
+gupy-12772026|Spring;gupy-12772026;hard;Spring;1
+gupy-12075006|Spring;gupy-12075006;hard;Spring;1
+catho-38117174|Django;catho-38117174;hard;Django;1
+catho-38333533|Django;catho-38333533;hard;Django;1
+gupy-12739041|Django;gupy-12739041;hard;Django;1
+solides-867725|Django;solides-867725;hard;Django;1
+catho-38345885|Django;catho-38345885;hard;Django;1
+gupy-12664577|Django;gupy-12664577;hard;Django;1
+solides-107432|Django;solides-107432;hard;Django;1
+catho-38117182|Django;catho-38117182;hard;Django;1
+catho-38114120|Flask;catho-38114120;hard;Flask;1
+solides-738180|Flask;solides-738180;hard;Flask;1
+catho-38364225|Flask;catho-38364225;hard;Flask;1
+gupy-12725570|Flask;gupy-12725570;hard;Flask;1
+catho-38117850|Flask;catho-38117850;hard;Flask;1
+solides-721110|Flask;solides-721110;hard;Flask;1
+solides-930614|Flask;solides-930614;hard;Flask;1
+gupy-12775720|Flask;gupy-12775720;hard;Flask;1
+catho-38717604|FastAPI;catho-38717604;hard;FastAPI;1
+gupy-12758700|FastAPI;gupy-12758700;hard;FastAPI;1
+catho-38118379|FastAPI;catho-38118379;hard;FastAPI;1
+solides-877874|FastAPI;solides-877874;hard;FastAPI;1
+gupy-12608057|FastAPI;gupy-12608057;hard;FastAPI;1
+catho-37892113|FastAPI;catho-37892113;hard;FastAPI;1
+gupy-11187321|FastAPI;gupy-11187321;hard;FastAPI;1
+catho-38117850|FastAPI;catho-38117850;hard;FastAPI;1
+gupy-12772026|Laravel;gupy-12772026;hard;Laravel;1
+infojobs-11994046|Laravel;infojobs-11994046;hard;Laravel;1
+gupy-12508658|Laravel;gupy-12508658;hard;Laravel;1
+solides-930538|Laravel;solides-930538;hard;Laravel;1
+gupy-1270686|Laravel;gupy-1270686;hard;Laravel;1
+catho-38555770|Laravel;catho-38555770;hard;Laravel;1
+catho-38316458|Laravel;catho-38316458;hard;Laravel;1
+catho-38316461|Laravel;catho-38316461;hard;Laravel;1
+catho-38862832|HTML/CSS;catho-38862832;hard;HTML/CSS;1
+catho-38114120|HTML/CSS;catho-38114120;hard;HTML/CSS;1
+solides-387861|HTML/CSS;solides-387861;hard;HTML/CSS;1
+solides-121051|HTML/CSS;solides-121051;hard;HTML/CSS;1
+gupy-12683985|HTML/CSS;gupy-12683985;hard;HTML/CSS;1
+catho-38117805|HTML/CSS;catho-38117805;hard;HTML/CSS;1
+catho-38117550|HTML/CSS;catho-38117550;hard;HTML/CSS;1
+gupy-12729775|HTML/CSS;gupy-12729775;hard;HTML/CSS;1
+solides-791969|API REST;solides-791969;hard;API REST;1
+gupy-12584015|API REST;gupy-12584015;hard;API REST;1
+gupy-12709376|API REST;gupy-12709376;hard;API REST;1
+gupy-12449835|API REST;gupy-12449835;hard;API REST;1
+gupy-12559847|API REST;gupy-12559847;hard;API REST;1
+gupy-12333194|API REST;gupy-12333194;hard;API REST;1
+gupy-4626187|API REST;gupy-4626187;hard;API REST;1
+infojobs-11978071|API REST;infojobs-11978071;hard;API REST;1
+gupy-11859913|Microsserviços;gupy-11859913;hard;Microsserviços;1
+catho-38638149|Microsserviços;catho-38638149;hard;Microsserviços;1
+catho-38552741|Microsserviços;catho-38552741;hard;Microsserviços;1
+gupy-12287690|Microsserviços;gupy-12287690;hard;Microsserviços;1
+solides-930608|Microsserviços;solides-930608;hard;Microsserviços;1
+gupy-11478790|Microsserviços;gupy-11478790;hard;Microsserviços;1
+gupy-12572851|Microsserviços;gupy-12572851;hard;Microsserviços;1
+gupy-12601462|Microsserviços;gupy-12601462;hard;Microsserviços;1
+catho-37709067|Mensageria (Kafka/RabbitMQ);catho-37709067;hard;Mensageria (Kafka/RabbitMQ);1
+solides-690973|Mensageria (Kafka/RabbitMQ);solides-690973;hard;Mensageria (Kafka/RabbitMQ);1
+solides-885626|Mensageria (Kafka/RabbitMQ);solides-885626;hard;Mensageria (Kafka/RabbitMQ);1
+gupy-12705700|Mensageria (Kafka/RabbitMQ);gupy-12705700;hard;Mensageria (Kafka/RabbitMQ);1
+gupy-12764582|Mensageria (Kafka/RabbitMQ);gupy-12764582;hard;Mensageria (Kafka/RabbitMQ);1
+gupy-12575683|Mensageria (Kafka/RabbitMQ);gupy-12575683;hard;Mensageria (Kafka/RabbitMQ);1
+solides-941828|Mensageria (Kafka/RabbitMQ);solides-941828;hard;Mensageria (Kafka/RabbitMQ);1
+gupy-12512783|Mensageria (Kafka/RabbitMQ);gupy-12512783;hard;Mensageria (Kafka/RabbitMQ);1
+gupy-11367483|AWS;gupy-11367483;hard;AWS;1
+gupy-12675420|AWS;gupy-12675420;hard;AWS;1
+solides-827876|AWS;solides-827876;hard;AWS;1
+catho-38002375|AWS;catho-38002375;hard;AWS;1
+infojobs-12019440|AWS;infojobs-12019440;hard;AWS;1
+catho-37759688|AWS;catho-37759688;hard;AWS;1
+gupy-12437482|AWS;gupy-12437482;hard;AWS;1
+gupy-11676965|AWS;gupy-11676965;hard;AWS;1
+gupy-12777281|Azure;gupy-12777281;hard;Azure;1
+gupy-12439864|Azure;gupy-12439864;hard;Azure;1
+catho-38851180|Azure;catho-38851180;hard;Azure;1
+catho-38740688|Azure;catho-38740688;hard;Azure;1
+gupy-12702401|Azure;gupy-12702401;hard;Azure;1
+solides-730266|Azure;solides-730266;hard;Azure;1
+gupy-12093516|Azure;gupy-12093516;hard;Azure;1
+solides-62102|Azure;solides-62102;hard;Azure;1
+solides-942500|GCP;solides-942500;hard;GCP;1
+gupy-12027761|GCP;gupy-12027761;hard;GCP;1
+gupy-11776340|GCP;gupy-11776340;hard;GCP;1
+catho-38468289|GCP;catho-38468289;hard;GCP;1
+solides-fmYuXAiOdQ|GCP;solides-fmYuXAiOdQ;hard;GCP;1
+gupy-12698856|GCP;gupy-12698856;hard;GCP;1
+gupy-12755941|GCP;gupy-12755941;hard;GCP;1
+catho-38937213|GCP;catho-38937213;hard;GCP;1
+catho-38517909|Docker;catho-38517909;hard;Docker;1
+catho-38552741|Docker;catho-38552741;hard;Docker;1
+catho-38118371|Docker;catho-38118371;hard;Docker;1
+solides-916746|Docker;solides-916746;hard;Docker;1
+solides-792365|Docker;solides-792365;hard;Docker;1
+catho-38117240|Docker;catho-38117240;hard;Docker;1
+infojobs-12054303|Docker;infojobs-12054303;hard;Docker;1
+gupy-12289824|Docker;gupy-12289824;hard;Docker;1
+catho-37942899|Kubernetes;catho-37942899;hard;Kubernetes;1
+solides-933513|Kubernetes;solides-933513;hard;Kubernetes;1
+gupy-12650257|Kubernetes;gupy-12650257;hard;Kubernetes;1
+gupy-12738806|Kubernetes;gupy-12738806;hard;Kubernetes;1
+gupy-11748021|Kubernetes;gupy-11748021;hard;Kubernetes;1
+gupy-12736849|Kubernetes;gupy-12736849;hard;Kubernetes;1
+solides-931597|Kubernetes;solides-931597;hard;Kubernetes;1
+gupy-12559305|Kubernetes;gupy-12559305;hard;Kubernetes;1
+catho-38117885|Terraform;catho-38117885;hard;Terraform;1
+gupy-12756947|Terraform;gupy-12756947;hard;Terraform;1
+gupy-12762454|Terraform;gupy-12762454;hard;Terraform;1
+solides-918312|Terraform;solides-918312;hard;Terraform;1
+gupy-12761971|Terraform;gupy-12761971;hard;Terraform;1
+gupy-12730259|Terraform;gupy-12730259;hard;Terraform;1
+gupy-12574717|Terraform;gupy-12574717;hard;Terraform;1
+gupy-12753756|Terraform;gupy-12753756;hard;Terraform;1
+catho-38118446|CI/CD;catho-38118446;hard;CI/CD;1
+gupy-12756316|CI/CD;gupy-12756316;hard;CI/CD;1
+catho-38631949|CI/CD;catho-38631949;hard;CI/CD;1
+gupy-11960679|CI/CD;gupy-11960679;hard;CI/CD;1
+solides-tw3yg4NiY9|CI/CD;solides-tw3yg4NiY9;hard;CI/CD;1
+solides-943028|CI/CD;solides-943028;hard;CI/CD;1
+gupy-12726791|CI/CD;gupy-12726791;hard;CI/CD;1
+gupy-12492860|CI/CD;gupy-12492860;hard;CI/CD;1
+gupy-12439848|Git;gupy-12439848;hard;Git;1
+gupy-12411574|Git;gupy-12411574;hard;Git;1
+solides-861457|Git;solides-861457;hard;Git;1
+solides-853328|Git;solides-853328;hard;Git;1
+solides-936464|Git;solides-936464;hard;Git;1
+gupy-12459618|Git;gupy-12459618;hard;Git;1
+gupy-12667001|Git;gupy-12667001;hard;Git;1
+solides-894393|Git;solides-894393;hard;Git;1
+gupy-12747102|Linux;gupy-12747102;hard;Linux;1
+catho-37905067|Linux;catho-37905067;hard;Linux;1
+solides-857953|Linux;solides-857953;hard;Linux;1
+gupy-12078858|Linux;gupy-12078858;hard;Linux;1
+solides-895466|Linux;solides-895466;hard;Linux;1
+catho-38473617|Linux;catho-38473617;hard;Linux;1
+gupy-12761971|Linux;gupy-12761971;hard;Linux;1
+gupy-12458131|Linux;gupy-12458131;hard;Linux;1
+solides-826910|Windows Server;solides-826910;hard;Windows Server;1
+gupy-11357571|Windows Server;gupy-11357571;hard;Windows Server;1
+infojobs-12036827|Windows Server;infojobs-12036827;hard;Windows Server;1
+infojobs-11867162|Windows Server;infojobs-11867162;hard;Windows Server;1
+catho-37787745|Windows Server;catho-37787745;hard;Windows Server;1
+solides-853347|Windows Server;solides-853347;hard;Windows Server;1
+catho-38919446|Windows Server;catho-38919446;hard;Windows Server;1
+solides-904486|Windows Server;solides-904486;hard;Windows Server;1
+catho-37943157|Redes (TCP/IP);catho-37943157;hard;Redes (TCP/IP);1
+gupy-4740990|Redes (TCP/IP);gupy-4740990;hard;Redes (TCP/IP);1
+catho-38516674|Redes (TCP/IP);catho-38516674;hard;Redes (TCP/IP);1
+catho-38921443|Redes (TCP/IP);catho-38921443;hard;Redes (TCP/IP);1
+catho-38501313|Redes (TCP/IP);catho-38501313;hard;Redes (TCP/IP);1
+solides-942596|Redes (TCP/IP);solides-942596;hard;Redes (TCP/IP);1
+gupy-12392890|Redes (TCP/IP);gupy-12392890;hard;Redes (TCP/IP);1
+gupy-12758612|Redes (TCP/IP);gupy-12758612;hard;Redes (TCP/IP);1
+gupy-12447241|Active Directory;gupy-12447241;hard;Active Directory;1
+catho-38233484|Active Directory;catho-38233484;hard;Active Directory;1
+solides-904288|Active Directory;solides-904288;hard;Active Directory;1
+gupy-12668178|Active Directory;gupy-12668178;hard;Active Directory;1
+solides-915442|Active Directory;solides-915442;hard;Active Directory;1
+catho-37924250|Active Directory;catho-37924250;hard;Active Directory;1
+solides-39RAdq4EX3|Active Directory;solides-39RAdq4EX3;hard;Active Directory;1
+solides-930123|Active Directory;solides-930123;hard;Active Directory;1
+gupy-12691561|ITIL;gupy-12691561;hard;ITIL;1
+infojobs-12074881|ITIL;infojobs-12074881;hard;ITIL;1
+solides-668977|ITIL;solides-668977;hard;ITIL;1
+solides-708407|ITIL;solides-708407;hard;ITIL;1
+gupy-11826654|ITIL;gupy-11826654;hard;ITIL;1
+catho-38872003|ITIL;catho-38872003;hard;ITIL;1
+gupy-12611407|ITIL;gupy-12611407;hard;ITIL;1
+solides-940771|ITIL;solides-940771;hard;ITIL;1
+gupy-11450729|Power BI;gupy-11450729;hard;Power BI;1
+gupy-12481438|Power BI;gupy-12481438;hard;Power BI;1
+solides-854311|Power BI;solides-854311;hard;Power BI;1
+infojobs-11865631|Power BI;infojobs-11865631;hard;Power BI;1
+catho-38704744|Power BI;catho-38704744;hard;Power BI;1
+gupy-12620672|Power BI;gupy-12620672;hard;Power BI;1
+infojobs-11368380|Power BI;infojobs-11368380;hard;Power BI;1
+gupy-12198823|Power BI;gupy-12198823;hard;Power BI;1
+solides-892089|Excel;solides-892089;hard;Excel;1
+catho-38839716|Excel;catho-38839716;hard;Excel;1
+solides-909674|Excel;solides-909674;hard;Excel;1
+catho-38717940|Excel;catho-38717940;hard;Excel;1
+gupy-12743985|Excel;gupy-12743985;hard;Excel;1
+infojobs-12006236|Excel;infojobs-12006236;hard;Excel;1
+catho-38127599|Excel;catho-38127599;hard;Excel;1
+catho-38962889|Excel;catho-38962889;hard;Excel;1
+solides-615166|Tableau;solides-615166;hard;Tableau;1
+gupy-4637675|Tableau;gupy-4637675;hard;Tableau;1
+gupy-12732794|Tableau;gupy-12732794;hard;Tableau;1
+gupy-11199563|Tableau;gupy-11199563;hard;Tableau;1
+gupy-12494767|Tableau;gupy-12494767;hard;Tableau;1
+gupy-11247572|Tableau;gupy-11247572;hard;Tableau;1
+gupy-12725061|Tableau;gupy-12725061;hard;Tableau;1
+infojobs-11418649|Tableau;infojobs-11418649;hard;Tableau;1
+gupy-12716394|Qlik;gupy-12716394;hard;Qlik;1
+infojobs-12081237|Qlik;infojobs-12081237;hard;Qlik;1
+gupy-12717957|Qlik;gupy-12717957;hard;Qlik;1
+gupy-12461408|Qlik;gupy-12461408;hard;Qlik;1
+solides-766109|Qlik;solides-766109;hard;Qlik;1
+catho-38269547|Qlik;catho-38269547;hard;Qlik;1
+gupy-12739235|Qlik;gupy-12739235;hard;Qlik;1
+infojobs-12065071|Qlik;infojobs-12065071;hard;Qlik;1
+gupy-12443024|ETL;gupy-12443024;hard;ETL;1
+gupy-12613400|ETL;gupy-12613400;hard;ETL;1
+solides-930538|ETL;solides-930538;hard;ETL;1
+solides-64552|ETL;solides-64552;hard;ETL;1
+solides-890822|ETL;solides-890822;hard;ETL;1
+solides-848901|ETL;solides-848901;hard;ETL;1
+gupy-12753005|ETL;gupy-12753005;hard;ETL;1
+catho-37944274|ETL;catho-37944274;hard;ETL;1
+catho-38117783|Spark;catho-38117783;hard;Spark;1
+gupy-12543753|Spark;gupy-12543753;hard;Spark;1
+catho-38812965|Spark;catho-38812965;hard;Spark;1
+gupy-12778250|Spark;gupy-12778250;hard;Spark;1
+gupy-12671611|Spark;gupy-12671611;hard;Spark;1
+gupy-12699441|Spark;gupy-12699441;hard;Spark;1
+gupy-12757202|Spark;gupy-12757202;hard;Spark;1
+infojobs-11592963|Spark;infojobs-11592963;hard;Spark;1
+gupy-12299257|Databricks;gupy-12299257;hard;Databricks;1
+gupy-12424729|Databricks;gupy-12424729;hard;Databricks;1
+solides-920981|Databricks;solides-920981;hard;Databricks;1
+gupy-12675347|Databricks;gupy-12675347;hard;Databricks;1
+gupy-12667001|Databricks;gupy-12667001;hard;Databricks;1
+solides-912628|Databricks;solides-912628;hard;Databricks;1
+gupy-12541800|Databricks;gupy-12541800;hard;Databricks;1
+catho-38118374|Databricks;catho-38118374;hard;Databricks;1
+gupy-12736850|Airflow;gupy-12736850;hard;Airflow;1
+gupy-12767158|Airflow;gupy-12767158;hard;Airflow;1
+solides-890822|Airflow;solides-890822;hard;Airflow;1
+solides-924709|Airflow;solides-924709;hard;Airflow;1
+infojobs-12063302|Airflow;infojobs-12063302;hard;Airflow;1
+gupy-12287943|Airflow;gupy-12287943;hard;Airflow;1
+gupy-12676866|Airflow;gupy-12676866;hard;Airflow;1
+solides-934545|Airflow;solides-934545;hard;Airflow;1
+catho-38899795|Pandas;catho-38899795;hard;Pandas;1
+solides-940837|Pandas;solides-940837;hard;Pandas;1
+gupy-11429116|Pandas;gupy-11429116;hard;Pandas;1
+solides-942202|Pandas;solides-942202;hard;Pandas;1
+gupy-11358068|Pandas;gupy-11358068;hard;Pandas;1
+gupy-11444316|Pandas;gupy-11444316;hard;Pandas;1
+gupy-11357558|Pandas;gupy-11357558;hard;Pandas;1
+gupy-12419283|Pandas;gupy-12419283;hard;Pandas;1
+gupy-12756433|Machine Learning;gupy-12756433;hard;Machine Learning;1
+gupy-12680154|Machine Learning;gupy-12680154;hard;Machine Learning;1
+catho-38117184|Machine Learning;catho-38117184;hard;Machine Learning;1
+infojobs-12145986|Machine Learning;infojobs-12145986;hard;Machine Learning;1
+solides-928905|Machine Learning;solides-928905;hard;Machine Learning;1
+catho-38710756|Machine Learning;catho-38710756;hard;Machine Learning;1
+catho-38117181|Machine Learning;catho-38117181;hard;Machine Learning;1
+gupy-6803586|Machine Learning;gupy-6803586;hard;Machine Learning;1
+catho-38862851|IA / LLM;catho-38862851;hard;IA / LLM;1
+gupy-12681148|IA / LLM;gupy-12681148;hard;IA / LLM;1
+gupy-12509764|IA / LLM;gupy-12509764;hard;IA / LLM;1
+infojobs-12066791|IA / LLM;infojobs-12066791;hard;IA / LLM;1
+infojobs-12096374|IA / LLM;infojobs-12096374;hard;IA / LLM;1
+solides-910618|IA / LLM;solides-910618;hard;IA / LLM;1
+gupy-12766612|IA / LLM;gupy-12766612;hard;IA / LLM;1
+solides-940799|IA / LLM;solides-940799;hard;IA / LLM;1
+gupy-12278918|Estatística;gupy-12278918;hard;Estatística;1
+catho-38117508|Estatística;catho-38117508;hard;Estatística;1
+gupy-12756433|Estatística;gupy-12756433;hard;Estatística;1
+solides-A1TnaWzXcG|Estatística;solides-A1TnaWzXcG;hard;Estatística;1
+gupy-12589350|Estatística;gupy-12589350;hard;Estatística;1
+gupy-12666372|Estatística;gupy-12666372;hard;Estatística;1
+gupy-12511382|Estatística;gupy-12511382;hard;Estatística;1
+gupy-10968993|Estatística;gupy-10968993;hard;Estatística;1
+solides-662183|Testes automatizados;solides-662183;hard;Testes automatizados;1
+solides-f1xcXawBjk|Testes automatizados;solides-f1xcXawBjk;hard;Testes automatizados;1
+gupy-12778229|Testes automatizados;gupy-12778229;hard;Testes automatizados;1
+infojobs-12105960|Testes automatizados;infojobs-12105960;hard;Testes automatizados;1
+gupy-12613169|Testes automatizados;gupy-12613169;hard;Testes automatizados;1
+gupy-11415452|Testes automatizados;gupy-11415452;hard;Testes automatizados;1
+infojobs-12047677|Testes automatizados;infojobs-12047677;hard;Testes automatizados;1
+gupy-11053870|Testes automatizados;gupy-11053870;hard;Testes automatizados;1
+gupy-12667645|Segurança (cyber);gupy-12667645;hard;Segurança (cyber);1
+catho-38847051|Segurança (cyber);catho-38847051;hard;Segurança (cyber);1
+infojobs-12044992|Segurança (cyber);infojobs-12044992;hard;Segurança (cyber);1
+solides-907180|Segurança (cyber);solides-907180;hard;Segurança (cyber);1
+infojobs-12090513|Segurança (cyber);infojobs-12090513;hard;Segurança (cyber);1
+solides-929005|Segurança (cyber);solides-929005;hard;Segurança (cyber);1
+catho-38967453|Segurança (cyber);catho-38967453;hard;Segurança (cyber);1
+gupy-12613250|Segurança (cyber);gupy-12613250;hard;Segurança (cyber);1
+gupy-12757477|Scrum/Ágil;gupy-12757477;hard;Scrum/Ágil;1
+solides-839784|Scrum/Ágil;solides-839784;hard;Scrum/Ágil;1
+solides-937509|Scrum/Ágil;solides-937509;hard;Scrum/Ágil;1
+infojobs-12129903|Scrum/Ágil;infojobs-12129903;hard;Scrum/Ágil;1
+gupy-12670758|Scrum/Ágil;gupy-12670758;hard;Scrum/Ágil;1
+catho-37088501|Scrum/Ágil;catho-37088501;hard;Scrum/Ágil;1
+catho-38114506|Scrum/Ágil;catho-38114506;hard;Scrum/Ágil;1
+catho-38635193|Scrum/Ágil;catho-38635193;hard;Scrum/Ágil;1
+gupy-12772507|Clean Code/SOLID;gupy-12772507;hard;Clean Code/SOLID;1
+catho-38114684|Clean Code/SOLID;catho-38114684;hard;Clean Code/SOLID;1
+gupy-12507191|Clean Code/SOLID;gupy-12507191;hard;Clean Code/SOLID;1
+gupy-12721260|Clean Code/SOLID;gupy-12721260;hard;Clean Code/SOLID;1
+gupy-4083098|Clean Code/SOLID;gupy-4083098;hard;Clean Code/SOLID;1
+catho-38116644|Clean Code/SOLID;catho-38116644;hard;Clean Code/SOLID;1
+gupy-12770165|Clean Code/SOLID;gupy-12770165;hard;Clean Code/SOLID;1
+solides-83422|Clean Code/SOLID;solides-83422;hard;Clean Code/SOLID;1
+gupy-12514816|SAP;gupy-12514816;hard;SAP;1
+gupy-12684907|SAP;gupy-12684907;hard;SAP;1
+catho-38449383|SAP;catho-38449383;hard;SAP;1
+catho-38403510|SAP;catho-38403510;hard;SAP;1
+gupy-11742849|SAP;gupy-11742849;hard;SAP;1
+infojobs-12129356|SAP;infojobs-12129356;hard;SAP;1
+solides-939381|SAP;solides-939381;hard;SAP;1
+gupy-12766977|SAP;gupy-12766977;hard;SAP;1
+gupy-12598022|Salesforce;gupy-12598022;hard;Salesforce;1
+catho-38923938|Salesforce;catho-38923938;hard;Salesforce;1
+infojobs-12129356|Salesforce;infojobs-12129356;hard;Salesforce;1
+gupy-12671489|Salesforce;gupy-12671489;hard;Salesforce;1
+gupy-12536924|Salesforce;gupy-12536924;hard;Salesforce;1
+gupy-12771831|Salesforce;gupy-12771831;hard;Salesforce;1
+gupy-12649655|Salesforce;gupy-12649655;hard;Salesforce;1
+gupy-7494999|Salesforce;gupy-7494999;hard;Salesforce;1
+solides-937943|UX/UI;solides-937943;hard;UX/UI;1
+gupy-12601878|UX/UI;gupy-12601878;hard;UX/UI;1
+catho-38316246|UX/UI;catho-38316246;hard;UX/UI;1
+catho-38100211|UX/UI;catho-38100211;hard;UX/UI;1
+catho-38117504|UX/UI;catho-38117504;hard;UX/UI;1
+gupy-12438809|UX/UI;gupy-12438809;hard;UX/UI;1
+catho-37597691|UX/UI;catho-37597691;hard;UX/UI;1
+gupy-12642354|UX/UI;gupy-12642354;hard;UX/UI;1
+catho-38118420|Android/iOS;catho-38118420;hard;Android/iOS;1
+catho-38870058|Android/iOS;catho-38870058;hard;Android/iOS;1
+infojobs-12123723|Android/iOS;infojobs-12123723;hard;Android/iOS;1
+infojobs-11983755|Android/iOS;infojobs-11983755;hard;Android/iOS;1
+catho-38921131|Android/iOS;catho-38921131;hard;Android/iOS;1
+gupy-12703973|Android/iOS;gupy-12703973;hard;Android/iOS;1
+catho-38116658|Android/iOS;catho-38116658;hard;Android/iOS;1
+gupy-12514458|Android/iOS;gupy-12514458;hard;Android/iOS;1
+solides-922174|Comunicação;solides-922174;soft;Comunicação;1
+infojobs-11986841|Comunicação;infojobs-11986841;soft;Comunicação;1
+gupy-12665402|Comunicação;gupy-12665402;soft;Comunicação;1
+catho-38839533|Comunicação;catho-38839533;soft;Comunicação;1
+infojobs-12078975|Comunicação;infojobs-12078975;soft;Comunicação;1
+solides-83135|Comunicação;solides-83135;soft;Comunicação;1
+catho-38752569|Comunicação;catho-38752569;soft;Comunicação;1
+solides-940771|Comunicação;solides-940771;soft;Comunicação;1
+infojobs-11995314|Trabalho em equipe;infojobs-11995314;soft;Trabalho em equipe;1
+solides-35954|Trabalho em equipe;solides-35954;soft;Trabalho em equipe;1
+catho-38963271|Trabalho em equipe;catho-38963271;soft;Trabalho em equipe;1
+infojobs-12062157|Trabalho em equipe;infojobs-12062157;soft;Trabalho em equipe;1
+infojobs-12074936|Trabalho em equipe;infojobs-12074936;soft;Trabalho em equipe;1
+catho-38337236|Trabalho em equipe;catho-38337236;soft;Trabalho em equipe;1
+gupy-12685884|Trabalho em equipe;gupy-12685884;soft;Trabalho em equipe;1
+catho-38846872|Trabalho em equipe;catho-38846872;soft;Trabalho em equipe;1
+infojobs-12129990|Proatividade;infojobs-12129990;soft;Proatividade;1
+solides-906485|Proatividade;solides-906485;soft;Proatividade;1
+catho-38117225|Proatividade;catho-38117225;soft;Proatividade;1
+solides-937615|Proatividade;solides-937615;soft;Proatividade;1
+gupy-12469139|Proatividade;gupy-12469139;soft;Proatividade;1
+infojobs-11881228|Proatividade;infojobs-11881228;soft;Proatividade;1
+gupy-12723093|Proatividade;gupy-12723093;soft;Proatividade;1
+solides-897735|Proatividade;solides-897735;soft;Proatividade;1
+gupy-11605521|Resolução de problemas;gupy-11605521;soft;Resolução de problemas;1
+catho-37998905|Resolução de problemas;catho-37998905;soft;Resolução de problemas;1
+solides-924564|Resolução de problemas;solides-924564;soft;Resolução de problemas;1
+catho-38651578|Resolução de problemas;catho-38651578;soft;Resolução de problemas;1
+gupy-11825460|Resolução de problemas;gupy-11825460;soft;Resolução de problemas;1
+infojobs-11889016|Resolução de problemas;infojobs-11889016;soft;Resolução de problemas;1
+infojobs-11994671|Resolução de problemas;infojobs-11994671;soft;Resolução de problemas;1
+catho-38817490|Resolução de problemas;catho-38817490;soft;Resolução de problemas;1
+solides-919861|Organização;solides-919861;soft;Organização;1
+gupy-12661821|Organização;gupy-12661821;soft;Organização;1
+solides-874396|Organização;solides-874396;soft;Organização;1
+gupy-12753048|Organização;gupy-12753048;soft;Organização;1
+solides-854612|Organização;solides-854612;soft;Organização;1
+gupy-11750488|Organização;gupy-11750488;soft;Organização;1
+gupy-11652693|Organização;gupy-11652693;soft;Organização;1
+catho-38437033|Organização;catho-38437033;soft;Organização;1
+solides-793200|Autonomia;solides-793200;soft;Autonomia;1
+solides-811206|Autonomia;solides-811206;soft;Autonomia;1
+gupy-12715202|Autonomia;gupy-12715202;soft;Autonomia;1
+catho-38254494|Autonomia;catho-38254494;soft;Autonomia;1
+solides-QrXo5wlwQJ|Autonomia;solides-QrXo5wlwQJ;soft;Autonomia;1
+infojobs-11869414|Autonomia;infojobs-11869414;soft;Autonomia;1
+gupy-12152381|Autonomia;gupy-12152381;soft;Autonomia;1
+infojobs-12115687|Autonomia;infojobs-12115687;soft;Autonomia;1
+solides-894393|Liderança;solides-894393;soft;Liderança;1
+gupy-11521004|Liderança;gupy-11521004;soft;Liderança;1
+solides-DJgg9dwBQa|Liderança;solides-DJgg9dwBQa;soft;Liderança;1
+gupy-12693476|Liderança;gupy-12693476;soft;Liderança;1
+solides-914529|Liderança;solides-914529;soft;Liderança;1
+infojobs-12137763|Liderança;infojobs-12137763;soft;Liderança;1
+catho-38117273|Liderança;catho-38117273;soft;Liderança;1
+catho-38293316|Liderança;catho-38293316;soft;Liderança;1
+catho-38962979|Pensamento analítico;catho-38962979;soft;Pensamento analítico;1
+solides-931104|Pensamento analítico;solides-931104;soft;Pensamento analítico;1
+catho-38505097|Pensamento analítico;catho-38505097;soft;Pensamento analítico;1
+gupy-11296508|Pensamento analítico;gupy-11296508;soft;Pensamento analítico;1
+solides-84516|Pensamento analítico;solides-84516;soft;Pensamento analítico;1
+infojobs-12148033|Pensamento analítico;infojobs-12148033;soft;Pensamento analítico;1
+gupy-12463824|Pensamento analítico;gupy-12463824;soft;Pensamento analítico;1
+infojobs-11994671|Pensamento analítico;infojobs-11994671;soft;Pensamento analítico;1
+gupy-10172375|Aprendizado contínuo;gupy-10172375;soft;Aprendizado contínuo;1
+gupy-12471978|Aprendizado contínuo;gupy-12471978;soft;Aprendizado contínuo;1
+catho-37847845|Aprendizado contínuo;catho-37847845;soft;Aprendizado contínuo;1
+solides-860131|Aprendizado contínuo;solides-860131;soft;Aprendizado contínuo;1
+catho-38846575|Aprendizado contínuo;catho-38846575;soft;Aprendizado contínuo;1
+gupy-11549933|Aprendizado contínuo;gupy-11549933;soft;Aprendizado contínuo;1
+catho-37795120|Aprendizado contínuo;catho-37795120;soft;Aprendizado contínuo;1
+solides-566965|Aprendizado contínuo;solides-566965;soft;Aprendizado contínuo;1
+solides-838021|Adaptabilidade;solides-838021;soft;Adaptabilidade;1
+gupy-11320959|Adaptabilidade;gupy-11320959;soft;Adaptabilidade;1
+catho-38275398|Adaptabilidade;catho-38275398;soft;Adaptabilidade;1
+solides-851432|Adaptabilidade;solides-851432;soft;Adaptabilidade;1
+solides-787625|Adaptabilidade;solides-787625;soft;Adaptabilidade;1
+solides-733461|Adaptabilidade;solides-733461;soft;Adaptabilidade;1
+gupy-12515761|Adaptabilidade;gupy-12515761;soft;Adaptabilidade;1
+gupy-12699936|Adaptabilidade;gupy-12699936;soft;Adaptabilidade;1
+solides-935506|Foco no cliente;solides-935506;soft;Foco no cliente;1
+infojobs-12117960|Foco no cliente;infojobs-12117960;soft;Foco no cliente;1
+catho-38651578|Foco no cliente;catho-38651578;soft;Foco no cliente;1
+infojobs-12101228|Foco no cliente;infojobs-12101228;soft;Foco no cliente;1
+catho-38514681|Foco no cliente;catho-38514681;soft;Foco no cliente;1
+solides-933748|Foco no cliente;solides-933748;soft;Foco no cliente;1
+solides-854225|Foco no cliente;solides-854225;soft;Foco no cliente;1
+gupy-11826249|Foco no cliente;gupy-11826249;soft;Foco no cliente;1
+catho-38851180|JavaScript;catho-38851180;hard;JavaScript;2
+catho-38907347|JavaScript;catho-38907347;hard;JavaScript;2
+catho-38148448|JavaScript;catho-38148448;hard;JavaScript;2
+solides-930976|JavaScript;solides-930976;hard;JavaScript;2
+solides-936416|JavaScript;solides-936416;hard;JavaScript;2
+gupy-11882249|JavaScript;gupy-11882249;hard;JavaScript;2
+solides-887185|JavaScript;solides-887185;hard;JavaScript;2
+gupy-12399172|JavaScript;gupy-12399172;hard;JavaScript;2
+catho-38132201|JavaScript;catho-38132201;hard;JavaScript;2
+catho-37688860|JavaScript;catho-37688860;hard;JavaScript;2
+catho-38820508|JavaScript;catho-38820508;hard;JavaScript;2
+catho-37800846|JavaScript;catho-37800846;hard;JavaScript;2
+gupy-12184790|JavaScript;gupy-12184790;hard;JavaScript;2
+catho-38135365|JavaScript;catho-38135365;hard;JavaScript;2
+solides-cucRNYbr8E|JavaScript;solides-cucRNYbr8E;hard;JavaScript;2
+solides-911871|JavaScript;solides-911871;hard;JavaScript;2
+gupy-12080705|JavaScript;gupy-12080705;hard;JavaScript;2
+catho-38118151|JavaScript;catho-38118151;hard;JavaScript;2
+solides-932895|JavaScript;solides-932895;hard;JavaScript;2
+catho-37685863|JavaScript;catho-37685863;hard;JavaScript;2
+catho-38117858|JavaScript;catho-38117858;hard;JavaScript;2
+gupy-12691103|JavaScript;gupy-12691103;hard;JavaScript;2
+catho-38118164|JavaScript;catho-38118164;hard;JavaScript;2
+gupy-1583381|JavaScript;gupy-1583381;hard;JavaScript;2
+infojobs-12133336|JavaScript;infojobs-12133336;hard;JavaScript;2
+solides-912261|JavaScript;solides-912261;hard;JavaScript;2
+solides-182904|JavaScript;solides-182904;hard;JavaScript;2
+catho-38452231|JavaScript;catho-38452231;hard;JavaScript;2
+catho-38455977|JavaScript;catho-38455977;hard;JavaScript;2
+catho-38224010|JavaScript;catho-38224010;hard;JavaScript;2
+catho-38116670|Swift;catho-38116670;hard;Swift;2
+gupy-12739145|Swift;gupy-12739145;hard;Swift;2
+gupy-12771815|Swift;gupy-12771815;hard;Swift;2
+catho-38114742|Swift;catho-38114742;hard;Swift;2
+gupy-12676506|Swift;gupy-12676506;hard;Swift;2
+gupy-10172375|Swift;gupy-10172375;hard;Swift;2
+gupy-11372725|Swift;gupy-11372725;hard;Swift;2
+gupy-4465580|Swift;gupy-4465580;hard;Swift;2
+catho-38750406|Swift;catho-38750406;hard;Swift;2
+catho-38116704|Swift;catho-38116704;hard;Swift;2
+catho-38118144|Swift;catho-38118144;hard;Swift;2
+gupy-12287989|Swift;gupy-12287989;hard;Swift;2
+catho-38114735|Swift;catho-38114735;hard;Swift;2
+catho-38114471|Swift;catho-38114471;hard;Swift;2
+gupy-12699114|Swift;gupy-12699114;hard;Swift;2
+gupy-12287990|Swift;gupy-12287990;hard;Swift;2
+gupy-12650154|Swift;gupy-12650154;hard;Swift;2
+gupy-3720139|Swift;gupy-3720139;hard;Swift;2
+infojobs-11405857|Swift;infojobs-11405857;hard;Swift;2
+gupy-12706915|Swift;gupy-12706915;hard;Swift;2
+gupy-10574854|Swift;gupy-10574854;hard;Swift;2
+gupy-3275869|Swift;gupy-3275869;hard;Swift;2
+gupy-12702253|Swift;gupy-12702253;hard;Swift;2
+solides-691926|Swift;solides-691926;hard;Swift;2
+gupy-11628566|Swift;gupy-11628566;hard;Swift;2
+catho-38114741|Swift;catho-38114741;hard;Swift;2
+gupy-12297488|Swift;gupy-12297488;hard;Swift;2
+gupy-12683544|Swift;gupy-12683544;hard;Swift;2
+gupy-11161793|Swift;gupy-11161793;hard;Swift;2
+gupy-12650071|Swift;gupy-12650071;hard;Swift;2
+gupy-12300930|COBOL;gupy-12300930;hard;COBOL;2
+gupy-9773707|COBOL;gupy-9773707;hard;COBOL;2
+gupy-12442482|COBOL;gupy-12442482;hard;COBOL;2
+gupy-12738082|COBOL;gupy-12738082;hard;COBOL;2
+gupy-12474985|COBOL;gupy-12474985;hard;COBOL;2
+gupy-12729468|COBOL;gupy-12729468;hard;COBOL;2
+infojobs-11973216|COBOL;infojobs-11973216;hard;COBOL;2
+gupy-12442475|COBOL;gupy-12442475;hard;COBOL;2
+gupy-11105934|COBOL;gupy-11105934;hard;COBOL;2
+catho-38217311|COBOL;catho-38217311;hard;COBOL;2
+infojobs-12145237|Oracle;infojobs-12145237;hard;Oracle;2
+solides-892448|Oracle;solides-892448;hard;Oracle;2
+solides-941282|Oracle;solides-941282;hard;Oracle;2
+infojobs-11965612|Oracle;infojobs-11965612;hard;Oracle;2
+solides-922837|Oracle;solides-922837;hard;Oracle;2
+gupy-12705384|Oracle;gupy-12705384;hard;Oracle;2
+infojobs-12019440|Oracle;infojobs-12019440;hard;Oracle;2
+gupy-11826685|Oracle;gupy-11826685;hard;Oracle;2
+solides-U1FERHbaZY|Oracle;solides-U1FERHbaZY;hard;Oracle;2
+solides-828497|Oracle;solides-828497;hard;Oracle;2
+gupy-12692410|Oracle;gupy-12692410;hard;Oracle;2
+gupy-12556605|Oracle;gupy-12556605;hard;Oracle;2
+solides-937928|Oracle;solides-937928;hard;Oracle;2
+gupy-12545401|Oracle;gupy-12545401;hard;Oracle;2
+infojobs-11857286|Oracle;infojobs-11857286;hard;Oracle;2
+infojobs-11996621|Oracle;infojobs-11996621;hard;Oracle;2
+solides-753374|Oracle;solides-753374;hard;Oracle;2
+gupy-12375610|Oracle;gupy-12375610;hard;Oracle;2
+catho-38117864|Oracle;catho-38117864;hard;Oracle;2
+solides-911837|Oracle;solides-911837;hard;Oracle;2
+infojobs-12052413|Oracle;infojobs-12052413;hard;Oracle;2
+gupy-12078858|Oracle;gupy-12078858;hard;Oracle;2
+gupy-11141837|Oracle;gupy-11141837;hard;Oracle;2
+gupy-11848276|Oracle;gupy-11848276;hard;Oracle;2
+gupy-4964630|Oracle;gupy-4964630;hard;Oracle;2
+gupy-12420263|Oracle;gupy-12420263;hard;Oracle;2
+gupy-12683121|Oracle;gupy-12683121;hard;Oracle;2
+gupy-12625879|Oracle;gupy-12625879;hard;Oracle;2
+catho-38100154|Oracle;catho-38100154;hard;Oracle;2
+catho-38061025|Oracle;catho-38061025;hard;Oracle;2
+catho-38117802|Machine Learning;catho-38117802;hard;Machine Learning;2
+catho-38114568|Machine Learning;catho-38114568;hard;Machine Learning;2
+gupy-12753443|Machine Learning;gupy-12753443;hard;Machine Learning;2
+gupy-12697724|Machine Learning;gupy-12697724;hard;Machine Learning;2
+catho-38117507|Machine Learning;catho-38117507;hard;Machine Learning;2
+catho-38117167|Machine Learning;catho-38117167;hard;Machine Learning;2
+gupy-12432247|Machine Learning;gupy-12432247;hard;Machine Learning;2
+gupy-11750488|Machine Learning;gupy-11750488;hard;Machine Learning;2
+gupy-12516553|Machine Learning;gupy-12516553;hard;Machine Learning;2
+catho-38816335|Machine Learning;catho-38816335;hard;Machine Learning;2
+catho-38118408|Machine Learning;catho-38118408;hard;Machine Learning;2
+gupy-12701378|Machine Learning;gupy-12701378;hard;Machine Learning;2
+gupy-12407133|Machine Learning;gupy-12407133;hard;Machine Learning;2
+gupy-12758700|Machine Learning;gupy-12758700;hard;Machine Learning;2
+gupy-12641640|Machine Learning;gupy-12641640;hard;Machine Learning;2
+catho-37811643|Machine Learning;catho-37811643;hard;Machine Learning;2
+gupy-11519676|Machine Learning;gupy-11519676;hard;Machine Learning;2
+catho-38118385|Machine Learning;catho-38118385;hard;Machine Learning;2
+solides-923584|Machine Learning;solides-923584;hard;Machine Learning;2
+gupy-12702401|Machine Learning;gupy-12702401;hard;Machine Learning;2
+gupy-11584346|Machine Learning;gupy-11584346;hard;Machine Learning;2
+gupy-12726873|Machine Learning;gupy-12726873;hard;Machine Learning;2
+gupy-12762275|Machine Learning;gupy-12762275;hard;Machine Learning;2
+gupy-4751939|Machine Learning;gupy-4751939;hard;Machine Learning;2
+catho-38118413|Machine Learning;catho-38118413;hard;Machine Learning;2
+infojobs-12145762|Machine Learning;infojobs-12145762;hard;Machine Learning;2
+solides-930976|Machine Learning;solides-930976;hard;Machine Learning;2
+gupy-12456023|Machine Learning;gupy-12456023;hard;Machine Learning;2
+solides-712189|Machine Learning;solides-712189;hard;Machine Learning;2
+gupy-12028653|Machine Learning;gupy-12028653;hard;Machine Learning;2
+gupy-12575683|Estatística;gupy-12575683;hard;Estatística;2
+gupy-12440140|Estatística;gupy-12440140;hard;Estatística;2
+gupy-12614127|Estatística;gupy-12614127;hard;Estatística;2
+gupy-12533238|Estatística;gupy-12533238;hard;Estatística;2
+gupy-12419256|Estatística;gupy-12419256;hard;Estatística;2
+solides-777461|Estatística;solides-777461;hard;Estatística;2
+solides-915044|Estatística;solides-915044;hard;Estatística;2
+gupy-12778542|Estatística;gupy-12778542;hard;Estatística;2
+gupy-12335838|Estatística;gupy-12335838;hard;Estatística;2
+gupy-12758871|Estatística;gupy-12758871;hard;Estatística;2
+catho-38358973|Estatística;catho-38358973;hard;Estatística;2
+gupy-11650473|Estatística;gupy-11650473;hard;Estatística;2
+gupy-12412243|Estatística;gupy-12412243;hard;Estatística;2
+infojobs-12127026|Estatística;infojobs-12127026;hard;Estatística;2
+gupy-12597492|Estatística;gupy-12597492;hard;Estatística;2
+infojobs-11966226|Estatística;infojobs-11966226;hard;Estatística;2
+gupy-12330994|Estatística;gupy-12330994;hard;Estatística;2
+solides-924609|Estatística;solides-924609;hard;Estatística;2
+solides-819299|Estatística;solides-819299;hard;Estatística;2
+gupy-12379028|Estatística;gupy-12379028;hard;Estatística;2
+solides-938213|Estatística;solides-938213;hard;Estatística;2
+infojobs-12126304|Estatística;infojobs-12126304;hard;Estatística;2
+gupy-12778250|Estatística;gupy-12778250;hard;Estatística;2
+solides-563990|Estatística;solides-563990;hard;Estatística;2
+gupy-11175118|Estatística;gupy-11175118;hard;Estatística;2
+catho-38601832|Estatística;catho-38601832;hard;Estatística;2
+infojobs-12140402|Estatística;infojobs-12140402;hard;Estatística;2
+gupy-12706152|Estatística;gupy-12706152;hard;Estatística;2
+gupy-12693819|Estatística;gupy-12693819;hard;Estatística;2
+gupy-11776340|Estatística;gupy-11776340;hard;Estatística;2
+gupy-12449422|Segurança (cyber);gupy-12449422;hard;Segurança (cyber);2
+gupy-12603591|Segurança (cyber);gupy-12603591;hard;Segurança (cyber);2
+gupy-12697773|Segurança (cyber);gupy-12697773;hard;Segurança (cyber);2
+solides-898240|Segurança (cyber);solides-898240;hard;Segurança (cyber);2
+gupy-12538664|Segurança (cyber);gupy-12538664;hard;Segurança (cyber);2
+catho-38763320|Segurança (cyber);catho-38763320;hard;Segurança (cyber);2
+gupy-12754754|Segurança (cyber);gupy-12754754;hard;Segurança (cyber);2
+solides-847926|Segurança (cyber);solides-847926;hard;Segurança (cyber);2
+solides-913281|Segurança (cyber);solides-913281;hard;Segurança (cyber);2
+infojobs-11917663|Segurança (cyber);infojobs-11917663;hard;Segurança (cyber);2
+solides-875279|Segurança (cyber);solides-875279;hard;Segurança (cyber);2
+gupy-12477491|Segurança (cyber);gupy-12477491;hard;Segurança (cyber);2
+solides-1XiJBjPsFC|Segurança (cyber);solides-1XiJBjPsFC;hard;Segurança (cyber);2
+catho-38605611|Segurança (cyber);catho-38605611;hard;Segurança (cyber);2
+gupy-12203240|Segurança (cyber);gupy-12203240;hard;Segurança (cyber);2
+gupy-12548909|Segurança (cyber);gupy-12548909;hard;Segurança (cyber);2
+gupy-12661763|Segurança (cyber);gupy-12661763;hard;Segurança (cyber);2
+gupy-12412874|Segurança (cyber);gupy-12412874;hard;Segurança (cyber);2
+solides-PSjgdydAzZ|Segurança (cyber);solides-PSjgdydAzZ;hard;Segurança (cyber);2
+catho-37795890|Segurança (cyber);catho-37795890;hard;Segurança (cyber);2
+gupy-12217490|Segurança (cyber);gupy-12217490;hard;Segurança (cyber);2
+catho-38353170|Segurança (cyber);catho-38353170;hard;Segurança (cyber);2
+gupy-12567061|Segurança (cyber);gupy-12567061;hard;Segurança (cyber);2
+infojobs-12074228|Segurança (cyber);infojobs-12074228;hard;Segurança (cyber);2
+catho-37700539|Segurança (cyber);catho-37700539;hard;Segurança (cyber);2
+solides-935962|Segurança (cyber);solides-935962;hard;Segurança (cyber);2
+gupy-12701976|Segurança (cyber);gupy-12701976;hard;Segurança (cyber);2
+gupy-12397484|Segurança (cyber);gupy-12397484;hard;Segurança (cyber);2
+solides-930785|Segurança (cyber);solides-930785;hard;Segurança (cyber);2
+gupy-12584231|Segurança (cyber);gupy-12584231;hard;Segurança (cyber);2
+gupy-12629666|SAP;gupy-12629666;hard;SAP;2
+gupy-5217354|SAP;gupy-5217354;hard;SAP;2
+gupy-12676820|SAP;gupy-12676820;hard;SAP;2
+catho-37818573|SAP;catho-37818573;hard;SAP;2
+catho-38048063|SAP;catho-38048063;hard;SAP;2
+catho-38772686|SAP;catho-38772686;hard;SAP;2
+gupy-12756529|SAP;gupy-12756529;hard;SAP;2
+gupy-12716255|SAP;gupy-12716255;hard;SAP;2
+solides-24145|SAP;solides-24145;hard;SAP;2
+gupy-12704557|SAP;gupy-12704557;hard;SAP;2
+solides-uQyB7iyqsa|SAP;solides-uQyB7iyqsa;hard;SAP;2
+solides-716236|SAP;solides-716236;hard;SAP;2
+infojobs-11858767|SAP;infojobs-11858767;hard;SAP;2
+gupy-10992349|SAP;gupy-10992349;hard;SAP;2
+catho-38098290|SAP;catho-38098290;hard;SAP;2
+catho-37793589|SAP;catho-37793589;hard;SAP;2
+infojobs-12109450|SAP;infojobs-12109450;hard;SAP;2
+gupy-12613311|SAP;gupy-12613311;hard;SAP;2
+solides-uGX4I1P5bF|SAP;solides-uGX4I1P5bF;hard;SAP;2
+gupy-12760020|SAP;gupy-12760020;hard;SAP;2
+gupy-12269108|SAP;gupy-12269108;hard;SAP;2
+gupy-12619510|SAP;gupy-12619510;hard;SAP;2
+solides-8939|SAP;solides-8939;hard;SAP;2
+gupy-12053394|SAP;gupy-12053394;hard;SAP;2
+catho-38446246|SAP;catho-38446246;hard;SAP;2
+catho-38437173|SAP;catho-38437173;hard;SAP;2
+solides-32962|SAP;solides-32962;hard;SAP;2
+catho-38060875|SAP;catho-38060875;hard;SAP;2
+gupy-12603198|SAP;gupy-12603198;hard;SAP;2
+infojobs-12039092|SAP;infojobs-12039092;hard;SAP;2
+gupy-11276885|UX/UI;gupy-11276885;hard;UX/UI;2
+solides-855288|UX/UI;solides-855288;hard;UX/UI;2
+catho-38118364|UX/UI;catho-38118364;hard;UX/UI;2
+infojobs-11989100|UX/UI;infojobs-11989100;hard;UX/UI;2
+catho-38117819|UX/UI;catho-38117819;hard;UX/UI;2
+catho-37998754|UX/UI;catho-37998754;hard;UX/UI;2
+gupy-12756070|UX/UI;gupy-12756070;hard;UX/UI;2
+gupy-12426343|UX/UI;gupy-12426343;hard;UX/UI;2
+gupy-12699114|UX/UI;gupy-12699114;hard;UX/UI;2
+infojobs-12113146|UX/UI;infojobs-12113146;hard;UX/UI;2
+gupy-2812382|UX/UI;gupy-2812382;hard;UX/UI;2
+gupy-12397484|UX/UI;gupy-12397484;hard;UX/UI;2
+catho-38117799|UX/UI;catho-38117799;hard;UX/UI;2
+catho-38700611|UX/UI;catho-38700611;hard;UX/UI;2
+gupy-12757163|UX/UI;gupy-12757163;hard;UX/UI;2
+catho-37907929|UX/UI;catho-37907929;hard;UX/UI;2
+catho-38117820|UX/UI;catho-38117820;hard;UX/UI;2
+gupy-12746178|UX/UI;gupy-12746178;hard;UX/UI;2
+gupy-12556231|UX/UI;gupy-12556231;hard;UX/UI;2
+solides-699269|UX/UI;solides-699269;hard;UX/UI;2
+solides-822301|UX/UI;solides-822301;hard;UX/UI;2
+gupy-11743321|UX/UI;gupy-11743321;hard;UX/UI;2
+infojobs-12122273|UX/UI;infojobs-12122273;hard;UX/UI;2
+solides-827182|UX/UI;solides-827182;hard;UX/UI;2
+gupy-12584015|UX/UI;gupy-12584015;hard;UX/UI;2
+catho-37787032|UX/UI;catho-37787032;hard;UX/UI;2
+gupy-9186882|UX/UI;gupy-9186882;hard;UX/UI;2
+gupy-12692410|UX/UI;gupy-12692410;hard;UX/UI;2
+gupy-1459709|UX/UI;gupy-1459709;hard;UX/UI;2
+infojobs-11264475|UX/UI;infojobs-11264475;hard;UX/UI;2
+solides-937687|Proatividade;solides-937687;soft;Proatividade;2
+infojobs-12031552|Proatividade;infojobs-12031552;soft;Proatividade;2
+solides-929439|Proatividade;solides-929439;soft;Proatividade;2
+solides-894393|Proatividade;solides-894393;soft;Proatividade;2
+infojobs-12065071|Proatividade;infojobs-12065071;soft;Proatividade;2
+gupy-11651454|Proatividade;gupy-11651454;soft;Proatividade;2
+catho-36569437|Proatividade;catho-36569437;soft;Proatividade;2
+catho-38966438|Proatividade;catho-38966438;soft;Proatividade;2
+infojobs-12079663|Proatividade;infojobs-12079663;soft;Proatividade;2
+solides-838308|Proatividade;solides-838308;soft;Proatividade;2
+catho-38615702|Proatividade;catho-38615702;soft;Proatividade;2
+catho-37783966|Proatividade;catho-37783966;soft;Proatividade;2
+gupy-12584064|Proatividade;gupy-12584064;soft;Proatividade;2
+gupy-11223969|Proatividade;gupy-11223969;soft;Proatividade;2
+catho-38436248|Proatividade;catho-38436248;soft;Proatividade;2
+catho-38423427|Proatividade;catho-38423427;soft;Proatividade;2
+solides-927717|Proatividade;solides-927717;soft;Proatividade;2
+solides-733197|Proatividade;solides-733197;soft;Proatividade;2
+solides-917750|Proatividade;solides-917750;soft;Proatividade;2
+solides-932257|Proatividade;solides-932257;soft;Proatividade;2
+infojobs-12143289|Proatividade;infojobs-12143289;soft;Proatividade;2
+catho-38862539|Proatividade;catho-38862539;soft;Proatividade;2
+gupy-12753838|Proatividade;gupy-12753838;soft;Proatividade;2
+gupy-12698738|Proatividade;gupy-12698738;soft;Proatividade;2
+gupy-12561842|Proatividade;gupy-12561842;soft;Proatividade;2
+gupy-12302229|Proatividade;gupy-12302229;soft;Proatividade;2
+solides-900715|Proatividade;solides-900715;soft;Proatividade;2
+catho-36473752|Proatividade;catho-36473752;soft;Proatividade;2
+solides-935788|Proatividade;solides-935788;soft;Proatividade;2
+catho-38467952|Proatividade;catho-38467952;soft;Proatividade;2
+gupy-12754932|Autonomia;gupy-12754932;soft;Autonomia;2
+gupy-12732484|Autonomia;gupy-12732484;soft;Autonomia;2
+gupy-12716122|Autonomia;gupy-12716122;soft;Autonomia;2
+solides-933678|Autonomia;solides-933678;soft;Autonomia;2
+gupy-12769586|Autonomia;gupy-12769586;soft;Autonomia;2
+solides-901397|Autonomia;solides-901397;soft;Autonomia;2
+infojobs-12145986|Autonomia;infojobs-12145986;soft;Autonomia;2
+solides-942500|Autonomia;solides-942500;soft;Autonomia;2
+gupy-12682323|Autonomia;gupy-12682323;soft;Autonomia;2
+gupy-12747312|Autonomia;gupy-12747312;soft;Autonomia;2
+gupy-12709421|Autonomia;gupy-12709421;soft;Autonomia;2
+infojobs-12111210|Autonomia;infojobs-12111210;soft;Autonomia;2
+gupy-12377235|Autonomia;gupy-12377235;soft;Autonomia;2
+solides-927152|Autonomia;solides-927152;soft;Autonomia;2
+solides-UVqpgfSPaM|Autonomia;solides-UVqpgfSPaM;soft;Autonomia;2
+catho-38900618|Autonomia;catho-38900618;soft;Autonomia;2
+gupy-11750488|Autonomia;gupy-11750488;soft;Autonomia;2
+gupy-12652083|Autonomia;gupy-12652083;soft;Autonomia;2
+infojobs-12094204|Autonomia;infojobs-12094204;soft;Autonomia;2
+catho-38015157|Autonomia;catho-38015157;soft;Autonomia;2
+solides-661640|Autonomia;solides-661640;soft;Autonomia;2
+solides-940801|Autonomia;solides-940801;soft;Autonomia;2
+solides-933358|Autonomia;solides-933358;soft;Autonomia;2
+gupy-12493829|Autonomia;gupy-12493829;soft;Autonomia;2
+gupy-12418376|Autonomia;gupy-12418376;soft;Autonomia;2
+catho-38930231|Autonomia;catho-38930231;soft;Autonomia;2
+catho-38269634|Autonomia;catho-38269634;soft;Autonomia;2
+gupy-11558420|Autonomia;gupy-11558420;soft;Autonomia;2
+gupy-12670501|Autonomia;gupy-12670501;soft;Autonomia;2
+gupy-12701036|Autonomia;gupy-12701036;soft;Autonomia;2
+gupy-12397417|Liderança;gupy-12397417;soft;Liderança;2
+gupy-12397484|Liderança;gupy-12397484;soft;Liderança;2
+solides-922000|Liderança;solides-922000;soft;Liderança;2
+gupy-12682963|Liderança;gupy-12682963;soft;Liderança;2
+gupy-12377740|Liderança;gupy-12377740;soft;Liderança;2
+catho-38118451|Liderança;catho-38118451;soft;Liderança;2
+gupy-12744972|Liderança;gupy-12744972;soft;Liderança;2
+gupy-12627500|Liderança;gupy-12627500;soft;Liderança;2
+gupy-12268531|Liderança;gupy-12268531;soft;Liderança;2
+solides-904486|Liderança;solides-904486;soft;Liderança;2
+catho-38117197|Liderança;catho-38117197;soft;Liderança;2
+solides-604347|Liderança;solides-604347;soft;Liderança;2
+gupy-12683121|Liderança;gupy-12683121;soft;Liderança;2
+infojobs-11916227|Liderança;infojobs-11916227;soft;Liderança;2
+catho-38949634|Liderança;catho-38949634;soft;Liderança;2
+catho-38122160|Liderança;catho-38122160;soft;Liderança;2
+gupy-12623214|Liderança;gupy-12623214;soft;Liderança;2
+infojobs-12151973|Liderança;infojobs-12151973;soft;Liderança;2
+solides-924709|Liderança;solides-924709;soft;Liderança;2
+catho-38708602|Liderança;catho-38708602;soft;Liderança;2
+gupy-12732328|Liderança;gupy-12732328;soft;Liderança;2
+gupy-11225540|Liderança;gupy-11225540;soft;Liderança;2
+gupy-12446752|Liderança;gupy-12446752;soft;Liderança;2
+solides-937509|Liderança;solides-937509;soft;Liderança;2
+gupy-12434914|Liderança;gupy-12434914;soft;Liderança;2
+solides-882181|Liderança;solides-882181;soft;Liderança;2
+solides-107432|Liderança;solides-107432;soft;Liderança;2
+infojobs-12066791|Liderança;infojobs-12066791;soft;Liderança;2
+gupy-10754224|Liderança;gupy-10754224;soft;Liderança;2
+gupy-12098127|Liderança;gupy-12098127;soft;Liderança;2

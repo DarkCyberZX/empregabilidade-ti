@@ -13,7 +13,7 @@ ARQUIVO = str((AQUI / "modelo_vagas_ti.xlsx").resolve())
 
 S, I, D = "String", "Int64", "DateTime"
 TABELAS = {
-    "fVagas": ("Fato: uma linha por vaga de TI (Gupy, Sólides e InfoJobs, coleta de 27 e 28/09/2026)", [
+    "fVagas": ("Fato: uma linha por vaga de TI (Gupy, Sólides, InfoJobs e Catho, coleta de 24/10/2026)", [
         ("id_vaga", S), ("titulo", S), ("empresa", S), ("link", S), ("sk_plataforma", I), ("sk_local", I),
         ("sk_nivel", I), ("sk_vinculo", I), ("sk_modelo_trabalho", I), ("menciona_graduacao", I),
         ("exige_diploma_concluido", I), ("aceita_cursando", I), ("cita_ingles", I), ("pede_experiencia", I),
@@ -72,7 +72,9 @@ MEDIDAS = [  # (nome, DAX, formato, pasta) - todas na tabela fVagas
      "Formação e idioma"),
     ("% aceita cursando", "DIVIDE ( SUM ( fVagas[aceita_cursando] ), [Total de vagas] )", P, "Formação e idioma"),
     ("% cita inglês", "DIVIDE ( SUM ( fVagas[cita_ingles] ), [Total de vagas] )", P, "Formação e idioma"),
-    ("% remoto", 'DIVIDE ( CALCULATE ( [Total de vagas], KEEPFILTERS ( dModelo[modelo_trabalho] = "Remoto" ) ), [Total de vagas] )',
+    ("% remoto",
+     'DIVIDE ( CALCULATE ( [Total de vagas], KEEPFILTERS ( dModelo[modelo_trabalho] = "Remoto" ) ), '
+     'CALCULATE ( [Total de vagas], KEEPFILTERS ( dModelo[modelo_trabalho] <> "Não informado" ) ) )',
      P, "Trabalho e contratação"),
     ("% PJ (contratação informada)",
      'DIVIDE ( CALCULATE ( [Total de vagas], KEEPFILTERS ( dVinculo[vinculo] = "PJ" ) ), '

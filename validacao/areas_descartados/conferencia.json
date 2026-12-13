@@ -1,0 +1,11 @@
+{
+ "fonte": "confere_areas.py (rodada 1: validacao/areas_descartados/; rodada 2: validacao/areas_descartados/rodada2/), leitura com apoio de modelo de linguagem em 29/11/2026",
+ "por_area": 100,
+ "anuncios_por_rodada": 2000,
+ "areas": 20,
+ "rodada1_acerto_regras_antigas": 81.8,
+ "rodada1_acerto_regras_ajustadas": 89.9,
+ "rodada2_acerto": 85.4,
+ "rodada2_ic": "83.7–86.8",
+ "acerto_estimado_total": 89.0
+}

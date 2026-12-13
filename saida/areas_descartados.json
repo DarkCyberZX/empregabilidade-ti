@@ -1,0 +1,225 @@
+{
+ "total": 484444,
+ "areas": [
+  {
+   "area": "Vendas e comercial",
+   "anuncios": 78978,
+   "pct": 16.3,
+   "exemplos": [
+    "Vendedor",
+    "Consultor de vendas",
+    "Vendedor interno",
+    "Vendedor externo"
+   ]
+  },
+  {
+   "area": "Administrativo, financeiro, contábil e jurídico",
+   "anuncios": 55336,
+   "pct": 11.4,
+   "exemplos": [
+    "Auxiliar administrativo",
+    "Assistente administrativo",
+    "Analista fiscal",
+    "Analista contábil"
+   ]
+  },
+  {
+   "area": "Logística, estoque e transporte",
+   "anuncios": 45464,
+   "pct": 9.4,
+   "exemplos": [
+    "Auxiliar de logística",
+    "Estoquista",
+    "Ajudante geral",
+    "Operador de empilhadeira"
+   ]
+  },
+  {
+   "area": "Varejo e lojas",
+   "anuncios": 44519,
+   "pct": 9.2,
+   "exemplos": [
+    "Operador de caixa",
+    "Operador de loja",
+    "Vendedor de loja",
+    "Operador(a) de loja"
+   ]
+  },
+  {
+   "area": "Limpeza, conservação, segurança patrimonial e serviços gerais",
+   "anuncios": 31144,
+   "pct": 6.4,
+   "exemplos": [
+    "Auxiliar de limpeza",
+    "Auxiliar de serviços gerais",
+    "Controlador de acesso",
+    "Vigilante"
+   ]
+  },
+  {
+   "area": "Alimentação, hotelaria e eventos",
+   "anuncios": 29884,
+   "pct": 6.2,
+   "exemplos": [
+    "Auxiliar de cozinha",
+    "Cozinheiro",
+    "Ajudante de cozinha",
+    "Garçom"
+   ]
+  },
+  {
+   "area": "Saúde, bem-estar e beleza",
+   "anuncios": 29131,
+   "pct": 6.0,
+   "exemplos": [
+    "Técnico de enfermagem",
+    "Farmacêutico",
+    "Atendente de farmácia",
+    "Auxiliar de saúde bucal"
+   ]
+  },
+  {
+   "area": "Gestão e operações (cargo genérico, sem área no título)",
+   "anuncios": 28447,
+   "pct": 5.9,
+   "exemplos": [
+    "Auxiliar operacional",
+    "Auxiliar de operações",
+    "Assistente operacional",
+    "Supervisor operacional"
+   ]
+  },
+  {
+   "area": "Indústria e produção",
+   "anuncios": 26231,
+   "pct": 5.4,
+   "exemplos": [
+    "Auxiliar de produção",
+    "Ajudante de produção",
+    "Soldador",
+    "Serralheiro"
+   ]
+  },
+  {
+   "area": "Manutenção, elétrica, mecânica e telecom de campo",
+   "anuncios": 25884,
+   "pct": 5.3,
+   "exemplos": [
+    "Auxiliar de manutenção",
+    "Eletricista",
+    "Mecânico de manutenção",
+    "Mecânico"
+   ]
+  },
+  {
+   "area": "Atendimento, telemarketing e recepção",
+   "anuncios": 21360,
+   "pct": 4.4,
+   "exemplos": [
+    "Recepcionista",
+    "Atendente",
+    "Recepcionista / atendente",
+    "Assistente de atendimento"
+   ]
+  },
+  {
+   "area": "Construção, engenharia e segurança do trabalho",
+   "anuncios": 14992,
+   "pct": 3.1,
+   "exemplos": [
+    "Técnico de segurança do trabalho",
+    "Pedreiro",
+    "Ajudante de obras",
+    "Técnico em segurança do trabalho"
+   ]
+  },
+  {
+   "area": "Marketing, e-commerce, design e comunicação",
+   "anuncios": 10429,
+   "pct": 2.2,
+   "exemplos": [
+    "Analista de marketing",
+    "Assistente de marketing",
+    "Social media",
+    "Designer gráfico"
+   ]
+  },
+  {
+   "area": "Recursos humanos",
+   "anuncios": 10369,
+   "pct": 2.1,
+   "exemplos": [
+    "Assistente de departamento pessoal",
+    "Analista de departamento pessoal",
+    "Analista de recursos humanos",
+    "Assistente de recursos humanos"
+   ]
+  },
+  {
+   "area": "Jovem aprendiz, estágio e trainee (área não informada)",
+   "anuncios": 7576,
+   "pct": 1.6,
+   "exemplos": [
+    "Jovem aprendiz",
+    "Aprendiz",
+    "Estagiário",
+    "Estágio em ensino médio"
+   ]
+  },
+  {
+   "area": "Automotivo, posto e estacionamento",
+   "anuncios": 6007,
+   "pct": 1.2,
+   "exemplos": [
+    "Manobrista",
+    "Mecânico automotivo",
+    "Mecânico diesel",
+    "Operador de estacionamento"
+   ]
+  },
+  {
+   "area": "Educação",
+   "anuncios": 5787,
+   "pct": 1.2,
+   "exemplos": [
+    "Professor de inglês",
+    "Estágio em pedagogia",
+    "Caixa e monitora infantil temporaria",
+    "Professor(a) de inglês"
+   ]
+  },
+  {
+   "area": "Banco de talentos e vagas genéricas",
+   "anuncios": 5000,
+   "pct": 1.0,
+   "exemplos": [
+    "Banco de talentos",
+    "Banco de talentos - pcd",
+    "Banco de talentos pcd",
+    "Teste"
+   ]
+  },
+  {
+   "area": "Assistência social, pesquisa e outros serviços técnicos",
+   "anuncios": 1159,
+   "pct": 0.2,
+   "exemplos": [
+    "Assistente social",
+    "Pesquisador de campo",
+    "Analista ambiental",
+    "Entrevistador de campo"
+   ]
+  },
+  {
+   "area": "Outras áreas",
+   "anuncios": 6747,
+   "pct": 1.4,
+   "exemplos": [
+    "Berçarista",
+    "Coletador",
+    "Programador de torno cnc",
+    "Programador cnc"
+   ]
+  }
+ ]
+}

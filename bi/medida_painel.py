@@ -15,13 +15,8 @@ AQUI = Path(__file__).parent
 MARINHO, AZUL = "#1B3A5C", "#2B5C8A"
 MARINHO_RGB = ",".join(str(int(MARINHO[i:i + 2], 16)) for i in (1, 3, 5))   # matriz e mapa: marinho com transparência
 MODELO = {"Presencial": MARINHO, "Híbrido": "#4F7CA8", "Remoto": "#9DB9D5"}  # "Não informado" fica cinza
-MAPA_UF = [  # mapa em quadrados: (UF, linha, coluna), posições aproximadas do território
-    ("RR", 1, 2), ("AP", 1, 3), ("AM", 2, 2), ("PA", 2, 3), ("MA", 2, 4), ("CE", 2, 5), ("RN", 2, 6),
-    ("AC", 3, 1), ("RO", 3, 2), ("TO", 3, 3), ("PI", 3, 4), ("PE", 3, 5), ("PB", 3, 6),
-    ("MT", 4, 2), ("GO", 4, 3), ("BA", 4, 4), ("SE", 4, 5), ("AL", 4, 6),
-    ("MS", 5, 2), ("DF", 5, 3), ("MG", 5, 4), ("ES", 5, 5), ("PR", 6, 2), ("SP", 6, 3), ("RJ", 6, 4),
-    ("SC", 7, 2), ("RS", 8, 2)]
-assert len({uf for uf, _, _ in MAPA_UF}) == 27 and len({(l, c) for _, l, c in MAPA_UF}) == 27
+MAPA_UF = json.loads((AQUI / "mapa_uf.json").read_text(encoding="utf-8"))   # contornos do IBGE: gera_mapa_uf.py
+assert len({u[0] for u in MAPA_UF["ufs"]}) == 27
 
 CSS = """
 *{box-sizing:border-box;margin:0}
@@ -52,10 +47,24 @@ flex-direction:column;min-width:0}
 .kc small{font-size:U(9);color:#7A8694;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .kb{margin-top:auto;height:U(4);background:#E6EBF0;border-radius:U(2);overflow:hidden}
 .kb i{display:block;height:100%;background:AZUL}
-.r2{height:U(300);flex:none;display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:U(8)}
-.r3{height:U(214);flex:none;display:grid;grid-template-columns:.95fr 1fr .95fr 1.3fr;gap:U(8)}
+.kc{position:relative;border-left:U(3) solid AZUL;padding:U(8) U(12) U(8) U(11)}
+.kc .kl{text-transform:uppercase;letter-spacing:.05em;font-size:U(9);font-weight:600;color:#5B6878;padding-right:U(30)}
+.kc b{font-size:U(22.5);line-height:1.1;margin-top:U(2)}.kc small{font-size:U(9.5);color:#5B6878;margin:U(1) 0 U(5)}
+.kb{display:flex;gap:U(1.5)}.kb i{flex:none}.kb i.a{background:AZUL}.kb i.b{background:#7FA3C7}.kb i.c{background:#C9D6E3}
+.ki{position:absolute;top:U(9);right:U(10);width:U(26);height:U(26);border-radius:50%;background:#EAF0F6;color:AZUL;
+display:flex;align-items:center;justify-content:center}
+.ki svg{width:U(15);height:U(15);fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.gA{height:U(522);flex:none;display:grid;grid-template-columns:1fr U(330);gap:U(8)}
+.gAl{display:flex;flex-direction:column;gap:U(8);min-width:0}
+.r2{height:U(294);flex:none;display:grid;grid-template-columns:1fr 1.45fr;gap:U(8)}
+.r3{height:U(220);flex:none;display:grid;grid-template-columns:.9fr .92fr .92fr 1.2fr;gap:U(8)}
+.r3 .br{grid-template-columns:U(100) 1fr U(36);height:U(19)}
+.r3>.tl:first-child .br{grid-template-columns:U(112) 1fr U(34)}.r3>.tl:last-child .br{grid-template-columns:U(124) 1fr U(36)}
+.r3>.tl:last-child .nt{display:none}
+.r3 .dw{gap:U(10)}.r3 .dn{width:U(80);height:U(80)}.r3 .dh{inset:U(16)}.r3 .dh b{font-size:U(15)}
 .tl{background:#fff;border:1px solid #DDE3EA;border-radius:U(4);padding:U(10) U(12);min-width:0;overflow:hidden}
 .tt{font-size:U(12);font-weight:600;color:#1B2A3A;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ts:empty{display:none}.tt+.ts:empty+.mw{margin-top:U(6)}
 .ts{font-size:U(9.5);color:#7A8694;margin:U(1) 0 U(8);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .br{display:grid;grid-template-columns:U(128) 1fr U(38);align-items:center;gap:U(8);height:U(21.5)}
 .b2{grid-template-columns:U(118) 1fr U(38);height:U(19)}
@@ -81,7 +90,7 @@ td{font-size:U(10);text-align:center;height:U(17);padding:0 U(2)}
 td.mc{text-align:left;font-size:U(10.5);color:#33414F;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 td.mc.on{font-weight:600;color:MARINHO}td.mc.off{color:#9AA5B1}
 td.nd{color:#8C97A4}td.mm{background:#F1F4F7;font-weight:600}td.mr{text-align:left;font-weight:600;white-space:nowrap}
-.dw{display:flex;align-items:center;gap:U(14);height:U(150)}
+.dw{display:flex;align-items:center;gap:U(14);height:U(128)}
 .dn{width:U(108);height:U(108);border-radius:50%;flex:none;position:relative}
 .dh{position:absolute;inset:U(20);background:#fff;border-radius:50%;display:flex;flex-direction:column;
 align-items:center;justify-content:center}
@@ -90,10 +99,12 @@ align-items:center;justify-content:center}
 .lg{display:grid;grid-template-columns:U(10) 1fr auto;gap:U(6);align-items:center;font-size:U(10.5);color:#33414F}
 .lg i{width:U(10);height:U(10);border-radius:U(2)}.lg b{font-weight:600;color:#1B2A3A}
 .lg:hover span{text-decoration:underline}.lg.off{opacity:.45}.lg.on span{font-weight:600;color:MARINHO}
-.mw{display:flex;gap:U(16);align-items:flex-start}
-.mp{display:grid;grid-template-columns:repeat(6,U(18));grid-template-rows:repeat(8,U(18));gap:U(1.5);flex:none}
-.mp div{display:flex;align-items:center;justify-content:center;font-size:U(7.5);font-weight:600;border-radius:U(2)}
-.mp div.off{opacity:.28}.mp div.on{box-shadow:0 0 0 U(1.5) #1B2A3A}.mp div:hover{box-shadow:0 0 0 U(1.5) AZUL}
+.mw{display:flex;flex-direction:column;gap:U(10)}
+.mp{display:block;width:100%;height:auto;flex:none;overflow:visible}
+.mp g{cursor:pointer}.mp path{stroke:#fff;stroke-width:.9;stroke-linejoin:round}
+.mp text{font-size:14px;font-weight:600;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.mp text.ex{font-size:10px;text-anchor:start;pointer-events:auto;cursor:pointer}.mp text.pq{font-size:11px;paint-order:stroke;stroke:#fff;stroke-width:2.5px}.mp line{stroke:#8C97A4;stroke-width:.7;pointer-events:none}
+.mp g.off{opacity:.28}.mp g.on path{stroke:#1B2A3A;stroke-width:2.4}.mp g:hover path{stroke:AZUL;stroke-width:2.4}
 .mr{flex:1;min-width:0}
 .ft{display:flex;gap:U(12);font-size:U(9);color:#7A8694;padding:0 U(2)}
 .ft span:first-child{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -104,7 +115,7 @@ CSS = CSS.replace("MARINHO", MARINHO).replace("AZUL", AZUL).replace("\n", "")
 
 # código do painel: tira as linhas de comentário e troca as marcas pelos valores
 JS = "\n".join(l for l in (AQUI / "painel.js").read_text(encoding="utf-8").splitlines() if not l.strip().startswith("//"))
-for marca, valor in {"%%MAPA_JS%%": json.dumps([list(t) for t in MAPA_UF]).replace('"', "'"),
+for marca, valor in {"%%MAPA_JS%%": json.dumps(MAPA_UF, separators=(",", ":")).replace('"', "'"),
                      "%%PRESENCIAL%%": MODELO["Presencial"], "%%HIBRIDO%%": MODELO["Híbrido"],
                      "%%REMOTO%%": MODELO["Remoto"], "%%RGB%%": MARINHO_RGB}.items():
     assert marca in JS, marca
@@ -149,7 +160,8 @@ RETURN
         & "%%JS%%"
         & "}})();</script>"
 '''
-DAX = DAX.replace("%%CSS%%", CSS).replace("%%JS%%", JS)
+# o código vai em pedaços de até 8.000 caracteres concatenados, para não depender do tamanho máximo de um literal DAX
+DAX = DAX.replace("%%CSS%%", CSS).replace("%%JS%%", '" & "'.join(JS[i:i + 8000] for i in range(0, len(JS), 8000)))
 assert "%%" not in DAX
 
 spec = {

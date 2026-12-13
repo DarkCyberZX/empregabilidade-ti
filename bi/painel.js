@@ -71,7 +71,8 @@ function calc() {
   const M = {};
   const b = base();
   const iRem = MOD.indexOf('Remoto'), iHib = MOD.indexOf('Híbrido');
-  const kp = {n: b.length, ent: 0, exp: 0, grad: 0, dipl: 0, curs: 0, ing: 0, rem: 0, hib: 0};
+  const iNI = MOD.indexOf('Não informado');
+  const kp = {n: b.length, ent: 0, exp: 0, grad: 0, dipl: 0, curs: 0, ing: 0, rem: 0, hib: 0, mi: 0};
   for (const i of b) {
     const f = VF[i];
     if (NIV[VN[i]].ent) { kp.ent++; if (f & 16) kp.exp++; }
@@ -81,6 +82,7 @@ function calc() {
     if (f & 8) kp.ing++;
     if (VM[i] === iRem) kp.rem++;
     if (VM[i] === iHib) kp.hib++;
+    if (VM[i] !== iNI) kp.mi++;
   }
   M.kp = kp;
   const selTec = F.comp >= 0 && COMP[F.comp].tec, selCom = F.comp >= 0 && !COMP[F.comp].tec;
@@ -140,28 +142,43 @@ function cabecalho() {
     .map(k => `<option value='${k}'${k === F.comp ? ' selected' : ''}>${esc(COMP[k].nome)}</option>`).join('') + `</optgroup>`;
   const selComp = `<label class='fc${F.comp >= 0 ? ' at' : ''}'><span>Competência</span><select data-s='comp'><option value='-1'>Todas</option>`
     + grupo('Técnicas', true) + grupo('Comportamentais', false) + `</select></label>`;
-  return `<div class='hd'><div class='hd-t'><span class='hd-h'>Empregabilidade em TI</span><span class='hd-s'>Gupy, Sólides e InfoJobs · coleta 27 e 28/09/2026</span></div><div class='fl'>`
+  return `<div class='hd'><div class='hd-t'><span class='hd-h'>Empregabilidade em TI</span><span class='hd-s'>Gupy, Sólides, InfoJobs e Catho · coleta de 24/10/2026</span></div><div class='fl'>`
     + sel('plat', 'Plataforma') + sel('reg', 'Região') + sel('uf', 'UF') + sel('niv', 'Nível') + sel('mod', 'Modelo') + sel('vin', 'Contratação') + selComp
     + `<button type='button' class='lp' data-limpar='1'${ativo() ? '' : ' disabled'}>Limpar</button></div></div>`;
 }
 
 function kpis(M) {
+  // indicadores: rótulo, número, contagem na linha de baixo, ícone e barra (dividida em partes quando faz sentido)
   const k = M.kp, n = k.n;
-  const card = (rot, val, nota, barra) => `<div class='kc'><span class='kl'>${rot}</span><b>${val}</b><small>${nota}</small>`
-    + (barra === null ? '' : `<div class='kb'><i style='width:${larg(barra)}'></i></div>`) + `</div>`;
-  return `<div class='kp'>` + card('Vagas de TI', num(n), 'sem repetição entre plataformas', null)
-    + card('Vagas de entrada', pct(k.ent / n), 'aprendiz, estágio, trainee e júnior', k.ent / n)
-    + card('Entrada que menciona experiência', k.ent ? pct(k.exp / k.ent) : 'n/d', k.ent ? 'das vagas de entrada' : 'sem vagas de entrada no filtro', k.ent ? k.exp / k.ent : 0)
-    + card('Mencionam graduação', pct(k.grad / n), `concluída ${pct(k.dipl / n)} · cursando ${pct(k.curs / n)}`, k.grad / n)
-    + card('Citam inglês', pct(k.ing / n), 'como obrigatório ou desejável', k.ing / n)
-    + card('Trabalho remoto', pct(k.rem / n), `híbrido: ${pct(k.hib / n)}`, k.rem / n) + `</div>`;
+  const ICO = {
+    vagas: `<rect x='3' y='7' width='18' height='13' rx='2'/><path d='M9 7V5h6v2M3 12h18'/>`,
+    entrada: `<path d='M4 20h4v-4h4v-4h4V8h4'/>`,
+    exp: `<circle cx='12' cy='12' r='8'/><path d='M12 8v4l3 2'/>`,
+    grad: `<path d='M2 9l10-5 10 5-10 5z'/><path d='M6 11v5c3 2 9 2 12 0v-5'/>`,
+    ing: `<circle cx='12' cy='12' r='9'/><path d='M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18'/>`,
+    rem: `<path d='M4 11l8-7 8 7v9H4z'/><path d='M10 20v-5h4v5'/>`};
+  const barra = partes => `<div class='kb'>${partes.map(([r, cls]) => `<i class='${cls}' style='width:${larg(r)}'></i>`).join('')}</div>`;
+  const card = (ico, rot, val, nota, partes) => `<div class='kc'><span class='ki'><svg viewBox='0 0 24 24'>${ICO[ico]}</svg></span>`
+    + `<span class='kl'>${rot}</span><b>${val}</b><small>${nota}</small>` + (partes ? barra(partes) : '') + `</div>`;
+  return `<div class='kp'>`
+    + card('vagas', 'Vagas de TI', num(n), 'sem repetição entre as 4 plataformas', null)
+    + card('entrada', 'Vagas de entrada', pct(k.ent / n), `${num(k.ent)} vagas · aprendiz a júnior`, [[k.ent / n, 'a']])
+    + card('exp', 'Entrada pede experiência', k.ent ? pct(k.exp / k.ent) : 'n/d',
+           k.ent ? `${num(k.exp)} das ${num(k.ent)} vagas de entrada` : 'sem vagas de entrada no filtro', [[k.ent ? k.exp / k.ent : 0, 'a']])
+    + card('grad', 'Mencionam graduação', pct(k.grad / n), `concluída ${pct(k.dipl / n)} · cursando ${pct(k.curs / n)}`,
+           [[k.dipl / n, 'a'], [k.curs / n, 'b'], [Math.max(0, k.grad - k.dipl - k.curs) / n, 'c']])
+    + card('ing', 'Citam inglês', pct(k.ing / n), `${num(k.ing)} vagas · obrigatório ou desejável`, [[k.ing / n, 'a']])
+    + card('rem', 'Trabalho remoto', k.mi ? pct(k.rem / k.mi) : 'n/d',
+           k.mi ? `híbrido ${pct(k.hib / k.mi)} · de ${num(k.mi)} informadas` : 'modelo de trabalho não informado',
+           k.mi ? [[k.rem / k.mi, 'a'], [k.hib / k.mi, 'b']] : [[0, 'a']])
+    + `</div>`;
 }
 
 function listaComp(tit, tec, M) {
   const cont = tec ? M.ccT : M.ccC, n = tec ? M.bT : M.bC;
   const mesmo = F.comp >= 0 && COMP[F.comp].tec === tec;
-  const top = topo(cont, tec, 10);
-  const sub = '% das vagas que citam a competência · 10 mais citadas';
+  const top = topo(cont, tec, tec ? 10 : 8);   // as comportamentais ficam na faixa de baixo, com 8
+  const sub = tec ? '% das vagas que citam a competência · 10 mais citadas' : '% das vagas que citam · 8 mais citadas';
   if (!top.length) return bloco(tit, sub, `<div class='vz'>Nenhuma competência no filtro.</div>`);
   const max = maior(top.map(x => x.v));
   const sem = tec ? M.semT : M.semC;
@@ -199,18 +216,23 @@ function niveis(M) {
 }
 
 function modelos(M) {
-  const n = M.bo; let ac = 0; const seg = [], leg = [];
+  // percentuais sobre as vagas que informam o modelo (a página de vaga da Catho não informa)
+  const iNI = MOD.indexOf('Não informado');
+  const nao = iNI >= 0 ? (M.mod[iNI] || 0) : 0, n = M.bo - nao;
+  let ac = 0; const seg = [], leg = [];
   MOD.forEach((nome, k) => {
     const v = M.mod[k];
-    if (!v) return;
+    if (!v || k === iNI) return;
     const cor = COR_MODELO[nome] || '#D3DAE2';
     const ini = ac / n * 100; ac += v;
     seg.push(`${F.mod >= 0 && F.mod !== k ? '#DDE3EA' : cor} ${ini.toFixed(2)}% ${(ac / n * 100).toFixed(2)}%`);
     leg.push(`<div class='lg ${est(F.mod, k)}' data-d='mod' data-k='${k}' title='${esc(nome)}: ${num(v)} vagas'><i style='background:${cor}'></i><span>${esc(nome)}</span><b>${pct(v / n)}</b></div>`);
   });
-  const kc = F.mod >= 0 ? F.mod : M.mod.indexOf(maior(M.mod));
+  const inf = M.mod.map((v, k) => k === iNI ? 0 : v);
+  const kc = F.mod >= 0 && F.mod !== iNI ? F.mod : inf.indexOf(maior(inf));
   const centro = n && kc >= 0 ? `<b>${(M.mod[kc] / n * 100).toFixed(0)}%</b><span>${esc(MOD[kc].toLowerCase())}</span>` : '';
-  return bloco('Modelo de trabalho', '% das vagas', `<div class='dw'><div class='dn' style='background:conic-gradient(${seg.join(',') || '#EDF0F4 0% 100%'})'><div class='dh'>${centro}</div></div><div class='dl'>${leg.join('')}</div></div>`);
+  const nota = nao ? `<div class='nt ${F.mod === iNI ? 'on' : ''}' data-d='mod' data-k='${iNI}' title='Clique para filtrar as vagas sem modelo de trabalho informado'>Sem informação: ${num(nao)} vagas (a Catho não informa o modelo).</div>` : '';
+  return bloco('Modelo de trabalho', `% das ${num(n)} vagas com modelo informado`, `<div class='dw'><div class='dn' style='background:conic-gradient(${seg.join(',') || '#EDF0F4 0% 100%'})'><div class='dh'>${centro}</div></div><div class='dl'>${leg.join('')}</div></div>` + nota);
 }
 
 function vinculos(M) {
@@ -230,25 +252,36 @@ function vinculos(M) {
   const corpo = top.length ? top.map(x => linha('b3', 'vin', x.k, VIN[x.k].nome, pct(x.v / inf), larg(x.v / max), `${VIN[x.k].nome}: ${num(x.v)} vagas`, est(F.vin, x.k))).join('') + outras
     : `<div class='vz'>Nenhuma vaga com contratação informada no filtro.</div>`;
   const kNao = VIN.findIndex(x => x && !x.inf);
-  const nota = `<div class='nt ${kNao >= 0 && F.vin === kNao ? 'on' : ''}'${kNao >= 0 ? ` data-d='vin' data-k='${kNao}'` : ''} title='Clique para filtrar as vagas sem informação de contratação'>Sem informação: ${num(nao)} vagas (a InfoJobs informa só a jornada).</div>`;
-  return bloco('Forma de contratação', `% das ${num(inf)} vagas com contratação informada`, corpo + nota);
+  const nota = `<div class='nt ${kNao >= 0 && F.vin === kNao ? 'on' : ''}'${kNao >= 0 ? ` data-d='vin' data-k='${kNao}'` : ''} title='Clique para filtrar as vagas sem informação de contratação'>Sem informação: ${num(nao)} vagas (InfoJobs e parte da Sólides e da Catho).</div>`;
+  return bloco('Forma de contratação', `% das ${num(inf)} com contratação informada`, corpo + nota);
 }
 
 function local(M) {
-  const v = MAPA.map(m => M.uf[m[0]] || 0), max = maior(v);
-  const quadros = MAPA.map((m, j) => {
-    const uf = m[0], a = v[j] > 0 ? 0.12 + 0.78 * Math.sqrt(v[j] / max) : 0;
+  // MAPA.ufs: [UF, caminho SVG do contorno (malha do IBGE), sigla [x, y, tipo (0 normal, 1 pequena, 2 externa), x e y do traço]];
+  // o estado escolhido vai por último
+  const v = MAPA.ufs.map(m => M.uf[m[0]] || 0), max = maior(v);
+  const ordem = MAPA.ufs.map((m, j) => j).sort((a, b) => (MAPA.ufs[a][0] === F.uf) - (MAPA.ufs[b][0] === F.uf));
+  const formas = ordem.map(j => {
+    const m = MAPA.ufs[j], uf = m[0], a = v[j] > 0 ? 0.12 + 0.78 * Math.sqrt(v[j] / max) : 0;
     const fora = (F.reg && REG[uf] !== F.reg) || (F.uf && F.uf !== uf);
     const fundo = v[j] > 0 ? `rgba(%%RGB%%,${a.toFixed(2)})` : '#EDF0F4';
-    return `<div class='${fora ? 'off' : ''}${F.uf === uf ? ' on' : ''}' data-d='uf' data-k='${uf}' title='${uf}: ${num(v[j])} vagas' style='grid-row:${m[1]};grid-column:${m[2]};background:${fundo};color:${a > 0.55 ? '#fff' : '#33414F'}'>${uf}</div>`;
-  }).join('');
+    const r = m[2], ext = r[2] === 2, peq = r[2] === 1;
+    const sigla = (ext ? `<line x1='${r[3]}' y1='${r[4]}' x2='${r[0] - 2}' y2='${r[1]}'/>` : '')
+      + `<text class='${ext ? 'ex' : peq ? 'pq' : ''}' x='${r[0]}' y='${r[1]}' fill='${!ext && !peq && a > 0.55 ? '#fff' : '#33414F'}'>${uf}</text>`;
+    const cls = `${fora ? 'off' : ''}${F.uf === uf ? ' on' : ''}`, dica = `<title>${uf}: ${num(v[j])} vagas</title>`;
+    // contornos primeiro e siglas numa camada por cima, para nenhum estado cobrir a sigla do vizinho
+    return [`<g class='${cls}' data-d='uf' data-k='${uf}'>${dica}<path d='${m[1]}' fill='${fundo}'/></g>`,
+            `<g class='${cls}' data-d='uf' data-k='${uf}'>${dica}${sigla}</g>`];
+  });
+  const quadros = `<svg class='mp' viewBox='0 0 ${MAPA.largura} ${MAPA.altura}' role='img' aria-label='Mapa do Brasil com as vagas por estado'>`
+    + formas.map(f => f[0]).join('') + formas.map(f => f[1]).join('') + `</svg>`;
   const regs = Object.keys(M.reg).map(r => ({r: r, v: M.reg[r]})).sort((a, b) => b.v - a.v || a.r.localeCompare(b.r, 'pt-BR'));
   const maxR = maior(regs.map(x => x.v));
   const sel = F.reg || (F.uf ? REG[F.uf] : '');
   const linhas = regs.map(x => linha('b4', 'reg', x.r, x.r, pct(x.v / M.bg), larg(x.v / maxR), `${x.r}: ${num(x.v)} vagas`, sel ? (sel === x.r ? 'on' : 'off') : '')).join('');
   const semUf = M.uf['--'] || 0;
-  const nota = semUf ? `<div class='nt'>Fora do mapa: ${num(semUf)} vagas sem estado (remotas ou sem cidade no anúncio).</div>` : '';
-  return bloco('Localização das vagas', 'Mapa por estado (mais escuro, mais vagas) · % por região', `<div class='mw'><div class='mp'>${quadros}</div><div class='mr'>${linhas}${nota}</div></div>`);
+  const nota = semUf ? `<div class='nt' title='Vagas remotas ou sem cidade no anúncio'>Mais escuro no mapa, mais vagas; barras: % por região. Fora do mapa: ${num(semUf)} vagas sem estado.</div>` : '';
+  return bloco('Localização das vagas', '', `<div class='mw'>${quadros}<div class='mr'>${linhas}${nota}</div></div>`);
 }
 
 function render() {
@@ -257,9 +290,10 @@ function render() {
   if (!M.kp.n) {
     h += `<div class='tl'><div class='tt'>Nenhuma vaga para os filtros selecionados</div><div class='ts'>Altere ou limpe os filtros.</div></div>`;
   } else {
-    h += kpis(M) + `<div class='r2'>` + listaComp('Competências técnicas mais citadas', true, M) + matriz(M) + listaComp('Competências comportamentais mais citadas', false, M) + `</div>`
-      + `<div class='r3'>` + niveis(M) + modelos(M) + vinculos(M) + local(M) + `</div>`
-      + `<div class='ft'><span>Vagas de TI identificadas pelo título (e pelas tecnologias da descrição nos títulos ambíguos), sem repetição entre plataformas · competências por dicionário de 82 termos, contadas uma vez por vaga · a menção não distingue o obrigatório do desejável</span><span>Clique nas barras, no mapa ou na legenda para filtrar</span></div>`;
+    // à esquerda, duas faixas (técnicas e matriz; nível, modelo, contratação e comportamentais); à direita, o mapa
+    h += kpis(M) + `<div class='gA'><div class='gAl'><div class='r2'>` + listaComp('Competências técnicas mais citadas', true, M) + matriz(M) + `</div>`
+      + `<div class='r3'>` + niveis(M) + modelos(M) + vinculos(M) + listaComp('Competências comportamentais', false, M) + `</div></div>` + local(M) + `</div>`
+      + `<div class='ft'><span>Vagas de TI identificadas pelo título (e pelas tecnologias da descrição nos títulos ambíguos), sem repetição entre plataformas · competências por dicionário de 82 competências, contadas uma vez por vaga · a menção não distingue o obrigatório do desejável</span><span>Clique nas barras, no mapa ou na legenda para filtrar</span></div>`;
   }
   root.innerHTML = h;
 }

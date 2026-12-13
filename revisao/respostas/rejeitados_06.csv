@@ -1,0 +1,42 @@
+﻿id_exemplo;titulo;veredito;consultou_descricao;motivo;termo_para_regra
+catho-38117191;Trabalhe de Casa Designer de Produto Sênior;TI;sim;UX/design de produto digital: fluxos, protótipos e interfaces em empresa de software;designer de produto
+catho-38118096;Trabalhe de Casa Engenheiro de Segurança;TI;sim;Segurança cibernética: vulnerabilidades, arquitetura de segurança e resposta a incidentes;engenheiro de segurança (BairesDev)
+catho-38117544;Trabalhe de Casa Engenheiro ETL;TI;sim;Engenharia de dados (ETL) em empresa de software;engenheiro etl
+catho-38118068;Trabalhe de Casa Engenheiro Oracle ATG;TI;sim;Desenvolvimento na plataforma Oracle ATG em empresa de software;engenheiro oracle
+catho-38118074;Trabalhe de Casa Líder de Automação de Controle de Qualidade;TI;sim;QA de software: automação de testes, casos de teste, bugs no JIRA;automação de controle de qualidade
+solides-928992;Trainee de Dados;TI;sim;Dados e BI: Power BI, Power Automate, tratamento de dados;trainee de dados
+solides-901572;Trainee de Desenvolvimento - Fluig;TI;sim;Desenvolvimento na plataforma Fluig: formulários, workflows e integrações;fluig
+catho-38166404;Técnico de Atendimento N1;TI;sim;Suporte a usuários de software e hardware, formatação e instalação;técnico de atendimento n1
+solides-798322;Técnico de Atendimento N1 - São Paulo (SP) - Presencial;TI;sim;Service desk N1 de sistemas: chamados, incidentes, logs, escalonamento ao N2;técnico de atendimento n1
+catho-38923938;Técnico de Atendimento e Suporte Pleno (N2) - Blumenau/SC;TI;sim;"Suporte técnico N2 em empresa de tecnologia; requisitos ficaram fora do trecho visível";suporte pleno (n2)
+infojobs-12135540;Técnico De Atendimento E Suporte Pleno (N2) – Blumenau/SC;TI;sim;"Suporte técnico N2; InfoJobs classifica em Informática/TI - Suporte Técnico";suporte pleno (n2)
+catho-38410375;Técnico de Campo - Suporte e Manutenção;TI;sim;Field service de equipamentos de TI: desktops, notebooks, redes e chamados;técnico de campo - suporte
+gupy-12433960;Técnico Field Júnior | Atendimento Field SP - Motofield | São Paulo;TI;sim;Field service de microcomputadores: imagens, bancada, ITSM, redes TCP/IP;técnico field
+infojobs-11886754;Técnico De Campo (Sistemas E Equipamentos PDV) - Campinas - São Paulo;TI;sim;Implantação, configuração e suporte de sistemas PDV;sistemas e equipamentos pdv
+infojobs-11991004;Técnico De Implantação De Campo (Automação De PDV Varejista) - Casa Verde - São Paulo;TI;sim;Implantação de sistemas PDV, treinamento e suporte técnico a clientes;técnico de implantação
+catho-37957967;Técnico em Automação Comercial;TI;sim;Implantação de ERP, migração de dados e suporte a sistemas de gestão;automação comercial
+solides-838803;Técnico de Implantação MES;TI;sim;Implantação de sistema MES: servidores, SQL Server, IIS, integração com ERP;implantação mes
+catho-37793416;Técnico em Conversão de Dados - 1023;TI;sim;Migração de dados entre sistemas e relatórios em SQL;conversão de dados
+gupy-12468931;Técnico de Testes - Português de Portugal/Europeu Nativo;TI;sim;Testes funcionais de software, manuais e automatizados;técnico de testes
+gupy-4202881;Técnico de Suporte Industrial Jr.;TI;sim;Suporte de TI na fábrica: incidentes, redes, hardware, backup e patches;técnico de suporte
+catho-38863112;Técnico de SuporteBH/MG Temporário;TI;sim;Suporte técnico a usuários, hardware e software, no time de TI;técnico de suporte
+infojobs-12125097;Técnico De Suporte_BH/MG - Temporário;TI;sim;Suporte técnico a usuários, hardware e software, no time de TI;técnico de suporte
+infojobs-12127295;Técnico De TI - Hardware, Software E Manutenção De Equipamentos;TI;sim;"Título explícito de técnico de TI em empresa de informática; sem descrição";técnico de ti
+solides-91301;Técnico de Rede - RC Designer World;TI;sim;Montagem e manutenção de computadores, configuração de redes e softwares;técnico de rede
+solides-919668;TECNICO RESIDENTE - Suporte na Prefeitura de Pinheiral/RJ;LIMITROFE;sim;"Suporte presencial N1 a usuários de sistema de gestão; pouco conteúdo técnico";técnico residente
+solides-30777;Técnico de Suporte - Departamento Pessoal/Folha de Pagamento;LIMITROFE;sim;"Suporte ao sistema Domínio (folha); exige base contábil, não de TI";técnico de suporte
+gupy-12528998;Técnico de Suporte Departamento Pessoal/Folha de Pagamento - Júnior;LIMITROFE;sim;"Suporte ao sistema Domínio (folha); exige base contábil, não de TI";técnico de suporte
+gupy-12503155;Técnico de Atendimento a Rede - Afirmativa PCD;LIMITROFE;sim;"Suporte a ferramentas de diagnóstico automotivo; produto não é de TI";
+gupy-12441656;TRILHOS | ANALISTA DE ATENDIMENTO JÚNIOR;LIMITROFE;sim;Função real é análise de dados e dashboards Power BI em área operacional;
+catho-36430619;Técnico em Automação Predial (implantação);LIMITROFE;sim;Mistura automação predial (SCADA/BMS) com desenvolvimento de APIs Python e C#;
+solides-674680;Técnico de Cabeamento de Redes;LIMITROFE;sim;Cabeamento estruturado corporativo (racks, patch panels) em empresa de informática;cabeamento de redes
+solides-674679;Técnico de Cabeamento de Redes - Londrina/PR;LIMITROFE;sim;Cabeamento estruturado corporativo (racks, patch panels) em empresa de informática;cabeamento de redes
+solides-725055;Técnico de Cabeamento de Redes - Maringá/PR;LIMITROFE;sim;Cabeamento estruturado corporativo (racks, patch panels) em empresa de informática;cabeamento de redes
+catho-38725090;Técnico Computador;LIMITROFE;sim;"Hardware de computadores em empresa de balanças; descrição mínima";técnico computador
+infojobs-11927847;Técnico De Manutenção De Celular, Computador E Eletrônicos;LIMITROFE;sim;"Mistura manutenção de computador com celular e eletrônicos; sem descrição";manutenção de celular, computador
+infojobs-12122931;TECNICO ELETRONICA (INFORMATICA) - SÃO PAULO/SP;LIMITROFE;sim;"Eletrônica com informática no título; sem descrição";
+infojobs-11859443;TÉCNICOS DE SUPORTE ÀS ELEIÇÕES INFORMATIZADAS (Temporário);LIMITROFE;sim;"Suporte temporário às eleições informatizadas (TRE); atividades técnicas não aparecem";eleições informatizadas
+solides-39438;Vaga Atendimento ao Cliente / Processamento de Dados;LIMITROFE;sim;Atendimento sobre sistemas de empresa de TI misturado com rotina administrativa;
+solides-477787;Teste de Aderência;LIMITROFE;sim;"Vaga de teste da plataforma; descrição fictícia de analista de sistemas";teste
+solides-477808;Teste de Aderência - 2;LIMITROFE;sim;"Vaga de teste da plataforma; descrição fictícia de analista de sistemas";teste
+solides-768687;Teste 02;LIMITROFE;sim;"Vaga de teste da plataforma; descrição fictícia de integração de sistemas";teste

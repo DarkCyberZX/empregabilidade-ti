@@ -1,0 +1,1401 @@
+id_exemplo	anuncios	plataformas	grupos_ti_na_descricao	titulo
+solides-910618	1	Sólides	2	Gerente de Data Center
+infojobs-11966226	1	InfoJobs	3	Gerente De Data, Analytics & AI
+catho-38170274	1	Catho	3	Gerente de Data, Analytics AI
+gupy-12500083	1	Gupy	0	Gerente de Desenvolvimento Custom | Tecnologia e Inovação
+gupy-12734411	1	Gupy	1	Gerente de Desenvolvimento de Software
+gupy-12397417	1	Gupy	1	Gerente de DevOps & Engenharia de Plataforma
+solides-935275	1	Sólides	2	GERENTE DE ENGENHARIA DE SOFTWARE
+gupy-12604710	1	Gupy	1	GERENTE DE ENGENHARIA DE SOFTWARE E IA
+solides-809141	1	Sólides	4	Gerente de Fábrica de Software
+gupy-12582889	1	Gupy	0	Gerente de Governança de TI (VMO)
+infojobs-12089715	1	InfoJobs	2	Gerente De Governança De TI/SI - COBIT, ITIL E Segurança Da Informação
+catho-38717882	1	Catho	2	Gerente de governança de ti/si cobit, itil e segurança da informação
+solides-906059	1	Sólides	1	Gerente de Implantação de Sistemas
+solides-PSjgdydAzZ	2	Sólides	2	Gerente de Infraestrutura
+gupy-9754430	1	Gupy	2	Gerente de infraestrutura de tecnologia da informação.
+gupy-11826695	1	Gupy	2	GERENTE DE INFRAESTRUTURA DE TIC - BANCO DE TALENTOS
+solides-941267	1	Sólides	2	GERENTE DE INFRAESTRUTURA E OPERAÇÕES DE TI
+solides-920091	1	Sólides	1	Gerente de Negócios - Cyber Security
+gupy-12704059	1	Gupy	0	Gerente de Negócios em Tecnologia
+solides-934782	1	Sólides	3	Gerente de Negócios Júnior (SOFTWARE)
+catho-37795668	1	Catho	0	Gerente de Novos Negócios em Serviços de Tecnologia
+gupy-12489577	1	Gupy	2	Gerente de Operações de TI
+gupy-12772648	1	Gupy	1	GERENTE DE OPERAÇÕES DE TI - TORRE DE CONTROLE E FIELD SERVICE
+solides-758909	1	Sólides	1	Gerente de Operações Técnicas e Transformação Digital
+infojobs-11942884	1	InfoJobs	0	Gerente De Product Information & Data Governance
+gupy-12451185	1	Gupy	0	Gerente de Produto (Group Product Manager) – Jornada Financeira do Cliente
+solides-912470	1	Sólides	0	Gerente de Produto e Tecnologia
+gupy-12582607	1	Gupy	0	Gerente de Produto Forward Deployed (FDE) - Agente de IA
+catho-36670956	1	Catho	0	Gerente de Produto Tecnologia
+gupy-12680198	1	Gupy	0	Gerente de Produto Técnico - Assistente de Agentes com Inteligência Artificial
+solides-874357	1	Sólides	2	Gerente de Produtos - Cyber Segurança
+infojobs-11894282	1	InfoJobs	2	Gerente De Produtos - Tecnologia
+gupy-12613080	1	Gupy	1	Gerente de Produtos Digitais
+gupy-12536797	1	Gupy	0	Gerente de Produtos para Soluções e Projetos de Infraestrutura de TI (São Paulo-SP)
+catho-37859040	1	Catho	2	Gerente de Produtos Tecnologia
+solides-708387	1	Sólides	2	Gerente de projeto de tecnologia da informação (portifólio de serviços de TIC)
+gupy-12442376	1	Gupy	0	Gerente de Projeto de TI
+infojobs-11917432	1	InfoJobs	0	Gerente De Projeto SAP
+gupy-12756079	1	Gupy	1	Gerente de Projetos (GP) — Implantação de ERP
+gupy-12281547	1	Gupy	0	Gerente de Projetos (Implantação de Software)
+catho-38949634	1	Catho	2	Gerente de Projetos (ServiceNow) - Sênior e Home Office
+gupy-12617001	1	Gupy	0	Gerente de Projetos - Implantação de Software (Afirmativa para mulheres)
+catho-38724918	1	Catho	1	Gerente de Projetos - Implantação ERP
+catho-38634462	1	Catho	0	Gerente de Projetos - Informática
+gupy-11826718	1	Gupy	1	GERENTE DE PROJETOS - INFRAESTRUTURA DE TIC - BANCO DE TALENTOS
+catho-38862851	1	Catho	0	Gerente de Projetos de Tecnologia
+solides-879324	1	Sólides	0	Gerente de Projetos de Tecnologia (Banco de Talentos)
+infojobs-12068356	2	Catho/InfoJobs	2	GERENTE DE PROJETOS DE TECNOLOGIA DA INFORMAÇÃO - ESPECIALISTA EM GOVERNANÇA DE TIC
+infojobs-12030836	2	Catho/InfoJobs	1	Gerente De Projetos De TI
+gupy-12776246	1	Gupy	2	Gerente de Projetos e Contratos de TI
+gupy-12729353	1	Gupy	0	Gerente de Projetos e Portfólio de TI — Sênior
+gupy-12477824	1	Gupy	4	GERENTE DE PROJETOS RPA
+gupy-12689956	1	Gupy	0	GERENTE DE PROJETOS SAP GR
+gupy-12724982	1	Gupy	0	Gerente de Projetos SAP RISE Sênior
+gupy-12739273	1	Gupy	0	Gerente de Projetos SAP Sênior
+gupy-12077601	1	Gupy	0	Gerente de Projetos SAP – São Paulo/SP
+gupy-4227281	1	Gupy	1	Gerente de Projetos Senior (SAP)
+infojobs-12003228	2	Catho/InfoJobs	0	Gerente De Projetos Sênior | SAP
+catho-38851305	1	Catho	2	Gerente de Projetos TI
+gupy-12598204	1	Gupy	0	Gerente de Pré-Vendas - Datacenter
+gupy-12566056	1	Gupy	1	Gerente de Salesforce
+gupy-12396332	1	Gupy	3	Gerente de Segurança da Informação
+gupy-12675297	1	Gupy	0	Gerente de Segurança da Informação (GRC)
+gupy-11826279	1	Gupy	1	GERENTE DE SERVIÇOS DE TIC - BANCO DE TALENTOS
+gupy-12574569	1	Gupy	1	Gerente de Serviços Técnicos | Tecnologia | SJC
+gupy-12774211	4	Catho/Gupy/InfoJobs/Sólides	1	Gerente de Sistemas
+gupy-12709394	1	Gupy	1	Gerente de Soluções de Negócios em TI
+gupy-12684636	1	Gupy	1	GERENTE DE SOLUÇÕES DE NEGÓCIOS TI - MTZ
+solides-930065	1	Sólides	1	Gerente de Suporte Técnico
+infojobs-12046867	1	InfoJobs	2	Gerente De Suporte Técnico ERP
+solides-830548	2	Sólides	0	Gerente de T.I
+gupy-12679187	1	Gupy	5	Gerente de Technology (Engenharia de Software)
+solides-930609	1	Sólides	3	Gerente de Tecnologia
+gupy-12679746	8	Catho/Gupy	3	Gerente de Tecnologia da Informação
+gupy-12590218	1	Gupy	0	Gerente de Tecnologia e Ecossistema SAP
+solides-939990	1	Sólides	3	Gerente de Tecnologia, Automação e Integrações Cuiabá/MT | 100% Presencial | Contratação PJ
+gupy-4775081	24	Catho/Gupy/InfoJobs/Sólides	4	Gerente de TI
+infojobs-12106704	1	InfoJobs	1	Gerente De TI - EXCLUSIVA PCD
+solides-169666	1	Sólides	0	Gerente de TI e IT e TI
+solides-833172	1	Sólides	2	Gerente de TI Sênior
+solides-877513	1	Sólides	2	Gerente de TI – DESENVOLVIMENTO
+catho-38451922	1	Catho	0	Gerente de Vendas - Software de Inteligência Artificial
+catho-38834796	1	Catho	0	Gerente Engenharia - Data Centers
+gupy-12687989	1	Gupy	0	Gerente Executivo de Dados
+gupy-12679755	1	Gupy	1	Gerente Executivo Portifolio & Governança TI
+gupy-12413615	1	Gupy	1	Gerente Infraestrutura e Segurança Digital
+infojobs-12110495	1	InfoJobs	0	GERENTE LOJA DE TECNOLOGIA - FLORIANOPOLIS / SC
+infojobs-12084903	1	InfoJobs	0	GERENTE LOJA DE TECNOLOGIA - ITAJAÍ
+gupy-12029324	1	Gupy	3	Gerente MIS Operações
+gupy-12739286	1	Gupy	1	Gerente Negócios V (BDM) para AWS
+gupy-12481858	1	Gupy	2	Gerente Segurança da Informação
+gupy-12305405	1	Gupy	0	Gerente Suporte Sistemas OCS
+infojobs-12094728	2	Catho/InfoJobs	5	Gerente TI
+catho-38220208	1	Catho	1	GERENTE TI PROTHEUS
+catho-37796147	1	Catho	0	Gestor comercial de software
+gupy-12650294	1	Gupy	0	GESTOR DE PROJETOS EM IA
+solides-921771	1	Sólides	0	GESTOR DE SUPORTE TECNICO AO CLIENTE
+infojobs-11812923	1	InfoJobs	5	Gestor De TI
+gupy-12428017	1	Gupy	0	Gestor(a) de Inteligência Artificial
+gupy-12628725	1	Gupy	1	Gestão de Outsourcing e Service Delivery Pl - Segmento Tecnologia
+gupy-12676287	2	Gupy	3	Golang Back-End Developer Sênior | Remote
+infojobs-12135633	2	Catho/InfoJobs	1	GRADUAÇÃO EM ADMINISTRAÇÃO,GRADUAÇÃO EM TECNOLOGIA DA INFORMAÇÃO
+infojobs-12135866	2	Catho/InfoJobs	0	GRADUAÇÃO EM CIÊNCIAS DA COMPUTAÇÃO
+gupy-12043992	2	Gupy	1	Group Product Manager (GPM)
+solides-841458	3	Catho/InfoJobs/Sólides	2	Growth Product Manager
+solides-895247	1	Sólides	3	GRUPO BRINGEL - ANALISTA DE SISTEMAS - MANAUS/AM
+gupy-12695143	1	Gupy	0	Haight | Especialista de Infraestrutura e Facilities | Corporativo
+solides-931020	1	Sólides	2	HEAD COST MANAGEMENT & FINOPS
+gupy-12764551	1	Gupy	2	Head de Cloud
+solides-875279	1	Sólides	0	Head de IA / Coordenador de IA
+solides-924736	1	Sólides	2	Head de Segurança da Informação
+gupy-12501246	1	Gupy	1	Head de Tecnologia
+gupy-12449647	1	Gupy	0	Head de Tecnologia e Inovação / TI
+infojobs-12020044	2	Catho/InfoJobs	2	Head De Tecnologia | Gerente De Tecnologia
+gupy-12732852	1	Gupy	2	Head de Tecnologia – Remoto
+infojobs-12066905	2	Catho/InfoJobs	2	Head De TI
+solides-928110	1	Sólides	0	Head de UX/UI
+solides-110220	1	Sólides	0	Head of Blockchain - Developer
+solides-856937	1	Sólides	3	Head of Engineering
+gupy-12623214	1	Gupy	1	Head of Technology - HÍBRIDO
+gupy-12477667	1	Gupy	1	Head Sales - SAAS/AI
+solides-X7a1Ybpara	4	Catho/Sólides	3	HELP DESK
+catho-37808478	1	Catho	2	Help Desk (Suporte Técnico - Home Office)
+infojobs-12056180	1	InfoJobs	2	Help Desk E Manutenção
+gupy-12439836	1	Gupy	0	Helpdesk
+gupy-12694269	1	Gupy	4	Hering | Analista de People Analytics III (Blumenau/SC)
+gupy-12027553	1	Gupy	0	Hering | Analista de SAP FI III (Blumenau/SC)
+gupy-12445404	1	Gupy	3	Hering | Coordenador de Dados (Blumenau/SC)
+gupy-12686105	1	Gupy	1	Hering | Coordenador(a) de TI - SAP (Blumenau/SC)
+gupy-12041624	1	Gupy	5	Hering | Desenvolvedor(a) Full Stack I (Blumenau/SC)
+gupy-12512792	1	Gupy	5	Hering | Engenheiro de Dados III (Blumenau/SC)
+gupy-12438809	1	Gupy	1	Hering | Product Owner (Blumenau/SC)
+gupy-12471336	1	Gupy	2	Hering | Técnico de Suporte I (Blumenau/SC)
+gupy-11931233	1	Gupy	2	HIC Backend & BRMS com IA
+gupy-11931320	1	Gupy	0	HIC Product Experience com IA
+gupy-12725918	1	Gupy	4	Hitss | Arquiteto Software
+gupy-11358556	3	Gupy	0	Hitss | Banco Afirmativo para Pessoas com Deficiência (TI)
+gupy-10216983	1	Gupy	1	Hitss | Desenvolvedor (OutSystems)
+gupy-12420263	1	Gupy	7	Hitss | Desenvolvedor .NET
+gupy-11226586	1	Gupy	3	Hitss | Desenvolvedor de Software (BI com Qlik Sense/View) - Sustentação
+gupy-11226585	1	Gupy	4	Hitss | Desenvolvedor de Software - ESM ServiceNow
+gupy-11226577	1	Gupy	4	Hitss | Desenvolvedor de Software Java
+gupy-12685080	1	Gupy	8	Hitss | Desenvolvedor Full Stack
+gupy-9164144	1	Gupy	4	Hitss | Desenvolvedor Java
+gupy-11226589	1	Gupy	0	Hitss | Desenvolvedor Natural Adabas - Mainframe
+gupy-12268751	1	Gupy	7	Hitss | Desenvolvedor Python
+gupy-12477783	1	Gupy	1	Hitss | QA (Automação)
+gupy-12685281	1	Gupy	1	Hitss | Scrum Master
+gupy-12424014	1	Gupy	4	IAM Engineer - Security
+infojobs-11895517	3	Catho/InfoJobs	2	Implantador De Sistemas
+catho-38664090	1	Catho	3	Implantador de Software
+solides-7p804yC4Ve	1	Sólides	0	IMPLANTADOR(A) DE SISTEMAS
+gupy-12766219	1	Gupy	1	INBRASP BOTUCATU - Analista Programador Jr
+catho-37828151	1	Catho	0	Informática
+catho-36750114	1	Catho	0	Informática Avançada
+catho-36750105	1	Catho	0	Informática Intermediária/Avançada
+catho-38132428	1	Catho	2	infraestrtura TI
+infojobs-12019320	1	InfoJobs	0	Infraestrutura De TI
+solides-875358	1	Sólides	1	Infraestrutura e tecnologia de informação - Banco de Talentos
+gupy-12722268	1	Gupy	2	Infrastructure Assistant (Estágio em Infraestrutura)
+gupy-12502914	1	Gupy	1	Infrastructure Engineer Network & Telephony Sênior (4789)
+gupy-10909492	1	Gupy	7	Inmetrics Tech Community — Comunidade de Talentos em Tecnologia
+solides-646197	1	Sólides	0	Inspetor BI
+infojobs-11990533	1	InfoJobs	1	Instrutor Auxiliar Informática/ Suporte Técnico - Suzano
+solides-930195	1	Sólides	1	Instrutor de Implantação de Software Especialista de Treinamento
+infojobs-12090037	1	InfoJobs	1	Instrutor De Informática E Manutenção De Computadores - Instrutor De Informática E Manutenção De Computadores
+catho-38530947	1	Catho	0	Instrutor de Inteligência Artificial
+catho-38217728	1	Catho	4	Instrutor de Tecnologia da Informação
+solides-857868	1	Sólides	2	Instrutor e Desenvolvedor de Conteúdo
+infojobs-11994294	1	InfoJobs	1	Instrutor Informática E Suporte Técnico
+gupy-12723096	1	Gupy	2	Instrutor(a) / Consultor(a) Especialista em Dados (Access, SQL e Databricks)
+gupy-12393589	1	Gupy	5	Instrutor(a) de Engenharia de Software (IMPACTA)
+infojobs-12143474	1	InfoJobs	1	Instrutor(A) De Informática, Suporte Técnico E Inglês
+solides-942418	1	Sólides	0	Instrutor(a) de Inteligência Artificial e Inovação Digital
+gupy-12769300	1	Gupy	3	Instrutor(a) de Treinamento – Power Automate (Desktop e Cloud)
+gupy-12163014	1	Gupy	0	Instrutor(a) Especialista em Inteligência Artificial (Foco em Claude e Agentes de IA)
+gupy-11518961	1	Gupy	4	Integration Engineer
+gupy-3989785	1	Gupy	3	Integration Software Engineer
+infojobs-12074592	2	Catho/InfoJobs	1	Investment Analyst & Operations | Middle Office & Portfolio Analytics
+gupy-12501915	1	Gupy	0	IP Telephony Engineer Sênior (4787)
+gupy-12395916	1	Gupy	1	IT ENGINEER MANAGER II
+gupy-12552628	1	Gupy	2	IT GOVERNANCE ANALYST
+gupy-12605402	1	Gupy	2	IT Project and Delivery Manager (4797)
+gupy-12497412	1	Gupy	6	Java Backend Developer Sênior - HIBRIDO
+gupy-12772507	1	Gupy	5	Java Backend Developer Sênior - REMOTO
+gupy-12496557	1	Gupy	4	Java EE / Jakarta EE - Developer Analyst
+gupy-12450441	1	Gupy	4	Java EE / Jakarta EE - Senior Developer Analyst
+gupy-4790255	1	Gupy	7	Java Full Stack Developer
+solides-731889	1	Sólides	3	Java Sênior
+gupy-12184790	1	Gupy	4	Jovem Aprendiz (Tecnologia) I Hibrido - BH
+gupy-12703846	1	Gupy	1	Jovem Aprendiz - ML Gomes
+infojobs-12143325	2	Catho/InfoJobs	1	Jovem Aprendiz - Multinacional Tecnologia
+infojobs-12098647	1	InfoJobs	0	Jovem Aprendiz - Segurança Da Informação
+gupy-12694003	1	Gupy	0	Jovem Aprendiz - Service Desk - São José dos Campos/SP
+gupy-12774416	1	Gupy	0	Jovem Aprendiz - T.I
+solides-W3CRSnU7qs	1	Sólides	1	JOVEM APRENDIZ - TECNOLOGIA DA INFORMAÇÃO
+gupy-12746461	1	Gupy	1	Jovem aprendiz - Tecnologia e Dados
+gupy-12739193	3	Catho/Gupy/InfoJobs	1	Jovem Aprendiz - TI
+gupy-12320984	1	Gupy	0	Jovem Aprendiz de TI - Rio de Janeiro
+gupy-11983560	1	Gupy	1	Jovem Aprendiz l Tecnologia
+solides-882602	1	Sólides	0	JOVEM APRENDIZ NOC
+catho-38749473	2	Catho	0	Jovem Aprendiz Segurança Da Informação
+catho-37684920	2	Catho	1	Jovem Aprendiz T.I
+infojobs-12062169	1	InfoJobs	0	Jovem Aprendiz T.I - STARRETT - Itu/Salto
+infojobs-12062202	1	InfoJobs	0	Jovem Aprendiz T.I - STARRETT - Salto/Itu
+catho-38604740	1	Catho	0	Jovem aprendiz t.i starrett itu/salto
+catho-38604760	1	Catho	0	Jovem aprendiz t.i starrett salto/itu
+infojobs-11889016	4	Catho/InfoJobs	1	Jovem Aprendiz TI
+infojobs-12148146	1	InfoJobs	1	Jovem Aprendiz TI - Vaga Afirmativa Feminina
+gupy-12716376	1	Gupy	1	Jovem Aprendiz | Infraestrutura de TI
+gupy-12688216	1	Gupy	2	Jovem Aprendiz | TI e Dados
+infojobs-11893108	1	InfoJobs	1	JOVEM APRENDIZ – TECNOLOGIA
+infojobs-11917587	2	Catho/InfoJobs	0	JOVEM APRENDIZ/ ESTAGIO EM TECNOLOGIA
+gupy-12652126	1	Gupy	1	Jr QA Analyst
+solides-856237	1	Sólides	1	Lab Talent - Estágio em People Analytics
+gupy-12687225	1	Gupy	0	Laboratorista de Informática I | Vaga Exclusiva para Pessoa com Deficiência (PcD)
+infojobs-11922004	1	InfoJobs	3	Labware Developer
+solides-927054	1	Sólides	2	LAV NORTE - ANALISTA DE SISTEMAS JR - IRANDUBA/AM
+gupy-12613169	1	Gupy	4	Lead Analytics Engineer | Databricks | Power BI | SQL
+gupy-12692921	1	Gupy	2	Lead de SRE - Corporativo
+gupy-12757845	1	Gupy	6	Lead Engineer - AppSec
+catho-38666588	1	Catho	0	Learning support internship estágio em suporte à aprendizagem
+infojobs-12080328	1	InfoJobs	0	LEARNING SUPPORT INTERNSHIP | ESTÁGIO EM SUPORTE À APRENDIZAGEM
+solides-833527	1	Sólides	2	Lider de Inteligência Artificial
+infojobs-12065514	3	Catho/InfoJobs	3	Lider De Suporte Técnico
+catho-38349842	1	Catho	1	Lider Serviços TI
+gupy-12692975	1	Gupy	5	LIDER TECNICO JAVA
+gupy-12771491	1	Gupy	1	LIDER TECNICO SUPORTE I
+catho-38519924	1	Catho	3	Lider Técnico .NET/Angular
+solides-926763	1	Sólides	0	Liderança de Tecnologia
+gupy-12442188	1	Gupy	3	Líder de Dados e Analytics
+gupy-12778282	1	Gupy	7	Líder de Dados, IA e Produtos Digitais
+gupy-12683248	1	Gupy	2	Líder de NOC
+infojobs-12149245	1	InfoJobs	1	LÍDER DE OPERAÇÕES (TECNOLOGIA) - JURUBATUBA
+catho-38721334	1	Catho	1	Líder de Operações de TI
+solides-926876	1	Sólides	1	Líder de Operações de TI I
+solides-9132	1	Sólides	3	Líder de projeto desenvolvedor java full stack
+infojobs-12051906	1	InfoJobs	2	Líder De Service Desk
+catho-38556101	1	Catho	2	Líder de Service Desk (PCD)
+solides-883506	1	Sólides	0	Líder de suporte da engenharia
+solides-712957	3	InfoJobs/Sólides	2	Líder de Suporte Técnico
+solides-107432	1	Sólides	2	Líder de Tecnologia
+catho-38900034	1	Catho	0	LÍDER SUPORTE TÉCNICO
+solides-253067	3	Catho/Sólides	8	Líder Técnico
+gupy-11507698	1	Gupy	2	Líder Técnico AWS
+infojobs-11894929	2	Catho/InfoJobs	3	Líder Técnico De Cibersegurança
+infojobs-11958687	1	InfoJobs	2	Líder Técnico De Infraestrutura
+catho-38919634	1	Catho	0	Líder Técnico de Pesquisa & Desenvolvimento (Tech Lead)
+gupy-12733949	1	Gupy	0	Líder Técnico de Solução SAP S/4HANA Public Cloud
+gupy-12751747	1	Gupy	0	LÍDER TÉCNICO DE SUPORTE
+solides-941900	1	Sólides	9	Líder Técnico de Sustentação Sênior
+solides-939552	1	Sólides	2	Líder Técnico de TI – TOTVS Protheus/ADVPL
+gupy-12675206	1	Gupy	0	Líder Técnico em Suporte
+gupy-12375610	1	Gupy	5	Líder técnico III
+solides-13964	1	Sólides	3	Líder Técnico JAVA
+solides-tpDzyJs5XS	1	Sólides	1	Líder Técnico SAP
+catho-37807765	1	Catho	3	Líder Técnico ServiceNow
+gupy-12768757	1	Gupy	1	LÍDER TÉCNICO SUPORTE I
+catho-38558555	1	Catho	4	Líder Técnico Sênior (.NET)
+solides-811547	1	Sólides	3	Líder Técnico TI
+solides-34079	1	Sólides	0	Machine Learning e Visão Computacional
+gupy-12574389	1	Gupy	3	Machine Learning Engineer Sr
+gupy-12658146	1	Gupy	2	Machine Learning Engineer | Senior (Remote)
+gupy-11929753	1	Gupy	0	Manager - Operações de Manutenção e Infraestrutura de Rede
+catho-38329284	1	Catho	0	MARKET DEVELOPER
+gupy-12740803	1	Gupy	0	Mediador Pedagógico área Tecnologia da Informação | Presencial - Várias cidades do Brasil
+gupy-11602235	1	Gupy	5	Medior/Senior .NET Software Engineer (.NET 8 / Kafka / AWS) - Remote Brazil
+gupy-11602318	1	Gupy	5	Medior/Senior Cloud Engineer (AWS/Terraform/Kubernetes) - Full Remote Brazil
+gupy-12037830	1	Gupy	4	Mid Backend Enginer (Portugal or United Kingdom)
+gupy-12689716	1	Gupy	8	Mid-level DevOps & AI Platform Engineer
+solides-2Cv8eXgWYH	1	Sólides	7	Mid-Level Software Developer
+solides-103237	1	Sólides	0	Middle Backend Developer (NodeJS and React Native) HOME OFFICE
+solides-103247	1	Sólides	0	Middle Backend Developer (NodeJS) HOME OFFICE
+solides-103234	1	Sólides	0	Middle Frontend Developer (React and React Native) HOME OFFICE
+solides-103231	1	Sólides	0	Middle Frontend Developer (React) HOME OFFICE
+gupy-12149296	1	Gupy	3	Ml. Full Stack Developer
+solides-4488	1	Sólides	1	Mobile Developer
+gupy-12769586	1	Gupy	3	Mobile Developer II
+gupy-12748832	1	Gupy	0	Mobile Developer Pleno | TRACK&FIELD
+gupy-4465580	1	Gupy	2	Mobile Engineer - IOS
+catho-37847136	1	Catho	0	Monitor de Informática
+catho-37861508	1	Catho	0	Monitor de Informática - AMERICO BRASILIENSE
+catho-37861512	1	Catho	0	Monitor de Informática - Guararapes
+catho-36862997	1	Catho	0	Monitor de Laboratório de Informática
+solides-942385	1	Sólides	0	Monitor(a) de Tecnologia Educacional e Plataformas Digitais
+solides-897392	1	Sólides	0	MONITORAMENTO DE REDE - NOC
+infojobs-12145875	1	InfoJobs	0	Monitoria (Aulas De Informática) - Estágio Remunerado
+gupy-12766548	1	Gupy	0	MOTIVA I ANALISTA SAP BW SÊNIOR
+gupy-12757123	1	Gupy	0	MOTIVA I TECNICO(A) SUPORTE SISTEMAS I
+gupy-10621221	1	Gupy	3	Mulheres Programadoras - Automação de Processos | Banco de Talentos 2026
+gupy-12613250	1	Gupy	5	MURANO | ANALISTA DE TI JR
+gupy-12703973	1	Gupy	1	Native Android Developer - REMOTO
+gupy-12702253	1	Gupy	1	Native iOS Developer - REMOTO
+solides-103245	1	Sólides	0	Native Mobile Applications (TV, Android and Iphone) HOME OFFICE
+solides-872316	1	Sólides	0	NOC N1
+catho-37907032	1	Catho	2	NOC- ANALISTA DE REDES
+solides-22445	1	Sólides	0	Nova vaga Dev Full-Stack
+gupy-8368528	1	Gupy	0	Não encontrou a sua vaga de TI? Cadastre-se aqui!
+catho-36110364	1	Catho	0	o suporte tecnico manutencao pc
+solides-796620	1	Sólides	0	O&G Product Manager Sênior - IA para proteger vidas
+gupy-12721407	1	Gupy	0	Oficina PcD | Desenvolvimento de Software – Afirmativo para Pessoas com Deficiência (PcD)
+catho-37722037	1	Catho	0	Oficineiro de Tecnologia para idosos
+infojobs-12060322	2	Catho/InfoJobs	0	OP. E PROGRAMADOR DE DOBRADEIRA
+gupy-12675909	1	Gupy	0	Operador Data Center Produtos Cloud - EXCLUSIVA para PESSOAS COM DEFICIÊNCIA
+solides-902457	1	Sólides	2	Operador de Data Center
+solides-940335	1	Sólides	2	Operador de Data Center | 12X36 - Noturno
+catho-35588316	1	Catho	0	Operador de Eletroerosão Programador a FIO
+infojobs-11955773	1	InfoJobs	1	Operador De Help Desk
+solides-833250	1	Sólides	0	Operador de Infraestrutura de Redes I
+solides-920439	1	Sólides	0	Operador de Infraestrutura de Redes I - Guarapari
+catho-38700966	1	Catho	0	Operador de laser IA
+infojobs-11903234	2	Catho/InfoJobs	0	Operador De Monitoramento De TI (Vaga Afirmativa Para PCD, TEA E Reabilitados)
+infojobs-12147043	3	Catho/InfoJobs	0	Operador De Monitoramento NOC
+solides-841391	1	Sólides	1	Operador de NOC
+solides-799098	1	Sólides	0	Operador de Redes FTTH
+solides-870405	1	Sólides	0	Operador de Redes FTTH - Cachoeiras de Macacu
+solides-870631	1	Sólides	0	Operador de Redes FTTH - Maricá
+catho-38549478	2	Catho	1	Operador de Redes Jr.
+catho-38700915	1	Catho	0	Operador de robô IA
+infojobs-11977198	2	Catho/InfoJobs	0	Operador De Sistema De Esgoto Sanitário I
+infojobs-12085599	3	Catho/InfoJobs	0	Operador De Sistema De Saneamento
+catho-38446134	1	Catho	0	Operador de sistema de transporte de bagagem
+solides-867738	7	Catho/InfoJobs/Sólides	1	OPERADOR DE SISTEMAS
+catho-38932922	1	Catho	0	Operador de Sistemas - Estação de Tratamento - Cabreúva
+catho-38933007	1	Catho	0	Operador de Sistemas - Estação de Tratamento - Itatiba
+catho-38932851	1	Catho	0	Operador de Sistemas - Estação de Tratamento - Itu
+catho-38932715	1	Catho	0	Operador de Sistemas - Estação de Tratamento - Volante Sorocaba
+gupy-12509711	1	Gupy	0	Operador de Sistemas - Icrim | Imperatriz (MA)
+gupy-12734293	1	Gupy	0	Operador de Sistemas - Teresina/PI
+catho-37940465	1	Catho	0	Operador de Sistemas - TOTVS- Protheus
+solides-841037	1	Sólides	0	Operador de Sistemas de IA
+solides-496086	1	Sólides	0	Operador de Sistemas de IA (Banco de Talentos)
+solides-evD3zOL85O	4	Sólides	0	OPERADOR DE SISTEMAS DE IRRIGAÇÃO
+solides-903364	1	Sólides	0	Operador de Sistemas Noturno (12x36).
+gupy-12604186	1	Gupy	0	Operador de Sistemas PCD - MA
+gupy-11092315	1	Gupy	0	Operador de Sistemas PCD - Piracicaba
+gupy-12753713	1	Gupy	0	Operador de Sistemas PCD - Presidente Prudente/SP
+gupy-12734229	1	Gupy	0	Operador de Sistemas PCD - Teresina/PI
+infojobs-12149314	2	Catho/InfoJobs	0	Operador De Suporte
+solides-930776	1	Sólides	1	Operador de Suporte (NOC) - 12X36 | Diurno
+solides-941779	1	Sólides	1	Operador de Suporte (NOC) - 12X36 | Noturno
+solides-Q5cp9HCvRP	1	Sólides	0	Operador de Suporte N1 Junior
+catho-38414355	1	Catho	0	Operador de Suporte Receptivo Osasco
+catho-38253989	1	Catho	0	Operador de Suporte Receptivo por Voz Osasco
+catho-37729310	5	Catho	0	Operador de Suporte Receptivo via Voz Osasco
+solides-882457	4	Catho/Sólides	0	Operador de Suporte Técnico
+infojobs-12083668	1	InfoJobs	1	Operador De Suporte Técnico (Noturno E Madrugada)
+infojobs-12117888	1	InfoJobs	0	Operador De Suporte Técnico - Provedor De Internet
+solides-900720	1	Sólides	0	OPERADOR DE SUPORTE TÉCNICO INTERNO 1
+solides-940128	1	Sólides	0	OPERADOR DE SUPORTE TÉCNICO JUNIOR
+solides-932788	1	Sólides	1	Operador de Suporte Técnico PRESENCIAL - Telecom
+catho-38836880	1	Catho	0	Operador de Suporte Técnico Provedor de internet
+catho-38737115	1	Catho	1	Operador de Suporte à Produção de TI
+catho-37736259	1	Catho	4	Operador de Sustentação - Monitoramento de Sistemas 24x7
+catho-37824528	3	Catho	1	Operador de TeleAtendimento Receptivo Suporte Técnico Hardware e Software
+solides-442181	1	Sólides	0	Operador de Teleprompter - Rede Globo
+infojobs-12132804	2	Catho/InfoJobs	0	Operador E Programador De Máquina Comando Numérico ROMI (Comando Siemens)#1289
+infojobs-12111823	1	InfoJobs	1	Operador Help Desk - Campos De Goytacazes 6X1
+catho-38817169	1	Catho	1	Operador Help Desk Campos de Goytacazes 6x1
+catho-38417457	1	Catho	2	Operador Logístico III (Analista de Dados) Mercado Livre
+solides-931305	1	Sólides	0	Operador NOC (Network Operations Center) - (Cópia)
+catho-38707740	1	Catho	0	OPERADOR SISTEMAS BMS SEC I
+gupy-12471387	1	Gupy	0	OPERADOR SUPORTE TECNICO I
+gupy-12443417	1	Gupy	0	OPERADOR SUPORTE TECNICO I (CAMPO GRANDE // MS)
+gupy-12043773	1	Gupy	0	OPERADOR SUPORTE TECNICO I (CAMPO GRANDE/MS)
+infojobs-12151413	1	InfoJobs	1	Operador(A) De Atendimento - Suporte Técnico E Relacionamento Com O Cliente
+infojobs-12131169	10	Catho/InfoJobs	1	Operador(A) De Dados
+gupy-12714447	1	Gupy	1	Operador(a) de Data Center - Cloud (Exclusivo para PCD) N1
+infojobs-12144457	2	Catho/InfoJobs	0	OPORTUNIDADE DE EMPREGO EM OSÓRIO E SAP
+solides-930608	1	Sólides	3	Oportunidade Executiva de Tecnologia: Tech Lead Sênior / CTO em Formação
+solides-jWVw5gPN93	1	Sólides	0	OPORTUNIDADE PJ - PROGRAMADOR
+catho-38049120	1	Catho	1	Oportunidade: Analista de Métrica e QA Jr. - Sao Paulo / SP ( Região Central )
+infojobs-12122065	2	Catho/InfoJobs	0	Orientador/Operador Backup - Unimed Betim
+catho-38634580	1	Catho	1	Orçamentista TI- Time de Engenharia
+gupy-11865523	1	Gupy	0	P&P - Analista de Sistemas (Contrato PJ)
+gupy-12330349	1	Gupy	1	PDI HW/ FW - Pessoa Desenvolvedora Software Embarcado I
+gupy-12330392	1	Gupy	1	PDI HW/ FW - Pessoa Desenvolvedora Software Embarcado II
+gupy-12379673	1	Gupy	3	PDI SW - Líder Técnico III (.Net / Angular)
+gupy-12044866	1	Gupy	6	PDI SW - Pessoa Desenvolvedora Fullstack I (React/ Node)
+gupy-12379483	1	Gupy	5	PDI SW - Pessoa Desenvolvedora Fullstack II (C# / Angular)
+gupy-12682483	2	Gupy/Sólides	7	Pentester Sênior
+infojobs-12149103	3	Catho/InfoJobs	1	People Analytics
+gupy-12679708	1	Gupy	1	People Analytics de RH
+gupy-12511115	1	Gupy	2	PEOPLE ANALYTICS SR - FORTALEZA -CE
+gupy-11500171	1	Gupy	6	Perfil Monoperfil (Dev) - Labs
+gupy-12705255	1	Gupy	1	Pesquisador de Tecnologia Especialista
+infojobs-12130478	2	Catho/InfoJobs	0	Pesquisador(A) Sênior De UX
+gupy-12196172	1	Gupy	8	PESSOA ADMINISTRADORA SR - BANCO DADOS
+gupy-12653578	1	Gupy	5	Pessoa AI Engineer Analista III - Vaga Afirmativa para Pessoas com Deficiência (PcD)
+gupy-11572014	1	Gupy	3	Pessoa Analista Data Solutions Junior
+gupy-12625034	1	Gupy	5	Pessoa Analista de Advanced Analytics Júnior
+gupy-12552758	1	Gupy	1	Pessoa Analista de Data Quality - Pleno
+gupy-12678401	1	Gupy	3	Pessoa Analista de Engenharia de TI Pleno | Engenharia de Dados AWS
+solides-907371	1	Sólides	2	Pessoa Analista de Governança de TI - Vaga para Belém/PA - 08/2026
+gupy-11717278	1	Gupy	2	Pessoa Analista de Governança em Inteligência Artificial - TI
+gupy-12608057	1	Gupy	8	PESSOA ANALISTA DE INOVAÇÃO SÊNIOR – PRODUTOS, TECNOLOGIA & IA
+gupy-11584346	1	Gupy	1	Pessoa Analista de Machine Learning para Sistemas Embarcados
+gupy-12503824	1	Gupy	5	Pessoa Analista de MIS Sênior
+gupy-12048836	1	Gupy	0	Pessoa Analista de Projetos Plena | TI
+gupy-12441696	1	Gupy	2	PESSOA ANALISTA DE PROJETOS SR (AGILIDADE E PRODUTOS DIGITAIS)
+infojobs-11861800	2	Catho/InfoJobs	1	Pessoa Analista De Risco E Segurança Da Informação
+gupy-12465478	1	Gupy	7	Pessoa Analista de Segurança da Informação Sênior
+gupy-12476567	1	Gupy	1	Pessoa Analista de Segurança da Informação Sênior - IAM SAP
+gupy-12696703	1	Gupy	3	Pessoa Analista de Service Desk
+gupy-12666522	1	Gupy	0	Pessoa Analista de Sistemas (Foco Engenharia e Obras)
+gupy-12776568	1	Gupy	4	Pessoa Analista de Sistemas de RH
+gupy-12744484	1	Gupy	0	Pessoa Analista de Sistemas Logísticos
+gupy-12670594	1	Gupy	3	PESSOA ANALISTA DE SISTEMAS SR (ARQUITETO DE SOLUÇÕES)
+gupy-12773354	1	Gupy	3	Pessoa Analista de Sistemas SR - Sistemas Assistenciais
+gupy-12749401	1	Gupy	0	PESSOA ANALISTA DE SISTEMAS – SAP FI/CO
+catho-38620532	1	Catho	0	pessoa analista de suporte
+gupy-4986316	1	Gupy	3	Pessoa Analista de Suporte Júnior
+infojobs-12130550	1	InfoJobs	0	Pessoa Analista De Suporte Técnico – F&B
+catho-38615527	1	Catho	2	Pessoa Analista de T.I. (Infraestrutura e Redes) - Pleno São Paulo
+solides-919902	1	Sólides	6	Pessoa Analista DevOps - Vaga para Belém/PA
+gupy-12566521	1	Gupy	4	PESSOA ANALISTA PL - SEGURANCA INFORMACAO - VAGA AFIRMATIVA TALENTOS NEGROS (pardos e pretos)
+gupy-12048715	1	Gupy	5	Pessoa Analista Plena | Eficiência, Automação e IA
+gupy-12730748	1	Gupy	3	PESSOA ANALISTA SERVICENOW JÚNIOR
+gupy-11525836	1	Gupy	5	PESSOA ANALISTA SR - SISTEMAS - VAGA AFIRMATIVA TALENTOS NEGROS (pardos e pretos)
+gupy-12730741	1	Gupy	1	PESSOA ANALISTA SRE SÊNIOR
+gupy-12415774	1	Gupy	4	Pessoa Analista Sênior de Ciência de Dados
+catho-38954026	1	Catho	3	Pessoa Arquiteta de Plataforma ServiceNow - Sênior CLT, Home Office
+catho-38466901	1	Catho	0	Pessoa Arquiteta de Soluções (IoT) - Sênior e Presencial em Rio de Janeiro, RJ
+catho-38536751	1	Catho	0	Pessoa Arquiteta de Soluções (SAP FI/CO) - Sênior(Home Office)
+catho-38329440	1	Catho	1	Pessoa Arquiteta de Soluções (ServiceNow) - Sênior CLT, Home Office
+catho-38318458	1	Catho	0	PESSOA ARQUITETA DE SOLUÇÕES IV
+catho-38317321	1	Catho	1	Pessoa Arquiteta SAP SD/OTC São Paulo - SP
+infojobs-12124713	1	InfoJobs	1	Pessoa Assistente De Dados Em Operações
+gupy-12620672	1	Gupy	1	Pessoa Assistente de Data Analytics
+gupy-12664381	1	Gupy	1	Pessoa Assistente de Gestão de Dados - Instituto Social Hospital Alemão Oswaldo Cruz - Mogi das Cruzes
+gupy-12555404	1	Gupy	1	PESSOA ASSISTENTE INFORMATICA I - EXCLUSIVA PARA PESSOAS PRETAS E PARDAS - ESTACIO FLORESTA
+gupy-12753193	1	Gupy	0	PESSOA AUXILIAR DE SISTEMA GESTAO INTEGRADA
+infojobs-11867545	1	InfoJobs	0	Pessoa Auxiliar Técnica Em Redes
+gupy-11599166	1	Gupy	6	Pessoa AWS DevOps Sênior
+gupy-12670138	1	Gupy	0	Pessoa Bibliotecária TI Pl.
+catho-38436558	1	Catho	7	Pessoa Cientista de Dados (GenAI/ML) - Sênior, Home Office
+gupy-11978351	1	Gupy	1	Pessoa Consultora de Negocios - Product Owner - PIX
+gupy-12611195	1	Gupy	1	Pessoa Consultora de Negócios (Cibersegurança OT//IT)
+gupy-12412874	1	Gupy	0	Pessoa Consultora de Negócios (TI Cyber) - Energy & Utilities
+catho-38329488	1	Catho	2	Pessoa Consultora de Processos ServiceNow (CSDM) - Sênior CLT, Home Office
+catho-38364039	1	Catho	2	Pessoa Consultora de Processos ServiceNow (ITSM) - Sênior CLT, Home Office
+catho-38329470	1	Catho	1	Pessoa Consultora de Processos ServiceNow (ITXM) - Sênior CLT, Home Office
+catho-37739983	1	Catho	1	Pessoa Consultora de Pré-Vendas (Cibersegurança) - Pleno
+catho-38536666	1	Catho	0	Pessoa Consultora Funcional SAP MM - Júnior/Pleno (Home Office)
+catho-38536709	1	Catho	0	Pessoa Consultora Funcional SAP SD - Sênior(Home Office)
+catho-38537165	1	Catho	1	Pessoa Consultora SAP BTP/CPI - Sênior(Home Office)
+catho-38403377	1	Catho	1	Pessoa Consultora SAP HCM (ECP/PY) - Sênior (Home Office)
+catho-38316299	1	Catho	2	Pessoa Consultora SAP TAX (Vertex) - Sênior Home Office
+catho-38407453	1	Catho	3	Pessoa Consultora ServiceNow (Gen AI) CLT, Home Office
+catho-38954006	1	Catho	1	Pessoa Consultora ServiceNow (IRM/Risk/Security) - Sênior CLT, Home Office
+catho-38329560	1	Catho	7	Pessoa Consultora ServiceNow (ITOM) - Sênior/Especialista CLT, Home Office
+catho-38451634	1	Catho	2	Pessoa Consultora ServiceNow (Now Assist AI) - Sênior CLT, Híbrido
+catho-38953971	1	Catho	2	Pessoa Consultora ServiceNow CSM - Sênior, CLT, Home Office
+catho-37926959	2	Catho	0	Pessoa Consultora TOTVS Protheus - Sênior
+gupy-12441801	1	Gupy	3	PESSOA COORDENADORA ANALYTICS - VAGA AFIRMATIVA TALENTOS NEGROS (pardos e pretos)
+gupy-12636454	1	Gupy	2	Pessoa Coordenadora de Engenharia de Software (Híbrido em Florianópolis/SC) - 6454
+gupy-12419577	1	Gupy	5	Pessoa Coordenadora de Segurança Ofensiva (Red Team)
+gupy-12554866	1	Gupy	1	PESSOA COORDENADORA DE SISTEMAS (Foco no Cliente) - FORTALEZA/CE
+gupy-6596544	1	Gupy	1	Pessoa Coordenadora de Sistemas | Salvador
+infojobs-11979349	1	InfoJobs	0	Pessoa Coordenadora De Suporte - Atendimento Ao Cliente
+catho-38235892	2	Catho	0	Pessoa Coordenadora de Suporte Atendimento ao cliente
+solides-447555	1	Sólides	7	PESSOA DESENVOLVEDOR(A) JAVA FULLSTACK
+gupy-12441641	1	Gupy	3	Pessoa Desenvolvedor(a) Sênior
+gupy-11496527	1	Gupy	3	Pessoa Desenvolvedora - Fullstack Java + Angular
+solides-46849	1	Sólides	2	Pessoa Desenvolvedora - VAGA EXCLUSIVA PARA PCD (REMOTO)
+catho-38148752	1	Catho	3	Pessoa Desenvolvedora .NET - Sênior
+gupy-12560100	1	Gupy	2	Pessoa Desenvolvedora .NET Especialista I (Estruturante) - Vaga Afirmativa para Pessoas com Deficiência (PcD)
+solides-14145	1	Sólides	0	Pessoa Desenvolvedora .NET Pleno
+gupy-12726791	1	Gupy	6	Pessoa Desenvolvedora .NET Sr (Remoto) - 6791
+solides-930187	1	Sólides	4	Pessoa Desenvolvedora .NET Sênior (Banco de Talentos)
+gupy-11578177	2	Gupy	4	Pessoa Desenvolvedora Android
+gupy-1590223	1	Gupy	3	Pessoa desenvolvedora Android Júnior
+gupy-1601631	1	Gupy	2	Pessoa desenvolvedora Android Pleno
+gupy-1459709	1	Gupy	8	Pessoa Desenvolvedora Back-end (G1, Globo.com, Gshow, Globoplay, GE, Cartola)
+gupy-12776853	2	Gupy/Sólides	7	Pessoa Desenvolvedora Back-End Sênior
+gupy-12041709	1	Gupy	3	Pessoa Desenvolvedora Back-End Sênior - Vaga Afirmativa para Mulheres e PCDs
+gupy-12681044	1	Gupy	7	Pessoa Desenvolvedora Back-end Sênior | Foco em IA
+gupy-6732406	1	Gupy	5	Pessoa Desenvolvedora Backend
+gupy-12512783	1	Gupy	7	Pessoa Desenvolvedora Backend - Node.js
+gupy-12393427	1	Gupy	3	Pessoa Desenvolvedora Backend / Java III (Engenharia Cadastros)
+gupy-12582649	1	Gupy	3	Pessoa Desenvolvedora Backend C#/.NET - Pleno
+gupy-12631750	1	Gupy	9	Pessoa Desenvolvedora BackEnd III (Vaga Afirmativa para Talentos Diversos)
+gupy-12678858	1	Gupy	3	Pessoa Desenvolvedora backend Java Pl (Remoto) - 2394
+infojobs-12057512	1	InfoJobs	5	Pessoa Desenvolvedora Backend Java/Kotlin
+catho-38573447	1	Catho	5	Pessoa Desenvolvedora Backend Java/Kotlin (PCD)
+gupy-12590877	1	Gupy	5	Pessoa Desenvolvedora Backend Java/Kotlin - Especialista I (Vaga afirmativa para pessoas com deficiência)
+gupy-12563788	1	Gupy	3	Pessoa Desenvolvedora Backend Java/Kotlin III - PRODUTOS DIGITAIS FINANCEIROS - (Vaga afirmativa para pessoas com deficiência)
+gupy-12217490	1	Gupy	2	Pessoa Desenvolvedora Backend Node/Typescript - Especialista II (Gestão de Bonificação)
+gupy-12393296	1	Gupy	2	Pessoa Desenvolvedora Backend PHP Especialista I (OMS / E-commerce)
+gupy-2724028	1	Gupy	3	Pessoa Desenvolvedora Backend Pl
+gupy-12702692	1	Gupy	5	Pessoa Desenvolvedora Backend Python Especialista I - Venda Direta
+gupy-12569883	1	Gupy	9	Pessoa Desenvolvedora Backend Scala
+gupy-12507237	1	Gupy	5	Pessoa Desenvolvedora Backend Sênior (.NET Core | Microserviços) (Home Office) - [Projeto Internacional - Espanhol Avançado]
+catho-38167111	1	Catho	4	Pessoa Desenvolvedora C++ - Sênior
+solides-745644	1	Sólides	3	Pessoa Desenvolvedora de Sistemas Sênior C++
+catho-38063764	1	Catho	0	Pessoa Desenvolvedora de Software Automotivo (C/C++) - Pleno e Sênior
+gupy-11379170	2	Gupy	2	Pessoa Desenvolvedora de Software Embarcado - Protocolos Móveis
+gupy-12649711	1	Gupy	4	Pessoa Desenvolvedora Delphi Pl (Remoto) - 9711
+solides-345555	1	Sólides	9	Pessoa desenvolvedora DevOps
+gupy-12563964	1	Gupy	3	Pessoa Desenvolvedora Flutter III - Demanda, Operação e Finanças
+solides-82747	1	Sólides	1	Pessoa Desenvolvedora Front-end Sênior
+gupy-12559262	1	Gupy	5	PESSOA DESENVOLVEDORA FRONTEND (REACT) ESPECIALISTA I (VENDA DIRETA) ·
+gupy-3521444	1	Gupy	3	Pessoa Desenvolvedora Frontend Senior
+gupy-12753048	1	Gupy	5	Pessoa Desenvolvedora Frontend Sênior | Remoto
+gupy-12552577	1	Gupy	5	Pessoa Desenvolvedora Fulk Stack
+gupy-12464662	1	Gupy	2	Pessoa Desenvolvedora Full Stack
+solides-850133	1	Sólides	7	Pessoa Desenvolvedora Full Stack - Híbrido - Bauru/SP
+gupy-12565008	1	Gupy	6	Pessoa Desenvolvedora Full Stack Sênior
+gupy-12432237	3	Gupy	7	Pessoa Desenvolvedora Fullstack
+gupy-12643115	1	Gupy	7	Pessoa Desenvolvedora Fullstack "IA"
+catho-38501690	1	Catho	2	Pessoa Desenvolvedora FullStack (Caché/Ensemble) - Sênior (Home Office)
+catho-38501668	1	Catho	2	Pessoa Desenvolvedora FullStack (Caché/Ensemble) - Sênior - Home Office
+gupy-12422552	1	Gupy	7	Pessoa Desenvolvedora Fullstack (Home Office)
+gupy-12729707	1	Gupy	5	PESSOA DESENVOLVEDORA FULLSTACK FLUTTER/NODE ESPECIALISTA II - BACKOFFICE FRANQUEADO ·
+gupy-12688768	1	Gupy	6	Pessoa Desenvolvedora Fullstack Go/Node.js - Pleno
+gupy-12678997	1	Gupy	4	Pessoa Desenvolvedora FullStack Java/React Pl (Remoto) - 2893
+gupy-12676663	1	Gupy	3	Pessoa Desenvolvedora Fullstack Júnior (Presencial/BH) (Vaga afirmativa para Mulheres)
+gupy-12140098	1	Gupy	6	PESSOA DESENVOLVEDORA FULLSTACK NODE.JS/REACT.JS III (TECH CONSUMER) - VAGA AFIRMATIVA PARA PESSOAS COM DEFICIENCIA ·
+infojobs-12057468	1	InfoJobs	5	Pessoa Desenvolvedora Fullstack Node/React
+catho-38573509	1	Catho	5	Pessoa Desenvolvedora Fullstack Node/React (PCD)
+gupy-12152666	1	Gupy	3	Pessoa Desenvolvedora Fullstack Node/React - Especialista I (Gestão de Ciclos)
+gupy-12590981	1	Gupy	5	Pessoa Desenvolvedora Fullstack Node/React - Especialista I (Vaga afirmativa para pessoas com deficiência)
+gupy-12485771	1	Gupy	6	PESSOA DESENVOLVEDORA FULLSTACK REACT/KOTLIN/JAVA ESPECIALISTA I (RGM E DEMANDA) ·
+solides-941340	1	Sólides	4	Pessoa Desenvolvedora Fullstack React/Node Sênior
+catho-38464815	1	Catho	4	Pessoa Desenvolvedora Java - Pleno CLT, São Paulo - SP Híbrido
+gupy-12732036	6	Gupy	2	Pessoa Desenvolvedora Java - Sênior
+gupy-12745394	1	Gupy	4	PESSOA DESENVOLVEDORA JÚNIOR VTEX (FRONT-END)
+gupy-11549933	1	Gupy	1	Pessoa desenvolvedora Machine Learning
+solides-877421	1	Sólides	2	Pessoa Desenvolvedora No Code (Banco de Talentos)
+gupy-1524055	1	Gupy	3	Pessoa desenvolvedora nível Estagiário
+gupy-12751684	1	Gupy	3	Pessoa Desenvolvedora PHP - (Pleno/ Sênior) - Presencial - Ribeirão Preto/SP
+solides-37545	1	Sólides	3	Pessoa Desenvolvedora PHP Sr.
+solides-68T68vrf6L	1	Sólides	1	Pessoa Desenvolvedora Pleno (IA)
+solides-930614	1	Sólides	4	Pessoa Desenvolvedora Python Pleno/Sênior
+gupy-12724726	1	Gupy	6	Pessoa Desenvolvedora Ruby on Rails - Especialista
+catho-38537090	1	Catho	1	Pessoa Desenvolvedora SAP ABAP - Júnior(Home Office)
+catho-38451616	1	Catho	1	Pessoa Desenvolvedora ServiceNow (App Engine) - Sênior CLT, Híbrido
+catho-38329248	1	Catho	5	Pessoa Desenvolvedora ServiceNow (Integrações) - Sênior CLT, Home Office
+catho-38451651	1	Catho	2	Pessoa Desenvolvedora ServiceNow (ITOM) - Sênior CLT, Híbrido
+catho-38329401	1	Catho	5	Pessoa Desenvolvedora ServiceNow (Now Assist AI) - Sênior CLT, Home Office
+catho-37840543	1	Catho	2	Pessoa Desenvolvedora ServiceNow - Pleno (Home Office)
+catho-38329328	1	Catho	4	Pessoa Desenvolvedora ServiceNow - Sênior CLT, Home Office
+gupy-3865070	1	Gupy	0	Pessoa Desenvolvedora Sênior - Android
+solides-939549	1	Sólides	4	Pessoa Desenvolvedora Sênior | Full Stack
+gupy-1522683	1	Gupy	3	Pessoa desenvolvedora Web Júnior
+gupy-1601626	1	Gupy	3	Pessoa desenvolvedora Web Plena/Sênior
+catho-37827549	1	Catho	4	Pessoa Desenvolvedora Web Pleno - Astro, TypeScript e Cloudflare
+gupy-1796887	1	Gupy	1	Pessoa Desenvolvedora | Banco de Talentos
+gupy-11972736	1	Gupy	3	Pessoa Engenheira dados / BI - Pleno
+gupy-12667044	2	Gupy	0	Pessoa Engenheira de Confiabilidade
+gupy-12432230	1	Gupy	1	Pessoa Engenheira de Dados
+gupy-12670894	1	Gupy	6	Pessoa Engenheira de Dados Pleno
+gupy-11468558	1	Gupy	5	Pessoa Engenheira de Dados Pleno - Vaga exclusiva para pessoas com deficiência | Data & AI
+gupy-12551797	1	Gupy	5	Pessoa Engenheira de Dados Sênior (DataSecOps)
+gupy-12412453	1	Gupy	3	Pessoa Engenheira de Dados Sênior - Data & AI
+gupy-12601930	1	Gupy	7	Pessoa Engenheira de Dados Sênior | Microsoft Fabric (Home Office) [Projeto Internacional - Espanhol Avançado]
+gupy-12643778	1	Gupy	6	Pessoa Engenheira de IA
+infojobs-11592963	1	InfoJobs	4	Pessoa Engenheira De IA | Rio De Janeiro
+infojobs-11592984	1	InfoJobs	4	Pessoa Engenheira De IA | Rio Grande Do Sul
+infojobs-11592998	1	InfoJobs	4	Pessoa Engenheira De IA | São Paulo
+gupy-12695661	1	Gupy	6	Pessoa Engenheira de Inteligência Artificial (IA) - Senior
+gupy-12434278	1	Gupy	4	Pessoa Engenheira de Machine Learning/IA/LLM
+gupy-11558420	1	Gupy	3	Pessoa Engenheira de Software Backend Pleno
+gupy-11824613	1	Gupy	5	Pessoa Engenheira de Software e Integração IT/OT
+gupy-11516586	1	Gupy	6	Pessoa Engenheira de Software Senior
+gupy-12748935	1	Gupy	3	Pessoa Engenheira de Software Sênior | Arquitetura de Soluções e Inteligência Artificial
+gupy-12762946	1	Gupy	2	Pessoa Engenheira de Software Sênior | IA Generativa | Vaga Exclusiva para Mulheres
+gupy-12432252	2	Gupy	3	Pessoa Engenheira de Visão Computacional
+gupy-12679509	1	Gupy	9	Pessoa Engenheira DevOps (Presencial/SP)
+gupy-12398818	1	Gupy	3	Pessoa Engenheira do Produto Software Embarcado/Android
+gupy-12166900	1	Gupy	4	Pessoa Especialista de Gestão de Projetos de TI
+gupy-12318474	1	Gupy	5	Pessoa Especialista de Inteligência Artificial I SP
+gupy-12419840	1	Gupy	1	Pessoa Especialista de Sistemas de TI
+gupy-12282187	1	Gupy	5	Pessoa Especialista de Sistemas | Líder Técnico
+gupy-12395367	1	Gupy	0	Pessoa Especialista de TI
+gupy-5317490	1	Gupy	0	PESSOA ESPECIALISTA DESENVOLVEDOR
+gupy-12214885	1	Gupy	5	PESSOA ESPECIALISTA DESENVOLVEDORA BACKEND
+catho-38404279	1	Catho	8	Pessoa Especialista em Operações de Bancos de Dados (DBA) - Remoto
+catho-38416448	1	Catho	7	Pessoa Especialista em Operações de Cloud & Middleware São Paulo ou Home Office
+catho-38403941	1	Catho	7	Pessoa Especialista em Sistemas Operacionais (Linux & Wintel) - Remoto
+catho-38407470	1	Catho	3	Pessoa Especialista ServiceNow (Virtual Agent/AI Search) CLT, Home Office
+gupy-11491666	1	Gupy	0	Pessoa Estagiária de Analytics
+gupy-12778403	1	Gupy	2	Pessoa Estagiária em TI - Soluções e Projetos Corporativos | Vaga afirmativa para pessoas pretas e pardas
+gupy-12718664	1	Gupy	4	Pessoa Instrutora e Mentora de Capacitação em Desenvolvimento Android e Fullstack
+gupy-12671178	1	Gupy	0	PESSOA JOVEM APRENDIZ T.I - (MATRIZ)
+gupy-11926897	1	Gupy	4	Pessoa Líder Técnico
+gupy-12469702	1	Gupy	0	PESSOA MEDIADORA PEDAGOGICA PRESENCIAL - ANÁLISE E DESENVOLVIMENTO DE SISTEMAS - FORTALEZA/CE
+gupy-12322151	1	Gupy	2	Pessoa Mentora em Inteligência Artificial (Capacitação Técnica)
+gupy-12432248	2	Gupy	1	Pessoa Pesquisadora de Mestrado em ML/IA/LLM
+gupy-12767315	1	Gupy	0	Pessoa Product Designer | UX/UI | Pharma & Health
+gupy-12687310	1	Gupy	1	Pessoa Product Manager Pl - Fiscal (Remoto) - 7310
+gupy-12536924	1	Gupy	1	Pessoa Representante de Marketing/ Cientista de Dados CRM
+gupy-12700548	1	Gupy	2	PESSOA SUPERVISORA DE BI
+gupy-12730694	1	Gupy	0	PESSOA TECNICO(A) DE INFORMATICA I - EXCLUSIVO PARA PESSOAS NEGRAS (PRETAS E PARDAS) - IDOMED IGUATU
+gupy-12505031	1	Gupy	0	Pessoa Técnica de Informática - N1
+infojobs-12024128	1	InfoJobs	0	Pessoa Técnica De Informática Jr.
+gupy-12672968	1	Gupy	2	PESSOA TÉCNICA DE SUPORTE DE TI
+gupy-12330530	1	Gupy	1	Pessoa Técnica de Suporte N1 Pl. - Field
+solides-727855	1	Sólides	1	PESSOA TÉCNICO DE INFORMÁTICA - OFTALMOCASA - RJ/CLT - VAGA INCLUSIVA PCD
+gupy-12627332	1	Gupy	0	PGE GO - ANALISTA DE TESTES SR
+catho-38733906	1	Catho	5	Pipeline - Engenheiro de IA Pleno
+catho-38900320	1	Catho	0	Plantonista de TI
+gupy-12698856	1	Gupy	6	Platform Engineer III
+infojobs-12098627	1	InfoJobs	6	Playwright Automation QA Engineer
+gupy-12762861	1	Gupy	1	PMO - Governança de TI
+infojobs-12129903	2	Catho/InfoJobs	6	PMO De Tecnologia E Transformação Digital
+catho-38514681	1	Catho	0	PMO SAP
+gupy-12436383	1	Gupy	1	PMO SAP - Consultor de Projetos - São Paulo/SP
+catho-38403510	1	Catho	1	PMO SAP Pleno/SP
+gupy-4917695	1	Gupy	0	PO – Product Owner Pleno
+gupy-12732501	1	Gupy	3	Power BI Data Analyst | Junior (Hybrid – Porto Alegre/RS)
+gupy-5078458	1	Gupy	0	Power BI Senior
+gupy-11930881	1	Gupy	1	Principal Architect / AI Platform
+gupy-11931121	2	Gupy	3	Principal Data Engineer
+gupy-10754224	1	Gupy	2	Principal Engineer - (Produtos Financeiros)
+gupy-11863618	1	Gupy	4	Principal Engineer | Java Enterprise | Distributed Systems
+gupy-12670938	1	Gupy	4	Principal Engineer | Java Enterprise – Arquitetura de Sistemas Críticos
+gupy-12756366	1	Gupy	2	Processo Externo - Técnico de TI (Gestão de Acessos) - São Luís (MA)
+solides-3042	1	Sólides	4	Processo Seletivo Analista Programador .NET CORE
+solides-891191	1	Sólides	0	Product & Brand Designer (UX/UI + Designer Gráfico Júnior)
+gupy-12543331	1	Gupy	3	Product Analytics - Sênior
+infojobs-12024961	1	InfoJobs	1	Product Builder (Produto+Dev)
+gupy-12695467	1	Gupy	2	Product Designer (foco em IA e Inovação)
+solides-928918	1	Sólides	0	Product Designer Sênior | UX & Produto
+solides-856924	1	Sólides	1	Product Designer UI/UX | PL/SR
+solides-939788	1	Sólides	0	Product Designer UX/UI
+infojobs-11984239	1	InfoJobs	0	Product Lifecycle Managment IT Solutions Manager
+gupy-11861271	10	Catho/Gupy/InfoJobs/Sólides	3	Product Manager
+infojobs-12107599	1	InfoJobs	1	Product Manager (AI Focus)
+catho-38331339	1	Catho	2	Product Manager (Infraestrutura e Cloud)
+gupy-12533379	1	Gupy	0	Product Manager (PM) | Produtos Digitais de Crédito
+gupy-12739518	1	Gupy	1	Product Manager - Cobrança
+gupy-12160222	1	Gupy	2	Product Manager - Empréstimo Pessoal
+solides-871277	1	Sólides	0	Product Manager - Engajar e Fidelizar
+gupy-12591143	1	Gupy	0	Product Manager - Especialista I (Vaga afirmativa para pessoas com deficiência)
+gupy-12720238	2	Gupy/Sólides	2	PRODUCT MANAGER - GERENTE DE PRODUTO
+gupy-12495832	1	Gupy	1	Product Manager - Onboarding e Identidade
+gupy-12399070	1	Gupy	1	Product Manager de Produtos Digitais
+gupy-12507074	1	Gupy	3	Product Manager Especialista
+gupy-12710110	1	Gupy	1	Product Manager Especialista - Canais de Atendimento
+gupy-12650174	1	Gupy	0	Product Manager Especialista - Rentabilização
+gupy-12756529	1	Gupy	1	Product Manager Especialista I - FP&A e Controladoria
+gupy-12718254	1	Gupy	0	Product Manager Especialista | B2B
+gupy-12432190	1	Gupy	1	Product Manager IA/ML
+gupy-12711920	1	Gupy	1	Product Manager Junior (Cash Management)
+gupy-12711915	1	Gupy	0	Product Manager Junior - Cartão de Crédito
+gupy-12711926	1	Gupy	1	Product Manager Júnior (Plataforma de Crédito)
+gupy-12687719	3	Gupy/Sólides	2	Product Manager PL
+gupy-12680542	1	Gupy	1	Product Manager Pleno
+gupy-12711924	1	Gupy	1	Product Manager Senior (Plataforma de Crédito)
+gupy-12711932	1	Gupy	0	Product Manager Senior - Payments
+gupy-12439153	1	Gupy	0	Product Manager Specialist I
+gupy-12678820	1	Gupy	2	Product Manager Specialist | Onboarding
+solides-892190	1	Sólides	1	PRODUCT MANAGER SR
+gupy-12421590	1	Gupy	0	Product Manager Sr (Base em SP, RJ ou BH)
+gupy-12748959	5	Catho/Gupy/InfoJobs/Sólides	2	Product Manager Sênior
+gupy-12470184	1	Gupy	0	PRODUCT MANAGER SÊNIOR - IA
+gupy-11673525	1	Gupy	0	Product Manager Sênior | Remoto | Brasil
+gupy-12631760	14	Catho/Gupy/InfoJobs/Sólides	6	Product Owner
+solides-817393	1	Sólides	1	Product Owner (Analista de sistemas)
+gupy-12687566	1	Gupy	1	Product Owner (Conectividade Veicular)
+gupy-4641390	1	Gupy	0	Product Owner (CRM)
+solides-882114	1	Sólides	1	PRODUCT OWNER (P.O.)
+gupy-12160244	1	Gupy	2	Product Owner (PO)
+gupy-12739503	1	Gupy	2	Product Owner (PO) de Tecnologia
+solides-937062	1	Sólides	0	Product Owner (PO) – Sistemas de Controle de Tráfego Aéreo | Híbrido -
+gupy-12672049	1	Gupy	1	Product Owner - CRM & Vendas
+gupy-12754932	1	Gupy	0	Product Owner - Híbrido em Porto Alegre - RS
+solides-546283	1	Sólides	0	Product Owner - Mobilidade Urbana
+gupy-12730878	1	Gupy	1	Product Owner - Plataformas digitais
+solides-909246	1	Sólides	4	PRODUCT OWNER - PO
+gupy-12751815	1	Gupy	0	PRODUCT OWNER - Regulatórios
+solides-935506	1	Sólides	0	Product Owner / Analista de Negócios
+solides-901358	1	Sólides	0	Product Owner / Project Manager
+gupy-5041576	1	Gupy	0	Product Owner Dados
+gupy-12736112	1	Gupy	3	Product Owner de Dados e IA | Holding
+catho-38291536	1	Catho	2	Product Owner e Desenvolvedor
+gupy-12768295	1	Gupy	2	Product Owner Especialista
+gupy-12755951	1	Gupy	0	Product Owner Especialista - IA
+gupy-12064116	1	Gupy	2	Product Owner I - (Suporte a Venda)
+gupy-12749663	1	Gupy	1	Product Owner I | B4B.tech
+solides-9HvmWrUJKl	1	Sólides	1	PRODUCT OWNER II
+gupy-12425263	1	Gupy	0	PRODUCT OWNER III
+gupy-12692039	1	Gupy	0	PRODUCT OWNER III - Belém-Pará
+gupy-12514472	1	Gupy	1	Product Owner Ill | TRACK&FIELD | São Paulo
+gupy-12712800	1	Gupy	1	Product Owner Jr
+solides-936252	1	Sólides	2	Product Owner PL
+gupy-11671018	1	Gupy	0	PRODUCT OWNER PL - PJ
+gupy-12509764	5	Gupy/Sólides	2	Product Owner pleno
+gupy-12315777	1	Gupy	0	PRODUCT OWNER PLENO - HIBRIDO | BELO HORIZONTE
+solides-919713	1	Sólides	1	Product Owner Pleno - PRESENCIAL
+solides-933119	1	Sólides	3	PRODUCT OWNER PLENO / SÊNIOR
+catho-38923555	1	Catho	1	Product Owner Pleno Produtos Digitais e Crédito São José dos Campos/SP
+infojobs-12137763	1	InfoJobs	1	Product Owner Pleno | Produtos Digitais E Crédito | São José Dos Campos/SP
+gupy-12474684	2	Gupy/Sólides	2	PRODUCT OWNER SENIOR
+gupy-12613156	1	Gupy	1	PRODUCT OWNER SPECIALIST
+gupy-12756752	1	Gupy	0	Product Owner SR - Híbrido
+gupy-12305934	1	Gupy	1	Product Owner SR - Regulatórios
+catho-38921131	1	Catho	1	Product Owner Sr.
+gupy-12700542	1	Gupy	2	Product Owner Sr. | B2B Sell-in e Sell-out
+gupy-12725506	1	Gupy	2	Product Owner Sr. | Digital Commerce VTEX
+gupy-12503339	6	Gupy/InfoJobs/Sólides	2	Product Owner Sênior
+gupy-12417861	1	Gupy	2	Product Owner Sênior - Cheque Especial
+gupy-12315052	1	Gupy	1	Product Owner Sênior - Parâmetros Cartão
+gupy-12418043	1	Gupy	3	Product Owner Sênior | AdTech
+solides-939750	1	Sólides	1	Product Owner Sênior | Crédito Consignado
+gupy-12650185	1	Gupy	2	PRODUCT OWNER SÊNIOR | CYBER SECURITY
+solides-937804	1	Sólides	1	Product Owner Sênior – Plataforma Multibenefícios
+solides-937810	1	Sólides	1	Product Owner Sênior – Plataformas, Crédito e Marketplace
+gupy-12778428	1	Gupy	1	Product Owner Sênior| Educação
+gupy-12714368	2	Gupy	1	Product Owner | Autoglass
+solides-695068	1	Sólides	1	Product Owner – E-commerce / Pagamentos Digitais
+solides-901215	1	Sólides	0	Profissionais da Área de Tecnologia - Vaga Exclusiva para PCD
+infojobs-12011301	1	InfoJobs	1	PROFISSIONAL - SUPORTE TÉCNICO (COD 46320)
+catho-37177999	1	Catho	1	Profissional de IA
+catho-38813325	1	Catho	6	Profissional de TI - Integração de Sistemas, BI e IA
+catho-38398970	1	Catho	1	Profissional suporte técnico (cod 46320)
+solides-937354	1	Sólides	3	Programa de Estágio em Inteligência Artificial
+infojobs-12084935	1	InfoJobs	0	Programa De Estágio Toky Talentos - Tecnologia | Tokstok
+catho-38701743	1	Catho	0	Programa de Estágio Toky Talentos Tecnologia TokStok
+gupy-10711184	23	Catho/Gupy/InfoJobs/Sólides	7	Programador
+gupy-12703257	1	Gupy	0	Programador (a) de Operação
+infojobs-11917817	1	InfoJobs	0	Programador - Corte A Laser
+infojobs-12149042	1	InfoJobs	0	Programador - Corte E Dobra
+infojobs-12007215	1	InfoJobs	0	Programador - DE INJETORA
+infojobs-11908463	1	InfoJobs	2	Programador - Delphi Júnior
+infojobs-11857304	1	InfoJobs	0	Programador - Dinabox E Sketchup
+infojobs-12038905	1	InfoJobs	2	Programador - PHP
+infojobs-11909305	1	InfoJobs	0	Programador - PLC Mitsubishi
+catho-38407507	1	Catho	2	Programador .NET Sênior
+catho-37999178	1	Catho	1	Programador ADVPL
+catho-38601493	1	Catho	3	Programador Android Trainee/Junior
+solides-916048	1	Sólides	1	Programador Aprendiz
+solides-923556	1	Sólides	2	Programador AV e Automação
+solides-33085	1	Sólides	4	Programador Back End Pleno
+catho-38533338	1	Catho	5	Programador Back-end
+solides-sqijPSfiPL	1	Sólides	2	Programador C#
+infojobs-11905590	1	InfoJobs	4	Programador C# (Junior / Pleno)
+infojobs-11905583	1	InfoJobs	0	Programador C# (Sênior)
+solides-652931	1	Sólides	6	Programador C# / Angular
+infojobs-12089682	2	Catho/InfoJobs	3	Programador C# Full Stack - Zona Sul
+infojobs-12140775	2	Catho/InfoJobs	3	Programador C#.NET - Full Stack
+infojobs-11980164	2	Catho/InfoJobs	0	Programador Cad Cam
+infojobs-11951497	2	Catho/InfoJobs	0	Programador CAD/CAM Jr
+gupy-12697958	2	Catho/Gupy	0	Programador CAM
+catho-37705517	1	Catho	0	Programador com Experiência em RFID
+catho-37700359	1	Catho	0	PROGRAMADOR CORTE A LASER
+infojobs-11983209	3	Catho/InfoJobs	0	Programador De Bordado
+infojobs-12117991	15	Catho/InfoJobs	1	Programador De Cargas
+infojobs-12140768	2	Catho/InfoJobs	0	PROGRAMADOR DE CARGAS #1040
+infojobs-12086702	2	Catho/InfoJobs	0	Programador De Cargas - Tora Transportes
+catho-36116148	1	Catho	0	programador de concreto e bomba barueri sp
+catho-38851423	1	Catho	0	Programador de Corte a Laser
+infojobs-12135729	2	Catho/InfoJobs	0	Programador De Corte A Laser E Puncionadeira
+infojobs-12129607	2	Catho/InfoJobs	0	Programador De Corte Laser/Plasma
+catho-38816466	1	Catho	0	Programador de Dados
+catho-37708578	1	Catho	0	Programador de Dinabox
+infojobs-11907025	1	InfoJobs	0	Programador De Encaixe - Área Têxtil
+catho-38566286	1	Catho	0	Programador de Fábrica
+solides-cfTnP0sep7	1	Sólides	0	PROGRAMADOR DE LASER
+catho-37787097	1	Catho	2	Programador de linguagem JAVA
+infojobs-11962359	1	InfoJobs	0	Programador De Maquina A Laser
+catho-38316057	1	Catho	0	Programador de Matriz de Bordado
+catho-38360910	1	Catho	0	Programador de Máquina Laser
+infojobs-12040843	3	Catho/InfoJobs	0	Programador De Nesting
+solides-926046	1	Sólides	0	PROGRAMADOR DE OFICINA - FORD CAMPINAS
+solides-860534	1	Sólides	0	PROGRAMADOR DE OFICINA - FORD PIRACICABA
+solides-875999	1	Sólides	0	PROGRAMADOR DE OFICINA - HMB PIRACICABA
+solides-800407	1	Sólides	0	PROGRAMADOR DE OFICINA | FORD CUIABÁ
+solides-719436	1	Sólides	7	PROGRAMADOR DE PHYTON PL
+infojobs-11932176	1	InfoJobs	0	Programador De Puncionadeira
+infojobs-12110957	2	Catho/InfoJobs	0	Programador De Robôs Industriais
+solides-889773	3	InfoJobs/Sólides	0	Programador de Rotas
+solides-48194	1	Sólides	0	Programador de Sistemas
+solides-940423	2	Sólides	4	PROGRAMADOR DE SISTEMAS JUNIOR
+solides-940412	1	Sólides	2	PROGRAMADOR DE SISTEMAS PLENO
+infojobs-12103646	1	InfoJobs	0	Programador De Sistemas Trainee - Matriz / Betim
+catho-38765844	1	Catho	0	Programador de Sistemas Trainee Matriz / Betim
+solides-782630	1	Sólides	2	PROGRAMADOR DE SISTEMAS WEB III
+infojobs-12134809	3	Catho/InfoJobs	4	Programador De Software
+catho-38631824	1	Catho	0	Programador de solda automática
+catho-38568131	1	Catho	0	Programador de Solda Robô
+solides-43194	1	Sólides	0	PROGRAMADOR DE TI
+gupy-12681716	2	Gupy	0	PROGRAMADOR DE TRAFEGO B
+solides-931772	3	Catho/InfoJobs/Sólides	1	PROGRAMADOR DE TRANSPORTE
+infojobs-11623211	5	Catho/InfoJobs	1	Programador De Transportes
+catho-37793413	1	Catho	0	Programador de Transportes - Ilhota/SC #1385
+solides-741833	4	Catho/InfoJobs/Sólides	3	Programador Delphi
+solides-929645	1	Sólides	1	Programador DELPHI - Home Office
+catho-37927054	1	Catho	2	Programador Delphi Júnior
+catho-38462058	1	Catho	4	Programador Delphi Pleno
+infojobs-11965307	2	Catho/InfoJobs	2	Programador Desenvolvedor ADVP Ou Analista Protheus
+catho-38044729	1	Catho	0	programador fanuc
+gupy-12525758	1	Gupy	2	Programador Flutter
+solides-13936	1	Sólides	1	Programador Front-end PLENO
+solides-52395	1	Sólides	1	PROGRAMADOR FULL STACK
+solides-941912	1	Sólides	2	Programador FullStack Java | 100% Remoto
+infojobs-12119474	1	InfoJobs	5	Programador Java - Conhecimento Folha De Pagamento
+infojobs-11554294	2	Catho/InfoJobs	5	Programador Jr
+gupy-12708524	1	Gupy	0	Programador Jr - Operações
+gupy-12428042	1	Gupy	0	Programador Jr - Operações Porto Alegre
+solides-916347	1	Sólides	3	Programador Júnior
+gupy-12462625	1	Gupy	1	Programador Júnior (RPA)
+catho-38879470	1	Catho	6	Programador Júnior - Python e IA (presencial)
+catho-38865863	1	Catho	0	Programador Linx
+infojobs-12062928	1	InfoJobs	1	PROGRAMADOR MAO DE OBRA - BELO HORIZONTE - MG - ID: 26000KV1
+catho-37843976	1	Catho	2	PROGRAMADOR MULTIPLATAFORMA
+infojobs-11865072	1	InfoJobs	1	Programador Operacional
+solides-5703	1	Sólides	0	Programador P.H.P
+infojobs-11015794	1	InfoJobs	1	Programador PHP
+solides-590997	1	Sólides	3	PROGRAMADOR PHP + VueJs
+infojobs-12132801	1	InfoJobs	0	Programador PHP - SCRIPTCASE PHP
+solides-57201	1	Sólides	4	PROGRAMADOR PHP PLENO
+solides-27565	1	Sólides	0	Programador PHP Pleno / Sênior
+catho-38917135	1	Catho	5	programador php rpa
+gupy-12476429	3	Gupy/Sólides	5	Programador Pleno
+catho-37734282	1	Catho	4	Programador Pleno - Informática
+gupy-10689190	1	Gupy	3	Programador Pleno - Sede
+catho-37700302	1	Catho	3	Programador Pleno VB.Net
+solides-463986	1	Sólides	3	PROGRAMADOR PYTHON
+solides-btwPP1K2Jg	1	Sólides	0	PROGRAMADOR SENIOR
+solides-835239	1	Sólides	2	Programador Sênior
+catho-38203622	1	Catho	1	Programador TOTVS
+catho-38031683	1	Catho	0	Programador Tru Punch / Tru Tops
+catho-38016710	1	Catho	0	Programador VBA
+solides-538198	2	InfoJobs/Sólides	0	Programador Web
+catho-38064210	1	Catho	5	Programador Web Júnior
+infojobs-11971253	2	Catho/InfoJobs	0	Programador(A) De Cargas - Tora Transportes
+gupy-12744187	1	Gupy	0	Programador(a) de Máquinas - Suspensys Mogi Guaçu/SP Turno 3
+solides-761858	1	Sólides	6	Programador(a) Java (Back-end)
+solides-761808	1	Sólides	3	Programador(a) React (Front-end)
+catho-38816861	1	Catho	2	Programador/Desenvolvedor Delphi
+gupy-11484876	1	Gupy	2	Projetista de Sistemas Embarcados Machine Learning Pleno | Fortaleza (CE)
+gupy-10847224	1	Gupy	2	Projetista de Sistemas Embarcados SR​ | Fortaleza
+solides-919346	2	Sólides	3	PROJETISTA DE SOFTWARE
+solides-752332	1	Sólides	0	Projeto África - Coordenador da Qualidade Offshore / Offshore Quality Assurance Coordinator
+catho-38251483	1	Catho	3	Prompt Engineer
+catho-36978622	1	Catho	2	Python Django SÊNIOR (Presencial)
+solides-874396	1	Sólides	6	Python Tax Technology Developer (Pleno)
+gupy-12761843	1	Gupy	4	Q.A Jr✨🚀
+solides-782974	1	Sólides	3	QA (Quality Assurance) - Junior
+infojobs-12004765	1	InfoJobs	3	QA Analyst Sênior
+gupy-12748461	1	Gupy	7	QA Automation Engineer Júnior - REMOTO
+gupy-12677272	1	Gupy	1	QA Automatizado - Líder COE
+solides-94899	1	Sólides	5	QA Automação de Testes de Software
+gupy-12756316	1	Gupy	3	QA Automação Pl - Híbrido em Porto Alegre | RS
+gupy-10704850	1	Gupy	3	QA Automação Pl - Segmento Varejista
+gupy-11749201	1	Gupy	5	QA Automação Sr - Segmento Varejista
+gupy-12778229	2	Gupy/Sólides	1	QA Engineer
+catho-38740688	1	Catho	6	QA Engineer - Automação de Testes
+gupy-12740991	1	Gupy	2	QA Funcional APIs e Backend - Pleno
+gupy-5038443	2	Gupy	4	QA Funcional Sênior
+solides-610846	1	Sólides	1	QA júnior
+solides-64440	3	Sólides	1	QA Pleno - Remoto
+gupy-12513208	1	Gupy	4	QA Sênior (Especialista em Automação e IA) - 4YouSee
+infojobs-12040998	1	InfoJobs	2	QA Tester
+solides-f1xcXawBjk	1	Sólides	1	QA TESTER JÚNIOR
+gupy-3976325	1	Gupy	0	Quality Assurance Specialist
+solides-929537	1	Sólides	0	QUALITY ASSURANCE SPECIALIST - PJ
+gupy-12771815	1	Gupy	3	React Native/Kotlin Mobile Developer Senior | Remote
+catho-37895524	1	Catho	0	recepcao assistencia tecnica de computadores
+infojobs-12097839	1	InfoJobs	1	REGIONAL DF/ TECNICO(A) DE SUPORTE - TI
+solides-881287	1	Sólides	0	Relief / Back Up Back End
+solides-881286	1	Sólides	0	Relief / Back Up Front End
+gupy-12396160	1	Gupy	3	Representante de Marketing "Analista de BI"
+solides-828394	1	Sólides	8	Responsável Técnico (Consultor Infraestrutura)
+gupy-11840891	1	Gupy	1	Sales Consultant - DataCenter Business
+gupy-12640127	1	Gupy	1	Salesforce Developer - CRM
+catho-38724764	1	Catho	1	Salesforce Marketing Admin PL
+solides-916151	1	Sólides	3	Salesforce Marketing Cloud | MakeITSimple
+solides-601048	1	Sólides	1	SALUX - ASSISTENTE DE SUPORTE DE TI - MANAUS/AM
+solides-807901	1	Sólides	1	SALUX - BANCO DE TALENTOS - TÉCNICO DE SUPORTE DE TI - ARRAIAS/TO
+solides-807918	1	Sólides	1	SALUX - TÉCNICO DE SUPORTE DE TI - ARAGUAÍNA/TO
+solides-831196	1	Sólides	1	SALUX - TÉCNICO DE SUPORTE DE TI - PALMAS/TO
+solides-938651	1	Sólides	1	SALUX - TÉCNICO DE SUPORTE EM TI - PARAÍSO DO TOCANTINS/TO - VAGA TEMPORÁRIA
+solides-835060	1	Sólides	1	SALUX - TÉCNICO DE SUPORTE EM TI - SÃO PAULO/SP
+catho-37794297	1	Catho	0	SAP Arquiteto(a) de Soluções
+gupy-12611216	1	Gupy	1	SAP BUSINESS ANALYST II
+catho-38334375	1	Catho	1	sap business one
+gupy-12498402	1	Gupy	1	SAP FI Sênior - Recife/PE
+gupy-3777725	1	Gupy	0	SAP FICO Solution Consultant
+gupy-12378075	1	Gupy	0	SAP Functional Consultant (Generative AI) - REMOTO
+infojobs-12131524	2	Catho/InfoJobs	2	SAP Integration Architect Sênior
+catho-37795557	1	Catho	1	SAP Integration Specialist
+gupy-4984288	1	Gupy	0	SAP MM Sênior
+catho-37700642	1	Catho	0	SAP PP/QM
+gupy-8068077	1	Gupy	0	SAP Project Manager
+catho-38510933	1	Catho	3	SAP Support Engineer - SCM / O2C
+gupy-12627638	7	Catho/Gupy/InfoJobs/Sólides	3	SCRUM MASTER
+gupy-12693783	1	Gupy	0	Scrum Master - Híbrido em Porto Alegre - RS
+gupy-12673201	1	Gupy	0	Scrum Master - Presencial
+gupy-12545882	1	Gupy	1	Scrum Master - RJ/SP
+gupy-12677465	1	Gupy	1	Scrum Master - SP
+gupy-12631725	1	Gupy	0	SCRUM MASTER / AGILISTA SR
+solides-XXWdofMVfa	1	Sólides	0	SCRUM MASTER JUNIOR
+gupy-12725747	1	Gupy	3	Scrum Master Sênior (Projetos de Dados)
+solides-916468	1	Sólides	9	Security Engineer
+gupy-12689390	1	Gupy	6	Security Engineer (DevSecOps / AppSec)
+gupy-11960679	1	Gupy	5	Security Engineer - Segurança da Informação
+gupy-11240705	1	Gupy	1	SECURITY ENGINEER SÊNIOR - PKI
+infojobs-12101669	5	Catho/InfoJobs	2	Seller Dev Pleno
+infojobs-11866552	1	InfoJobs	1	Seller Dev Pleno - Home Office
+catho-37736810	1	Catho	1	Seller Dev Pleno Home Office
+gupy-12720200	1	Gupy	0	SENAI - Estágio em Análise de Sistemas ou Engenharia da Computação - Porto de Vitória
+gupy-12747645	1	Gupy	0	SENAI- Estágio em Análise de Sistemas ou Engenharia da Computação - Porto de Vitória
+gupy-12697434	1	Gupy	2	Senior AI Engineer (Remoto) - 7434
+gupy-12342398	1	Gupy	5	Senior AI Engineer | GenAI, Azure, Python & AI Foundry
+gupy-12769836	1	Gupy	2	Senior Application Security Engineer AppSec
+gupy-12687612	1	Gupy	4	Senior Back end Developer [java]
+catho-37688363	1	Catho	0	Senior Beauty Product Manager
+catho-38900332	1	Catho	6	Senior Cloud Solutions Architect, GCP
+gupy-12305154	1	Gupy	3	Senior Data Architect | Enterprise Architecture
+gupy-12701023	1	Gupy	5	Senior Data Engineer (Databricks & AI Platforms) (4809)
+gupy-12701378	1	Gupy	7	Senior Data Engineer (Databricks & AI-Enabled Data Platforms) (4811)
+catho-38951641	1	Catho	0	Senior Devops
+gupy-12572793	1	Gupy	2	Senior Front-End [Salesforce Commerce Cloud]
+gupy-12652209	1	Gupy	4	Senior Fullstack Engineer
+gupy-12746178	1	Gupy	1	Senior iOS Developer (GMT-4 time zone working hours)
+gupy-12669836	1	Gupy	1	Senior IT Project Manager (BH)
+infojobs-12113146	2	Catho/InfoJobs	0	Senior Product Owner
+gupy-11865111	1	Gupy	4	Senior Python Backend Engineer | AWS
+gupy-12323602	1	Gupy	4	Senior QA Automation Engineer - REMOTO
+gupy-12667794	1	Gupy	0	Senior SAP MM Consultant (SAP Sourcing & Procurement - Brazil Localization)
+gupy-12168077	1	Gupy	3	Senior Software Engineer Backend | Java | Integrações Hospitalares
+gupy-12707486	1	Gupy	4	Senior Software Quality Assurance (Senior QA)
+gupy-12441657	1	Gupy	0	Senior Solution Architect (North America, EMEA & APAC)
+catho-38837650	1	Catho	2	Senior Solution Specialist - VMware
+infojobs-12115524	1	InfoJobs	2	Senior Solution Specialist – Vmware
+gupy-12304401	1	Gupy	3	Senior Solutions Architect
+gupy-12738023	1	Gupy	0	SERVICE DESK
+catho-38937168	1	Catho	2	Service Desk (12x36 )
+solides-932276	2	Catho/Sólides	2	Service Desk (12x36 - Dia)
+solides-932272	2	Catho/Sólides	2	Service Desk (12x36 - Noite)
+solides-932279	2	Catho/Sólides	2	Service Desk (6x1)
+infojobs-11876952	1	InfoJobs	1	SERVICE DESK (SANTOS) 12X36
+gupy-12514752	1	Gupy	0	SERVICE DESK ANALYST II
+gupy-12507147	1	Gupy	1	Servicenow Technical Consultant - HAM
+gupy-12507203	1	Gupy	7	Servicenow Technical Consultant - ITOM
+gupy-12506977	1	Gupy	2	Servicenow Technical Consultant - Senior and Specialist
+gupy-12720220	1	Gupy	3	SESI/SENAI - Técnico Suporte de TI - Aracruz
+solides-910209	1	Sólides	8	Site Reliability Engineer (SRE)
+gupy-12498580	1	Gupy	5	Site Reliability Engineer (SRE) - Pleno
+solides-50050	1	Sólides	4	Site Reliability Engineer (SRE) - Remoto
+gupy-12733424	1	Gupy	9	Site Reliability Engineering (SRE)
+catho-38966915	1	Catho	0	SOCIAL MIDIA / DESENVOLVEDOR DE CONTEUDO - CAMPINAS
+gupy-12701222	1	Gupy	8	SOFT - Inatel Developer Program - IDP
+solides-47997	1	Sólides	0	Software
+gupy-12323644	1	Gupy	4	Software Architect - REMOTO
+gupy-12751033	2	Gupy/Sólides	6	Software Developer
+gupy-11499926	1	Gupy	4	SOFTWARE DEVELOPER JUNIOR - .NET | REMOTO
+gupy-11500116	1	Gupy	6	SOFTWARE DEVELOPER PLENO - .NET | REMOTO
+gupy-11500286	2	Gupy	6	SOFTWARE DEVELOPER SENIOR - .NET (REMOTO)
+gupy-12559305	1	Gupy	4	SOFTWARE DEVELOPER SPECIALIST
+gupy-11500385	1	Gupy	6	SOFTWARE DEVELOPER SPECIALIST - .NET (REMOTO)
+solides-867117	1	Sólides	5	Software Developer SR | Full Stack IoT Embarcado
+gupy-12302707	1	Gupy	5	Software Engineer (Java)
+gupy-4270182	1	Gupy	5	Software Engineer - Ruby on Rails
+gupy-12421100	1	Gupy	5	Software Engineer Back End PL
+gupy-12199936	2	Gupy	6	Software Engineer Backend (Java)
+gupy-12739041	1	Gupy	6	Software Engineer Backend -Sênior
+gupy-12198837	1	Gupy	2	Software Engineer Clipper/PL-SQL
+gupy-12759913	1	Gupy	5	Software Engineer Coordinator | Integrações
+gupy-12737768	1	Gupy	7	Software Engineer FullStack (Java/React)
+gupy-12650257	1	Gupy	6	Software Engineer Fullstack SR
+solides-136296	1	Sólides	3	Software Engineer III (Sênior): Back-end
+gupy-12740869	1	Gupy	0	Software Engineer Manager (Vaga Afirmativa para Pessoas Negras)
+gupy-12440158	1	Gupy	0	Software Engineer Manager - Busca e Recomendação
+gupy-12163233	1	Gupy	5	SOFTWARE ENGINEER PLENO
+gupy-11663078	1	Gupy	6	Software Engineer SR | AI Products
+gupy-12496573	1	Gupy	3	Software Engineer Sênior - Cartões
+gupy-12437370	1	Gupy	3	SOFTWARE ENGINEER SÊNIOR - JAVA
+catho-38329354	1	Catho	4	Solution Designer ServiceNow - Sênior CLT, Home Office
+gupy-12171106	1	Gupy	2	Solutions Architect (PRD)
+gupy-12648893	1	Gupy	4	Solutions Architect Pleno - REMOTO
+gupy-12730532	1	Gupy	0	Sondador Cyber | Cyber Driller
+solides-801958	1	Sólides	2	SQL Server + Crystal Reports
+gupy-12613042	1	Gupy	4	Sr AI Platform Engineer | LLM, Python e Databricks
+gupy-12342627	1	Gupy	3	Sr Cloud Platform & DevOps Engineer
+gupy-11053629	3	Gupy	6	Sr Developer Analyst
+gupy-11188442	1	Gupy	4	Sr Developer Analyst - Java
+gupy-12756416	1	Gupy	6	Sr. Full Stack Developer
+gupy-12645906	1	Gupy	1	Sr. Product Owner
+gupy-12745589	1	Gupy	1	Sr. Product Owner - Regulatory
+solides-xcOsdK82wh	1	Sólides	6	Sr. Software Developer
+gupy-12699808	1	Gupy	2	Sr. Staff Platform Software Engineer (DevEx)
+gupy-12676910	1	Gupy	4	SRE Engineer - REMOTO
+gupy-4143253	3	Gupy/Sólides	6	SRE Sênior
+gupy-12446752	1	Gupy	1	Staff AI/MLOPS Engineer
+gupy-12751992	1	Gupy	0	Staff Engineer (AI Native)
+gupy-12681148	1	Gupy	3	Staff Product Manager
+gupy-12674903	1	Gupy	0	Staff Software Engineer
+solides-863494	1	Sólides	0	Sucesso do Cliente - Empresa de softwares
+gupy-12639446	1	Gupy	3	Summer Job: Data Science e IA Generativa SP
+infojobs-12078968	1	InfoJobs	2	SUPERV SUPORTE TI
+solides-932259	1	Sólides	1	Supervisor (a) de TI
+solides-912545	1	Sólides	2	Supervisor (a) de TI, Macapá
+infojobs-12122794	1	InfoJobs	0	SUPERVISOR - IT CENTER
+gupy-12700500	1	Gupy	1	SUPERVISOR DE ATENDIMENTO (TI) P/C7- TJMG
+gupy-12736781	1	Gupy	0	Supervisor de BI
+catho-38847519	1	Catho	1	Supervisor de campo segmento tecnologia são paulo/sp
+infojobs-12120728	1	InfoJobs	1	SUPERVISOR DE CAMPO | SEGMENTO TECNOLOGIA - SÃO PAULO/SP
+infojobs-11959448	1	InfoJobs	10	Supervisor De Dados- Indústria Guaíba
+solides-943243	1	Sólides	1	Supervisor de Desenvolvimento de Negócios — TIC
+infojobs-12124857	2	Catho/InfoJobs	5	Supervisor De Desenvolvimento De Sistemas
+solides-723678	1	Sólides	1	Supervisor de Implantação de Sistemas
+gupy-12420650	6	Catho/Gupy/InfoJobs/Sólides	1	Supervisor de Infraestrutura
+catho-38047286	1	Catho	0	Supervisor de Infraestrutura de TI
+gupy-6800197	1	Gupy	2	Supervisor de Infraestrutura em TI
+gupy-12398165	3	Catho/Gupy	3	SUPERVISOR DE NOC
+catho-38672381	1	Catho	0	Supervisor de Operações -Serviços TI Joinville -SC
+infojobs-12125368	2	Catho/InfoJobs	1	Supervisor De Operações De TI
+infojobs-12101805	1	InfoJobs	1	Supervisor De Operações- Suporte Técnico
+catho-38601000	1	Catho	0	Supervisor de Projetos de TI
+catho-36675028	2	Catho	4	Supervisor de Redes
+infojobs-12118164	2	Catho/InfoJobs	1	Supervisor De SAP MDM
+catho-38654366	1	Catho	1	Supervisor de Service Desk Campos dos Goytacazes/RJ
+catho-38963149	1	Catho	5	Supervisor de Sistemas
+gupy-12531038	4	Gupy/Sólides	3	SUPERVISOR DE SUPORTE
+catho-38337227	1	Catho	0	Supervisor de Suporte ao Produto
+solides-941772	1	Sólides	1	Supervisor de Suporte de TI
+solides-940771	1	Sólides	2	Supervisor de Suporte e Atendimento ao Cliente Junior
+gupy-6781629	1	Gupy	0	Supervisor de Suporte em Sistema WMS
+solides-937897	2	InfoJobs/Sólides	6	SUPERVISOR DE SUPORTE EXTERNO
+catho-38951756	1	Catho	0	Supervisor de Suporte Infraestrutura de TI
+solides-926580	1	Sólides	0	SUPERVISOR DE SUPORTE N2
+catho-38104312	2	Catho	1	Supervisor de Suporte Técnico
+gupy-12774485	1	Gupy	2	Supervisor de Suporte Técnico, NOC e SOC
+infojobs-12141978	1	InfoJobs	1	Supervisor De Suporte Técnico- Notebook/ Smartphone
+catho-38765422	2	Catho	1	Supervisor de Tecnologia da Informação
+solides-938189	10	Catho/InfoJobs/Sólides	2	Supervisor de TI
+infojobs-12145237	2	Catho/InfoJobs	9	Supervisor De TI (Equipe Full Stack E DBA)
+gupy-12678480	1	Gupy	1	SUPERVISOR DE TI - HOSPITAL GERAL DE TAIPAS
+catho-38853992	1	Catho	0	Supervisor it center
+infojobs-12082702	2	Catho/InfoJobs	0	Supervisor Operações (Serviços De TI)
+catho-37725181	1	Catho	1	SUPERVISOR SERVICE DESK - T.I - SÃO PAULO, SP
+catho-38104799	1	Catho	1	SUPERVISOR SERVICE/HELP DESK (HOSPITALAR) - SÃO PAULO, SP
+infojobs-12091935	1	InfoJobs	0	SUPERVISOR SUPORTE TÉCNICO
+infojobs-12139541	2	Catho/InfoJobs	2	Supervisor Técnico De Suporte - Presencial
+gupy-12094672	1	Gupy	3	Supervisor Técnico SOC (Incidents Analysis) | 12x36 diurno
+gupy-12518579	1	Gupy	0	Supervisor(a) CSC - (Sustentação de Sistemas)
+solides-940978	1	Sólides	1	Supervisor(a) de Desenvolvimento Web e Integrações de
+catho-38919957	1	Catho	1	Supervisor(a) de Desenvolvimento Web e Integrações de E-commerce
+infojobs-11865631	2	Catho/InfoJobs	1	Supervisor(A) De Qualidade De Serviços De TI
+gupy-11575622	1	Gupy	1	Supervisor(a) de Sistema Gestão Integrado
+gupy-12414615	1	Gupy	1	Supervisor(a) de Sistema Gestão Integrado (Rondonópolis - MT)
+solides-922000	1	Sólides	0	SUPERVISOR(A) DE TI
+infojobs-11300831	1	InfoJobs	0	Suporte De Rede De Hardware De Computadores - Técnico De Suporte
+catho-38170139	1	Catho	1	Suporte de Sistemas - Financeiro
+solides-712683	2	Sólides	0	SUPORTE DE SOFTWARE
+gupy-12641489	2	Gupy	2	Suporte de T.I
+catho-38765651	1	Catho	1	Suporte de TI, Web developer e marketing
+infojobs-11865448	1	InfoJobs	0	Suporte E Implantação - Contabilidade
+infojobs-11908929	1	InfoJobs	0	Suporte Em Tecnologia
+infojobs-11868790	1	InfoJobs	0	Suporte Em TI
+catho-38026273	1	Catho	2	Suporte em TI N2
+solides-VM7PsVCrbz	2	Catho/Sólides	1	Suporte ERP
+gupy-12511389	1	Gupy	9	Suporte Especializado - Analista de Infra Hosting/HPC Pleno - Belém/PA
+catho-38132264	1	Catho	0	suporte help desk
+catho-38201842	1	Catho	0	Suporte N1
+solides-919202	2	Sólides	0	Suporte N2
+catho-38536318	1	Catho	0	Suporte Nivel 1
+catho-38272299	1	Catho	0	Suporte Nível 1
+solides-431331	3	Catho/Sólides	1	Suporte Tecnico
+infojobs-12035248	1	InfoJobs	1	Suporte Tecnico - TI - Suporte Técnico A Sistemas De Gestão (ERP)
+infojobs-11871581	1	InfoJobs	1	Suporte Tecnico - TI - Suporte Técnico A Sistemas De Gestão (ERP) Capão Da Canoa
+infojobs-11919819	1	InfoJobs	1	Suporte Tecnico - TI - Suporte Técnico N2 – Osório
+infojobs-11871583	1	InfoJobs	1	Suporte Tecnico - TI - Suporte Técnico N2 – Tramandaí
+infojobs-12097681	1	InfoJobs	1	Suporte Tecnico - TI - Suporte Técnico Nível 2 Litoral RS.
+catho-36289170	1	Catho	0	suporte tecnico em informatica
+catho-38048190	1	Catho	0	Suporte tecnico em Redes
+catho-37705794	1	Catho	0	Suporte Tecnico Interno
+infojobs-12121342	1	InfoJobs	0	SUPORTE TECNICO NOC - Telecomunicações
+catho-38505128	1	Catho	2	SUPORTE TECNICO TI
+gupy-12739006	28	Catho/Gupy/InfoJobs/Sólides	5	Suporte Técnico
+solides-937422	1	Sólides	0	Suporte Técnico (HelpDesk) - Imperatriz-Ma
+infojobs-12128854	1	InfoJobs	0	Suporte Técnico - Cabista
+solides-931602	1	Sólides	0	Suporte Técnico - Call Center
+catho-38604289	1	Catho	1	Suporte Técnico - Equipamentos de Cocção
+solides-107507	1	Sólides	0	Suporte Técnico - ERP
+infojobs-11882780	1	InfoJobs	1	Suporte Técnico - FTTH
+infojobs-11930427	1	InfoJobs	1	SUPORTE TÉCNICO - HELP DESK
+catho-37927712	4	Catho	1	Suporte Técnico - Informática
+solides-930186	1	Sólides	0	SUPORTE TÉCNICO - ITAÚNA E REGIÃO
+infojobs-11917416	1	InfoJobs	1	Suporte Técnico - N1
+solides-926389	1	Sólides	3	Suporte Técnico - N1 (TI)
+infojobs-12125782	1	InfoJobs	0	Suporte Técnico - Presencial Criciúma/SC
+infojobs-12146579	1	InfoJobs	3	Suporte Técnico - Presencial Em Porto Alegre - RS
+infojobs-12100987	1	InfoJobs	1	Suporte Técnico - Rhrecruiter
+solides-8176	8	Catho/InfoJobs/Sólides	4	Suporte Técnico - TI
+solides-432786	1	Sólides	0	SUPORTE TÉCNICO / ATENDIMENTO AO CLIENTE - DESENVOLVIMENTO DE SOFTWARES
+solides-935659	1	Sólides	0	SUPORTE TÉCNICO A DOMÍCILIO
+solides-937998	3	Catho/InfoJobs/Sólides	0	Suporte Técnico ao Cliente
+infojobs-11886886	1	InfoJobs	0	Suporte Técnico Backoffice - Contabilidade
+catho-38850381	1	Catho	0	Suporte Técnico de Infraestrutura N2
+catho-38813412	1	Catho	0	Suporte Técnico de Redes Júnior
+catho-38452047	1	Catho	1	Suporte Técnico de Sistemas Nível 1
+infojobs-12029615	1	InfoJobs	0	Suporte Técnico Em Energia Solar
+solides-661178	2	Catho/Sólides	2	Suporte técnico em Informática
+catho-38616049	1	Catho	2	Suporte Técnico em TI
+solides-928785	1	Sólides	2	Suporte Técnico ERP
+solides-8Q3QwkHfcv	2	Sólides	0	SUPORTE TÉCNICO EXTERNO
+solides-2534	1	Sólides	0	SUPORTE TÉCNICO EXTERNO - CURAÇÁ/BA
+solides-5606	1	Sólides	0	SUPORTE TÉCNICO EXTERNO - MIRANDIBA/PE
+solides-866174	1	Sólides	0	SUPORTE TÉCNICO I
+solides-927422	1	Sólides	1	Suporte Técnico Infraestrutura
+gupy-12774413	1	Gupy	0	Suporte Técnico Jr.
+solides-839918	4	Catho/Sólides	1	Suporte Técnico Júnior
+infojobs-12074937	1	InfoJobs	1	Suporte Técnico L2/L3 E Gestão De Incidentes
+solides-787021	1	Sólides	0	SUPORTE TÉCNICO N1
+infojobs-12098762	4	Catho/InfoJobs	1	SUPORTE TÉCNICO N2
+catho-37847845	1	Catho	0	Suporte técnico N2 - Telecomunicações
+solides-634105	1	Sólides	1	Suporte Técnico Nível 2
+catho-38495048	1	Catho	0	Suporte Técnico Operacional
+solides-839978	1	Sólides	1	Suporte Técnico Pleno
+infojobs-11904997	1	InfoJobs	0	Suporte Técnico SAC
+infojobs-12029574	2	Catho/InfoJobs	6	SUPORTE TÉCNICO TI
+catho-37887165	1	Catho	1	SUPORTE TÉCNICO | INGLÊS INTERMEDIÁRIO | SP - BARRA FUNDA | VAGA INCLUSIVA PCD
+solides-901815	1	Sólides	4	Suporte Técnico – 12x36 [Curitiba]
+solides-347740	2	Sólides	0	Suporte técnico- Folha
+catho-36603942	1	Catho	2	Suporte Técnico- Nivel 1 (N1)- Presencial/ Field Service
+gupy-12676545	1	Gupy	0	SYX-AI | BANCO DE TALENTOS
+solides-814274	1	Sólides	7	Sênior AI Engineer / LLM Engineer
+gupy-12179556	1	Gupy	3	Sênior Back End Engineer
+gupy-11455868	1	Gupy	3	Sênior Back End Engineer (Afirmativa para Mulheres)
+gupy-12516066	1	Gupy	4	Sênior Back End Engineer (Finance)
+infojobs-12127376	2	Catho/InfoJobs	4	Sênior Network & Cloud Engineer
+infojobs-12127540	2	Catho/InfoJobs	4	Sênior Network Security Consultant
+gupy-12615079	1	Gupy	2	Sênior Product Manager
+gupy-12687802	1	Gupy	5	Sênior SQL/Python (4807)
+solides-610202	1	Sólides	6	T I
+solides-934253	1	Sólides	1	T.I
+infojobs-11903029	1	InfoJobs	0	T.I E Dev - T.I No Geral, Dev Back/Front, Criação De Queries, DBA
+solides-817343	1	Sólides	1	TACTUS - ESTÁGIO EM TECNOLOGIA E AUTOMAÇÃO - PRESENCIAL/HÍBRIDO
+gupy-234442	1	Gupy	6	Talentos em Tecnologia
+gupy-11757000	1	Gupy	4	TEACH LEAD
+gupy-12219436	1	Gupy	1	Team Leader de Suporte Service Desk | São Paulo
+solides-QjAfGs4qTu	1	Sólides	0	TEC DE PROJETOS DE SOFTWARE I
+gupy-12748568	1	Gupy	5	TEC INFRAESTRUTURA DE TI | BELO HORIZONTE-MG
+gupy-12689323	1	Gupy	2	TECGLASS BOTUCATU - Analista de Suporte de TI
+gupy-12511283	21	Catho/Gupy/InfoJobs/Sólides	7	TECH LEAD
+solides-792030	1	Sólides	3	Tech Lead (Hands-on)
+gupy-12762103	1	Gupy	1	Tech Lead (Líder Técnico de Desenvolvimento)
+infojobs-11877703	1	InfoJobs	1	Tech Lead - 100% Remoto
+solides-887942	1	Sólides	0	TECH LEAD - BACKOFFICE
+solides-860456	1	Sólides	3	Tech Lead - Cloud
+solides-899330	1	Sólides	3	TECH LEAD - DATA & AI ARCHITECT
+gupy-12498438	1	Gupy	6	Tech Lead - Engenharia de Software (Integrações)
+gupy-12702037	1	Gupy	7	Tech Lead - HÍBRIDO
+gupy-12517952	1	Gupy	6	Tech Lead - Pix
+solides-927012	1	Sólides	5	Tech Lead - REMOTE
+gupy-12772548	1	Gupy	5	Tech Lead - REMOTO
+gupy-12506832	1	Gupy	2	Tech Lead - Servicenow
+solides-917576	1	Sólides	2	Tech Lead - Sistemas & Dados
+infojobs-11973576	2	Catho/InfoJobs	4	TECH LEAD .NET
+gupy-12435428	1	Gupy	6	Tech Lead .NET ( Especialista .NET e Oracle)
+gupy-12772009	1	Gupy	5	TECH LEAD .NET / C# – MICROSSERVIÇOS, AZURE & IA - RHA4349
+catho-38933674	1	Catho	1	Tech Lead / Arquiteto - Staff
+solides-935509	1	Sólides	1	Tech Lead / Arquiteto de Soluções
+infojobs-12139467	1	InfoJobs	1	Tech Lead / Arquiteto – Staff
+gupy-12281690	1	Gupy	6	Tech Lead / Consultor Java
+catho-38426583	1	Catho	3	Tech Lead / Engenheiro(a) de Software Sênior
+gupy-12750147	1	Gupy	8	Tech Lead Arquiteto de Plataforma Especialista
+catho-38813476	1	Catho	1	Tech Lead AWS
+gupy-12498924	1	Gupy	4	Tech Lead de Analytics Engineer
+gupy-12470672	1	Gupy	5	Tech Lead de Dados
+gupy-12725871	1	Gupy	4	Tech Lead de Engenharia de Dados Sênior (Google Cloud e Aceleradores)
+gupy-12723707	1	Gupy	3	Tech Lead de Engenharia de IA
+gupy-12752277	1	Gupy	6	Tech Lead de Plataforma e Integrações
+gupy-12756516	1	Gupy	8	Tech Lead Devops | Claro Brasil
+gupy-12575689	1	Gupy	8	Tech Lead Engenheiro de Plataforma DevOps
+gupy-12297488	1	Gupy	8	Tech Lead Full Stack
+gupy-11502990	1	Gupy	2	Tech Lead FullStack
+gupy-12685833	1	Gupy	6	TECH LEAD II - Engenharia de Dados | São Paulo/SP
+solides-809580	1	Sólides	4	Tech Lead Java
+solides-821452	1	Sólides	1	Tech Lead PHP
+solides-887960	1	Sólides	0	TECH LEAD RM TOTVS - RH
+gupy-12491227	1	Gupy	3	Tech Lead ServiceNow – IRM(Integrated Risk Management)
+gupy-12572733	1	Gupy	4	Tech Lead Sr. AI | Hibrido- BH
+gupy-5034560	2	Gupy	3	Tech Lead Sênior
+catho-38638149	1	Catho	3	Tech Lead Sênior / CTO em Formação
+gupy-12717909	1	Gupy	1	Tech Lead Zendesk
+gupy-12262170	1	Gupy	2	Tech Lead | Cloud Architecture & AI
+gupy-12492513	1	Gupy	6	Tech Lead | Especialista de Sistemas | Engenharia de Software
+gupy-12771448	1	Gupy	3	Tech Lead – AI Engineering
+solides-669080	1	Sólides	3	Tech Lead/ Gerente de Unidade de IA e Automação
+solides-858658	1	Sólides	4	Tech Leader .Net
+gupy-12260737	1	Gupy	2	Tech Leader de Engenharia
+solides-u5TpHDy4XZ	1	Sólides	5	Tech Leader Java (conhecimento em migrações de Java 8 para Java 21)
+solides-914759	1	Sólides	1	Tech Leader Sênior
+gupy-12763349	1	Gupy	7	Tech Leader VMO
+solides-803800	1	Sólides	5	Tech Manager – Google Cloud | Arquitetura & IA
+gupy-10989114	1	Gupy	4	Tech Pool — Banco de Dados
+gupy-9945472	1	Gupy	5	Tech Pool — Engenharia de Dados
+gupy-9773707	1	Gupy	0	Tech Pool — Engenheiro Desenvolvedor (COBOL)
+gupy-9773216	1	Gupy	2	Tech Pool — Java
+gupy-10989071	1	Gupy	0	Tech Pool — Produtos Digitais
+gupy-3776530	1	Gupy	7	Tech Pool — Qualidade de Software (QA)
+gupy-10987950	1	Gupy	5	Tech Pool — Site Reliability Engineering (SRE)
+solides-wk0cA04GrS	1	Sólides	0	Techlead
+solides-918390	1	Sólides	2	Technical Account Manager (TAM) — RealCloud
+solides-939473	1	Sólides	2	Technical Product Manager
+gupy-12721753	1	Gupy	1	Technical Product Manager IA (Remoto)
+infojobs-11959401	1	InfoJobs	1	TECHNICAL PROJECT MANAGER (IA) – PLENO/SÊNIOR
+gupy-12741406	1	Gupy	1	Technical Support Engineer – 4G/5G
+gupy-11437971	1	Gupy	1	Technology Innovation Head
+gupy-11220347	1	Gupy	8	TechPay Developer
+infojobs-11989855	1	InfoJobs	0	TECN SUPORTE TI I
+infojobs-11989832	1	InfoJobs	0	TECN SUPORTE TI I - Vaga Afirmativa (PCD)
+infojobs-12031901	1	InfoJobs	0	Tecnica De Informatica - Para Imoveis Comerciais
+infojobs-12003577	1	InfoJobs	0	Tecnico De Campo - Area De TI
+catho-38897308	1	Catho	0	Tecnico de campo em informática
+infojobs-12149976	2	Catho/InfoJobs	0	TECNICO DE HARDWARE DE IMPRESSORAS ( MPS ) - CURITIBA
+catho-37831611	1	Catho	0	TECNICO DE HARDWARE VOLANTE - RESIDIR NA ZONA SUL /SP
+solides-935062	5	Catho/InfoJobs/Sólides	2	TECNICO DE INFORMATICA
+catho-38058187	1	Catho	0	TECNICO DE INFORMATICA - SEGURANÇA ELETRONICA
+infojobs-12148950	1	InfoJobs	0	TECNICO DE INFORMATICA - ZONA LESTE
+gupy-12597766	2	Gupy	1	TECNICO DE INFORMATICA JR
+gupy-12707949	1	Gupy	2	TECNICO DE INFORMATICA PL
+gupy-12617065	1	Gupy	0	TECNICO DE INFORMATICA PL - FOLGUISTA ( DIA / NOITE) - HOSPITAL GERAL DE TAIPAS
+gupy-12534599	1	Gupy	0	TECNICO DE INFORMATICA SR - MATRIZ
+solides-891148	1	Sólides	0	Tecnico de informatica | Presencial | Contagem
+infojobs-12089498	2	Catho/InfoJobs	0	TECNICO DE INFORMÁTICA (VOLANTE) - CURITIBA/PR
+gupy-12564443	5	Gupy	0	TECNICO DE INFRAESTRUTURA DE REDE
+gupy-11578637	1	Gupy	0	Tecnico De Infraestrutura E Suporte
+gupy-12216855	1	Gupy	0	Tecnico De Infraestrutura E Suporte- Telecom- Canoas RS - 🚀💙
+infojobs-12088779	2	Catho/InfoJobs	0	TECNICO DE INFRAESTRUTURA II- BALNEÁRIO CAMBORIÚ
+catho-36332432	1	Catho	0	tecnico de instalacoes externo data center
+catho-38907480	1	Catho	1	TECNICO DE MANUTENCAO DE EQUIPAMENTOS DE INFORMATICA SENIOR
+solides-rnEdmekwAi	6	Sólides	1	TECNICO DE REDES
+solides-E4nKZ73WZp	5	Sólides	0	TECNICO DE REDES I
+solides-909000	1	Sólides	1	TECNICO DE REDES I - SANTARÉM/PA
+solides-931894	1	Sólides	0	Tecnico de Sistema
+solides-gKwoLmp44Q	2	Sólides	0	TECNICO DE SISTEMA DE SEGURANCA
+solides-823175	1	Sólides	0	TECNICO DE SISTEMAS
+solides-566665	4	Catho/InfoJobs/Sólides	1	Tecnico de suporte
+infojobs-12150010	2	Catho/InfoJobs	0	TECNICO DE SUPORTE - SÃO JOSÉ DOS PINHAIS
+catho-38241954	1	Catho	0	TECNICO DE SUPORTE - SÃO JOSÉ DOS PINHAIS /PR
+infojobs-12099537	2	Catho/InfoJobs	0	Tecnico De Suporte - Toledo
+solides-368909	1	Sólides	1	TECNICO DE SUPORTE AO USUARIO DE TECNOLOGIA DA INFORMAÇÃO - (Cópia)
+solides-937385	1	Sólides	0	TECNICO DE SUPORTE AO USUÁRIO - TIMBAÚBA/PE
+gupy-11826844	1	Gupy	0	TECNICO DE SUPORTE DE INSFRAESTRUTURA DE TIC - BANCO DE TALENTOS
+catho-37943868	1	Catho	2	TECNICO DE SUPORTE E SISTEMAS I - ZONA NORTE
+infojobs-12144191	3	Catho/InfoJobs	0	Tecnico De Suporte Em Campo
+gupy-12763214	1	Gupy	0	Tecnico de Suporte I
+catho-37742821	1	Catho	0	TECNICO DE SUPORTE I - CAIEIRAS
+infojobs-11870003	2	Catho/InfoJobs	0	TECNICO DE SUPORTE I - CAMPO BOM/RS
+infojobs-11882647	2	Catho/InfoJobs	0	TECNICO DE SUPORTE I - CONTAGEM / MG
+catho-37692170	1	Catho	0	TECNICO DE SUPORTE I - RESENDE/ RJ
+infojobs-11854718	2	Catho/InfoJobs	0	TECNICO DE SUPORTE I - ZONA SUL
+infojobs-12073376	7	Catho/InfoJobs	1	TECNICO DE SUPORTE JR
+gupy-12733868	1	Gupy	0	TECNICO DE SUPORTE JR (000081)
+infojobs-11990751	2	Catho/InfoJobs	0	TECNICO DE SUPORTE JR (MONITORAMENTO) | Presencial | CLT | Escala 12X36
+infojobs-11968450	1	InfoJobs	1	Tecnico De Suporte Jr - Gravataí - RS
+infojobs-11931024	1	InfoJobs	0	TECNICO DE SUPORTE JR.
+catho-38504633	1	Catho	1	Tecnico de Suporte Jr. I Turno 4 São Paulo Capital
+infojobs-12150149	2	Catho/InfoJobs	2	TECNICO DE SUPORTE MPS ( IMPRESSORAS ) - SANTANA DE PARNAÍBA
+infojobs-12069835	3	Catho/InfoJobs	0	TECNICO DE SUPORTE OPERACIONAL JR
+gupy-12564120	1	Gupy	1	TECNICO DE SUPORTE SR
+solides-941440	1	Sólides	0	TECNICO DE SUPORTE TECNICO SENIOR
+catho-38054510	1	Catho	0	TECNICO DE SUPORTE TI
+catho-37828806	1	Catho	0	TECNICO DE SUPORTE VOLANTE I - RESIDIR NA ZONA LESTE
+catho-37755959	1	Catho	0	TECNICO DE SUPORTE VOLANTE JR - RESIDIR NA ZONA SUL DE SP
+infojobs-12150053	3	Catho/InfoJobs	0	TECNICO DE SUPORTE WP JUNIOR - ARCOVERDE/PE
+infojobs-12150073	2	Catho/InfoJobs	0	TECNICO DE SUPORTE WP JUNIOR - CARUARU/PE
+infojobs-12141989	2	Catho/InfoJobs	0	TECNICO DE SUPORTE WP JUNIOR - SERRA TALHADA/PE
+solides-937359	2	Catho/Sólides	1	TECNICO DE TI
+infojobs-12095106	2	Catho/InfoJobs	3	Tecnico De TI Jr (N1) - Service Desk
+catho-38741118	1	Catho	3	Tecnico de TI Jr (N1) - Service Desk (PCD)
+catho-38962989	1	Catho	0	TECNICO DE TI JUNIOR
+catho-36068711	1	Catho	0	tecnico de venda informatica e gamer
+infojobs-12094485	2	Catho/InfoJobs	0	TECNICO EM HARDWARE ( COM CARRO ) PORTO ALEGRE
+infojobs-12117084	2	Catho/InfoJobs	0	TECNICO EM HARDWARE - CURITIBA
+infojobs-12116907	2	Catho/InfoJobs	0	TECNICO EM HARDWARE - SÃO JOSÉ DOS PINHAIS
+infojobs-12094447	2	Catho/InfoJobs	0	TECNICO EM HARDWARE E SOFTWARE - PORTO ALEGRE
+infojobs-12150038	2	Catho/InfoJobs	0	TECNICO EM HARDWARE VOLANTE - ZONA OESTE DE SÃO PAULO
+infojobs-11975076	3	Catho/InfoJobs	0	TECNICO EM INFORMATICA
+infojobs-12059009	1	InfoJobs	0	Tecnico Em Informática
+infojobs-12004667	1	InfoJobs	0	TECNICO EM INFRAESTRUTURA DE REDES
+solides-398285	1	Sólides	2	TECNICO EM INFRAESTRUTURA DE TI
+infojobs-12117949	2	Catho/InfoJobs	1	TECNICO EM MANUTENCAO DE EQUIPAMENTOS DE INFORMATICA
+catho-38737778	1	Catho	0	TECNICO EM SOFTWARE E HARDWARE - FARIA LIMA
+solides-843421	1	Sólides	1	Tecnico Externo Analista de Redes de Campo FTTH
+gupy-12547625	1	Gupy	0	TECNICO I - TIC - HSI
+gupy-12287096	1	Gupy	0	TECNICO INFORMATICA - BELO HORIZONTE/MG - VENDA NOVA
+gupy-12584876	1	Gupy	0	TECNICO INFORMATICA - PIRACICABA/SP
+gupy-12684861	1	Gupy	0	TECNICO INFORMATICA - RONDONOPOLIS/MT
+catho-37798092	1	Catho	0	Tecnico Informatica / Telecom
+infojobs-11870618	1	InfoJobs	0	Tecnico Informatica Externo
+gupy-12738969	1	Gupy	1	TECNICO INFORMATICA JR
+gupy-12749783	1	Gupy	1	TECNICO INFORMATICA JR - BELO HORIZONTE/MG
+gupy-12682472	2	Gupy	1	TECNICO INFORMATICA JR - LONDRINA/PR
+gupy-12737629	1	Gupy	0	TECNICO INFORMATICA JR - PARAUAPEBAS/PARA
+gupy-12579123	1	Gupy	2	TECNICO INFORMATICA JR - UBERLÂNDIA/MG
+solides-909104	1	Sólides	0	TECNICO INFORMATICA JUNIOR
+solides-922712	1	Sólides	0	Tecnico informatica/ hardware
+gupy-12682484	1	Gupy	0	TECNICO INFRAESTRUTURA I
+infojobs-12094379	2	Catho/InfoJobs	0	TECNICO MONTAGEM E DESMONTAGEM DE EQUIPAMENTOS TI
+gupy-12742284	1	Gupy	4	TECNICO SERVICE DESK PL
+solides-0taFaN7WjR	1	Sólides	0	TECNICO SISTEMAS BMS E SEC I
+infojobs-12105743	2	Catho/InfoJobs	1	TECNICO SUPORTE
+infojobs-12004294	1	InfoJobs	0	Tecnico Suporte (Nova Lima MG)
+infojobs-11984068	1	InfoJobs	0	Tecnico Suporte - Painel De Led
+catho-38759156	1	Catho	0	Tecnico Suporte Automação
+gupy-12768944	5	Gupy	1	TECNICO SUPORTE I
+gupy-12730017	1	Gupy	0	TECNICO SUPORTE I (NOVA LIMA MG)
+gupy-12776899	1	Gupy	0	TECNICO SUPORTE I N2
+gupy-12777002	2	Gupy	2	TECNICO SUPORTE II
+gupy-12756173	1	Gupy	1	TECNICO SUPORTE II (Ocidental GO)
+infojobs-12113148	2	Catho/InfoJobs	0	TECNICO SUPORTE INSTALAÇÃO
+gupy-12548159	4	Gupy/InfoJobs	0	TECNICO SUPORTE JR
+gupy-12714756	1	Gupy	2	TECNICO SUPORTE PL
+infojobs-12146702	5	Catho/InfoJobs	1	TECNICO SUPORTE TI I
+infojobs-11968187	2	Catho/InfoJobs	1	TECNICO T.I - RIO DE JANEIRO
+infojobs-12145905	1	InfoJobs	0	TECNICO(A) DE SUPORTE I- MORUMBI-SP
+infojobs-12010750	2	Catho/InfoJobs	1	TECNICO(A) DE SUPORTE II
+infojobs-12030820	1	InfoJobs	2	TECNICO(A) DE SUPORTE II- SERVICE DESK- SÃO PAULO
+catho-38573642	1	Catho	0	Tecnicos de Suporte N1
+gupy-8057418	1	Gupy	2	Tecnologia - TEROS
+solides-9277	3	Catho/Sólides	4	Tecnologia da informação
+gupy-4982557	1	Gupy	4	Tecnologia e Desenvolvimento de Sistemas - Banco de Talentos
+solides-791690	1	Sólides	0	TECNOLOGO EM REDES DE COMPUTADORES
+catho-38098260	1	Catho	5	Tecnólogo em Redes de Computadores - NOC 1
+catho-38067867	1	Catho	0	TELE ATENDIMENTO DE SUPORTE TÉCNICO - INGLÊS A2+ | SP |
+catho-38566589	1	Catho	0	Teleoperador de Suporte Técnico
+catho-38853825	1	Catho	3	Temporário analista dados mestre pl
+infojobs-12122615	1	InfoJobs	3	TEMPORÁRIO | Analista Dados Mestre PL
+infojobs-12113435	2	Catho/InfoJobs	4	TESS - Bolsista Em Desenvolvimento De Automações
+solides-925991	1	Sólides	1	Testador (a) - Pleno
+solides-113216	1	Sólides	0	Teste Vaga Analista de Suporte
+solides-22151	1	Sólides	1	Tester
+solides-46844	1	Sólides	2	TESTER - VAGA EXCLUSIVA PARA PCD (Remoto)
+infojobs-12026422	2	Catho/InfoJobs	2	Tester De Software Jr - Exclusivo PCD
+infojobs-12131924	3	Catho/InfoJobs	1	TI
+solides-913299	1	Sólides	3	TI (N1) - Xanxerê/SC
+infojobs-12059732	1	InfoJobs	1	TI / SISTEMAS - AUXILIAR/ANALISTA
+solides-898052	1	Sólides	3	TI l Analista de Suporte Service Desk N1
+solides-734676	1	Sólides	2	TI | Analista de Projetos - Sistemas Corporativos
+solides-729522	1	Sólides	5	TI | Analista de Redes
+solides-825464	1	Sólides	3	TI | Assistente de Sistemas Corporativos
+solides-829635	1	Sólides	1	TI | Assistente de TI
+gupy-1139483	1	Gupy	6	TI | Desenvolvedor(a) Back End
+gupy-1139506	1	Gupy	4	TI | Desenvolvedor(a) Front End
+gupy-1139362	1	Gupy	7	TI | Desenvolvedor(a) Full Stack
+catho-38897230	1	Catho	1	TI, Analista de Suporte, Técnico em Informática
+infojobs-12142482	2	Catho/InfoJobs	2	TI-Analista De Suporte Tecnico De Campo - Guarulhos
+catho-38117168	1	Catho	4	Trabalhe de Casa .NET + Angular Tech Lead / P + D
+catho-38117196	1	Catho	3	Trabalhe de Casa .NET Core Developer
+catho-38117197	1	Catho	3	Trabalhe de Casa .NET Tech Lead
+catho-38117807	1	Catho	0	Trabalhe de Casa Agile Scrum Master
+catho-38117496	1	Catho	1	Trabalhe de Casa Analista de Banco de Dados de Talentos
+catho-38117214	1	Catho	1	Trabalhe de Casa Analista de Business Intelligence
+catho-38117542	1	Catho	2	Trabalhe de Casa Analista de Dados ERP / CRM
+catho-38117211	1	Catho	1	Trabalhe de Casa Analista de Dados para Negócios
+catho-38117190	1	Catho	2	Trabalhe de Casa Analista de Dados Sênior
+catho-38117821	1	Catho	3	Trabalhe de Casa Analista de Engenharia de Dados
+catho-38117249	1	Catho	0	Trabalhe de Casa Analista de Infraestrutura de TI
+catho-38117175	1	Catho	1	Trabalhe de Casa Analista de QA Júnior / P+D
+catho-38117252	1	Catho	2	Trabalhe de Casa Analista de Suporte de TI
+catho-38117788	1	Catho	1	Trabalhe de Casa Analista Junior de NetSuite ERP
+catho-38117780	1	Catho	1	Trabalhe de Casa Analista Junior de Power BI
+catho-38117831	1	Catho	1	Trabalhe de Casa Analista Power BI
+catho-38117791	1	Catho	1	Trabalhe de Casa Analista SAP HANA Junior
+catho-38117201	1	Catho	0	Trabalhe de Casa Android Tech Lead
+catho-38117234	1	Catho	1	Trabalhe de Casa Arquiteto FrontEnd
+catho-38117238	1	Catho	1	Trabalhe de Casa Arquiteto Golang
+catho-38118078	1	Catho	2	Trabalhe de Casa Arquiteto React Frontend
+catho-38117204	1	Catho	0	Trabalhe de Casa Associate Product Manager
+catho-38117205	1	Catho	4	Trabalhe de Casa Big Data Senior
+catho-38117206	1	Catho	1	Trabalhe de Casa Big Data Tech Lead
+catho-38117215	1	Catho	0	Trabalhe de Casa C++ Tech Lead
+catho-38117802	1	Catho	2	Trabalhe de Casa Cientista de Dados
+catho-38117508	1	Catho	2	Trabalhe de Casa Data Analytics / P+D
+catho-38118455	1	Catho	1	Trabalhe de Casa Data Engineering Tech Lead
+catho-38118452	1	Catho	4	Trabalhe de Casa Data Engineering Trainee
+catho-38117167	1	Catho	4	Trabalhe de Casa Desenvolvedor .Net + Fullstack Angular / Pesquisa e Desenvolvimento
+catho-38117504	1	Catho	5	Trabalhe de Casa Desenvolvedor .NET Backend
+catho-38117200	1	Catho	0	Trabalhe de Casa Desenvolvedor Android
+catho-38117202	1	Catho	3	Trabalhe de Casa Desenvolvedor Angular
+catho-38117507	1	Catho	3	Trabalhe de Casa Desenvolvedor Angular / P+D
+catho-38117203	1	Catho	3	Trabalhe de Casa Desenvolvedor AngularJS
+catho-38117174	1	Catho	3	Trabalhe de Casa Desenvolvedor Backend Júnior Python / Pesquisa + Desenvolvimento
+catho-38117225	1	Catho	1	Trabalhe de Casa Desenvolvedor DBA SQL
+catho-38117223	1	Catho	5	Trabalhe de Casa Desenvolvedor de Análise de Dados
+catho-38117804	1	Catho	2	Trabalhe de Casa Desenvolvedor de Aplicações iOS
+catho-38117850	1	Catho	2	Trabalhe de Casa Desenvolvedor de Aplicações Python
+catho-38117184	1	Catho	4	Trabalhe de Casa Desenvolvedor de Automação QA / Pesquisa e Desenvolvimento
+catho-38117237	1	Catho	2	Trabalhe de Casa Desenvolvedor de Jogos
+catho-38117270	1	Catho	2	Trabalhe de Casa Desenvolvedor de MS Dynamics
+catho-38118098	1	Catho	2	Trabalhe de Casa Desenvolvedor de Node Semi Sênior
+catho-38117796	1	Catho	2	Trabalhe de Casa Desenvolvedor de Software Java
+catho-38117800	1	Catho	3	Trabalhe de Casa Desenvolvedor de Software JavaScript
+catho-38117798	1	Catho	2	Trabalhe de Casa Desenvolvedor de Software Python
+catho-38117799	1	Catho	1	Trabalhe de Casa Desenvolvedor de Software React
+catho-38117229	1	Catho	0	Trabalhe de Casa Desenvolvedor Drupal
+catho-38117543	1	Catho	3	Trabalhe de Casa Desenvolvedor ETL
+catho-38117854	1	Catho	2	Trabalhe de Casa Desenvolvedor ETL Júnior
+catho-38117233	1	Catho	2	Trabalhe de Casa Desenvolvedor Flutter
+catho-38117784	1	Catho	2	Trabalhe de Casa Desenvolvedor Flutter Junior
+catho-38117839	1	Catho	1	Trabalhe de Casa Desenvolvedor Front-End Sênior (React)
+catho-38117235	1	Catho	2	Trabalhe de Casa Desenvolvedor Frontend

@@ -1,0 +1,3094 @@
+{
+ "total": 11082,
+ "pipeline": {
+  "anuncios_coletados": 496215,
+  "exterior_gupy": 200,
+  "ti_antes_das_repetidas": 11571,
+  "repetidas_removidas": 489,
+  "ti_unicas": 11082,
+  "revisao": {
+   "retirados": 994,
+   "incluidos": 420
+  },
+  "por_fonte": {
+   "gupy": {
+    "catalogo_coletado": 82646,
+    "vagas_ti": 3747,
+    "%_ti_no_catalogo": 4.5,
+    "vagas_ti_unicas_mantidas": 3747
+   },
+   "solides": {
+    "catalogo_coletado": 72606,
+    "vagas_ti": 2543,
+    "%_ti_no_catalogo": 3.5,
+    "vagas_ti_unicas_mantidas": 2543
+   },
+   "infojobs": {
+    "catalogo_coletado": 125208,
+    "vagas_ti": 1702,
+    "%_ti_no_catalogo": 1.4,
+    "vagas_ti_unicas_mantidas": 1698
+   },
+   "catho": {
+    "catalogo_coletado": 215755,
+    "vagas_ti": 3579,
+    "%_ti_no_catalogo": 1.7,
+    "vagas_ti_unicas_mantidas": 3094
+   },
+   "TOTAL": {
+    "catalogo_coletado": 496215,
+    "vagas_ti": 11571,
+    "%_ti_no_catalogo": null,
+    "vagas_ti_unicas_mantidas": 11082
+   }
+  }
+ },
+ "dicionario": {
+  "tecnicas": 71,
+  "comportamentais": 11,
+  "total": 82
+ },
+ "por_fonte": {
+  "Gupy": 3747,
+  "Sólides": 2543,
+  "InfoJobs": 1698,
+  "Catho": 3094
+ },
+ "gupy_cobertura": {
+  "api": 84072,
+  "coletado": 82646,
+  "pct": 98.3
+ },
+ "catho": {
+  "anuncios": 215755,
+  "posicoes": 1592299,
+  "contador_site": 1582704,
+  "sem_descricao": 2169,
+  "dif_pct": 0.6
+ },
+ "infojobs_area": {
+  "na_area": 2805,
+  "aceitas_na_area": 1521,
+  "aceitas_total": 1702,
+  "aceitas_fora_da_area": 181,
+  "pct_aceitas": 54.2
+ },
+ "infojobs_jornada_completa": 86.8,
+ "revisao": {
+  "titulos_aceitos_lidos": 8130,
+  "titulos_rejeitados_lidos": 8704,
+  "aceitos_nao_ti": 718,
+  "aceitos_limitrofes": 272,
+  "rejeitados_ti": 387,
+  "rejeitados_limitrofes": 220,
+  "anuncios_retirados": 994,
+  "anuncios_incluidos": 420
+ },
+ "publicacao": {
+  "Gupy": {
+   "com_data": 3747,
+   "ate_30": 53.7,
+   "ate_90": 82.5
+  },
+  "Sólides": {
+   "com_data": 0,
+   "ate_30": 0.0,
+   "ate_90": 0.0
+  },
+  "InfoJobs": {
+   "com_data": 0,
+   "ate_30": 0.0,
+   "ate_90": 0.0
+  },
+  "Catho": {
+   "com_data": 0,
+   "ate_30": 0.0,
+   "ate_90": 0.0
+  },
+  "todas": {
+   "com_data": 3747,
+   "pct_com_data": 33.8,
+   "ate_30": 53.7,
+   "ate_90": 82.5
+  }
+ },
+ "alertas": {
+  "sem_secoes": 7164,
+  "descricao_curta": 368,
+  "pela_descricao": 81,
+  "pela_revisao": 405,
+  "pct_sem_secoes": 64.6
+ },
+ "solides_hard_skills_pct": 37.2,
+ "descricao_mediana": {
+  "Gupy": 3177,
+  "Sólides": 1650,
+  "InfoJobs": 1717,
+  "Catho": 1559
+ },
+ "repetidas_entre": {
+  "Catho; InfoJobs": 440,
+  "Catho; Sólides": 3,
+  "Gupy; InfoJobs": 2,
+  "Catho; Gupy": 2,
+  "Catho; InfoJobs; Sólides": 1
+ },
+ "repetidas_internas": {
+  "grupos": 285,
+  "extras": 404,
+  "pct": 3.6,
+  "redes_sem": 27.6,
+  "graduacao_sem": 48.6,
+  "comunicacao_sem": 30.5
+ },
+ "maior_anunciante": {
+  "nome": "BAIRESDEV",
+  "anuncios": 548,
+  "pct": 4.9,
+  "spearman_sem": 0.997,
+  "remoto_informado_sem": 18.8
+ },
+ "comp": {
+  "Comunicação": {
+   "vagas": 3378,
+   "pct": 30.5,
+   "tipo": "C"
+  },
+  "Redes (TCP/IP)": {
+   "vagas": 3077,
+   "pct": 27.8,
+   "tipo": "T"
+  },
+  "Resolução de problemas": {
+   "vagas": 2776,
+   "pct": 25.0,
+   "tipo": "C"
+  },
+  "SQL": {
+   "vagas": 2618,
+   "pct": 23.6,
+   "tipo": "T"
+  },
+  "API REST": {
+   "vagas": 2575,
+   "pct": 23.2,
+   "tipo": "T"
+  },
+  "Trabalho em equipe": {
+   "vagas": 2127,
+   "pct": 19.2,
+   "tipo": "C"
+  },
+  "Proatividade": {
+   "vagas": 2080,
+   "pct": 18.8,
+   "tipo": "C"
+  },
+  "Python": {
+   "vagas": 1763,
+   "pct": 15.9,
+   "tipo": "T"
+  },
+  "Scrum/Ágil": {
+   "vagas": 1642,
+   "pct": 14.8,
+   "tipo": "T"
+  },
+  "IA / LLM": {
+   "vagas": 1631,
+   "pct": 14.7,
+   "tipo": "T"
+  },
+  "Segurança (cyber)": {
+   "vagas": 1600,
+   "pct": 14.4,
+   "tipo": "T"
+  },
+  "Pensamento analítico": {
+   "vagas": 1551,
+   "pct": 14.0,
+   "tipo": "C"
+  },
+  "Git": {
+   "vagas": 1523,
+   "pct": 13.7,
+   "tipo": "T"
+  },
+  "CI/CD": {
+   "vagas": 1458,
+   "pct": 13.2,
+   "tipo": "T"
+  },
+  "Azure": {
+   "vagas": 1230,
+   "pct": 11.1,
+   "tipo": "T"
+  },
+  "Linux": {
+   "vagas": 1205,
+   "pct": 10.9,
+   "tipo": "T"
+  },
+  "AWS": {
+   "vagas": 1189,
+   "pct": 10.7,
+   "tipo": "T"
+  },
+  "Excel": {
+   "vagas": 1015,
+   "pct": 9.2,
+   "tipo": "T"
+  },
+  "Power BI": {
+   "vagas": 980,
+   "pct": 8.8,
+   "tipo": "T"
+  },
+  "Java": {
+   "vagas": 862,
+   "pct": 7.8,
+   "tipo": "T"
+  },
+  "Autonomia": {
+   "vagas": 856,
+   "pct": 7.7,
+   "tipo": "C"
+  },
+  "JavaScript": {
+   "vagas": 832,
+   "pct": 7.5,
+   "tipo": "T"
+  },
+  "Organização": {
+   "vagas": 826,
+   "pct": 7.5,
+   "tipo": "C"
+  },
+  "Aprendizado contínuo": {
+   "vagas": 824,
+   "pct": 7.4,
+   "tipo": "C"
+  },
+  "ITIL": {
+   "vagas": 803,
+   "pct": 7.2,
+   "tipo": "T"
+  },
+  "Liderança": {
+   "vagas": 764,
+   "pct": 6.9,
+   "tipo": "C"
+  },
+  "Testes automatizados": {
+   "vagas": 739,
+   "pct": 6.7,
+   "tipo": "T"
+  },
+  "Docker": {
+   "vagas": 725,
+   "pct": 6.5,
+   "tipo": "T"
+  },
+  "Microsserviços": {
+   "vagas": 698,
+   "pct": 6.3,
+   "tipo": "T"
+  },
+  "Active Directory": {
+   "vagas": 683,
+   "pct": 6.2,
+   "tipo": "T"
+  },
+  "GCP": {
+   "vagas": 677,
+   "pct": 6.1,
+   "tipo": "T"
+  },
+  "React": {
+   "vagas": 658,
+   "pct": 5.9,
+   "tipo": "T"
+  },
+  "PostgreSQL": {
+   "vagas": 616,
+   "pct": 5.6,
+   "tipo": "T"
+  },
+  "SQL Server": {
+   "vagas": 572,
+   "pct": 5.2,
+   "tipo": "T"
+  },
+  "Kubernetes": {
+   "vagas": 548,
+   "pct": 4.9,
+   "tipo": "T"
+  },
+  "Mensageria (Kafka/RabbitMQ)": {
+   "vagas": 547,
+   "pct": 4.9,
+   "tipo": "T"
+  },
+  "Node.js": {
+   "vagas": 519,
+   "pct": 4.7,
+   "tipo": "T"
+  },
+  "Oracle": {
+   "vagas": 489,
+   "pct": 4.4,
+   "tipo": "T"
+  },
+  "Clean Code/SOLID": {
+   "vagas": 477,
+   "pct": 4.3,
+   "tipo": "T"
+  },
+  "HTML/CSS": {
+   "vagas": 475,
+   "pct": 4.3,
+   "tipo": "T"
+  },
+  "SAP": {
+   "vagas": 473,
+   "pct": 4.3,
+   "tipo": "T"
+  },
+  "TypeScript": {
+   "vagas": 450,
+   "pct": 4.1,
+   "tipo": "T"
+  },
+  "UX/UI": {
+   "vagas": 437,
+   "pct": 3.9,
+   "tipo": "T"
+  },
+  "Machine Learning": {
+   "vagas": 427,
+   "pct": 3.9,
+   "tipo": "T"
+  },
+  "C#": {
+   "vagas": 425,
+   "pct": 3.8,
+   "tipo": "T"
+  },
+  ".NET": {
+   "vagas": 424,
+   "pct": 3.8,
+   "tipo": "T"
+  },
+  "MySQL": {
+   "vagas": 406,
+   "pct": 3.7,
+   "tipo": "T"
+  },
+  "ETL": {
+   "vagas": 395,
+   "pct": 3.6,
+   "tipo": "T"
+  },
+  "Angular": {
+   "vagas": 386,
+   "pct": 3.5,
+   "tipo": "T"
+  },
+  "Windows Server": {
+   "vagas": 338,
+   "pct": 3.0,
+   "tipo": "T"
+  },
+  "Spring": {
+   "vagas": 333,
+   "pct": 3.0,
+   "tipo": "T"
+  },
+  "NoSQL": {
+   "vagas": 327,
+   "pct": 3.0,
+   "tipo": "T"
+  },
+  "Estatística": {
+   "vagas": 313,
+   "pct": 2.8,
+   "tipo": "T"
+  },
+  "Terraform": {
+   "vagas": 294,
+   "pct": 2.7,
+   "tipo": "T"
+  },
+  "Android/iOS": {
+   "vagas": 283,
+   "pct": 2.6,
+   "tipo": "T"
+  },
+  "MongoDB": {
+   "vagas": 269,
+   "pct": 2.4,
+   "tipo": "T"
+  },
+  "PHP": {
+   "vagas": 267,
+   "pct": 2.4,
+   "tipo": "T"
+  },
+  "Databricks": {
+   "vagas": 257,
+   "pct": 2.3,
+   "tipo": "T"
+  },
+  "Foco no cliente": {
+   "vagas": 252,
+   "pct": 2.3,
+   "tipo": "C"
+  },
+  "Adaptabilidade": {
+   "vagas": 229,
+   "pct": 2.1,
+   "tipo": "C"
+  },
+  "Tableau": {
+   "vagas": 192,
+   "pct": 1.7,
+   "tipo": "T"
+  },
+  "Vue": {
+   "vagas": 164,
+   "pct": 1.5,
+   "tipo": "T"
+  },
+  "Spark": {
+   "vagas": 146,
+   "pct": 1.3,
+   "tipo": "T"
+  },
+  "Salesforce": {
+   "vagas": 143,
+   "pct": 1.3,
+   "tipo": "T"
+  },
+  "Airflow": {
+   "vagas": 135,
+   "pct": 1.2,
+   "tipo": "T"
+  },
+  "React Native": {
+   "vagas": 128,
+   "pct": 1.2,
+   "tipo": "T"
+  },
+  "Kotlin": {
+   "vagas": 124,
+   "pct": 1.1,
+   "tipo": "T"
+  },
+  "Next.js": {
+   "vagas": 120,
+   "pct": 1.1,
+   "tipo": "T"
+  },
+  "Dart/Flutter": {
+   "vagas": 119,
+   "pct": 1.1,
+   "tipo": "T"
+  },
+  "Pandas": {
+   "vagas": 103,
+   "pct": 0.9,
+   "tipo": "T"
+  },
+  "C/C++": {
+   "vagas": 102,
+   "pct": 0.9,
+   "tipo": "T"
+  },
+  "Laravel": {
+   "vagas": 91,
+   "pct": 0.8,
+   "tipo": "T"
+  },
+  "Django": {
+   "vagas": 82,
+   "pct": 0.7,
+   "tipo": "T"
+  },
+  "FastAPI": {
+   "vagas": 74,
+   "pct": 0.7,
+   "tipo": "T"
+  },
+  "Ruby": {
+   "vagas": 73,
+   "pct": 0.7,
+   "tipo": "T"
+  },
+  "ABAP": {
+   "vagas": 71,
+   "pct": 0.6,
+   "tipo": "T"
+  },
+  "Swift": {
+   "vagas": 55,
+   "pct": 0.5,
+   "tipo": "T"
+  },
+  "Qlik": {
+   "vagas": 54,
+   "pct": 0.5,
+   "tipo": "T"
+  },
+  "Go": {
+   "vagas": 47,
+   "pct": 0.4,
+   "tipo": "T"
+  },
+  "Flask": {
+   "vagas": 42,
+   "pct": 0.4,
+   "tipo": "T"
+  },
+  "COBOL": {
+   "vagas": 18,
+   "pct": 0.2,
+   "tipo": "T"
+  },
+  "R": {
+   "vagas": 2,
+   "pct": 0.0,
+   "tipo": "T"
+  }
+ },
+ "rank_tecnicas": [
+  "Redes (TCP/IP)",
+  "SQL",
+  "API REST",
+  "Python",
+  "Scrum/Ágil",
+  "IA / LLM",
+  "Segurança (cyber)",
+  "Git",
+  "CI/CD",
+  "Azure",
+  "Linux",
+  "AWS",
+  "Excel",
+  "Power BI",
+  "Java",
+  "JavaScript",
+  "ITIL",
+  "Testes automatizados",
+  "Docker",
+  "Microsserviços",
+  "Active Directory",
+  "GCP",
+  "React",
+  "PostgreSQL",
+  "SQL Server",
+  "Kubernetes",
+  "Mensageria (Kafka/RabbitMQ)",
+  "Node.js",
+  "Oracle",
+  "Clean Code/SOLID",
+  "HTML/CSS",
+  "SAP",
+  "TypeScript",
+  "UX/UI",
+  "Machine Learning",
+  "C#",
+  ".NET",
+  "MySQL",
+  "ETL",
+  "Angular",
+  "Windows Server",
+  "Spring",
+  "NoSQL",
+  "Estatística",
+  "Terraform",
+  "Android/iOS",
+  "MongoDB",
+  "PHP",
+  "Databricks",
+  "Tableau",
+  "Vue",
+  "Spark",
+  "Salesforce",
+  "Airflow",
+  "React Native",
+  "Kotlin",
+  "Next.js",
+  "Dart/Flutter",
+  "Pandas",
+  "C/C++",
+  "Laravel",
+  "Django",
+  "FastAPI",
+  "Ruby",
+  "ABAP",
+  "Swift",
+  "Qlik",
+  "Go",
+  "Flask",
+  "COBOL",
+  "R"
+ ],
+ "rank_comportamentais": [
+  "Comunicação",
+  "Resolução de problemas",
+  "Trabalho em equipe",
+  "Proatividade",
+  "Pensamento analítico",
+  "Autonomia",
+  "Organização",
+  "Aprendizado contínuo",
+  "Liderança",
+  "Foco no cliente",
+  "Adaptabilidade"
+ ],
+ "rank_geral": [
+  "Comunicação",
+  "Redes (TCP/IP)",
+  "Resolução de problemas",
+  "SQL",
+  "API REST",
+  "Trabalho em equipe",
+  "Proatividade",
+  "Python",
+  "Scrum/Ágil",
+  "IA / LLM",
+  "Segurança (cyber)",
+  "Pensamento analítico",
+  "Git",
+  "CI/CD",
+  "Azure",
+  "Linux",
+  "AWS",
+  "Excel",
+  "Power BI",
+  "Java",
+  "Autonomia",
+  "JavaScript",
+  "Organização",
+  "Aprendizado contínuo",
+  "ITIL",
+  "Liderança",
+  "Testes automatizados",
+  "Docker",
+  "Microsserviços",
+  "Active Directory",
+  "GCP",
+  "React",
+  "PostgreSQL",
+  "SQL Server",
+  "Kubernetes",
+  "Mensageria (Kafka/RabbitMQ)",
+  "Node.js",
+  "Oracle",
+  "Clean Code/SOLID",
+  "HTML/CSS",
+  "SAP",
+  "TypeScript",
+  "UX/UI",
+  "Machine Learning",
+  "C#",
+  ".NET",
+  "MySQL",
+  "ETL",
+  "Angular",
+  "Windows Server",
+  "Spring",
+  "NoSQL",
+  "Estatística",
+  "Terraform",
+  "Android/iOS",
+  "MongoDB",
+  "PHP",
+  "Databricks",
+  "Foco no cliente",
+  "Adaptabilidade",
+  "Tableau",
+  "Vue",
+  "Spark",
+  "Salesforce",
+  "Airflow",
+  "React Native",
+  "Kotlin",
+  "Next.js",
+  "Dart/Flutter",
+  "Pandas",
+  "C/C++",
+  "Laravel",
+  "Django",
+  "FastAPI",
+  "Ruby",
+  "ABAP",
+  "Swift",
+  "Qlik",
+  "Go",
+  "Flask",
+  "COBOL",
+  "R"
+ ],
+ "comp_por_fonte": {
+  "Gupy": {
+   "Comunicação": 27.5,
+   "Redes (TCP/IP)": 22.3,
+   "Resolução de problemas": 21.2,
+   "SQL": 28.6,
+   "API REST": 29.6,
+   "Trabalho em equipe": 19.1,
+   "Proatividade": 15.7,
+   "Python": 21.9,
+   "Scrum/Ágil": 21.6,
+   "IA / LLM": 21.2,
+   "Segurança (cyber)": 16.8,
+   "Pensamento analítico": 14.9,
+   "Git": 18.6,
+   "CI/CD": 20.7,
+   "Azure": 17.5,
+   "Linux": 9.9,
+   "AWS": 17.2,
+   "Excel": 9.2,
+   "Power BI": 11.7,
+   "Java": 11.6,
+   "Autonomia": 9.0,
+   "JavaScript": 7.2,
+   "Organização": 5.3,
+   "Aprendizado contínuo": 6.9,
+   "ITIL": 9.8,
+   "Liderança": 9.2,
+   "Testes automatizados": 9.7,
+   "Docker": 9.4,
+   "Microsserviços": 10.4,
+   "Active Directory": 6.2,
+   "GCP": 10.6,
+   "React": 6.4,
+   "PostgreSQL": 6.6,
+   "SQL Server": 6.0,
+   "Kubernetes": 9.1,
+   "Mensageria (Kafka/RabbitMQ)": 9.3,
+   "Node.js": 5.8,
+   "Oracle": 6.5,
+   "Clean Code/SOLID": 5.6,
+   "HTML/CSS": 3.8,
+   "SAP": 6.2,
+   "TypeScript": 5.1,
+   "UX/UI": 4.9,
+   "Machine Learning": 6.2,
+   "C#": 4.3,
+   ".NET": 4.1,
+   "MySQL": 3.8,
+   "ETL": 5.5,
+   "Angular": 4.2,
+   "Windows Server": 2.8,
+   "Spring": 5.6,
+   "NoSQL": 3.9,
+   "Estatística": 4.9,
+   "Terraform": 5.0,
+   "Android/iOS": 3.1,
+   "MongoDB": 4.4,
+   "PHP": 1.6,
+   "Databricks": 5.0,
+   "Foco no cliente": 1.8,
+   "Adaptabilidade": 2.7,
+   "Tableau": 2.6,
+   "Vue": 1.4,
+   "Spark": 2.8,
+   "Salesforce": 2.0,
+   "Airflow": 2.3,
+   "React Native": 1.5,
+   "Kotlin": 2.0,
+   "Next.js": 1.0,
+   "Dart/Flutter": 1.4,
+   "Pandas": 1.3,
+   "C/C++": 1.0,
+   "Laravel": 0.4,
+   "Django": 0.6,
+   "FastAPI": 0.8,
+   "Ruby": 0.5,
+   "ABAP": 0.8,
+   "Swift": 0.8,
+   "Qlik": 0.7,
+   "Go": 0.7,
+   "Flask": 0.3,
+   "COBOL": 0.3,
+   "R": 0.0
+  },
+  "Sólides": {
+   "Comunicação": 34.7,
+   "Redes (TCP/IP)": 27.6,
+   "Resolução de problemas": 27.7,
+   "SQL": 22.3,
+   "API REST": 25.7,
+   "Trabalho em equipe": 24.5,
+   "Proatividade": 22.4,
+   "Python": 14.0,
+   "Scrum/Ágil": 14.6,
+   "IA / LLM": 12.9,
+   "Segurança (cyber)": 15.2,
+   "Pensamento analítico": 16.3,
+   "Git": 15.8,
+   "CI/CD": 11.0,
+   "Azure": 10.0,
+   "Linux": 12.7,
+   "AWS": 10.7,
+   "Excel": 7.7,
+   "Power BI": 7.0,
+   "Java": 7.3,
+   "Autonomia": 11.3,
+   "JavaScript": 10.2,
+   "Organização": 9.6,
+   "Aprendizado contínuo": 11.2,
+   "ITIL": 6.1,
+   "Liderança": 7.5,
+   "Testes automatizados": 7.0,
+   "Docker": 8.9,
+   "Microsserviços": 4.9,
+   "Active Directory": 4.8,
+   "GCP": 5.7,
+   "React": 7.5,
+   "PostgreSQL": 8.2,
+   "SQL Server": 6.2,
+   "Kubernetes": 4.3,
+   "Mensageria (Kafka/RabbitMQ)": 4.0,
+   "Node.js": 5.9,
+   "Oracle": 4.4,
+   "Clean Code/SOLID": 3.1,
+   "HTML/CSS": 6.6,
+   "SAP": 2.9,
+   "TypeScript": 4.7,
+   "UX/UI": 5.0,
+   "Machine Learning": 2.1,
+   "C#": 5.1,
+   ".NET": 5.2,
+   "MySQL": 4.9,
+   "ETL": 2.8,
+   "Angular": 4.0,
+   "Windows Server": 3.5,
+   "Spring": 2.6,
+   "NoSQL": 2.4,
+   "Estatística": 1.8,
+   "Terraform": 2.1,
+   "Android/iOS": 1.8,
+   "MongoDB": 2.4,
+   "PHP": 4.2,
+   "Databricks": 0.9,
+   "Foco no cliente": 4.1,
+   "Adaptabilidade": 3.5,
+   "Tableau": 1.0,
+   "Vue": 2.2,
+   "Spark": 0.5,
+   "Salesforce": 0.7,
+   "Airflow": 0.8,
+   "React Native": 1.3,
+   "Kotlin": 0.6,
+   "Next.js": 1.6,
+   "Dart/Flutter": 1.6,
+   "Pandas": 1.3,
+   "C/C++": 0.9,
+   "Laravel": 1.5,
+   "Django": 0.9,
+   "FastAPI": 1.0,
+   "Ruby": 0.6,
+   "ABAP": 0.7,
+   "Swift": 0.2,
+   "Qlik": 0.4,
+   "Go": 0.2,
+   "Flask": 0.6,
+   "COBOL": 0.0,
+   "R": 0.0
+  },
+  "InfoJobs": {
+   "Comunicação": 30.0,
+   "Redes (TCP/IP)": 34.8,
+   "Resolução de problemas": 25.7,
+   "SQL": 18.4,
+   "API REST": 13.3,
+   "Trabalho em equipe": 16.9,
+   "Proatividade": 17.7,
+   "Python": 10.1,
+   "Scrum/Ágil": 6.7,
+   "IA / LLM": 11.8,
+   "Segurança (cyber)": 12.3,
+   "Pensamento analítico": 13.6,
+   "Git": 7.8,
+   "CI/CD": 4.5,
+   "Azure": 5.9,
+   "Linux": 8.6,
+   "AWS": 4.5,
+   "Excel": 11.1,
+   "Power BI": 8.7,
+   "Java": 2.7,
+   "Autonomia": 5.7,
+   "JavaScript": 4.1,
+   "Organização": 10.4,
+   "Aprendizado contínuo": 7.2,
+   "ITIL": 6.5,
+   "Liderança": 4.7,
+   "Testes automatizados": 2.8,
+   "Docker": 2.8,
+   "Microsserviços": 2.0,
+   "Active Directory": 8.0,
+   "GCP": 2.4,
+   "React": 3.1,
+   "PostgreSQL": 2.6,
+   "SQL Server": 3.5,
+   "Kubernetes": 1.6,
+   "Mensageria (Kafka/RabbitMQ)": 1.9,
+   "Node.js": 2.5,
+   "Oracle": 3.0,
+   "Clean Code/SOLID": 1.4,
+   "HTML/CSS": 2.2,
+   "SAP": 3.2,
+   "TypeScript": 2.3,
+   "UX/UI": 1.6,
+   "Machine Learning": 1.2,
+   "C#": 2.6,
+   ".NET": 2.3,
+   "MySQL": 2.4,
+   "ETL": 2.4,
+   "Angular": 1.8,
+   "Windows Server": 3.4,
+   "Spring": 1.2,
+   "NoSQL": 1.2,
+   "Estatística": 2.2,
+   "Terraform": 0.8,
+   "Android/iOS": 1.9,
+   "MongoDB": 0.9,
+   "PHP": 1.9,
+   "Databricks": 1.2,
+   "Foco no cliente": 2.4,
+   "Adaptabilidade": 0.8,
+   "Tableau": 1.1,
+   "Vue": 1.2,
+   "Spark": 0.5,
+   "Salesforce": 0.6,
+   "Airflow": 0.5,
+   "React Native": 0.5,
+   "Kotlin": 0.3,
+   "Next.js": 0.5,
+   "Dart/Flutter": 0.6,
+   "Pandas": 0.4,
+   "C/C++": 0.4,
+   "Laravel": 0.9,
+   "Django": 0.5,
+   "FastAPI": 0.3,
+   "Ruby": 0.4,
+   "ABAP": 0.4,
+   "Swift": 0.2,
+   "Qlik": 0.3,
+   "Go": 0.1,
+   "Flask": 0.2,
+   "COBOL": 0.2,
+   "R": 0.0
+  },
+  "Catho": {
+   "Comunicação": 30.8,
+   "Redes (TCP/IP)": 30.7,
+   "Resolução de problemas": 27.1,
+   "SQL": 21.6,
+   "API REST": 18.9,
+   "Trabalho em equipe": 16.1,
+   "Proatividade": 20.1,
+   "Python": 13.3,
+   "Scrum/Ágil": 11.2,
+   "IA / LLM": 10.0,
+   "Segurança (cyber)": 12.1,
+   "Pensamento analítico": 11.2,
+   "Git": 9.4,
+   "CI/CD": 10.6,
+   "Azure": 7.1,
+   "Linux": 11.8,
+   "AWS": 6.4,
+   "Excel": 9.2,
+   "Power BI": 7.0,
+   "Java": 6.3,
+   "Autonomia": 4.4,
+   "JavaScript": 7.6,
+   "Organização": 6.7,
+   "Aprendizado contínuo": 5.1,
+   "ITIL": 5.5,
+   "Liderança": 4.8,
+   "Testes automatizados": 4.8,
+   "Docker": 3.2,
+   "Microsserviços": 4.8,
+   "Active Directory": 6.3,
+   "GCP": 3.0,
+   "React": 5.7,
+   "PostgreSQL": 3.8,
+   "SQL Server": 4.2,
+   "Kubernetes": 2.2,
+   "Mensageria (Kafka/RabbitMQ)": 2.0,
+   "Node.js": 3.5,
+   "Oracle": 2.7,
+   "Clean Code/SOLID": 5.4,
+   "HTML/CSS": 4.1,
+   "SAP": 3.7,
+   "TypeScript": 3.3,
+   "UX/UI": 3.2,
+   "Machine Learning": 3.9,
+   "C#": 2.9,
+   ".NET": 3.2,
+   "MySQL": 3.2,
+   "ETL": 2.5,
+   "Angular": 3.1,
+   "Windows Server": 2.7,
+   "Spring": 1.3,
+   "NoSQL": 3.2,
+   "Estatística": 1.6,
+   "Terraform": 1.3,
+   "Android/iOS": 2.8,
+   "MongoDB": 1.0,
+   "PHP": 2.2,
+   "Databricks": 0.9,
+   "Foco no cliente": 1.4,
+   "Adaptabilidade": 0.8,
+   "Tableau": 1.7,
+   "Vue": 1.2,
+   "Spark": 0.6,
+   "Salesforce": 1.3,
+   "Airflow": 0.6,
+   "React Native": 1.0,
+   "Kotlin": 0.9,
+   "Next.js": 1.1,
+   "Dart/Flutter": 0.5,
+   "Pandas": 0.5,
+   "C/C++": 1.1,
+   "Laravel": 0.7,
+   "Django": 1.0,
+   "FastAPI": 0.4,
+   "Ruby": 1.1,
+   "ABAP": 0.5,
+   "Swift": 0.5,
+   "Qlik": 0.4,
+   "Go": 0.5,
+   "Flask": 0.4,
+   "COBOL": 0.1,
+   "R": 0.0
+  }
+ },
+ "rank_tecnicas_por_fonte": {
+  "Gupy": [
+   "API REST",
+   "SQL",
+   "Redes (TCP/IP)",
+   "Python",
+   "Scrum/Ágil"
+  ],
+  "Sólides": [
+   "Redes (TCP/IP)",
+   "API REST",
+   "SQL",
+   "Git",
+   "Segurança (cyber)"
+  ],
+  "InfoJobs": [
+   "Redes (TCP/IP)",
+   "SQL",
+   "API REST",
+   "Segurança (cyber)",
+   "IA / LLM"
+  ],
+  "Catho": [
+   "Redes (TCP/IP)",
+   "SQL",
+   "API REST",
+   "Python",
+   "Segurança (cyber)"
+  ]
+ },
+ "sem_tecnica": {
+  "vagas": 1693,
+  "pct": 15.3
+ },
+ "sem_comportamental": {
+  "vagas": 4631,
+  "pct": 41.8
+ },
+ "com_comportamental_pct": 58.2,
+ "mencoes": {
+  "tecnicas": 43015,
+  "comportamentais": 15663,
+  "total": 58678,
+  "pct_tecnicas": 73.3,
+  "pct_comportamentais": 26.7,
+  "media_tecnicas": 3.9,
+  "media_comportamentais": 1.4
+ },
+ "geral": {
+  "n": 11082,
+  "graduacao": 48.4,
+  "concluido": 25.1,
+  "cursando": 18.9,
+  "ingles": 18.7,
+  "experiencia": 70.1,
+  "tecnicas": 3.9,
+  "comportamentais": 1.4,
+  "entrada_com_nivel": 32.1,
+  "remoto_informado": 18.8,
+  "presencial_informado": 58.0,
+  "pj_informado": 16.3,
+  "sem_dizer": 4.4
+ },
+ "por_nivel": {
+  "Estágio": {
+   "n": 617,
+   "graduacao": 79.7,
+   "concluido": 1.5,
+   "cursando": 76.2,
+   "ingles": 13.9,
+   "experiencia": 21.7,
+   "tecnicas": 2.5,
+   "comportamentais": 1.8,
+   "entrada_com_nivel": 100.0,
+   "remoto_informado": 7.6,
+   "presencial_informado": 71.2,
+   "pj_informado": 1.1
+  },
+  "Aprendiz": {
+   "n": 45,
+   "graduacao": 33.3,
+   "concluido": 0.0,
+   "cursando": 31.1,
+   "ingles": 11.1,
+   "experiencia": 15.6,
+   "tecnicas": 1.2,
+   "comportamentais": 1.2,
+   "entrada_com_nivel": 100.0,
+   "remoto_informado": 3.2,
+   "presencial_informado": 87.1,
+   "pj_informado": 0.0
+  },
+  "Trainee": {
+   "n": 35,
+   "graduacao": 25.7,
+   "concluido": 5.7,
+   "cursando": 14.3,
+   "ingles": 54.3,
+   "experiencia": 65.7,
+   "tecnicas": 2.5,
+   "comportamentais": 1.0,
+   "entrada_com_nivel": 100.0,
+   "remoto_informado": 7.7,
+   "presencial_informado": 76.9,
+   "pj_informado": 7.7
+  },
+  "Júnior": {
+   "n": 1437,
+   "graduacao": 50.7,
+   "concluido": 15.0,
+   "cursando": 30.7,
+   "ingles": 15.4,
+   "experiencia": 60.4,
+   "tecnicas": 2.8,
+   "comportamentais": 1.7,
+   "entrada_com_nivel": 100.0,
+   "remoto_informado": 8.6,
+   "presencial_informado": 75.1,
+   "pj_informado": 8.7
+  },
+  "Pleno": {
+   "n": 1623,
+   "graduacao": 57.3,
+   "concluido": 33.1,
+   "cursando": 14.0,
+   "ingles": 16.8,
+   "experiencia": 80.3,
+   "tecnicas": 5.2,
+   "comportamentais": 1.5,
+   "entrada_com_nivel": 0.0,
+   "remoto_informado": 22.9,
+   "presencial_informado": 51.6,
+   "pj_informado": 18.7
+  },
+  "Sênior": {
+   "n": 1752,
+   "graduacao": 49.1,
+   "concluido": 39.2,
+   "cursando": 3.7,
+   "ingles": 24.7,
+   "experiencia": 84.9,
+   "tecnicas": 5.9,
+   "comportamentais": 1.3,
+   "entrada_com_nivel": 0.0,
+   "remoto_informado": 30.3,
+   "presencial_informado": 36.0,
+   "pj_informado": 22.6
+  },
+  "Especialista/Liderança": {
+   "n": 1140,
+   "graduacao": 56.1,
+   "concluido": 46.7,
+   "cursando": 3.9,
+   "ingles": 27.5,
+   "experiencia": 84.6,
+   "tecnicas": 4.7,
+   "comportamentais": 1.6,
+   "entrada_com_nivel": 0.0,
+   "remoto_informado": 22.6,
+   "presencial_informado": 43.2,
+   "pj_informado": 24.1
+  },
+  "Não informado": {
+   "n": 4433,
+   "graduacao": 38.2,
+   "concluido": 18.2,
+   "cursando": 18.7,
+   "ingles": 16.1,
+   "experiencia": 67.1,
+   "tecnicas": 3.0,
+   "comportamentais": 1.3,
+   "entrada_com_nivel": 0.0,
+   "remoto_informado": 15.7,
+   "presencial_informado": 68.2,
+   "pj_informado": 14.5
+  }
+ },
+ "por_grupo_nivel": {
+  "Estágio/Trainee": {
+   "n": 697,
+   "graduacao": 74.0,
+   "concluido": 1.6,
+   "cursando": 70.2,
+   "ingles": 15.8,
+   "experiencia": 23.5,
+   "tecnicas": 2.4,
+   "comportamentais": 1.7,
+   "entrada_com_nivel": 100.0,
+   "remoto_informado": 7.4,
+   "presencial_informado": 72.4,
+   "pj_informado": 1.3,
+   "top_tecnica": "Redes (TCP/IP)",
+   "top3_geral": [
+    [
+     "Comunicação",
+     39.2
+    ],
+    [
+     "Proatividade",
+     28.7
+    ],
+    [
+     "Redes (TCP/IP)",
+     28.3
+    ]
+   ]
+  },
+  "Júnior": {
+   "n": 1437,
+   "graduacao": 50.7,
+   "concluido": 15.0,
+   "cursando": 30.7,
+   "ingles": 15.4,
+   "experiencia": 60.4,
+   "tecnicas": 2.8,
+   "comportamentais": 1.7,
+   "entrada_com_nivel": 100.0,
+   "remoto_informado": 8.6,
+   "presencial_informado": 75.1,
+   "pj_informado": 8.7,
+   "top_tecnica": "Redes (TCP/IP)",
+   "top3_geral": [
+    [
+     "Redes (TCP/IP)",
+     38.5
+    ],
+    [
+     "Comunicação",
+     37.4
+    ],
+    [
+     "Resolução de problemas",
+     32.0
+    ]
+   ]
+  },
+  "Pleno": {
+   "n": 1623,
+   "graduacao": 57.3,
+   "concluido": 33.1,
+   "cursando": 14.0,
+   "ingles": 16.8,
+   "experiencia": 80.3,
+   "tecnicas": 5.2,
+   "comportamentais": 1.5,
+   "entrada_com_nivel": 0.0,
+   "remoto_informado": 22.9,
+   "presencial_informado": 51.6,
+   "pj_informado": 18.7,
+   "top_tecnica": "SQL",
+   "top3_geral": [
+    [
+     "SQL",
+     33.5
+    ],
+    [
+     "API REST",
+     31.9
+    ],
+    [
+     "Comunicação",
+     30.1
+    ]
+   ]
+  },
+  "Sênior": {
+   "n": 1752,
+   "graduacao": 49.1,
+   "concluido": 39.2,
+   "cursando": 3.7,
+   "ingles": 24.7,
+   "experiencia": 84.9,
+   "tecnicas": 5.9,
+   "comportamentais": 1.3,
+   "entrada_com_nivel": 0.0,
+   "remoto_informado": 30.3,
+   "presencial_informado": 36.0,
+   "pj_informado": 22.6,
+   "top_tecnica": "API REST",
+   "top3_geral": [
+    [
+     "API REST",
+     39.3
+    ],
+    [
+     "SQL",
+     31.0
+    ],
+    [
+     "CI/CD",
+     29.1
+    ]
+   ]
+  },
+  "Especialista/Liderança": {
+   "n": 1140,
+   "graduacao": 56.1,
+   "concluido": 46.7,
+   "cursando": 3.9,
+   "ingles": 27.5,
+   "experiencia": 84.6,
+   "tecnicas": 4.7,
+   "comportamentais": 1.6,
+   "entrada_com_nivel": 0.0,
+   "remoto_informado": 22.6,
+   "presencial_informado": 43.2,
+   "pj_informado": 24.1,
+   "top_tecnica": "API REST",
+   "top3_geral": [
+    [
+     "Liderança",
+     34.8
+    ],
+    [
+     "Comunicação",
+     31.8
+    ],
+    [
+     "API REST",
+     31.5
+    ]
+   ]
+  }
+ },
+ "por_fonte_bloco": {
+  "Gupy": {
+   "n": 3747,
+   "graduacao": 55.6,
+   "concluido": 37.7,
+   "cursando": 17.9,
+   "ingles": 19.1,
+   "experiencia": 77.3,
+   "tecnicas": 5.1,
+   "comportamentais": 1.3,
+   "entrada_com_nivel": 20.3,
+   "remoto_informado": 24.6,
+   "presencial_informado": 42.3,
+   "pj_informado": 6.8
+  },
+  "Sólides": {
+   "n": 2543,
+   "graduacao": 57.8,
+   "concluido": 20.7,
+   "cursando": 18.1,
+   "ingles": 12.3,
+   "experiencia": 61.2,
+   "tecnicas": 3.9,
+   "comportamentais": 1.7,
+   "entrada_com_nivel": 36.4,
+   "remoto_informado": 15.6,
+   "presencial_informado": 70.7,
+   "pj_informado": 28.4
+  },
+  "InfoJobs": {
+   "n": 1698,
+   "graduacao": 38.6,
+   "concluido": 18.7,
+   "cursando": 20.0,
+   "ingles": 10.9,
+   "experiencia": 59.0,
+   "tecnicas": 2.6,
+   "comportamentais": 1.4,
+   "entrada_com_nivel": 44.9,
+   "remoto_informado": 11.0,
+   "presencial_informado": 73.4,
+   "pj_informado": 0.0
+  },
+  "Catho": {
+   "n": 3094,
+   "graduacao": 37.5,
+   "concluido": 17.2,
+   "cursando": 20.3,
+   "ingles": 27.6,
+   "experiencia": 74.6,
+   "tecnicas": 3.2,
+   "comportamentais": 1.3,
+   "entrada_com_nivel": 41.5,
+   "remoto_informado": 0.0,
+   "presencial_informado": 0.0,
+   "pj_informado": 21.9
+  }
+ },
+ "entrada": {
+  "n": 2134,
+  "graduacao": 58.3,
+  "concluido": 10.6,
+  "cursando": 43.6,
+  "ingles": 15.6,
+  "experiencia": 48.4,
+  "tecnicas": 2.7,
+  "comportamentais": 1.7,
+  "entrada_com_nivel": 100.0,
+  "remoto_informado": 8.2,
+  "presencial_informado": 74.2,
+  "pj_informado": 6.8,
+  "pct_total": 19.3,
+  "pct_com_nivel": 32.1,
+  "top_tecnicas": [
+   [
+    "Redes (TCP/IP)",
+    35.1
+   ],
+   [
+    "SQL",
+    20.6
+   ],
+   [
+    "Python",
+    14.4
+   ],
+   [
+    "Segurança (cyber)",
+    14.3
+   ],
+   [
+    "Excel",
+    13.7
+   ]
+  ],
+  "comunicacao": 38.0,
+  "estagio_vinculo": 20.5
+ },
+ "nivel": {
+  "Estágio": {
+   "vagas": 617,
+   "pct": 5.6,
+   "pct_com_nivel": 9.3
+  },
+  "Aprendiz": {
+   "vagas": 45,
+   "pct": 0.4,
+   "pct_com_nivel": 0.7
+  },
+  "Trainee": {
+   "vagas": 35,
+   "pct": 0.3,
+   "pct_com_nivel": 0.5
+  },
+  "Júnior": {
+   "vagas": 1437,
+   "pct": 13.0,
+   "pct_com_nivel": 21.6
+  },
+  "Pleno": {
+   "vagas": 1623,
+   "pct": 14.6,
+   "pct_com_nivel": 24.4
+  },
+  "Sênior": {
+   "vagas": 1752,
+   "pct": 15.8,
+   "pct_com_nivel": 26.3
+  },
+  "Especialista/Liderança": {
+   "vagas": 1140,
+   "pct": 10.3,
+   "pct_com_nivel": 17.1
+  },
+  "Não informado": {
+   "vagas": 4433,
+   "pct": 40.0,
+   "pct_com_nivel": null
+  }
+ },
+ "nivel_origem": {
+  "Título": 5876,
+  "Não informado": 4433,
+  "Campo da plataforma": 625,
+  "Descrição": 148
+ },
+ "nivel_com": 6649,
+ "sem_nivel": {
+  "n": 4433,
+  "auxiliares": 597,
+  "tecnicos": 1014,
+  "pct_auxiliares": 13.5,
+  "pct_tecnicos": 22.9,
+  "auxiliares_com_nivel_entrada": 84.9,
+  "auxiliares_com_nivel_n": 152
+ },
+ "regiao": {
+  "Sudeste": {
+   "vagas": 6765,
+   "pct": 61.0
+  },
+  "Sul": {
+   "vagas": 1451,
+   "pct": 13.1
+  },
+  "Remoto / sem UF": {
+   "vagas": 1359,
+   "pct": 12.3
+  },
+  "Nordeste": {
+   "vagas": 717,
+   "pct": 6.5
+  },
+  "Centro-Oeste": {
+   "vagas": 604,
+   "pct": 5.5
+  },
+  "Norte": {
+   "vagas": 186,
+   "pct": 1.7
+  }
+ },
+ "uf": {
+  "SP": {
+   "vagas": 5225,
+   "pct": 47.1
+  },
+  "—": {
+   "vagas": 1359,
+   "pct": 12.3
+  },
+  "MG": {
+   "vagas": 828,
+   "pct": 7.5
+  },
+  "PR": {
+   "vagas": 586,
+   "pct": 5.3
+  },
+  "RJ": {
+   "vagas": 558,
+   "pct": 5.0
+  },
+  "RS": {
+   "vagas": 469,
+   "pct": 4.2
+  },
+  "SC": {
+   "vagas": 396,
+   "pct": 3.6
+  },
+  "DF": {
+   "vagas": 243,
+   "pct": 2.2
+  },
+  "GO": {
+   "vagas": 210,
+   "pct": 1.9
+  },
+  "CE": {
+   "vagas": 208,
+   "pct": 1.9
+  },
+  "BA": {
+   "vagas": 167,
+   "pct": 1.5
+  },
+  "ES": {
+   "vagas": 154,
+   "pct": 1.4
+  },
+  "PE": {
+   "vagas": 133,
+   "pct": 1.2
+  },
+  "MT": {
+   "vagas": 95,
+   "pct": 0.9
+  },
+  "PA": {
+   "vagas": 77,
+   "pct": 0.7
+  },
+  "AM": {
+   "vagas": 63,
+   "pct": 0.6
+  },
+  "MA": {
+   "vagas": 56,
+   "pct": 0.5
+  },
+  "MS": {
+   "vagas": 56,
+   "pct": 0.5
+  },
+  "RN": {
+   "vagas": 41,
+   "pct": 0.4
+  },
+  "AL": {
+   "vagas": 31,
+   "pct": 0.3
+  },
+  "PI": {
+   "vagas": 31,
+   "pct": 0.3
+  },
+  "PB": {
+   "vagas": 27,
+   "pct": 0.2
+  },
+  "SE": {
+   "vagas": 23,
+   "pct": 0.2
+  },
+  "RO": {
+   "vagas": 20,
+   "pct": 0.2
+  },
+  "TO": {
+   "vagas": 15,
+   "pct": 0.1
+  },
+  "AP": {
+   "vagas": 8,
+   "pct": 0.1
+  },
+  "AC": {
+   "vagas": 2,
+   "pct": 0.0
+  },
+  "RR": {
+   "vagas": 1,
+   "pct": 0.0
+  }
+ },
+ "estado_nome": {
+  "SP": "São Paulo",
+  "MG": "Minas Gerais",
+  "RJ": "Rio de Janeiro",
+  "ES": "Espírito Santo",
+  "PR": "Paraná",
+  "RS": "Rio Grande do Sul",
+  "SC": "Santa Catarina",
+  "CE": "Ceará",
+  "BA": "Bahia",
+  "PE": "Pernambuco"
+ },
+ "sem_uf": {
+  "n": 1359,
+  "pct": 12.3,
+  "remotas": 938,
+  "pct_remotas": 69.0
+ },
+ "modelo": {
+  "Presencial": {
+   "vagas": 4623,
+   "pct_total": 41.7,
+   "pct_informado": 58.0
+  },
+  "Não informado": {
+   "vagas": 3114,
+   "pct_total": 28.1,
+   "pct_informado": null
+  },
+  "Híbrido": {
+   "vagas": 1844,
+   "pct_total": 16.6,
+   "pct_informado": 23.1
+  },
+  "Remoto": {
+   "vagas": 1501,
+   "pct_total": 13.5,
+   "pct_informado": 18.8
+  }
+ },
+ "modelo_informado": 7968,
+ "modelo_nao_informado_por_fonte": {
+  "Catho": 3094,
+  "Gupy": 20
+ },
+ "vinculo": {
+  "Efetivo (CLT)": {
+   "vagas": 5775,
+   "pct": 72.8
+  },
+  "PJ": {
+   "vagas": 1294,
+   "pct": 16.3
+  },
+  "Banco de talentos": {
+   "vagas": 308,
+   "pct": 3.9
+  },
+  "Estágio": {
+   "vagas": 297,
+   "pct": 3.7
+  },
+  "Temporário": {
+   "vagas": 113,
+   "pct": 1.4
+  },
+  "Associado": {
+   "vagas": 87,
+   "pct": 1.1
+  },
+  "Autônomo/Freelancer": {
+   "vagas": 30,
+   "pct": 0.4
+  },
+  "Aprendiz": {
+   "vagas": 14,
+   "pct": 0.2
+  },
+  "Outros": {
+   "vagas": 14,
+   "pct": 0.2
+  },
+  "Trainee": {
+   "vagas": 5,
+   "pct": 0.1
+  }
+ },
+ "vinculo_informado": 7937,
+ "vinculo_nao_informado": 3145,
+ "vinculo_nao_informado_por_fonte": {
+  "InfoJobs": 1698,
+  "Catho": 797,
+  "Sólides": 650
+ },
+ "vinculo_informado_por_fonte": {
+  "Gupy": 3747,
+  "Catho": 2297,
+  "Sólides": 1893
+ },
+ "sem_banco": {
+  "retirados": 308,
+  "redes": 28.1,
+  "graduacao": 48.5,
+  "comunicacao": 30.8
+ },
+ "tab_nivel_comp": {
+  "Redes (TCP/IP)": {
+   "Estágio/Trainee": 28.3,
+   "Júnior": 38.5,
+   "Pleno": 26.9,
+   "Sênior": 15.9,
+   "Especialista/Liderança": 19.7
+  },
+  "SQL": {
+   "Estágio/Trainee": 20.7,
+   "Júnior": 20.5,
+   "Pleno": 33.5,
+   "Sênior": 31.0,
+   "Especialista/Liderança": 21.5
+  },
+  "API REST": {
+   "Estágio/Trainee": 11.6,
+   "Júnior": 13.8,
+   "Pleno": 31.9,
+   "Sênior": 39.3,
+   "Especialista/Liderança": 31.5
+  },
+  "Python": {
+   "Estágio/Trainee": 20.1,
+   "Júnior": 11.6,
+   "Pleno": 18.4,
+   "Sênior": 22.6,
+   "Especialista/Liderança": 17.8
+  },
+  "Scrum/Ágil": {
+   "Estágio/Trainee": 6.3,
+   "Júnior": 8.6,
+   "Pleno": 20.3,
+   "Sênior": 23.5,
+   "Especialista/Liderança": 22.5
+  },
+  "IA / LLM": {
+   "Estágio/Trainee": 14.5,
+   "Júnior": 8.4,
+   "Pleno": 15.0,
+   "Sênior": 21.6,
+   "Especialista/Liderança": 27.5
+  },
+  "Segurança (cyber)": {
+   "Estágio/Trainee": 10.6,
+   "Júnior": 16.1,
+   "Pleno": 16.2,
+   "Sênior": 15.2,
+   "Especialista/Liderança": 22.5
+  },
+  "Git": {
+   "Estágio/Trainee": 9.6,
+   "Júnior": 10.5,
+   "Pleno": 22.5,
+   "Sênior": 22.0,
+   "Especialista/Liderança": 11.7
+  },
+  "CI/CD": {
+   "Estágio/Trainee": 0.9,
+   "Júnior": 4.2,
+   "Pleno": 15.7,
+   "Sênior": 29.1,
+   "Especialista/Liderança": 22.5
+  },
+  "Azure": {
+   "Estágio/Trainee": 1.3,
+   "Júnior": 4.2,
+   "Pleno": 15.6,
+   "Sênior": 21.6,
+   "Especialista/Liderança": 20.5
+  },
+  "Linux": {
+   "Estágio/Trainee": 7.3,
+   "Júnior": 14.2,
+   "Pleno": 14.0,
+   "Sênior": 9.2,
+   "Especialista/Liderança": 7.3
+  },
+  "AWS": {
+   "Estágio/Trainee": 1.6,
+   "Júnior": 3.7,
+   "Pleno": 13.1,
+   "Sênior": 22.1,
+   "Especialista/Liderança": 22.2
+  },
+  "Comunicação": {
+   "Estágio/Trainee": 39.2,
+   "Júnior": 37.4,
+   "Pleno": 30.1,
+   "Sênior": 24.1,
+   "Especialista/Liderança": 31.8
+  },
+  "Resolução de problemas": {
+   "Estágio/Trainee": 22.4,
+   "Júnior": 32.0,
+   "Pleno": 25.7,
+   "Sênior": 21.3,
+   "Especialista/Liderança": 19.6
+  },
+  "Trabalho em equipe": {
+   "Estágio/Trainee": 27.0,
+   "Júnior": 25.1,
+   "Pleno": 22.5,
+   "Sênior": 17.5,
+   "Especialista/Liderança": 12.3
+  },
+  "Proatividade": {
+   "Estágio/Trainee": 28.7,
+   "Júnior": 23.9,
+   "Pleno": 20.0,
+   "Sênior": 14.2,
+   "Especialista/Liderança": 13.1
+  },
+  "Pensamento analítico": {
+   "Estágio/Trainee": 14.3,
+   "Júnior": 14.5,
+   "Pleno": 18.5,
+   "Sênior": 13.9,
+   "Especialista/Liderança": 15.6
+  },
+  "Autonomia": {
+   "Estágio/Trainee": 2.0,
+   "Júnior": 5.1,
+   "Pleno": 11.7,
+   "Sênior": 13.4,
+   "Especialista/Liderança": 10.4
+  },
+  "Organização": {
+   "Estágio/Trainee": 8.9,
+   "Júnior": 11.1,
+   "Pleno": 8.9,
+   "Sênior": 4.2,
+   "Especialista/Liderança": 6.5
+  },
+  "Aprendizado contínuo": {
+   "Estágio/Trainee": 27.5,
+   "Júnior": 9.5,
+   "Pleno": 7.3,
+   "Sênior": 4.0,
+   "Especialista/Liderança": 6.0
+  },
+  "Liderança": {
+   "Estágio/Trainee": 0.6,
+   "Júnior": 1.3,
+   "Pleno": 2.6,
+   "Sênior": 10.4,
+   "Especialista/Liderança": 34.8
+  },
+  "Foco no cliente": {
+   "Estágio/Trainee": 1.4,
+   "Júnior": 3.6,
+   "Pleno": 1.8,
+   "Sênior": 1.8,
+   "Especialista/Liderança": 4.0
+  },
+  "Adaptabilidade": {
+   "Estágio/Trainee": 2.2,
+   "Júnior": 2.2,
+   "Pleno": 2.5,
+   "Sênior": 2.7,
+   "Especialista/Liderança": 3.3
+  }
+ },
+ "top12_tecnicas": [
+  "Redes (TCP/IP)",
+  "SQL",
+  "API REST",
+  "Python",
+  "Scrum/Ágil",
+  "IA / LLM",
+  "Segurança (cyber)",
+  "Git",
+  "CI/CD",
+  "Azure",
+  "Linux",
+  "AWS"
+ ],
+ "familias": [
+  {
+   "família": "Desenvolvimento de software",
+   "% do total": 22.2,
+   "vagas": 2456,
+   "% entrada (com nível)": 20.5,
+   "% sem nível": 33.7,
+   "% remoto": 24.4,
+   "% presencial": 29.9,
+   "% menciona graduação": 37.6,
+   "% cita inglês": 27.2,
+   "% pede experiência": 77.2,
+   "% PJ (contratação informada)": 26.7,
+   "média de técnicas": 7.08,
+   "técnicas mais citadas": "API REST (57.6%); Git (39.1%); CI/CD (32.3%)"
+  },
+  {
+   "família": "Suporte técnico",
+   "% do total": 21.6,
+   "vagas": 2394,
+   "% entrada (com nível)": 66.9,
+   "% sem nível": 55.3,
+   "% remoto": 3.7,
+   "% presencial": 57.4,
+   "% menciona graduação": 43.1,
+   "% cita inglês": 8.6,
+   "% pede experiência": 61.3,
+   "% PJ (contratação informada)": 8.2,
+   "média de técnicas": 1.47,
+   "técnicas mais citadas": "Redes (TCP/IP) (53.9%); Segurança (cyber) (15.2%); Linux (14.4%)"
+  },
+  {
+   "família": "Dados e IA",
+   "% do total": 15.7,
+   "vagas": 1741,
+   "% entrada (com nível)": 24.2,
+   "% sem nível": 36.3,
+   "% remoto": 15.0,
+   "% presencial": 35.6,
+   "% menciona graduação": 55.0,
+   "% cita inglês": 18.3,
+   "% pede experiência": 72.0,
+   "% PJ (contratação informada)": 15.9,
+   "média de técnicas": 4.91,
+   "técnicas mais citadas": "SQL (57.2%); Python (46.5%); Power BI (41.7%)"
+  },
+  {
+   "família": "Infraestrutura, redes e nuvem",
+   "% do total": 10.0,
+   "vagas": 1113,
+   "% entrada (com nível)": 26.2,
+   "% sem nível": 36.8,
+   "% remoto": 11.4,
+   "% presencial": 46.6,
+   "% menciona graduação": 50.6,
+   "% cita inglês": 18.5,
+   "% pede experiência": 70.5,
+   "% PJ (contratação informada)": 14.9,
+   "média de técnicas": 3.5,
+   "técnicas mais citadas": "Redes (TCP/IP) (71.0%); Linux (30.1%); Segurança (cyber) (22.8%)"
+  },
+  {
+   "família": "Sistemas corporativos e ERP",
+   "% do total": 9.2,
+   "vagas": 1019,
+   "% entrada (com nível)": 20.8,
+   "% sem nível": 37.3,
+   "% remoto": 11.0,
+   "% presencial": 43.6,
+   "% menciona graduação": 57.9,
+   "% cita inglês": 16.8,
+   "% pede experiência": 77.6,
+   "% PJ (contratação informada)": 20.3,
+   "média de técnicas": 2.54,
+   "técnicas mais citadas": "SQL (31.4%); SAP (24.7%); API REST (24.5%)"
+  },
+  {
+   "família": "TI geral (título genérico)",
+   "% do total": 8.9,
+   "vagas": 991,
+   "% entrada (com nível)": 64.6,
+   "% sem nível": 46.7,
+   "% remoto": 7.0,
+   "% presencial": 47.9,
+   "% menciona graduação": 55.4,
+   "% cita inglês": 11.2,
+   "% pede experiência": 49.7,
+   "% PJ (contratação informada)": 5.8,
+   "média de técnicas": 2.61,
+   "técnicas mais citadas": "Redes (TCP/IP) (44.1%); Segurança (cyber) (25.2%); SQL (15.2%)"
+  },
+  {
+   "família": "Produto, projetos e gestão",
+   "% do total": 5.7,
+   "vagas": 637,
+   "% entrada (com nível)": 7.9,
+   "% sem nível": 24.5,
+   "% remoto": 13.2,
+   "% presencial": 37.4,
+   "% menciona graduação": 58.9,
+   "% cita inglês": 21.7,
+   "% pede experiência": 79.9,
+   "% PJ (contratação informada)": 21.2,
+   "média de técnicas": 2.86,
+   "técnicas mais citadas": "Scrum/Ágil (40.0%); IA / LLM (22.3%); API REST (20.9%)"
+  },
+  {
+   "família": "Segurança da informação",
+   "% do total": 3.2,
+   "vagas": 359,
+   "% entrada (com nível)": 17.3,
+   "% sem nível": 30.9,
+   "% remoto": 22.3,
+   "% presencial": 32.9,
+   "% menciona graduação": 63.2,
+   "% cita inglês": 39.0,
+   "% pede experiência": 79.9,
+   "% PJ (contratação informada)": 14.4,
+   "média de técnicas": 3.86,
+   "técnicas mais citadas": "Segurança (cyber) (92.2%); Redes (TCP/IP) (62.1%); Linux (26.7%)"
+  },
+  {
+   "família": "Qualidade e testes",
+   "% do total": 2.1,
+   "vagas": 236,
+   "% entrada (com nível)": 33.1,
+   "% sem nível": 38.6,
+   "% remoto": 19.5,
+   "% presencial": 25.8,
+   "% menciona graduação": 41.9,
+   "% cita inglês": 32.2,
+   "% pede experiência": 75.4,
+   "% PJ (contratação informada)": 19.0,
+   "média de técnicas": 4.27,
+   "técnicas mais citadas": "Testes automatizados (61.9%); API REST (45.8%); Scrum/Ágil (44.5%)"
+  },
+  {
+   "família": "UX/UI e design",
+   "% do total": 1.2,
+   "vagas": 136,
+   "% entrada (com nível)": 30.9,
+   "% sem nível": 28.7,
+   "% remoto": 24.3,
+   "% presencial": 30.9,
+   "% menciona graduação": 38.2,
+   "% cita inglês": 24.3,
+   "% pede experiência": 76.5,
+   "% PJ (contratação informada)": 14.9,
+   "média de técnicas": 2.19,
+   "técnicas mais citadas": "UX/UI (92.6%); IA / LLM (30.9%); Scrum/Ágil (25.7%)"
+  }
+ ],
+ "familias_bloco": {
+  "Suporte técnico": {
+   "n": 2394,
+   "graduacao": 43.1,
+   "concluido": 11.5,
+   "cursando": 29.7,
+   "ingles": 8.6,
+   "experiencia": 61.3,
+   "tecnicas": 1.5,
+   "comportamentais": 1.6,
+   "entrada_com_nivel": 66.9,
+   "remoto_informado": 5.6,
+   "presencial_informado": 86.3,
+   "pj_informado": 8.2
+  },
+  "Sistemas corporativos e ERP": {
+   "n": 1019,
+   "graduacao": 57.9,
+   "concluido": 38.4,
+   "cursando": 15.9,
+   "ingles": 16.8,
+   "experiencia": 77.6,
+   "tecnicas": 2.5,
+   "comportamentais": 1.5,
+   "entrada_com_nivel": 20.8,
+   "remoto_informado": 15.1,
+   "presencial_informado": 59.9,
+   "pj_informado": 20.3
+  },
+  "Dados e IA": {
+   "n": 1741,
+   "graduacao": 55.0,
+   "concluido": 35.6,
+   "cursando": 15.1,
+   "ingles": 18.3,
+   "experiencia": 72.0,
+   "tecnicas": 4.9,
+   "comportamentais": 1.3,
+   "entrada_com_nivel": 24.2,
+   "remoto_informado": 19.4,
+   "presencial_informado": 46.1,
+   "pj_informado": 15.9
+  },
+  "Desenvolvimento de software": {
+   "n": 2456,
+   "graduacao": 37.6,
+   "concluido": 20.8,
+   "cursando": 10.6,
+   "ingles": 27.2,
+   "experiencia": 77.2,
+   "tecnicas": 7.1,
+   "comportamentais": 1.2,
+   "entrada_com_nivel": 20.5,
+   "remoto_informado": 34.9,
+   "presencial_informado": 42.7,
+   "pj_informado": 26.7
+  },
+  "TI geral (título genérico)": {
+   "n": 991,
+   "graduacao": 55.4,
+   "concluido": 16.2,
+   "cursando": 36.1,
+   "ingles": 11.2,
+   "experiencia": 49.7,
+   "tecnicas": 2.6,
+   "comportamentais": 1.5,
+   "entrada_com_nivel": 64.6,
+   "remoto_informado": 10.3,
+   "presencial_informado": 71.0,
+   "pj_informado": 5.8
+  },
+  "Infraestrutura, redes e nuvem": {
+   "n": 1113,
+   "graduacao": 50.6,
+   "concluido": 26.6,
+   "cursando": 18.6,
+   "ingles": 18.5,
+   "experiencia": 70.5,
+   "tecnicas": 3.5,
+   "comportamentais": 1.5,
+   "entrada_com_nivel": 26.2,
+   "remoto_informado": 15.2,
+   "presencial_informado": 62.2,
+   "pj_informado": 14.9
+  },
+  "Produto, projetos e gestão": {
+   "n": 637,
+   "graduacao": 58.9,
+   "concluido": 46.5,
+   "cursando": 6.1,
+   "ingles": 21.7,
+   "experiencia": 79.9,
+   "tecnicas": 2.9,
+   "comportamentais": 1.6,
+   "entrada_com_nivel": 7.9,
+   "remoto_informado": 16.7,
+   "presencial_informado": 47.4,
+   "pj_informado": 21.2
+  },
+  "Qualidade e testes": {
+   "n": 236,
+   "graduacao": 41.9,
+   "concluido": 19.9,
+   "cursando": 14.8,
+   "ingles": 32.2,
+   "experiencia": 75.4,
+   "tecnicas": 4.3,
+   "comportamentais": 1.1,
+   "entrada_com_nivel": 33.1,
+   "remoto_informado": 27.5,
+   "presencial_informado": 36.5,
+   "pj_informado": 19.0
+  },
+  "Segurança da informação": {
+   "n": 359,
+   "graduacao": 63.2,
+   "concluido": 46.0,
+   "cursando": 12.5,
+   "ingles": 39.0,
+   "experiencia": 79.9,
+   "tecnicas": 3.9,
+   "comportamentais": 1.4,
+   "entrada_com_nivel": 17.3,
+   "remoto_informado": 27.2,
+   "presencial_informado": 40.1,
+   "pj_informado": 14.4
+  },
+  "UX/UI e design": {
+   "n": 136,
+   "graduacao": 38.2,
+   "concluido": 19.1,
+   "cursando": 11.8,
+   "ingles": 24.3,
+   "experiencia": 76.5,
+   "tecnicas": 2.2,
+   "comportamentais": 1.6,
+   "entrada_com_nivel": 30.9,
+   "remoto_informado": 30.8,
+   "presencial_informado": 39.3,
+   "pj_informado": 14.9
+  }
+ },
+ "pares_frequentes": [
+  {
+   "competência A": "API REST",
+   "competência B": "SQL",
+   "vagas com as duas": 1123,
+   "% das vagas com A que citam B": 43.6,
+   "lift": 1.85
+  },
+  {
+   "competência A": "Git",
+   "competência B": "API REST",
+   "vagas com as duas": 1058,
+   "% das vagas com A que citam B": 69.5,
+   "lift": 2.99
+  },
+  {
+   "competência A": "Segurança (cyber)",
+   "competência B": "Redes (TCP/IP)",
+   "vagas com as duas": 1042,
+   "% das vagas com A que citam B": 65.1,
+   "lift": 2.35
+  },
+  {
+   "competência A": "Python",
+   "competência B": "SQL",
+   "vagas com as duas": 993,
+   "% das vagas com A que citam B": 56.3,
+   "lift": 2.38
+  },
+  {
+   "competência A": "CI/CD",
+   "competência B": "API REST",
+   "vagas com as duas": 897,
+   "% das vagas com A que citam B": 61.5,
+   "lift": 2.65
+  },
+  {
+   "competência A": "Linux",
+   "competência B": "Redes (TCP/IP)",
+   "vagas com as duas": 833,
+   "% das vagas com A que citam B": 69.1,
+   "lift": 2.49
+  },
+  {
+   "competência A": "IA / LLM",
+   "competência B": "API REST",
+   "vagas com as duas": 794,
+   "% das vagas com A que citam B": 48.7,
+   "lift": 2.1
+  }
+ ],
+ "pares_lift": [
+  {
+   "competência A": ".NET",
+   "competência B": "C#",
+   "vagas com as duas": 261,
+   "% das vagas com A que citam B": 61.6,
+   "lift": 16.05
+  },
+  {
+   "competência A": "Spring",
+   "competência B": "Java",
+   "vagas com as duas": 321,
+   "% das vagas com A que citam B": 96.4,
+   "lift": 12.39
+  },
+  {
+   "competência A": "Terraform",
+   "competência B": "Kubernetes",
+   "vagas com as duas": 179,
+   "% das vagas com A que citam B": 60.9,
+   "lift": 12.31
+  },
+  {
+   "competência A": "MongoDB",
+   "competência B": "PostgreSQL",
+   "vagas com as duas": 163,
+   "% das vagas com A que citam B": 60.6,
+   "lift": 10.9
+  },
+  {
+   "competência A": "Kubernetes",
+   "competência B": "Docker",
+   "vagas com as duas": 372,
+   "% das vagas com A que citam B": 67.9,
+   "lift": 10.38
+  }
+ ],
+ "regional": [
+  {
+   "recorte": "Brasil (todas)",
+   "vagas": 11082,
+   "% entrada (com nível)": 32.1,
+   "% sem nível": 40.0,
+   "% remoto": 13.5,
+   "% presencial": 41.7,
+   "% menciona graduação": 48.4,
+   "% cita inglês": 18.7,
+   "% pede experiência": 70.1,
+   "% PJ (contratação informada)": 16.3,
+   "média de técnicas": 3.88,
+   "técnicas mais citadas": "Redes (TCP/IP) (27.8%); SQL (23.6%); API REST (23.2%)"
+  },
+  {
+   "recorte": "Sudeste",
+   "vagas": 6765,
+   "% entrada (com nível)": 32.4,
+   "% sem nível": 38.2,
+   "% remoto": 5.4,
+   "% presencial": 36.3,
+   "% menciona graduação": 48.4,
+   "% cita inglês": 22.8,
+   "% pede experiência": 72.8,
+   "% PJ (contratação informada)": 18.2,
+   "média de técnicas": 3.87,
+   "técnicas mais citadas": "Redes (TCP/IP) (28.2%); SQL (25.3%); API REST (22.8%)"
+  },
+  {
+   "recorte": "Sul",
+   "vagas": 1451,
+   "% entrada (com nível)": 38.4,
+   "% sem nível": 44.7,
+   "% remoto": 7.6,
+   "% presencial": 56.9,
+   "% menciona graduação": 53.2,
+   "% cita inglês": 12.3,
+   "% pede experiência": 70.6,
+   "% PJ (contratação informada)": 14.8,
+   "média de técnicas": 3.5,
+   "técnicas mais citadas": "Redes (TCP/IP) (33.3%); API REST (22.6%); SQL (21.6%)"
+  },
+  {
+   "recorte": "Nordeste",
+   "vagas": 717,
+   "% entrada (com nível)": 51.1,
+   "% sem nível": 43.0,
+   "% remoto": 6.1,
+   "% presencial": 64.7,
+   "% menciona graduação": 57.7,
+   "% cita inglês": 8.4,
+   "% pede experiência": 60.3,
+   "% PJ (contratação informada)": 13.6,
+   "média de técnicas": 3.35,
+   "técnicas mais citadas": "Redes (TCP/IP) (38.1%); SQL (20.5%); API REST (18.5%)"
+  },
+  {
+   "recorte": "Centro-Oeste",
+   "vagas": 604,
+   "% entrada (com nível)": 31.6,
+   "% sem nível": 46.5,
+   "% remoto": 5.1,
+   "% presencial": 60.8,
+   "% menciona graduação": 62.4,
+   "% cita inglês": 9.6,
+   "% pede experiência": 68.7,
+   "% PJ (contratação informada)": 15.3,
+   "média de técnicas": 3.45,
+   "técnicas mais citadas": "Redes (TCP/IP) (36.4%); Segurança (cyber) (18.5%); API REST (18.4%)"
+  },
+  {
+   "recorte": "Norte",
+   "vagas": 186,
+   "% entrada (com nível)": 57.0,
+   "% sem nível": 57.5,
+   "% remoto": 7.5,
+   "% presencial": 69.4,
+   "% menciona graduação": 62.4,
+   "% cita inglês": 18.8,
+   "% pede experiência": 65.6,
+   "% PJ (contratação informada)": 4.9,
+   "média de técnicas": 2.93,
+   "técnicas mais citadas": "Redes (TCP/IP) (39.2%); Segurança (cyber) (16.7%); Linux (16.1%)"
+  },
+  {
+   "recorte": "Alagoas",
+   "vagas": 31,
+   "% entrada (com nível)": 45.5,
+   "% sem nível": 29.0,
+   "% remoto": 0.0,
+   "% presencial": 54.8,
+   "% menciona graduação": 61.3,
+   "% cita inglês": 6.5,
+   "% pede experiência": 77.4,
+   "% PJ (contratação informada)": 4.0,
+   "média de técnicas": 3.74,
+   "técnicas mais citadas": "Redes (TCP/IP) (35.5%); Git (22.6%); API REST (19.4%)"
+  },
+  {
+   "recorte": "Remotas (todo o país)",
+   "vagas": 1501,
+   "% entrada (com nível)": 11.8,
+   "% sem nível": 28.6,
+   "% remoto": 100.0,
+   "% presencial": 0.0,
+   "% menciona graduação": 40.1,
+   "% cita inglês": 17.3,
+   "% pede experiência": 76.2,
+   "% PJ (contratação informada)": 25.7,
+   "média de técnicas": 6.02,
+   "técnicas mais citadas": "API REST (40.1%); SQL (28.4%); Git (28.3%)"
+  }
+ ],
+ "regional_bloco": {
+  "Sudeste": {
+   "n": 6765,
+   "graduacao": 48.4,
+   "concluido": 25.3,
+   "cursando": 18.4,
+   "ingles": 22.8,
+   "experiencia": 72.8,
+   "tecnicas": 3.9,
+   "comportamentais": 1.4,
+   "entrada_com_nivel": 32.4,
+   "remoto_informado": 8.5,
+   "presencial_informado": 57.3,
+   "pj_informado": 18.2
+  },
+  "Sul": {
+   "n": 1451,
+   "graduacao": 53.2,
+   "concluido": 23.1,
+   "cursando": 25.2,
+   "ingles": 12.3,
+   "experiencia": 70.6,
+   "tecnicas": 3.5,
+   "comportamentais": 1.6,
+   "entrada_com_nivel": 38.4,
+   "remoto_informado": 9.6,
+   "presencial_informado": 71.2,
+   "pj_informado": 14.8
+  },
+  "Nordeste": {
+   "n": 717,
+   "graduacao": 57.7,
+   "concluido": 22.7,
+   "cursando": 27.9,
+   "ingles": 8.4,
+   "experiencia": 60.3,
+   "tecnicas": 3.4,
+   "comportamentais": 1.4,
+   "entrada_com_nivel": 51.1,
+   "remoto_informado": 7.6,
+   "presencial_informado": 80.4,
+   "pj_informado": 13.6
+  },
+  "Centro-Oeste": {
+   "n": 604,
+   "graduacao": 62.4,
+   "concluido": 33.8,
+   "cursando": 23.5,
+   "ingles": 9.6,
+   "experiencia": 68.7,
+   "tecnicas": 3.5,
+   "comportamentais": 1.4,
+   "entrada_com_nivel": 31.6,
+   "remoto_informado": 6.9,
+   "presencial_informado": 82.1,
+   "pj_informado": 15.3
+  },
+  "Norte": {
+   "n": 186,
+   "graduacao": 62.4,
+   "concluido": 29.0,
+   "cursando": 31.7,
+   "ingles": 18.8,
+   "experiencia": 65.6,
+   "tecnicas": 2.9,
+   "comportamentais": 1.6,
+   "entrada_com_nivel": 57.0,
+   "remoto_informado": 8.4,
+   "presencial_informado": 77.7,
+   "pj_informado": 4.9
+  },
+  "Remotas": {
+   "n": 1501,
+   "graduacao": 40.1,
+   "concluido": 25.0,
+   "cursando": 8.1,
+   "ingles": 17.3,
+   "experiencia": 76.2,
+   "tecnicas": 6.0,
+   "comportamentais": 1.4,
+   "entrada_com_nivel": 11.8,
+   "remoto_informado": 100.0,
+   "presencial_informado": 0.0,
+   "pj_informado": 25.7
+  }
+ },
+ "ufs_nordeste": [
+  {
+   "UF": "CE",
+   "vagas": 208,
+   "% do Nordeste": 29.0
+  },
+  {
+   "UF": "BA",
+   "vagas": 167,
+   "% do Nordeste": 23.3
+  },
+  {
+   "UF": "PE",
+   "vagas": 133,
+   "% do Nordeste": 18.5
+  },
+  {
+   "UF": "MA",
+   "vagas": 56,
+   "% do Nordeste": 7.8
+  },
+  {
+   "UF": "RN",
+   "vagas": 41,
+   "% do Nordeste": 5.7
+  },
+  {
+   "UF": "AL",
+   "vagas": 31,
+   "% do Nordeste": 4.3
+  },
+  {
+   "UF": "PI",
+   "vagas": 31,
+   "% do Nordeste": 4.3
+  },
+  {
+   "UF": "PB",
+   "vagas": 27,
+   "% do Nordeste": 3.8
+  },
+  {
+   "UF": "SE",
+   "vagas": 23,
+   "% do Nordeste": 3.2
+  }
+ ],
+ "alagoas": {
+  "n": 31,
+  "pct": 0.28,
+  "modelo": {
+   "Presencial": 17,
+   "Híbrido": 9,
+   "Não informado": 5
+  },
+  "familias": {
+   "Suporte técnico": 9,
+   "Desenvolvimento de software": 8,
+   "TI geral (título genérico)": 5,
+   "Produto, projetos e gestão": 4,
+   "Sistemas corporativos e ERP": 2,
+   "Dados e IA": 2,
+   "Infraestrutura, redes e nuvem": 1
+  },
+  "cidades": {
+   "Maceió": 23,
+   "Alagoas": 5,
+   "Teotônio Vilela": 1,
+   "Arapiraca": 1,
+   "Rio Largo": 1
+  },
+  "niveis": {
+   "Não informado": 9,
+   "Especialista/Liderança": 8,
+   "Júnior": 8,
+   "Pleno": 3,
+   "Estágio": 2,
+   "Sênior": 1
+  },
+  "remotas_por_vaga_al": 48
+ },
+ "familias_por_regiao": {
+  "Sudeste": {
+   "Dados e IA": 16.9,
+   "Desenvolvimento de software": 20.4,
+   "Infraestrutura, redes e nuvem": 10.1,
+   "Produto, projetos e gestão": 6.1,
+   "Qualidade e testes": 2.0,
+   "Segurança da informação": 3.5,
+   "Sistemas corporativos e ERP": 9.6,
+   "Suporte técnico": 21.3,
+   "TI geral (título genérico)": 9.0,
+   "UX/UI e design": 1.2
+  },
+  "Sul": {
+   "Dados e IA": 11.4,
+   "Desenvolvimento de software": 20.7,
+   "Infraestrutura, redes e nuvem": 10.2,
+   "Produto, projetos e gestão": 5.2,
+   "Qualidade e testes": 2.0,
+   "Segurança da informação": 2.5,
+   "Sistemas corporativos e ERP": 9.5,
+   "Suporte técnico": 29.0,
+   "TI geral (título genérico)": 8.1,
+   "UX/UI e design": 1.4
+  },
+  "Nordeste": {
+   "Dados e IA": 13.1,
+   "Desenvolvimento de software": 17.3,
+   "Infraestrutura, redes e nuvem": 11.2,
+   "Produto, projetos e gestão": 4.9,
+   "Qualidade e testes": 1.1,
+   "Segurança da informação": 1.0,
+   "Sistemas corporativos e ERP": 8.1,
+   "Suporte técnico": 30.1,
+   "TI geral (título genérico)": 12.4,
+   "UX/UI e design": 0.8
+  },
+  "Centro-Oeste": {
+   "Dados e IA": 12.4,
+   "Desenvolvimento de software": 14.9,
+   "Infraestrutura, redes e nuvem": 14.2,
+   "Produto, projetos e gestão": 5.0,
+   "Qualidade e testes": 1.5,
+   "Segurança da informação": 2.2,
+   "Sistemas corporativos e ERP": 8.6,
+   "Suporte técnico": 28.0,
+   "TI geral (título genérico)": 12.4,
+   "UX/UI e design": 0.8
+  },
+  "Norte": {
+   "Dados e IA": 8.6,
+   "Desenvolvimento de software": 21.5,
+   "Infraestrutura, redes e nuvem": 8.1,
+   "Produto, projetos e gestão": 4.3,
+   "Qualidade e testes": 2.2,
+   "Segurança da informação": 2.7,
+   "Sistemas corporativos e ERP": 3.8,
+   "Suporte técnico": 37.6,
+   "TI geral (título genérico)": 11.3,
+   "UX/UI e design": 0.0
+  },
+  "Remoto / sem UF": {
+   "Dados e IA": 18.5,
+   "Desenvolvimento de software": 38.2,
+   "Infraestrutura, redes e nuvem": 7.4,
+   "Produto, projetos e gestão": 5.7,
+   "Qualidade e testes": 3.6,
+   "Segurança da informação": 4.6,
+   "Sistemas corporativos e ERP": 8.4,
+   "Suporte técnico": 5.7,
+   "TI geral (título genérico)": 6.1,
+   "UX/UI e design": 1.7
+  }
+ },
+ "so_gupy_regiao": {
+  "Nordeste": {
+   "n": 240,
+   "graduacao": 61.7,
+   "concluido": 25.4,
+   "cursando": 36.2,
+   "ingles": 12.5,
+   "experiencia": 64.2,
+   "tecnicas": 3.5,
+   "comportamentais": 1.0,
+   "entrada_com_nivel": 36.6,
+   "remoto_informado": 3.9,
+   "presencial_informado": 78.1,
+   "pj_informado": 4.6
+  },
+  "Sudeste": {
+   "n": 2039,
+   "graduacao": 58.4,
+   "concluido": 41.1,
+   "cursando": 17.3,
+   "ingles": 20.7,
+   "experiencia": 75.9,
+   "tecnicas": 4.7,
+   "comportamentais": 1.3,
+   "entrada_com_nivel": 22.5,
+   "remoto_informado": 2.8,
+   "presencial_informado": 47.6,
+   "pj_informado": 6.7
+  }
+ },
+ "consistencia": [
+  {
+   "plataformas": "Catho x Gupy",
+   "correlação de Spearman (82 competências)": 0.91,
+   "competências em comum no top 10": 7
+  },
+  {
+   "plataformas": "Catho x InfoJobs",
+   "correlação de Spearman (82 competências)": 0.94,
+   "competências em comum no top 10": 8
+  },
+  {
+   "plataformas": "Catho x Sólides",
+   "correlação de Spearman (82 competências)": 0.93,
+   "competências em comum no top 10": 8
+  },
+  {
+   "plataformas": "Gupy x InfoJobs",
+   "correlação de Spearman (82 competências)": 0.89,
+   "competências em comum no top 10": 7
+  },
+  {
+   "plataformas": "Gupy x Sólides",
+   "correlação de Spearman (82 competências)": 0.9,
+   "competências em comum no top 10": 6
+  },
+  {
+   "plataformas": "InfoJobs x Sólides",
+   "correlação de Spearman (82 competências)": 0.94,
+   "competências em comum no top 10": 9
+  }
+ ],
+ "consistencia_resumo": {
+  "spearman_min": 0.89,
+  "spearman_max": 0.94,
+  "top10_min": 6,
+  "top10_max": 9
+ },
+ "top10_em_todas": [
+  "Comunicação",
+  "Redes (TCP/IP)",
+  "Resolução de problemas",
+  "SQL",
+  "API REST",
+  "Trabalho em equipe"
+ ],
+ "validacao": {
+  "R1": {
+   "tamanho": 5874,
+   "lidas": 300,
+   "ti": 9,
+   "limitrofes": 10,
+   "estimativa": 176
+  },
+  "R2": {
+   "tamanho": 1615,
+   "lidas": 250,
+   "ti": 19,
+   "limitrofes": 36,
+   "estimativa": 123
+  },
+  "R3": {
+   "tamanho": 80430,
+   "lidas": 400,
+   "ti": 2,
+   "limitrofes": 1,
+   "estimativa": 402
+  },
+  "R4": {
+   "tamanho": 396525,
+   "lidas": 800,
+   "ti": 1,
+   "limitrofes": 2,
+   "estimativa": 496
+  },
+  "aceitas": {
+   "lidas": 300,
+   "ti": 264,
+   "limitrofes": 28,
+   "nao_ti": 8,
+   "precisao": 88.0,
+   "ic": "83.8–91.2",
+   "precisao_com_limitrofes": 97.3,
+   "ic_com_limitrofes": "94.8–98.6"
+  },
+  "revocacao_filtro": {
+   "perdidas": 1197,
+   "perdidas_min": 370,
+   "perdidas_max": 4761,
+   "revocacao": 89.5,
+   "revocacao_min": 68.1,
+   "revocacao_max": 96.5,
+   "perdidas_com_limitrofes": 2818,
+   "aceitas_total": 11571
+  },
+  "trechos": {
+   "lidos": 642,
+   "corretos": 604,
+   "precisao": 94.1,
+   "ic": "92.0–95.7",
+   "competencias": 81,
+   "abaixo_de_80": {
+    "Machine Learning": {
+     "trechos": 38,
+     "corretos": 29,
+     "precisao": 76,
+     "ic": "61–87"
+    },
+    "Oracle": {
+     "trechos": 38,
+     "corretos": 30,
+     "precisao": 79,
+     "ic": "64–89"
+    },
+    "UX/UI": {
+     "trechos": 38,
+     "corretos": 27,
+     "precisao": 71,
+     "ic": "55–83"
+    }
+   },
+   "hard": {
+    "lidos": 554,
+    "corretos": 527,
+    "precisao": 95.1,
+    "ic": "93.0–96.6"
+   },
+   "soft": {
+    "lidos": 88,
+    "corretos": 77,
+    "precisao": 87.5,
+    "ic": "79.0–92.9"
+   }
+  },
+  "completa": {
+   "vagas": 100,
+   "tecnicas": {
+    "concordancias": 317,
+    "so_leitura": 37,
+    "so_regra": 15,
+    "revocacao": 89.5,
+    "ic_revocacao": "85.9–92.3",
+    "precisao": 95.5
+   },
+   "comportamentais": {
+    "concordancias": 111,
+    "so_leitura": 68,
+    "so_regra": 10,
+    "revocacao": 62.0,
+    "ic_revocacao": "54.7–68.8",
+    "precisao": 91.7
+   }
+  },
+  "experiencia": {
+   "taxa_mencao_junior": 60.4,
+   "marcadas": 100,
+   "contagem": {
+    "EXIGE": 74,
+    "DESEJAVEL": 16,
+    "OUTRO": 8,
+    "OFERECE": 2
+   },
+   "exige": 74,
+   "pct_exige": 74.0,
+   "ic_exige": "64.6–81.6",
+   "sem_marca": 60,
+   "sem_marca_exige": 2,
+   "pct_sem_marca_exige": 3.3,
+   "ic_sem_marca": "0.9–11.4",
+   "estimativa_junior_exige": 46.0
+  },
+  "requisitos": {
+   "Diploma concluído": {
+    "lidos": 50,
+    "corretos": 45,
+    "precisao": 90.0,
+    "ic": "78.6–95.7"
+   },
+   "Graduação em andamento": {
+    "lidos": 50,
+    "corretos": 49,
+    "precisao": 98.0,
+    "ic": "89.5–99.6"
+   },
+   "Inglês": {
+    "lidos": 50,
+    "corretos": 48,
+    "precisao": 96.0,
+    "ic": "86.5–98.9"
+   }
+  }
+ },
+ "estabilidade": {
+  "setembro": {
+   "vagas": 8374,
+   "por_fonte": {
+    "Gupy": 3870,
+    "Sólides": 2662,
+    "InfoJobs": 1842
+   },
+   "graduacao": 51.5,
+   "concluido": 27.5,
+   "cursando": 17.6,
+   "ingles": 14.6,
+   "entrada": 19.6,
+   "entrada_experiencia": 46.6,
+   "pj": 14.0,
+   "media_tecnicas": 4.1,
+   "remoto_informado": 18.5
+  },
+  "outubro_3": {
+   "vagas": 7988,
+   "por_fonte": {
+    "Gupy": 3747,
+    "Sólides": 2543,
+    "InfoJobs": 1698
+   },
+   "graduacao": 52.7,
+   "concluido": 28.2,
+   "cursando": 18.4,
+   "ingles": 15.2,
+   "entrada": 19.4,
+   "entrada_experiencia": 47.1,
+   "pj": 14.0,
+   "media_tecnicas": 4.2,
+   "remoto_informado": 18.8
+  },
+  "outubro_4": {
+   "vagas": 11082,
+   "por_fonte": {
+    "Gupy": 3747,
+    "Catho": 3094,
+    "Sólides": 2543,
+    "InfoJobs": 1698
+   },
+   "graduacao": 48.4,
+   "concluido": 25.1,
+   "cursando": 18.9,
+   "ingles": 18.6,
+   "entrada": 19.3,
+   "entrada_experiencia": 48.4,
+   "pj": 16.3,
+   "media_tecnicas": 3.9,
+   "remoto_informado": 18.8
+  },
+  "so_catho": {
+   "vagas": 3579,
+   "por_fonte": {
+    "Catho": 3579
+   },
+   "graduacao": 38.5,
+   "concluido": 18.1,
+   "cursando": 20.3,
+   "ingles": 25.1,
+   "entrada": 18.3,
+   "entrada_experiencia": 52.1,
+   "pj": 21.3,
+   "media_tecnicas": 3.1,
+   "remoto_informado": NaN
+  },
+  "variacao_vagas_pct": -4.6,
+  "novas_em_outubro": 3395,
+  "pct_novas": 42.5,
+  "set_x_out3": {
+   "spearman": 0.997,
+   "primeiras_na_mesma_posicao": 8,
+   "top10_em_comum": 9,
+   "maior_diferenca_pp": 1.1,
+   "competencia_maior_diferenca": "IA / LLM"
+  },
+  "set_x_out3_so_novas": {
+   "spearman": 0.984,
+   "primeiras_na_mesma_posicao": 2,
+   "top10_em_comum": 8,
+   "maior_diferenca_pp": 4.4,
+   "competencia_maior_diferenca": "IA / LLM"
+  },
+  "out3_x_out4": {
+   "spearman": 0.996,
+   "primeiras_na_mesma_posicao": 2,
+   "top10_em_comum": 10,
+   "maior_diferenca_pp": 1.8,
+   "competencia_maior_diferenca": "IA / LLM"
+  },
+  "out3_x_catho": {
+   "spearman": 0.956,
+   "primeiras_na_mesma_posicao": 0,
+   "top10_em_comum": 8,
+   "maior_diferenca_pp": 6.6,
+   "competencia_maior_diferenca": "API REST"
+  },
+  "top10": [
+   {
+    "competencia": "Comunicação",
+    "setembro": 30.2,
+    "outubro_3": 30.3,
+    "outubro_4": 30.5
+   },
+   {
+    "competencia": "Redes (TCP/IP)",
+    "setembro": 26.4,
+    "outubro_3": 26.6,
+    "outubro_4": 27.8
+   },
+   {
+    "competencia": "API REST",
+    "setembro": 24.6,
+    "outubro_3": 24.9,
+    "outubro_4": 23.2
+   },
+   {
+    "competencia": "SQL",
+    "setembro": 24.0,
+    "outubro_3": 24.4,
+    "outubro_4": 23.6
+   },
+   {
+    "competencia": "Resolução de problemas",
+    "setembro": 23.5,
+    "outubro_3": 24.2,
+    "outubro_4": 25.0
+   },
+   {
+    "competencia": "Trabalho em equipe",
+    "setembro": 20.7,
+    "outubro_3": 20.4,
+    "outubro_4": 19.2
+   },
+   {
+    "competencia": "Proatividade",
+    "setembro": 17.7,
+    "outubro_3": 18.2,
+    "outubro_4": 18.8
+   },
+   {
+    "competencia": "Python",
+    "setembro": 16.3,
+    "outubro_3": 16.9,
+    "outubro_4": 15.9
+   },
+   {
+    "competencia": "Scrum/Ágil",
+    "setembro": 16.1,
+    "outubro_3": 16.2,
+    "outubro_4": 14.8
+   },
+   {
+    "competencia": "Git",
+    "setembro": 15.9,
+    "outubro_3": 15.4,
+    "outubro_4": 13.7
+   }
+  ]
+ }
+}

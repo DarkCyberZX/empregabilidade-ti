@@ -1,11 +1,12 @@
 """
-Coleta das fontes sem API JSON: Vagas.com, InfoJobs e ProgramaThor.
+Coleta das fontes sem API JSON: Vagas.com, InfoJobs, ProgramaThor e Catho.
 
 Os coletores percorrem as páginas públicas de listagem permitidas pelo robots.txt, aplicam o filtro de TI ao título
 e abrem a página das vagas de TI para ler a descrição completa (bloco JobPosting em JSON-LD).
 
 Uso:   python coleta_outras_fontes.py [vagascom] [infojobs] [programathor]   (padrão: todas)
        python coleta_outras_fontes.py vagascom-detalhes                    (completa as descrições que faltaram)
+       python coleta_outras_fontes.py catho                                (fora do padrão: coleta posterior ao TCC)
 Saída: saida/catalogo_<fonte>.csv.gz
 """
 import html
@@ -26,7 +27,7 @@ warnings.filterwarnings("ignore")
 AQUI = Path(__file__).parent
 SAIDA = AQUI / "saida"
 PAUSA = 0.5
-PAUSA_POR_SITE = {"vagas.com.br": 3.0, "infojobs.com.br": 0.8}
+PAUSA_POR_SITE = {"vagas.com.br": 3.0, "infojobs.com.br": 0.8, "catho.com.br": 1.0}
 _spec = importlib.util.spec_from_file_location("gupy", AQUI / "coleta_vagas_gupy.py")
 gupy = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(gupy)
@@ -108,8 +109,15 @@ def enriquece_com_detalhe(http: Http, linhas: list[dict], rotulo: str):
         l["detalhe_lido"] = pagina is not None
         jp = job_posting(pagina)
         if jp:
-            end = ((jp.get("jobLocation") or {}).get("address") or {}) if isinstance(jp.get("jobLocation"), dict) else {}
+            local = jp.get("jobLocation")
+            local = local[0] if isinstance(local, list) and local else local   # a Catho manda uma lista de locais
+            end = ((local or {}).get("address") or {}) if isinstance(local, dict) else {}
+            org = jp.get("hiringOrganization")
             l["description"] = html.unescape(jp.get("description") or "")
+            l["titulo_detalhe"] = html.unescape(jp.get("title") or "")
+            l["careerPageName"] = l.get("careerPageName") or (org.get("name") if isinstance(org, dict) else None)
+            pais = end.get("addressCountry") if isinstance(end.get("addressCountry"), str) else None
+            l["country"] = l.get("country") or ("Brasil" if pais in ("BR", "Brasil", "Brazil") else pais)
             l["publishedDate"] = jp.get("datePosted") or l.get("publishedDate")
             l["city"] = l.get("city") or end.get("addressLocality")
             uf = end.get("addressRegion")
@@ -367,8 +375,46 @@ def completa_vagascom(http: Http) -> pd.DataFrame:
     return pd.DataFrame(lista)
 
 
+# Dados pessoais de recrutadores trocados por marcadores, como nos outros catálogos publicados
+MASCARAS = [(re.compile(r"(?:https?://)?(?:api\.)?(?:wa\.me|whatsapp\.com)/\S*", re.I), "[whatsapp]"),
+            (re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+"), "[e-mail]"),
+            (re.compile(r"\b\d{3}\.\d{3}\.\d{3}-\d{2}\b"), "[cpf]"),
+            (re.compile(r"(?:\+?55\s?)?\(?\b\d{2}\)?\s?9?\d{4}[-\s.]?\d{4}\b"), "[telefone]")]
+
+
+def mascara(txt):
+    if not isinstance(txt, str):
+        return txt
+    for rx, marcador in MASCARAS:
+        txt = rx.sub(marcador, txt)
+    return txt
+
+
+CATHO_INDICE = "https://www.catho.com.br/sitemap-index.xml"
+
+
+def coleta_catho(http: Http) -> pd.DataFrame:
+    """Catálogo completo pelo sitemap de vagas que a Catho publica para robôs. A busca (/buscar/vagas/) é proibida pelo
+    robots.txt e só mostra cerca de 20 páginas sem login; as páginas de vaga (/vagas/<título>/<id>/) são permitidas.
+    O título vem no endereço, então o filtro de TI roda antes de abrir qualquer vaga."""
+    mapas = re.findall(r"<loc>(\S+/sitemap_vagas_\d+\.xml)</loc>", http.get(CATHO_INDICE) or "")
+    linhas = {}
+    for mapa in mapas:
+        for url, slug, id_ in re.findall(r"<loc>(https://www\.catho\.com\.br/vagas/([^/<]+)/(\d+)/)</loc>", http.get(mapa) or ""):
+            titulo = re.sub(r"\bt i\b", "ti", slug.replace("-", " "))   # "analista-de-t-i" -> "analista de ti"
+            linhas[id_] = {"fonte": "Catho", "id": f"catho-{id_}", "name": titulo, "jobUrl": url}
+    print(f"Catho: {len(linhas)} vagas em {len(mapas)} sitemaps", flush=True)
+    lista = list(linhas.values())
+    enriquece_com_detalhe(http, lista, "Catho")
+    for l in lista:
+        l["name"] = l.pop("titulo_detalhe", None) or l["name"]
+        for campo in ("name", "description", "careerPageName"):
+            l[campo] = mascara(l.get(campo))
+    return pd.DataFrame(lista)
+
+
 COLETORES = {"vagascom": coleta_vagascom, "infojobs": coleta_infojobs, "programathor": coleta_programathor,
-             "vagascom-detalhes": completa_vagascom}
+             "vagascom-detalhes": completa_vagascom, "catho": coleta_catho}
 
 if __name__ == "__main__":
     SAIDA.mkdir(exist_ok=True)

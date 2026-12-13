@@ -1,0 +1,956 @@
+﻿item;correta;area_sugerida;obs
+1;SIM;;
+2;SIM;;
+3;SIM;;
+4;SIM;;
+5;SIM;;
+6;SIM;;
+7;SIM;;
+8;SIM;;
+9;SIM;;
+10;SIM;;
+11;SIM;;
+12;SIM;;
+13;SIM;;
+14;SIM;;
+15;SIM;;
+16;SIM;;
+17;SIM;;
+18;SIM;;
+19;NAO;Marketing, e-commerce, design e comunicação;planejamento de marketing
+20;SIM;;
+21;SIM;;
+22;SIM;;
+23;SIM;;
+24;SIM;;
+25;SIM;;
+26;SIM;;
+27;SIM;;
+28;SIM;;
+29;SIM;;
+30;SIM;;
+31;SIM;;
+32;SIM;;
+33;SIM;;
+34;SIM;;
+35;SIM;;
+36;SIM;;
+37;SIM;;
+38;SIM;;
+39;SIM;;
+40;SIM;;
+41;SIM;;
+42;SIM;;
+43;SIM;;
+44;SIM;;
+45;SIM;;
+46;SIM;;
+47;SIM;;
+48;SIM;;
+49;SIM;;
+50;SIM;;
+51;SIM;;
+52;SIM;;
+53;SIM;;
+54;SIM;;
+55;SIM;;
+56;SIM;;
+57;SIM;;
+58;SIM;;
+59;SIM;;
+60;SIM;;
+61;SIM;;
+62;SIM;;
+63;SIM;;
+64;SIM;;
+65;SIM;;
+66;SIM;;
+67;SIM;;
+68;SIM;;
+69;SIM;;
+70;NAO;Vendas e comercial;consultor comercial é vendas
+71;NAO;Gestão e operações (cargo genérico, sem área no título);consultor sem área
+72;NAO;Vendas e comercial;consultor de seguros é vendas
+73;SIM;;
+74;SIM;;
+75;SIM;;
+76;SIM;;
+77;NAO;Construção, engenharia e segurança do trabalho;engenheiro civil é construção
+78;SIM;;
+79;SIM;;
+80;SIM;;
+81;SIM;;
+82;SIM;;
+83;SIM;;
+84;SIM;;
+85;NAO;Vendas e comercial;gerente de negócios é comercial
+86;SIM;;
+87;NAO;Logística, estoque e transporte;almoxarifado é logística
+88;SIM;;
+89;NAO;Construção, engenharia e segurança do trabalho;orçamentista de obras
+90;SIM;;
+91;SIM;;
+92;SIM;;
+93;SIM;;
+94;SIM;;
+95;SIM;;
+96;SIM;;
+97;SIM;;
+98;SIM;;
+99;SIM;;
+100;SIM;;
+101;SIM;;
+102;SIM;;
+103;SIM;;
+104;SIM;;
+105;SIM;;
+106;SIM;;
+107;SIM;;
+108;SIM;;
+109;SIM;;
+110;SIM;;
+111;SIM;;
+112;SIM;;
+113;SIM;;
+114;SIM;;
+115;SIM;;
+116;SIM;;
+117;SIM;;
+118;SIM;;
+119;SIM;;
+120;SIM;;
+121;SIM;;
+122;SIM;;
+123;SIM;;
+124;SIM;;
+125;SIM;;
+126;SIM;;
+127;SIM;;
+128;SIM;;
+129;SIM;;
+130;SIM;;
+131;SIM;;
+132;SIM;;
+133;SIM;;
+134;SIM;;
+135;SIM;;
+136;SIM;;
+137;SIM;;
+138;SIM;;
+139;SIM;;
+140;SIM;;
+141;SIM;;
+142;SIM;;
+143;SIM;;
+144;SIM;;
+145;SIM;;
+146;SIM;;
+147;SIM;;
+148;SIM;;
+149;SIM;;
+150;SIM;;
+151;SIM;;
+152;SIM;;
+153;SIM;;
+154;SIM;;
+155;SIM;;
+156;SIM;;
+157;SIM;;
+158;NAO;Logística, estoque e transporte;estoquista é logística
+159;NAO;Limpeza, conservação, segurança patrimonial e serviços gerais;fiscal de prevenção é segurança
+160;SIM;;
+161;SIM;;
+162;SIM;;
+163;SIM;;
+164;SIM;;
+165;SIM;;
+166;SIM;;
+167;SIM;;
+168;SIM;;
+169;SIM;;
+170;SIM;;
+171;SIM;;
+172;SIM;;
+173;SIM;;
+174;SIM;;
+175;SIM;;
+176;SIM;;
+177;NAO;Varejo e lojas;repositor é varejo
+178;NAO;Varejo e lojas;repositor é varejo
+179;SIM;;
+180;SIM;;
+181;SIM;;
+182;SIM;;
+183;SIM;;
+184;SIM;;
+185;SIM;;
+186;SIM;;
+187;SIM;;
+188;SIM;;
+189;SIM;;
+190;SIM;;
+191;SIM;;
+192;SIM;;
+193;SIM;;
+194;SIM;;
+195;SIM;;
+196;SIM;;
+197;SIM;;
+198;SIM;;
+199;SIM;;
+200;SIM;;
+201;SIM;;
+202;SIM;;
+203;SIM;;
+204;SIM;;
+205;SIM;;
+206;SIM;;
+207;NAO;Administrativo, financeiro, contábil e jurídico;arquivista é administrativo
+208;SIM;;
+209;SIM;;
+210;SIM;;
+211;SIM;;
+212;SIM;;
+213;SIM;;
+214;SIM;;
+215;SIM;;
+216;SIM;;
+217;SIM;;
+218;SIM;;
+219;SIM;;
+220;SIM;;
+221;SIM;;
+222;SIM;;
+223;SIM;;
+224;SIM;;
+225;SIM;;
+226;SIM;;
+227;SIM;;
+228;SIM;;
+229;SIM;;
+230;SIM;;
+231;SIM;;
+232;SIM;;
+233;SIM;;
+234;SIM;;
+235;SIM;;
+236;SIM;;
+237;SIM;;
+238;SIM;;
+239;SIM;;
+240;SIM;;
+241;SIM;;
+242;SIM;;
+243;SIM;;
+244;SIM;;
+245;SIM;;
+246;SIM;;
+247;SIM;;
+248;SIM;;
+249;SIM;;
+250;SIM;;
+251;SIM;;
+252;SIM;;
+253;SIM;;
+254;SIM;;
+255;SIM;;
+256;SIM;;
+257;SIM;;
+258;SIM;;
+259;SIM;;
+260;SIM;;
+261;SIM;;
+262;SIM;;
+263;SIM;;
+264;SIM;;
+265;SIM;;
+266;SIM;;
+267;SIM;;
+268;SIM;;
+269;SIM;;
+270;SIM;;
+271;NAO;Atendimento, telemarketing e recepção;recepcionista é atendimento
+272;SIM;;
+273;SIM;;
+274;SIM;;
+275;SIM;;
+276;SIM;;
+277;SIM;;
+278;SIM;;
+279;SIM;;
+280;SIM;;
+281;SIM;;
+282;SIM;;
+283;SIM;;
+284;SIM;;
+285;SIM;;
+286;SIM;;
+287;SIM;;
+288;SIM;;
+289;SIM;;
+290;NAO;Marketing, e-commerce, design e comunicação;customer insights é marketing
+291;SIM;;
+292;SIM;;
+293;SIM;;
+294;SIM;;
+295;SIM;;
+296;SIM;;
+297;SIM;;
+298;SIM;;
+299;NAO;Varejo e lojas;atendente de loja é varejo
+300;SIM;;
+301;SIM;;
+302;NAO;Varejo e lojas;atendente de pet shop
+303;SIM;;
+304;NAO;Alimentação, hotelaria e eventos;atendente de restaurante
+305;NAO;Varejo e lojas;atendente de supermercado
+306;SIM;;
+307;NAO;Alimentação, hotelaria e eventos;biscoitaria é alimentação
+308;SIM;;
+309;SIM;;
+310;SIM;;
+311;SIM;;
+312;NAO;Alimentação, hotelaria e eventos;atendente de café
+313;SIM;;
+314;SIM;;
+315;NAO;Varejo e lojas;atendente de conveniência
+316;SIM;;
+317;SIM;;
+318;NAO;Automotivo, posto e estacionamento;locação de veículos
+319;NAO;Varejo e lojas;atendente de perfumaria é loja
+320;SIM;;
+321;SIM;;
+322;SIM;;
+323;SIM;;
+324;SIM;;
+325;SIM;;
+326;SIM;;
+327;SIM;;
+328;SIM;;
+329;SIM;;
+330;SIM;;
+331;SIM;;
+332;SIM;;
+333;SIM;;
+334;SIM;;
+335;SIM;;
+336;SIM;;
+337;SIM;;
+338;SIM;;
+339;SIM;;
+340;NAO;Alimentação, hotelaria e eventos;concierge de hotel
+341;SIM;;
+342;SIM;;
+343;SIM;;
+344;SIM;;
+345;SIM;;
+346;SIM;;
+347;SIM;;
+348;SIM;;
+349;SIM;;
+350;SIM;;
+351;SIM;;
+352;SIM;;
+353;SIM;;
+354;SIM;;
+355;SIM;;
+356;SIM;;
+357;SIM;;
+358;SIM;;
+359;SIM;;
+360;SIM;;
+361;SIM;;
+362;SIM;;
+363;SIM;;
+364;SIM;;
+365;SIM;;
+366;SIM;;
+367;SIM;;
+368;SIM;;
+369;SIM;;
+370;SIM;;
+371;SIM;;
+372;SIM;;
+373;SIM;;
+374;SIM;;
+375;SIM;;
+376;SIM;;
+377;SIM;;
+378;SIM;;
+379;SIM;;
+380;SIM;;
+381;SIM;;
+382;SIM;;
+383;SIM;;
+384;SIM;;
+385;SIM;;
+386;SIM;;
+387;SIM;;
+388;SIM;;
+389;NAO;Indústria e produção;produção industrial
+390;SIM;;
+391;SIM;;
+392;SIM;;
+393;SIM;;
+394;SIM;;
+395;SIM;;
+396;SIM;;
+397;SIM;;
+398;NAO;Vendas e comercial;consultor de veículos é vendas
+399;SIM;;
+400;SIM;;
+401;SIM;;
+402;SIM;;
+403;NAO;Logística, estoque e transporte;importação é logística
+404;SIM;;
+405;SIM;;
+406;SIM;;
+407;SIM;;
+408;SIM;;
+409;SIM;;
+410;SIM;;
+411;SIM;;
+412;SIM;;
+413;SIM;;
+414;NAO;Indústria e produção;funileiro industrial
+415;SIM;;
+416;SIM;;
+417;SIM;;
+418;SIM;;
+419;SIM;;
+420;SIM;;
+421;SIM;;
+422;SIM;;
+423;SIM;;
+424;SIM;;
+425;SIM;;
+426;SIM;;
+427;SIM;;
+428;SIM;;
+429;SIM;;
+430;SIM;;
+431;SIM;;
+432;SIM;;
+433;SIM;;
+434;SIM;;
+435;SIM;;
+436;SIM;;
+437;SIM;;
+438;SIM;;
+439;SIM;;
+440;SIM;;
+441;SIM;;
+442;NAO;Logística, estoque e transporte;motorista de transportadora
+443;SIM;;
+444;SIM;;
+445;SIM;;
+446;SIM;;
+447;SIM;;
+448;SIM;;
+449;SIM;;
+450;SIM;;
+451;SIM;;
+452;SIM;;
+453;SIM;;
+454;SIM;;
+455;SIM;;
+456;SIM;;
+457;SIM;;
+458;SIM;;
+459;SIM;;
+460;SIM;;
+461;SIM;;
+462;SIM;;
+463;SIM;;
+464;SIM;;
+465;SIM;;
+466;SIM;;
+467;NAO;Logística, estoque e transporte;operador de empilhadeira
+468;SIM;;
+469;SIM;;
+470;SIM;;
+471;SIM;;
+472;SIM;;
+473;NAO;Administrativo, financeiro, contábil e jurídico;auxiliar administrativo
+474;SIM;;
+475;SIM;;
+476;SIM;;
+477;SIM;;
+478;SIM;;
+479;SIM;;
+480;SIM;;
+481;SIM;;
+482;SIM;;
+483;SIM;;
+484;SIM;;
+485;SIM;;
+486;SIM;;
+487;SIM;;
+488;SIM;;
+489;SIM;;
+490;SIM;;
+491;SIM;;
+492;SIM;;
+493;SIM;;
+494;SIM;;
+495;SIM;;
+496;SIM;;
+497;SIM;;
+498;SIM;;
+499;SIM;;
+500;SIM;;
+501;SIM;;
+502;SIM;;
+503;SIM;;
+504;SIM;;
+505;SIM;;
+506;SIM;;
+507;SIM;;
+508;SIM;;
+509;SIM;;
+510;SIM;;
+511;SIM;;
+512;SIM;;
+513;SIM;;
+514;SIM;;
+515;SIM;;
+516;SIM;;
+517;SIM;;
+518;SIM;;
+519;SIM;;
+520;SIM;;
+521;SIM;;
+522;SIM;;
+523;SIM;;
+524;SIM;;
+525;SIM;;
+526;SIM;;
+527;SIM;;
+528;SIM;;
+529;SIM;;
+530;SIM;;
+531;SIM;;
+532;SIM;;
+533;SIM;;
+534;SIM;;
+535;SIM;;
+536;SIM;;
+537;SIM;;
+538;NAO;Vendas e comercial;executivo de contas é vendas
+539;SIM;;
+540;SIM;;
+541;NAO;Alimentação, hotelaria e eventos;garçom é alimentação
+542;NAO;Limpeza, conservação, segurança patrimonial e serviços gerais;ASG é serviços gerais
+543;NAO;Jovem aprendiz, estágio e trainee (área não informada);programa de jovens talentos
+544;NAO;Indústria e produção;manipulador de cosméticos
+545;NAO;Manutenção, elétrica, mecânica e telecom de campo;mantenedor de via
+546;NAO;Logística, estoque e transporte;operadora de trem é transporte
+547;NAO;Logística, estoque e transporte;movimentador de materiais
+548;NAO;Logística, estoque e transporte;operadora de granel
+549;SIM;;
+550;NAO;Vendas e comercial;oportunidades comerciais
+551;SIM;;
+552;SIM;;
+553;SIM;;
+554;SIM;;
+555;NAO;Gestão e operações (cargo genérico, sem área no título);team leader genérico
+556;SIM;;
+557;SIM;;
+558;SIM;;
+559;SIM;;
+560;SIM;;
+561;SIM;;
+562;SIM;;
+563;SIM;;
+564;SIM;;
+565;SIM;;
+566;SIM;;
+567;SIM;;
+568;NAO;Indústria e produção;área fabril
+569;NAO;Outras áreas;vaqueiro é pecuária
+570;SIM;;
+571;SIM;;
+572;SIM;;
+573;SIM;;
+574;SIM;;
+575;SIM;;
+576;SIM;;
+577;SIM;;
+578;SIM;;
+579;SIM;;
+580;SIM;;
+581;SIM;;
+582;SIM;;
+583;SIM;;
+584;SIM;;
+585;SIM;;
+586;SIM;;
+587;SIM;;
+588;SIM;;
+589;SIM;;
+590;SIM;;
+591;NAO;Educação;coordenador acadêmico
+592;SIM;;
+593;SIM;;
+594;SIM;;
+595;NAO;Indústria e produção;dobrador CNC é indústria
+596;SIM;;
+597;SIM;;
+598;SIM;;
+599;SIM;;
+600;SIM;;
+601;SIM;;
+602;SIM;;
+603;SIM;;
+604;SIM;;
+605;SIM;;
+606;SIM;;
+607;NAO;Indústria e produção;processos industriais
+608;SIM;;
+609;SIM;;
+610;SIM;;
+611;SIM;;
+612;SIM;;
+613;SIM;;
+614;SIM;;
+615;SIM;;
+616;SIM;;
+617;SIM;;
+618;SIM;;
+619;SIM;;
+620;SIM;;
+621;SIM;;
+622;SIM;;
+623;NAO;Logística, estoque e transporte;entregador é logística
+624;SIM;;
+625;SIM;;
+626;NAO;Indústria e produção;corte e dobra é indústria
+627;NAO;Indústria e produção;dobradeira é indústria
+628;NAO;Indústria e produção;dobradeira é indústria
+629;SIM;;
+630;NAO;Indústria e produção;dobradeira é indústria
+631;SIM;;
+632;SIM;;
+633;SIM;;
+634;SIM;;
+635;SIM;;
+636;SIM;;
+637;SIM;;
+638;SIM;;
+639;SIM;;
+640;SIM;;
+641;SIM;;
+642;SIM;;
+643;SIM;;
+644;SIM;;
+645;SIM;;
+646;SIM;;
+647;NAO;Limpeza, conservação, segurança patrimonial e serviços gerais;serviço geral é limpeza
+648;SIM;;
+649;SIM;;
+650;SIM;;
+651;SIM;;
+652;SIM;;
+653;SIM;;
+654;SIM;;
+655;SIM;;
+656;SIM;;
+657;SIM;;
+658;SIM;;
+659;SIM;;
+660;SIM;;
+661;SIM;;
+662;SIM;;
+663;SIM;;
+664;NAO;Atendimento, telemarketing e recepção;atendimento ao cliente
+665;SIM;;
+666;SIM;;
+667;SIM;;
+668;SIM;;
+669;NAO;Varejo e lojas;atendente de loja é varejo
+670;NAO;Varejo e lojas;atendente de loja é varejo
+671;NAO;Varejo e lojas;atendente de loja é varejo
+672;SIM;;
+673;SIM;;
+674;SIM;;
+675;SIM;;
+676;SIM;;
+677;SIM;;
+678;SIM;;
+679;SIM;;
+680;SIM;;
+681;SIM;;
+682;SIM;;
+683;SIM;;
+684;NAO;Banco de talentos e vagas genéricas;cargos diversos é genérico
+685;SIM;;
+686;SIM;;
+687;SIM;;
+688;SIM;;
+689;NAO;Assistência social, pesquisa e outros serviços técnicos;educador social
+690;SIM;;
+691;SIM;;
+692;SIM;;
+693;SIM;;
+694;SIM;;
+695;SIM;;
+696;SIM;;
+697;SIM;;
+698;SIM;;
+699;SIM;;
+700;SIM;;
+701;SIM;;
+702;SIM;;
+703;SIM;;
+704;SIM;;
+705;SIM;;
+706;SIM;;
+707;SIM;;
+708;SIM;;
+709;SIM;;
+710;SIM;;
+711;SIM;;
+712;SIM;;
+713;NAO;Indústria e produção;monitor de produção
+714;SIM;;
+715;SIM;;
+716;NAO;Outras áreas;cuidado de animais
+717;NAO;Outras áreas;cuidado de animais
+718;SIM;;
+719;SIM;;
+720;NAO;Logística, estoque e transporte;motorista é transporte
+721;SIM;;
+722;SIM;;
+723;SIM;;
+724;SIM;;
+725;SIM;;
+726;SIM;;
+727;SIM;;
+728;SIM;;
+729;SIM;;
+730;SIM;;
+731;SIM;;
+732;SIM;;
+733;SIM;;
+734;SIM;;
+735;SIM;;
+736;SIM;;
+737;SIM;;
+738;SIM;;
+739;SIM;;
+740;SIM;;
+741;SIM;;
+742;SIM;;
+743;SIM;;
+744;SIM;;
+745;SIM;;
+746;SIM;;
+747;SIM;;
+748;SIM;;
+749;SIM;;
+750;SIM;;
+751;SIM;;
+752;SIM;;
+753;SIM;;
+754;SIM;;
+755;SIM;;
+756;SIM;;
+757;SIM;;
+758;SIM;;
+759;SIM;;
+760;SIM;;
+761;SIM;;
+762;NAO;Vendas e comercial;vendedor é vendas
+763;NAO;Logística, estoque e transporte;desembaraço aduaneiro é logística
+764;NAO;Limpeza, conservação, segurança patrimonial e serviços gerais;proteção de aeroporto é segurança
+765;NAO;Alimentação, hotelaria e eventos;agente de viagens é turismo
+766;NAO;Outras áreas;serviço funerário pet
+767;SIM;;
+768;SIM;;
+769;NAO;Manutenção, elétrica, mecânica e telecom de campo;saneamento é campo
+770;SIM;;
+771;NAO;Administrativo, financeiro, contábil e jurídico;contas é financeiro
+772;NAO;Vendas e comercial;categoria de produtos é comercial
+773;NAO;Marketing, e-commerce, design e comunicação;CRM é marketing
+774;NAO;Administrativo, financeiro, contábil e jurídico;FP&A é financeiro
+775;NAO;Administrativo, financeiro, contábil e jurídico;FP&A é financeiro
+776;SIM;;
+777;SIM;;
+778;SIM;;
+779;SIM;;
+780;SIM;;
+781;SIM;;
+782;SIM;;
+783;SIM;;
+784;SIM;;
+785;SIM;;
+786;SIM;;
+787;SIM;;
+788;NAO;Administrativo, financeiro, contábil e jurídico;societário é jurídico
+789;SIM;;
+790;NAO;Administrativo, financeiro, contábil e jurídico;condomínio é administrativo
+791;SIM;;
+792;NAO;Administrativo, financeiro, contábil e jurídico;condomínio é administrativo
+793;NAO;Marketing, e-commerce, design e comunicação;divulgação é marketing
+794;NAO;Construção, engenharia e segurança do trabalho;faixa de domínio é obras
+795;SIM;;
+796;SIM;;
+797;SIM;;
+798;SIM;;
+799;NAO;Logística, estoque e transporte;recebimento é logística
+800;SIM;;
+801;NAO;Alimentação, hotelaria e eventos;bar é alimentação
+802;SIM;;
+803;NAO;Logística, estoque e transporte;câmara fria é logística
+804;NAO;Logística, estoque e transporte;distribuição é logística
+805;SIM;;
+806;NAO;Logística, estoque e transporte;movimentação é logística
+807;NAO;Logística, estoque e transporte;operações de CD
+808;NAO;Alimentação, hotelaria e eventos;copa é alimentação
+809;NAO;Alimentação, hotelaria e eventos;sorveteria é alimentação
+810;NAO;Saúde, bem-estar e beleza;saúde bucal
+811;NAO;Logística, estoque e transporte;entregas é logística
+812;NAO;Administrativo, financeiro, contábil e jurídico;capex é financeiro
+813;NAO;Banco de talentos e vagas genéricas;banco de talentos
+814;SIM;;
+815;SIM;;
+816;NAO;Automotivo, posto e estacionamento;consultor técnico de concessionária
+817;NAO;Marketing, e-commerce, design e comunicação;diretor de arte é design
+818;NAO;Recursos humanos;treinamento
+819;SIM;;
+820;NAO;Administrativo, financeiro, contábil e jurídico;ativo imobilizado é contábil
+821;NAO;Administrativo, financeiro, contábil e jurídico;capital de giro é financeiro
+822;NAO;Saúde, bem-estar e beleza;maquiagem é beleza
+823;NAO;Vendas e comercial;especialista bancário é comercial
+824;SIM;;
+825;SIM;;
+826;NAO;Logística, estoque e transporte;armazéns é logística
+827;NAO;Administrativo, financeiro, contábil e jurídico;operações legais é jurídico
+828;SIM;;
+829;NAO;Alimentação, hotelaria e eventos;agente de viagens é turismo
+830;SIM;;
+831;SIM;;
+832;SIM;;
+833;SIM;;
+834;NAO;Indústria e produção;corte a laser é indústria
+835;NAO;Logística, estoque e transporte;centro de distribuição
+836;NAO;Indústria e produção;fundição é indústria
+837;NAO;Indústria e produção;moinho é indústria
+838;NAO;Construção, engenharia e segurança do trabalho;rebaixamento de lençol é obra
+839;NAO;Construção, engenharia e segurança do trabalho;rolo compactador é obra
+840;SIM;;
+841;NAO;Indústria e produção;teste hidrostático
+842;NAO;Logística, estoque e transporte;centro de distribuição
+843;NAO;Manutenção, elétrica, mecânica e telecom de campo;mantenedor é manutenção
+844;NAO;Banco de talentos e vagas genéricas;rede de talentos
+845;SIM;;
+846;SIM;;
+847;SIM;;
+848;SIM;;
+849;SIM;;
+850;SIM;;
+851;SIM;;
+852;SIM;;
+853;NAO;Educação;técnico esportivo
+854;NAO;Outras áreas;operações florestais
+855;NAO;Manutenção, elétrica, mecânica e telecom de campo;saneamento é campo
+856;NAO;Construção, engenharia e segurança do trabalho;trabalho em altura é segurança
+857;SIM;;
+858;SIM;;
+859;NAO;Manutenção, elétrica, mecânica e telecom de campo;confiabilidade de ativos
+860;NAO;Manutenção, elétrica, mecânica e telecom de campo;OSP é telecom de campo
+861;SIM;;
+862;SIM;;
+863;NAO;Marketing, e-commerce, design e comunicação;produção artística é comunicação
+864;NAO;Logística, estoque e transporte;expedição é logística
+865;SIM;;
+866;SIM;;
+867;SIM;;
+868;SIM;;
+869;SIM;;
+870;SIM;;
+871;SIM;;
+872;SIM;;
+873;SIM;;
+874;SIM;;
+875;SIM;;
+876;SIM;;
+877;SIM;;
+878;SIM;;
+879;SIM;;
+880;SIM;;
+881;SIM;;
+882;NAO;Outras áreas;agrícola
+883;SIM;;
+884;SIM;;
+885;SIM;;
+886;SIM;;
+887;SIM;;
+888;SIM;;
+889;SIM;;
+890;SIM;;
+891;SIM;;
+892;SIM;;
+893;SIM;;
+894;SIM;;
+895;SIM;;
+896;SIM;;
+897;SIM;;
+898;SIM;;
+899;SIM;;
+900;NAO;Jovem aprendiz, estágio e trainee (área não informada);jovem aprendiz sem área
+901;SIM;;
+902;NAO;Banco de talentos e vagas genéricas;banco de talentos
+903;SIM;;
+904;SIM;;
+905;SIM;;
+906;NAO;Logística, estoque e transporte;armazenagem é logística
+907;SIM;;
+908;SIM;;
+909;SIM;;
+910;SIM;;
+911;SIM;;
+912;SIM;;
+913;SIM;;
+914;SIM;;
+915;SIM;;
+916;SIM;;
+917;SIM;;
+918;SIM;;
+919;SIM;;
+920;NAO;Gestão e operações (cargo genérico, sem área no título);processos internos genérico
+921;SIM;;
+922;SIM;;
+923;NAO;Banco de talentos e vagas genéricas;sem profissão no título
+924;SIM;;
+925;SIM;;
+926;SIM;;
+927;SIM;;
+928;SIM;;
+929;SIM;;
+930;SIM;;
+931;SIM;;
+932;SIM;;
+933;SIM;;
+934;SIM;;
+935;SIM;;
+936;SIM;;
+937;SIM;;
+938;SIM;;
+939;SIM;;
+940;NAO;Automotivo, posto e estacionamento;preparador de autos
+941;NAO;Marketing, e-commerce, design e comunicação;produtor gráfico é comunicação
+942;SIM;;
+943;SIM;;
+944;SIM;;
+945;SIM;;
+946;SIM;;
+947;SIM;;
+948;SIM;;
+949;SIM;;
+950;SIM;;
+951;SIM;;
+952;SIM;;
+953;SIM;;
+954;SIM;;
+955;SIM;;
