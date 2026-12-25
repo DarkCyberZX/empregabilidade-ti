@@ -1,0 +1,140 @@
+﻿id_exemplo;titulo;veredito;consultou_descricao;motivo;termo_para_regra
+catho-38508792;#1066 - 138- Assistente de Suporte e Vendas.;NAO_TI;sim;Suporte a vendas e atendimento em loja;suporte e vendas
+infojobs-12151824;(Home Office) Sales Executive | Software Jurídico;NAO_TI;nao;Executivo de vendas de software;sales executive
+infojobs-11977585;02471/2026 - Especialista De Ensino II - Horista - Docência Em Desenvolvimento De Sistemas;NAO_TI;sim;Docência em curso técnico do SENAI;docência
+gupy-12519986;0922/2026 - Assistente de Tecnologias Educacionais (GERÊNCIA DE EDUCAÇÃO PROFISSIONAL E SUPERIOR - CUIABÁ/MT);LIMITROFE;sim;Suporte a tecnologias educacionais em escola;tecnologias educacionais
+gupy-12709543;0923/2026 - Consultor Especialista de Tecnologia e Inovação (CENTRO DE SERVIÇOS INDUSTRIAIS) Cuiabá/MT;NAO_TI;sim;Consultoria industrial e prospecção de serviços, não é função de TI;consultor especialista de tecnologia e inovação
+solides-919609;109 - Coordenador(a) de Infraestrutura/Manutenção;NAO_TI;sim;Infraestrutura predial e equipe de manutenção de clínica;infraestrutura/manutenção
+catho-37793402;1122 - Auxiliar Técnico em Sistema de Alarme e CFTV;NAO_TI;sim;Instalação e manutenção de alarme e CFTV;alarme e cftv
+infojobs-12140852;1122 - Técnico Em Sistemas De Alarme De Incêndio;NAO_TI;sim;Manutenção de sistemas de combate a incêndio;sistemas de alarme
+gupy-5003424;16509 - Engenheiro de Sistemas;LIMITROFE;sim;Engenharia de sistemas embarcados automotivos (hardware e software);engenheiro de sistemas
+catho-38107164;2254 SENIOR THERMAL SYSTEMS ENGINEER (34291);NAO_TI;sim;Engenharia térmica automotiva;thermal systems engineer
+infojobs-12057016;2290 SENIOR PROJECT MANAGER - FUNCTION & SOFTWARE DEFINED VEHICLES (35491);LIMITROFE;sim;Gerência de projetos de sistemas embarcados veiculares;software defined vehicles
+catho-38566555;2290 senior project manager function software defined vehicles (35491);LIMITROFE;nao;Mesmo anúncio de projetos de sistemas embarcados veiculares;software defined vehicles
+solides-82498;3421 - Analista de Web Analytics (Home-Office);LIMITROFE;sim;Web analytics em agência de marketing digital;web analytics
+solides-747712;518.2178240 - PESSOA ENGENHEIRO DE CONFIABILIDADE DE EQUIPAMENTOS;NAO_TI;sim;Engenharia de confiabilidade de equipamentos industriais, não SRE;confiabilidade de equipamentos
+infojobs-11942711;5X2 - Analista De Suporte Digital | Tecnologia Automotiva;NAO_TI;sim;SAC/telemarketing de montadora;suporte digital
+catho-38077287;5x2 Analista de Suporte Digital Tecnologia Automotiva;NAO_TI;nao;Mesmo anúncio de SAC/telemarketing de montadora;suporte digital
+catho-38157378;959 - Estágio de Gestão de Dados | Supply;LIMITROFE;sim;"Estágio de dados em supply; só Excel e Power BI";gestão de dados
+solides-520587;[BANCO DE TALENTOS] MULHERES NA TECNOLOGIA;LIMITROFE;sim;Banco de talentos genérico, sem cargo definido;mulheres na tecnologia
+gupy-12641807;[Central de Relacionamento] Técnico de Suporte N1;NAO_TI;sim;Atendimento por voz a clientes de provedor, com retenção;central de relacionamento
+gupy-11969274;[Implantação de Rede Óptica] Auxiliar de Infraestrutura e Fibra Óptica;NAO_TI;sim;Auxiliar de campo em rede óptica e instalações elétricas;fibra óptica
+solides-68628;[Just a Little Data] Analista de Projetos Jr.;LIMITROFE;sim;"Analista de projetos ágeis; aceito pelo nome da empresa no título";[just a little data]
+solides-68629;[Just a Little Data] Analista de Projetos Pl.;LIMITROFE;nao;"Analista de projetos; aceito pelo nome da empresa no título";[just a little data]
+solides-68266;[Just a Little Data] UX - UX Creative;NAO_TI;sim;Web designer de campanhas de marketing;ux creative
+solides-68253;[Just a Little Data] Web Designer - Performance/UX;NAO_TI;sim;Web designer de campanhas de marketing;web designer
+gupy-12774639;[Modelo] - Pessoa Desenvolvedora Fullstack - TESTE CONVOCAÇÂO;LIMITROFE;sim;Vaga-modelo de teste da plataforma;teste
+gupy-12649648;[Obras e Infraestrutura] Auxiliar de Infraestrutura e Fibra Óptica;NAO_TI;nao;Mesmo cargo de campo em fibra óptica;fibra óptica
+solides-H9RTj6gmff;[SEPAT] Supervisor de Infraestrutura Operacional;NAO_TI;sim;Supervisão de limpeza e manutenção (facilities);infraestrutura operacional
+gupy-12766755;[TESTE CF] Regressivo V0 - CR Tecnologia;NAO_TI;sim;Vaga de teste interno da plataforma, sem cargo;[teste
+gupy-12693077;[Vaga Exclusiva para Pessoas com Deficiência] Auxiliar de Informática - Afya Centro Universitário de Campos de Goytacazes;LIMITROFE;sim;Suporte audiovisual e apoio administrativo;auxiliar de informática
+gupy-12718282;Account Executive - Data & Analytics;NAO_TI;sim;Executivo de contas (vendas);account executive
+gupy-12732967;Account Executive - Tecnologia;NAO_TI;sim;Executivo de contas (vendas) de serviços de tecnologia;account executive
+solides-917639;Account Júnior | Cibersegurança;NAO_TI;sim;Time comercial: carteira de clientes e propostas;account júnior
+solides-857912;Administrador de Tecnologia Educacional;NAO_TI;sim;Secretaria e gestão de cursos em plataforma LMS;tecnologia educacional
+gupy-12760562;AGENTE AEROPORTO - IOS;NAO_TI;sim;"Agente de aeroporto; IOS é a base Ilhéus";agente aeroporto
+solides-924150;Agente de Atendimento - Ramo: Software e Internet - Aparecida de Goiânia;NAO_TI;sim;Atendimento por telefone e chat a clientes de provedor;agente de atendimento
+infojobs-12131758;Agente De Atendimento - Suporte Técnico - Tecnologias Moveis E Serviços (PRN);NAO_TI;sim;Call center receptivo (SAC);agente de atendimento
+infojobs-12041144;AGENTE DE ATENDIMENTO - SUPORTE TÉCNICO DE PRODUTOS DIGITAIS - 5X2;NAO_TI;sim;Call center receptivo com vendas;agente de atendimento
+infojobs-12041128;Agente De Atendimento - Suporte Técnico Empresas - 5X2;NAO_TI;sim;Call center receptivo (SAC);agente de atendimento
+infojobs-11913027;Agente De Atendimento - Suporte Técnico Mobile - Chat;NAO_TI;sim;Call center por chat (SAC);agente de atendimento
+catho-38517013;Agente de atendimento suporte técnico de produtos digitais 5x2;NAO_TI;nao;Mesmo anúncio de call center;agente de atendimento
+catho-38516994;Agente de Atendimento Suporte Técnico Empresas 5x2;NAO_TI;nao;Mesmo anúncio de call center;agente de atendimento
+catho-37943391;Agente de Atendimento Suporte técnico mobile chat;NAO_TI;nao;Mesmo anúncio de call center;agente de atendimento
+catho-38860109;Agente de atendimento suporte técnico tecnologias moveis e serviços (PRN);NAO_TI;nao;Mesmo anúncio de call center;agente de atendimento
+catho-38549628;Agente de Suporte e Relacionamento;NAO_TI;sim;Atendimento receptivo por telefone;suporte e relacionamento
+infojobs-12107679;Agente De Suporte E Relacionamento Sem Experiência;NAO_TI;sim;SAC multicanal de rede social (telemarketing);suporte e relacionamento
+catho-38151722;Agente de Suporte Operacional - PCD;NAO_TI;sim;Atendimento telefônico e apoio administrativo;suporte operacional
+catho-37704653;Agente de Suporte Receptivo Osasco;NAO_TI;sim;Atendimento receptivo por voz;suporte receptivo
+catho-38870061;Agente de Suporte Técnico;LIMITROFE;sim;Suporte a clientes no uso de sistema de gestão;agente de suporte técnico
+solides-850930;Agente de Suporte Técnico em Rastreamento de Veículos;LIMITROFE;sim;Suporte técnico a rastreadores veiculares (produto não é de TI);rastreamento
+infojobs-12044692;AGENTE ESPECIALISTA III - SUPORTE TÉCNICO APP BANCÁRIO;NAO_TI;sim;Call center receptivo de app bancário;agente especialista
+catho-38012046;Ajudante de Infraestrutura de Redes;LIMITROFE;sim;Ajudante de campo: cabeamento, CFTV e alarmes;ajudante
+infojobs-11878200;AJUDANTE GERAL - Assistência Técnica De Informática.;LIMITROFE;sim;Ajudante em assistência de impressoras e transporte;ajudante geral
+catho-38254297;Ajudante Geral/TI;LIMITROFE;sim;Suporte de informática misturado a serviços gerais;ajudante geral
+infojobs-12150365;ALM - Supervisor(A) De Infraestrutura (Mina Subterrânea);NAO_TI;nao;Infraestrutura de mina subterrânea;mina subterrânea
+catho-38950085;ALM Supervisor(a) de Infraestrutura (Mina Subterrânea);NAO_TI;nao;Infraestrutura de mina subterrânea;mina subterrânea
+gupy-12435309;Analista - Remuneração & People Analytics (RJ);NAO_TI;sim;RH: remuneração, cargos e salários, orçamento de pessoal;remuneração
+gupy-12740469;Analista Administrativo - Integração Suporte Técnico;NAO_TI;sim;Administrativo da integração de frango de corte;analista administrativo
+catho-38208356;ANALISTA ADMINISTRATIVO JR (POWERBI) - SANTANA DE PARNAÍBA, SP;NAO_TI;sim;"Processos e qualidade; Power BI só como ferramenta";analista administrativo
+gupy-12691396;Analista Administrativo Pl (Foco em Indicadores e Analytics);LIMITROFE;sim;BI e automação do jurídico em cargo administrativo;analista administrativo
+gupy-12705473;Analista de Alianças Estratégicas Sr. | Big Tech & Cloud;NAO_TI;sim;Alianças e co-selling com fabricantes (comercial);alianças estratégicas
+infojobs-11983507;Analista De Atendimento Ao Cliente - ERP / SAAS / SOFTWARE;LIMITROFE;sim;SAC N1 de software fiscal SaaS;atendimento ao cliente
+solides-887267;Analista de Atendimento Departamento Pessoal - Empresa de softwares;LIMITROFE;sim;"Suporte a usuários de sistema de DP; perfil de DP";analista de atendimento
+catho-38923514;Analista de atendimento e resolução de ocorrências aplicativo de tecnologia também para pcd;NAO_TI;sim;Atendimento a usuários por voz, chat e e-mail;analista de atendimento
+infojobs-12137732;ANALISTA DE ATENDIMENTO E RESOLUÇÃO DE OCORRÊNCIAS | APLICATIVO DE TECNOLOGIA| TAMBÉM PARA PCD;NAO_TI;nao;Mesmo anúncio de atendimento a usuários;analista de atendimento
+solides-777012;ANALISTA DE ATENDIMENTO EM T.I - Banco de Talentos;NAO_TI;sim;Agência de viagens: tarifas aéreas e GDS;atendimento em t.i
+solides-863440;Analista De Atendimento Fiscal - Empresa de softwares;LIMITROFE;sim;Atendimento a clientes de empresa de software;analista de atendimento
+gupy-12415556;Analista de Atendimento | Service Desk B2B - Pleno;LIMITROFE;sim;Atendimento a clientes B2B de empresa de dados;analista de atendimento
+infojobs-11937351;Analista De Automação & IA;LIMITROFE;sim;"Automação de FP&A com IA; perfil contábil";automação & ia
+infojobs-12110971;Analista De Automação De Processos;NAO_TI;sim;"Coleta de dados com captura de movimento; operacional";
+catho-37783920;Analista de Automação de Processos de RH;LIMITROFE;sim;Processos de RH com automação e indicadores;automação de processos de rh
+catho-38048063;Analista de Automação IA;LIMITROFE;sim;"Automação de FP&A com IA; perfil contábil";automação ia
+infojobs-12073594;Analista De BI - Trade Marketing- 100% Presencial;LIMITROFE;sim;"Controle de promotores em Excel; BI só no título";trade marketing
+catho-38615955;Analista de Cadastro Tasy - SR;LIMITROFE;sim;Cadastro de convênios e tabelas no Tasy;analista de cadastro
+infojobs-12067152;Analista De Comunicação E BI Sênior;NAO_TI;sim;Marketing: comunicação e mídia;analista de comunicação
+gupy-12750027;ANALISTA DE CONTRATOS - TI;NAO_TI;sim;Contratos e licitações;analista de contratos
+catho-38891881;Analista de Controladoria (Foco em Ciência de Dados);LIMITROFE;sim;Controladoria com dados, ETL e RPA em partes parecidas;controladoria
+gupy-12628224;Analista de Controladoria Pl - Segmento Tecnologia;NAO_TI;sim;Controladoria: orçamento e análise contábil;controladoria
+gupy-12644245;ANALISTA DE CONTROLADORIA/ INTELIGÊNCIA ARTIFICIAL;NAO_TI;sim;Controladoria: fechamento de balanço gerencial;controladoria
+gupy-11639952;Analista de Dados - Gestão de Estoque | Hotel Fasano São Paulo Jardins;NAO_TI;sim;Controle de estoque e inventário de bebidas;gestão de estoque
+gupy-12746553;Analista de Dados - Geólogo/Engenheiro;LIMITROFE;sim;"Governança de dados de geociências; perfil geólogo";geólogo
+catho-38311058;Analista de Dados Bitrix;LIMITROFE;sim;Analytics de mídia paga e CRM Bitrix;bitrix
+infojobs-12143301;Analista De Dados Clínicos Pleno;LIMITROFE;sim;Gestão de dados de pesquisa clínica (eCRF);dados clínicos
+infojobs-12110964;Analista De Dados Computacional;NAO_TI;sim;"Coleta de dados com captura de movimento; operacional";dados computacional
+infojobs-12105380;Analista De Dados De Manutenção;LIMITROFE;sim;Analista de manutenção com custos e Power BI;dados de manutenção
+gupy-12565241;Analista de Dados e Inteligência de Vendas - Guarulhos;LIMITROFE;sim;"Relatórios de vendas; perfil de pré-vendas";inteligência de vendas
+solides-NYCD3hstrE;Analista de Dados e Monitoramento JR;LIMITROFE;sim;Monitoramento de máquinas e ordens de serviço (pós-vendas);dados e monitoramento
+gupy-12571700;Analista de Dados e Operações (Gente e Gestão) | Núcleo Elite (RJ);LIMITROFE;sim;Horários de aula e pagamento de professores;dados e operações
+solides-918821;Analista de dados fiscais;NAO_TI;sim;"Atualização de tabelas fiscais; perfil tributário";dados fiscais
+catho-38903786;Analista de dados mestre (master data) inglês;NAO_TI;sim;Cadastro de dados mestres de supply no SAP;dados mestre
+infojobs-11912570;Analista De Dados Mestre (Temporário);NAO_TI;sim;Cadastro de dados mestres no SAP;dados mestre
+catho-37792288;Analista de Dados Operacionais (Taguatinga Sul- Brasília /DF) #1108;NAO_TI;sim;Validação e inserção de dados de campo (digitação);dados operacionais
+gupy-12745281;Analista de Dados PL - Trade Marketing Exportação;LIMITROFE;sim;Trade marketing com análises em Excel;trade marketing
+gupy-7100494;Analista de Desenvolvimento de Produto – Cyber segurança;LIMITROFE;sim;Requisitos de cibersegurança veicular (engenharia de produto);desenvolvimento de produto
+solides-89773;Analista de desenvolvimento de sistemas (teste1);LIMITROFE;sim;Anúncio de teste, sem empresa;teste
+solides-816302;Analista de Engenharia – Documentação e Suporte Técnico;NAO_TI;sim;Documentação técnica de automação industrial;analista de engenharia
+infojobs-12072151;Analista De Estoque (Foco Em Power BI E Bloco K);NAO_TI;sim;Almoxarifado e controle de estoque;analista de estoque
+gupy-12690534;Analista de Estratégia e Inovação Pleno | Cluster TIC;NAO_TI;sim;Articulação de ecossistema de inovação e parcerias;estratégia e inovação
+solides-50HTgC3Lo8;ANALISTA DE ESTUDOS E PROJETOS - NÚCLEO DE T.I.;LIMITROFE;sim;Pesquisa, inovação e consultoria em núcleo de TI;estudos e projetos
+catho-38098316;Analista de Fiscal Sênior - Protheus;NAO_TI;sim;Analista fiscal, usuário do Protheus;analista de fiscal
+solides-913252;Analista de Gestão de Dados - (Latam);NAO_TI;sim;Monitoramento de motoristas por telemetria;gestão de dados
+solides-891255;Analista de Gestão de Dados - (Monitoramento);NAO_TI;sim;Monitoramento de motoristas em tempo real;gestão de dados
+gupy-11591282;Analista de Informações Gerenciais Sr | Honorários Médicos | Corporativo São Paulo;LIMITROFE;sim;Análise financeira de repasse médico;informações gerenciais
+catho-38936539;Analista de Informática Júnior (Atendimento);LIMITROFE;sim;Suporte a cinemas com logística e notas fiscais;(atendimento)
+gupy-12394405;Analista de Infraestrutura - RS;NAO_TI;sim;Manutenção predial e obras em escolas;
+solides-HYyxnAdNNj;ANALISTA DE INFRAESTRUTURA - Teste;LIMITROFE;sim;Anúncio de teste, sem conteúdo;teste
+infojobs-12082528;Analista De Infraestrutura - Zelador;NAO_TI;sim;Vaga de zelador de condomínio;zelador
+gupy-12743462;Analista de Infraestrutura Aeroportuária Júnior (Lado Ar) - Acessível também para Pessoas com Deficiência;NAO_TI;nao;Infraestrutura aeroportuária;infraestrutura aeroportuária
+gupy-12743450;Analista de Infraestrutura Aeroportuária Júnior (Lado Terra) - Acessível também para Pessoas com Deficiência;NAO_TI;nao;Infraestrutura aeroportuária;infraestrutura aeroportuária
+catho-38946979;Analista de Infraestrutura CFTV (Sênior);NAO_TI;sim;Manutenção de CFTV (segurança eletrônica);cftv
+gupy-11709815;Analista de Infraestrutura Civil;NAO_TI;nao;Infraestrutura civil;infraestrutura civil
+gupy-12640089;Analista de Marketing - Foco em Business Intelligence;NAO_TI;sim;Analista de marketing: mídia, campanhas e e-commerce;analista de marketing
+catho-38946463;Analista de Marketing Analytics;LIMITROFE;sim;Analytics de marketing digital (Ads, GA4);marketing analytics
+infojobs-11994427;Analista De Marketing BI (Dados, Automações E Canais);LIMITROFE;sim;Operações de marketing: dashboards, CRM, landing pages;analista de marketing
+catho-38346246;ANALISTA DE MARKETING, CONTEÚDO E INTELIGÊNCIA ARTIFICIAL - PLENO;NAO_TI;sim;Conteúdo para redes sociais com ferramentas de IA;analista de marketing
+infojobs-12105360;Analista De Master Data I;NAO_TI;sim;Cadastro de materiais, fornecedores e clientes no SAP;master data
+gupy-12484975;Analista de Master Data/Dados Mestres Pleno;NAO_TI;sim;Cadastro de dados mestres de materiais no SAP;master data
+catho-38602089;Analista de Onboarding e Integração de TI;LIMITROFE;sim;"Onboarding de franqueados nos sistemas; perfil comercial";onboarding
+catho-38717018;Analista de Operações | Programador de rotas;NAO_TI;sim;Programação de rotas e faturamento de transporte;programador de rotas
+solides-934853;Analista de Parcerias Estratégicas de TI;NAO_TI;sim;Gestão de parcerias com fabricantes e distribuidores;parcerias estratégicas
+solides-927465;ANALISTA DE PERFORMANCE, BI E OPERAÇÕES DE TASKS;LIMITROFE;sim;Performance de mídia paga com dashboards;performance
+infojobs-11881392;Analista De Planejamento Financeiro E Analytics;LIMITROFE;sim;Planejamento de custos com SQL e Python;planejamento financeiro
+gupy-11733408;Analista de Processamento de Dados Sênior;LIMITROFE;sim;Scripts de tabulação de pesquisa de mercado;processamento de dados
+solides-833542;Analista de Processos (Foco em IA);LIMITROFE;sim;"Analista de processos apoiando IA; descrição vaga";analista de processos
+solides-Yj5ROtg6LF;Analista de Processos - Key User SAP;LIMITROFE;sim;"Key user SAP; processos do agronegócio";key user
+gupy-12309479;Analista de Processos e Eficiência com ênfase em IA;LIMITROFE;sim;Processos e eficiência com perfil de product owner;analista de processos
+gupy-12762145;Analista de Produtos Cloud | Vaga Afirmativa PcD;NAO_TI;sim;Gestão administrativa de portfólio: cadastros, contratos, faturamento;analista de produtos cloud
+infojobs-11866332;Analista De Pré-Venda Google Cloud Sênior;NAO_TI;sim;Pré-vendas (área comercial);pré-venda
+catho-38255253;Analista de Redes e Expansão Sênior;NAO_TI;sim;Expansão de rede logística;redes e expansão
+gupy-11524549;Analista de Remuneração e People Analytics;NAO_TI;sim;RH: remuneração e cargos, com indicadores;remuneração
+gupy-11272040;Analista de Revenue Management & Analytics Sênior;LIMITROFE;sim;Revenue management e forecast de vendas;revenue management
+gupy-12674005;Analista de RevOps Pleno - Foco em IA;LIMITROFE;sim;RevOps ajustando prompts da IA comercial;revops
+catho-38049371;Analista de Segurança Júnior- NÍVEL BRASIL - Conhecimento Power BI.;NAO_TI;sim;Segurança privada/patrimonial;analista de segurança júnior
+gupy-12376627;Analista de Sistema de Qualidade Sr;NAO_TI;sim;Sistema de gestão da qualidade (ISO 13485);sistema de qualidade
+solides-854311;Analista de Sistema Operacional;LIMITROFE;sim;Operação de sistema de manutenção predial;sistema operacional
+solides-925120;ANALISTA DE SISTEMAS - 14;LIMITROFE;sim;Apoio administrativo e dados de amostras de rocha;
+infojobs-11951014;Analista De Sistemas - ANALISTAS PCP - PROMOB;NAO_TI;sim;PCP de fábrica de móveis;pcp
+gupy-12650761;Analista de Sistemas de Arrecadação;NAO_TI;sim;Conciliação financeira da arrecadação de pedágio;sistemas de arrecadação
+solides-xtNkuk95jK;ANALISTA DE SISTEMAS DE AUTOMAÇÃO;NAO_TI;sim;"Automação industrial com CLP; só os da Lanlink (DevOps) são TI";analista de sistemas de automação
+catho-38417400;Analista de Sistemas de Automação Junior;NAO_TI;sim;Automação industrial: PLC, SCADA, redes industriais;sistemas de automação

@@ -1,0 +1,102 @@
+{
+ "infojobs": {
+  "catalogo": 125208,
+  "sem_descricao": 122766,
+  "pct_sem_descricao": 98.0,
+  "base_sem_descricao": 105
+ },
+ "idade": {
+  "Gupy": {
+   "com_data": 3747,
+   "ate_30": 55.5,
+   "ate_90": 82.5,
+   "mais_365": 7.4
+  },
+  "Sólides": {
+   "com_data": 2543,
+   "ate_30": 21.2,
+   "ate_90": 44.2,
+   "mais_365": 27.6
+  },
+  "InfoJobs": {
+   "com_data": 1698,
+   "ate_30": 49.1,
+   "ate_90": 94.5,
+   "mais_365": 0.4
+  },
+  "Catho": {
+   "com_data": 3070,
+   "ate_30": 35.0,
+   "ate_90": 98.3,
+   "mais_365": 0.0
+  }
+ },
+ "graduacao": {
+  "sem_dizer": 483,
+  "sem_dizer_solides": 483,
+  "sem_dizer_com_campo": 483,
+  "pct_so_texto": 44.1,
+  "pct_so_texto_solides": 38.8
+ },
+ "sem_maior": {
+  "anuncios": 548,
+  "fontes": [
+   "Catho"
+  ],
+  "ufs": [
+   "SP"
+  ],
+  "modelos": [
+   "Não informado"
+  ],
+  "ingles_dele": 98.2,
+  "ingles": 14.5,
+  "ingles_catho": 12.4,
+  "ingles_junior": 10.8,
+  "ingles_especialista": 23.2,
+  "sp": 44.4,
+  "sudeste": 59.0,
+  "experiencia": 68.5,
+  "remoto_se_contado": 24.1
+ },
+ "redes": {
+  "vagas": 3077,
+  "pct": 27.8,
+  "reproduzido": 3132,
+  "cita_tcpip": 22.0
+ },
+ "por_fonte": {
+  "Gupy": {
+   "entrada_com_nivel": 20.3,
+   "sem_nivel": 30.4
+  },
+  "Sólides": {
+   "entrada_com_nivel": 36.4,
+   "sem_nivel": 25.6
+  },
+  "InfoJobs": {
+   "entrada_com_nivel": 44.9,
+   "sem_nivel": 56.5
+  },
+  "Catho": {
+   "entrada_com_nivel": 41.5,
+   "sem_nivel": 54.4
+  }
+ },
+ "alagoas": {
+  "n": 31,
+  "modelos": {
+   "Presencial": 17,
+   "Híbrido": 9,
+   "Não informado": 5
+  },
+  "maceio": 23
+ },
+ "experiencia": {
+  "min": 39,
+  "max": 54
+ },
+ "revocacao_com_limitrofes": 80,
+ "perdidas_estratos_maiores": 898,
+ "anuncios_ti_estratos_maiores": 3
+}

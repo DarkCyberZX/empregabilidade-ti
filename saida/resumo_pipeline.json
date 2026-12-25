@@ -1,0 +1,43 @@
+{
+ "anuncios_coletados": 496215,
+ "exterior_gupy": 200,
+ "ti_antes_das_repetidas": 11571,
+ "repetidas_removidas": 489,
+ "ti_unicas": 11082,
+ "revisao": {
+  "retirados": 994,
+  "incluidos": 420
+ },
+ "por_fonte": {
+  "gupy": {
+   "catalogo_coletado": 82646,
+   "vagas_ti": 3747,
+   "%_ti_no_catalogo": 4.5,
+   "vagas_ti_unicas_mantidas": 3747
+  },
+  "solides": {
+   "catalogo_coletado": 72606,
+   "vagas_ti": 2543,
+   "%_ti_no_catalogo": 3.5,
+   "vagas_ti_unicas_mantidas": 2543
+  },
+  "infojobs": {
+   "catalogo_coletado": 125208,
+   "vagas_ti": 1702,
+   "%_ti_no_catalogo": 1.4,
+   "vagas_ti_unicas_mantidas": 1698
+  },
+  "catho": {
+   "catalogo_coletado": 215755,
+   "vagas_ti": 3579,
+   "%_ti_no_catalogo": 1.7,
+   "vagas_ti_unicas_mantidas": 3094
+  },
+  "TOTAL": {
+   "catalogo_coletado": 496215,
+   "vagas_ti": 11571,
+   "%_ti_no_catalogo": null,
+   "vagas_ti_unicas_mantidas": 11082
+  }
+ }
+}

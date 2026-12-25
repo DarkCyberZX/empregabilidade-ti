@@ -1,0 +1,1401 @@
+id_exemplo	anuncios	plataformas	grupos_ti_na_descricao	titulo
+catho-38537499	1	Catho	1	Analista de Tesouraria Pleno/Sênior - Fluxo de Caixa | Sap ECC | 100% Presencial - Zona Sul/SP
+gupy-12666979	1	Gupy	3	ANALISTA DE TESOURARIA SÊNIOR
+gupy-12425670	1	Gupy	0	Analista de Testes (Componentes)
+gupy-12590811	1	Gupy	2	ANALISTA DE TRANSFORMAÇÃO E DADOS PLENO | BELO HORIZONTE/MG
+solides-942090	1	Sólides	0	ANALISTA DE TRANSPORTE RODOVIÁRIO - SUPORTE A MOTORISTAS
+infojobs-12132754	2	Catho/InfoJobs	0	Analista De Transporte | Dados
+infojobs-12129911	2	Catho/InfoJobs	0	Analista De Transportes - Programação
+catho-38820211	4	Catho	0	Analista de transportes jr. programação de veículos
+solides-938106	1	Sólides	1	Analista de Treinamento & Desenvolvimento (T&D) - Fortaleza/CE
+gupy-12729014	1	Gupy	1	Analista de Treinamento & Desenvolvimento Pleno (vaga afirmativa pessoa negra e/ou PCD)
+gupy-12412237	1	Gupy	0	Analista de Treinamento - Segurança do Trabalho || Divisão 11
+gupy-12736256	1	Gupy	0	Analista de Treinamento de Desenvolvimento Jr.
+catho-38768887	1	Catho	1	Analista de Treinamento de Sistemas
+gupy-12743230	42	Catho/Gupy/InfoJobs/Sólides	1	ANALISTA DE TREINAMENTO E DESENVOLVIMENTO
+solides-917669	1	Sólides	1	Analista de Treinamento e Desenvolvimento (Espírito Santo)
+gupy-11921400	2	Gupy/Sólides	1	Analista de Treinamento e Desenvolvimento (T&D)
+gupy-12615673	1	Gupy	1	ANALISTA DE TREINAMENTO E DESENVOLVIMENTO - ITAIM BIBI
+gupy-12436403	5	Catho/Gupy/InfoJobs/Sólides	1	Analista de Treinamento e Desenvolvimento Jr
+catho-38635330	2	Catho	1	Analista de Treinamento e Desenvolvimento Júnior
+gupy-12744958	1	Gupy	0	Analista de Treinamento e Desenvolvimento Júnior (São Paulo - Barra Funda) - RP 6070
+catho-38138295	1	Catho	1	Analista de Treinamento e Desenvolvimento Júnior - Jardim Churrascada BH
+gupy-12749569	1	Gupy	0	ANALISTA DE TREINAMENTO E DESENVOLVIMENTO JÚNIOR - RIO DE JANEIRO
+gupy-12749667	1	Gupy	0	ANALISTA DE TREINAMENTO E DESENVOLVIMENTO JÚNIOR - SÃO PAULO
+gupy-12649653	1	Gupy	0	ANALISTA DE TREINAMENTO E DESENVOLVIMENTO PL
+catho-38904452	1	Catho	1	Analista de Treinamento e Desenvolvimento PL - 1023
+infojobs-11545826	1	InfoJobs	1	Analista De Treinamento E Desenvolvimento Pl - Vendas
+infojobs-12126359	1	InfoJobs	1	Analista De Treinamento E Desenvolvimento PL – 1023
+gupy-12706353	6	Catho/Gupy	1	Analista de Treinamento e Desenvolvimento Pleno
+infojobs-12130010	1	InfoJobs	0	Analista De Treinamento E Desenvolvimento Pleno (São Paulo - Barra Funda)
+catho-37791841	1	Catho	1	Analista de Treinamento e Desenvolvimento Segmento Transporte e Logística
+gupy-12642160	4	Catho/Gupy/InfoJobs	1	Analista de Treinamento e Desenvolvimento SR
+gupy-12734061	1	Gupy	1	Analista de Treinamento e Desenvolvimento Sr.
+infojobs-12093080	6	Catho/InfoJobs	1	Analista De Treinamento E Desenvolvimento Sênior
+solides-V2rZm7lUXE	1	Sólides	1	ANALISTA DE TREINAMENTO E DESENVOLVIMENTO.
+solides-934663	1	Sólides	1	Analista de Treinamento, Desenvolvimento e Endomarketing - Pleno
+gupy-12758759	1	Gupy	0	Analista de Tráfego Digital - Presencial
+solides-POmYQx3Oxl	1	Sólides	1	Analista de Tráfego Digital PL
+catho-38327440	1	Catho	0	Analista de Técnico de Segurança do Trabalho
+gupy-12695507	1	Gupy	0	Analista de Validação Júnior - Sistemas Computadorizados
+gupy-12695429	1	Gupy	0	Analista de Validação Pleno - Sistemas Computadorizados
+catho-38742974	1	Catho	0	Analista de vendas - Informática
+infojobs-12033306	1	InfoJobs	0	Analista De Vendas De Produtos Financeiros - RIO DE JANEIRO
+infojobs-12090593	1	InfoJobs	0	Analista De Vendas De Produtos Financeiros - VASSOURAS RJ
+catho-38016449	1	Catho	0	Analista de Vendas Internas - produtos hospitalares - Barueri
+infojobs-11850778	1	InfoJobs	0	Analista De Vendas Internas - Produtos Quimicos
+infojobs-11912830	1	InfoJobs	0	Analista De Vendas Volante - Produtos Financeiros
+catho-38317626	1	Catho	3	Analista de Viabilidade Econômica de Projetos Sr. (139/2026)
+catho-38320954	1	Catho	3	Analista de Viabilidade Econômica de Projetos Sênior
+solides-BBPivlaODi	1	Sólides	4	ANALISTA DESENVOLV SR
+gupy-12747183	1	Gupy	0	Analista Desenvolvimento Analítico Sênior - Matéria Prima
+gupy-12749884	1	Gupy	0	ANALISTA DESENVOLVIMENTO DE PRODUTOS I
+gupy-12773333	1	Gupy	1	Analista Desenvolvimento de Produtos Jr.
+gupy-12590847	1	Gupy	0	Analista Desenvolvimento Farmacotécnico Pl | Projetos
+gupy-12642191	1	Gupy	0	Analista Desenvolvimento Farmacotécnico PL | Suporte
+gupy-11926851	1	Gupy	1	ANALISTA DESENVOLVIMENTO HARDWARE PL | ARAÇATUBA - SP
+gupy-12636425	1	Gupy	0	ANALISTA DESENVOLVIMENTO IMOBILIÁRIO I
+gupy-12724255	1	Gupy	0	Analista Desenvolvimento Imobiliário Pleno | Legalização Urba | Goiânia
+gupy-12539935	1	Gupy	0	Analista Desenvolvimento Métodos Analíticos Pleno (métodos de dissolução)
+gupy-12738087	1	Gupy	1	Analista Desenvolvimento Organizacional
+gupy-12611210	1	Gupy	1	Analista Desenvolvimento Organizacional Humano Sr.
+gupy-12418033	1	Gupy	1	Analista Desenvolvimento Rede SR (Automóveis)
+gupy-12419084	1	Gupy	0	ANALISTA DESENVOLVIMENTO SOLUÇÕES JR - PERENES | ARAÇATUBA-SP
+solides-912401	1	Sólides	0	ANALISTA DESENVOLVIMENTO SR
+solides-803600	1	Sólides	1	Analista Desenvolvimento SR- R260306- Banco de Talentos
+gupy-12631785	1	Gupy	0	Analista Desenvolvimento Sênior - Galênico
+gupy-12725927	1	Gupy	0	Analista Digital - Sabin Clinic
+gupy-12693742	1	Gupy	1	Analista Digital Sr - Fulfillment Mercado Livre
+infojobs-12080879	2	Catho/InfoJobs	0	ANALISTA DIVULGAÇÃO PRODUTOS PL
+catho-38966268	1	Catho	0	Analista do Produto
+gupy-12425851	1	Gupy	0	Analista do Produto ( Protótipos)
+gupy-12426203	1	Gupy	0	Analista do Produto (Cabine e Acabamento)
+gupy-12446171	1	Gupy	1	Analista do Produto (Carroceria)
+gupy-12426256	1	Gupy	1	Analista do Produto (Exterior Cabine)
+gupy-12426119	1	Gupy	1	Analista do Produto (Interior Cabine)
+gupy-12426303	1	Gupy	0	Analista do Produto (Mecanismo Cabine)
+gupy-12776788	1	Gupy	0	Analista do Produto - Procurement
+gupy-12526910	1	Gupy	0	Analista do Produto - Superfície Classe A
+gupy-12164280	1	Gupy	0	Analista do Produto - Teardown
+solides-871612	1	Sólides	1	Analista do Sistema de Gestão Integrado
+catho-38536826	1	Catho	0	Analista DP Sênior (Sistema Domínio)
+infojobs-12131008	2	Catho/InfoJobs	1	Analista Em Desenvolvimento Humano E Organizacional (DHO)
+infojobs-11860307	2	Catho/InfoJobs	1	Analista Em Educação Corporativa - Treinamento E Desenvolvimento
+solides-937729	1	Sólides	1	Analista em Segurança do Trabalho Externo
+gupy-12678076	1	Gupy	3	Analista Engenharia Processos Pleno
+gupy-12692012	1	Gupy	4	Analista Estratégia de Cobrança SR
+catho-38314315	2	Catho	3	Analista Financeiro
+solides-887375	1	Sólides	1	Analista Financeiro - Sistemas de Energia Solar
+infojobs-11482812	1	InfoJobs	0	Analista Financeiro Administrativo - ERP TI
+solides-813672	1	Sólides	0	ANALISTA FINANCEIRO COM FOCO EM DADOS
+solides-932030	1	Sólides	3	Analista Financeiro I
+gupy-11751541	1	Gupy	3	Analista Financeiro Júnior
+gupy-11599806	1	Gupy	2	Analista Financeiro Júnior (Dados)
+catho-38565882	1	Catho	3	Analista Financeiro Pleno (Contas a Pagar) | Mossunguê, Curitiba
+gupy-12598142	1	Gupy	5	Analista Financeiro Pleno | Tesouraria | Corporativo RJ
+catho-38919745	2	Catho	3	Analista Financeiro Senior
+catho-38364238	1	Catho	3	Analista Financeiro SR Contas a Receber
+catho-38537537	1	Catho	1	Analista Financeiro Sênior - Contas A Pagar - Projeto Temporário | SAP ECC | Varejo |
+solides-7ly8tSRA4t	1	Sólides	0	ANALISTA FINANCEIRO TESTE
+catho-38330126	1	Catho	3	Analista Financeiro | Híbrido - Itaim Bibi
+solides-820991	1	Sólides	0	ANALISTA FISCAL - ERP SISTEMA - 100% PRESENCIAL - ES
+catho-38971003	1	Catho	0	analista fiscal contabil totvs rm
+catho-37787246	1	Catho	0	Analista Fiscal Pleno/Sênior PJ - Suporte e Conferência
+catho-38536781	1	Catho	1	Analista Fiscal Sênior (Sistema Domínio)
+gupy-12741279	1	Gupy	5	Analista Fiscal Sênor - IA (a)- Indiretos
+infojobs-12035235	1	InfoJobs	0	Analista Fiscal – Tributação E Suporte ERP
+catho-37808288	1	Catho	1	ANALISTA FISCAL/CONTÁBIL JÚNIOR - IMPLANTADOR DE SISTEMAS
+gupy-12684815	1	Gupy	3	ANALISTA FROTAS
+gupy-12438057	1	Gupy	0	Analista Garantia da Qualidade Junior - Validação de Sistemas Computadorizados
+gupy-12775171	1	Gupy	1	Analista Garantia Qualidade Jr | Suporte BPF
+gupy-12632095	1	Gupy	1	Analista Garantia Qualidade PL | Suporte BPF
+gupy-12678733	1	Gupy	0	Analista Garantia Qualidade Sr | Suporte BPF
+solides-3fczs9MY73	1	Sólides	1	Analista Gestão de Pessoas I - Treinamento & Desenvolvimento
+solides-AmGpZRlmWS	1	Sólides	0	ANALISTA GESTÃO DE PESSOAS I TESTE
+gupy-12576255	1	Gupy	3	Analista Gestão Riscos Financeiros JR
+gupy-12576947	1	Gupy	3	Analista Gestão Riscos Financeiros PL
+gupy-12666751	1	Gupy	1	Analista II - Inteligência de Dados Omni
+gupy-6113431	1	Gupy	3	Analista II de Negócios
+gupy-12766216	1	Gupy	1	Analista III - Analista de Saúde, Segurança e Meio Ambiente (SSMA) - Determinado 6 meses
+gupy-11953467	1	Gupy	3	Analista Inteligencia de Frete Sr
+gupy-12634014	1	Gupy	3	Analista Inteligência de Informações PL (Dados)
+gupy-12705223	1	Gupy	3	Analista Inteligência Mercado SR - Foco em Planejamento Comercial
+solides-746549	1	Sólides	0	Analista IRPF / Produtor Rural
+infojobs-12142122	1	InfoJobs	1	Analista Jr. (Foco Em Sistemas De Folha De Pagamento) - Carrão/SP
+catho-38939878	1	Catho	1	Analista Jr. (Foco em Sistemas de Folha de Pagamento) Carrão/SP
+catho-38651632	1	Catho	0	Analista Jr. - Processos, Automação Performance
+catho-38897353	1	Catho	1	Analista Jr. - sistema de folha de pagamento
+catho-37927193	1	Catho	0	Analista Jr. de Operações e Desenvolvimento de Negócios - C2C
+infojobs-11908513	1	InfoJobs	0	Analista Jr. De Operações E Desenvolvimento De Negócios – C2C
+infojobs-12129676	1	InfoJobs	0	Analista Jr. – Processos, Automação & Performance
+infojobs-12128842	1	InfoJobs	1	Analista Jr. – Sistema De Folha De Pagamento
+gupy-12508743	1	Gupy	0	Analista Junior Marketing de Produto [São Paulo/SP]
+gupy-12764909	1	Gupy	0	Analista Jurídico Júnior (Dados)
+gupy-11973148	1	Gupy	0	Analista júnior de Operação Redes Privadas - Conceição do Mato Dentro - MG
+gupy-12755760	2	Gupy/Sólides	1	Analista Júnior de Produtos Financeiros
+infojobs-12133411	2	Catho/InfoJobs	1	Analista Júnior De Produtos LATAM
+infojobs-11981280	1	InfoJobs	0	Analista Júnior De Treinamento E Desenvolvimento
+catho-38940164	1	Catho	1	Analista Logístico - Programação
+solides-846918	1	Sólides	4	Analista Logístico-Financeiro e Dados
+gupy-12450915	1	Gupy	0	Analista Manutenção Industrial (Segurança do Trabalho) Jr
+gupy-12605745	1	Gupy	1	Analista Marketing de Produtos Pleno
+gupy-12604136	1	Gupy	1	Analista Marketing de Produtos Sênior
+catho-38932996	1	Catho	0	Analista Marketing Digital
+gupy-12460327	1	Gupy	0	ANALISTA MARKETING DIGITAL I
+gupy-12571513	1	Gupy	0	ANALISTA MARKETING DIGITAL III
+gupy-12642128	1	Gupy	1	Analista Marketing e Comunicação Pleno – Produtos e Serviços
+gupy-4425436	1	Gupy	1	Analista Marketing Produto
+catho-38012561	1	Catho	0	Analista Marketing Redes Sociais
+gupy-12733801	1	Gupy	1	Analista Mercado SR ( Trade Digital)
+gupy-12402594	1	Gupy	5	ANALISTA MONITORAMENTO
+gupy-12717313	1	Gupy	5	ANALISTA MONITORAMENTO*
+solides-931912	1	Sólides	3	Analista N2 de Redes
+catho-38829583	1	Catho	1	Analista N2 de Redes-São Bernardo do Campo - SP
+gupy-12330383	1	Gupy	0	ANALISTA NOVOS NEGÓCIOS | DESENVOLVIMENTO IMOBILIÁRIO
+solides-927092	1	Sólides	0	ANALISTA OPERACIONAL - CONTRATAÇÃO/ PROGRAMAÇÃO
+infojobs-11892648	1	InfoJobs	0	Analista Operacional - Roterização/ Programação
+catho-38217064	1	Catho	1	Analista Operacional de Redes PL
+catho-38923335	1	Catho	1	Analista Operacional Programação
+catho-38536380	1	Catho	0	Analista PDI Sr (Mensalista) (Automação) - RP 20460
+infojobs-12047950	1	InfoJobs	1	Analista PDI Sr (Mensalista) (Automação) – RP 20460
+gupy-12759322	1	Gupy	3	ANALISTA PERFORMANCE COMERCIAL I
+gupy-12704837	1	Gupy	3	Analista Performance Pleno - inteligência Estratégica
+gupy-12446177	1	Gupy	0	Analista Performance Produtos Sênior
+solides-HDrfG8dmc9	1	Sólides	0	ANALISTA PESQUISA E DESENVOLVIMENTO
+catho-38135757	1	Catho	0	Analista Pesquisa e Desenvolvimento PL - Embalagens
+infojobs-12021995	2	Catho/InfoJobs	0	Analista Pesquisa E Desenvolvimento Pleno
+gupy-12416203	1	Gupy	0	Analista Pl Desenvolvimento de Produtos (Marcas Próprias)
+gupy-12438849	1	Gupy	0	Analista Pl Marcas Próprias (Desenvolvimento de Produtos)
+catho-38834870	1	Catho	0	Analista Planejamento e desenvolvimento
+solides-203003	1	Sólides	0	Analista Pleno - Teste
+solides-922288	1	Sólides	2	Analista Pleno de Cargos, Salários, Dados
+gupy-10984447	1	Gupy	0	Analista Pleno de Conscientização em Segurança, Privacidade e Continuidade
+gupy-11306537	1	Gupy	0	Analista Pleno de Inteligência em Segurança Patrimonial
+gupy-11842446	1	Gupy	0	ANALISTA PLENO DE INTELIGÊNCIA OPERACIONAL E DADOS | BELO HORIZONTE/MG
+catho-37961144	1	Catho	0	Analista Pleno de Pessoas e Desenvolvimento
+gupy-12694695	1	Gupy	1	Analista Pleno de Proteção de Dados
+gupy-12691416	1	Gupy	5	Analista Pleno de Zscaler
+gupy-12271199	1	Gupy	3	Analista Pleno/Sênior de Legal Operations
+gupy-12440154	1	Gupy	1	Analista Privacidade Sênior - Data Protection Officer
+gupy-12668976	1	Gupy	3	Analista Processos Financeiros
+gupy-12705274	1	Gupy	1	Analista Produto Jr
+gupy-12383485	3	Catho/Gupy/InfoJobs	1	ANALISTA PRODUTOS PL
+solides-906965	1	Sólides	0	ANALISTA PRODUTOS PROJETOS PL
+gupy-12566075	1	Gupy	0	Analista Produtos Saúde Pleno - Assistência Farmacêutica
+gupy-12501283	2	Gupy	0	ANALISTA PRODUTOS SR
+gupy-12706208	1	Gupy	1	ANALISTA PRODUTOS SR (Ciclo de Vida)
+infojobs-12098422	1	InfoJobs	0	Analista Produtos SR - Cash Management - Banco
+gupy-12316442	1	Gupy	3	Analista Projetos Processos Sr
+catho-38954940	1	Catho	4	ANALISTA PROJETOS | CD CARREFOUR ANHANGUERA
+gupy-12336964	1	Gupy	4	ANALISTA PRÉ VENDAS
+gupy-10998456	1	Gupy	1	Analista Qualidade e Segurança do Paciente
+gupy-12690232	1	Gupy	3	ANALISTA QUALIDADE JR
+gupy-12722020	1	Gupy	3	ANALISTA QUALIDADE WP SR
+catho-38114130	1	Catho	1	Analista Recrutamento e Seleção Junior (TI)
+gupy-12649997	1	Gupy	0	ANALISTA REDE OFICINAS JR | CAMPO GRANDE/MS
+gupy-12769421	1	Gupy	0	ANALISTA REDE OFICINAS PL - RIO DE JANEIRO/RJ
+gupy-12649301	1	Gupy	0	ANALISTA REDE OFICINAS PL - VITÓRIA/ES
+infojobs-11883185	2	Catho/InfoJobs	0	Analista Regional De Produtos Financeiros
+gupy-12672299	1	Gupy	3	Analista Remuneração Sr.
+gupy-12677150	1	Gupy	0	ANALISTA SEGURANCA EMPRESARIAL JUNIOR - MARAVILHA/SC
+gupy-12751171	1	Gupy	2	ANALISTA SEGURANCA JR
+gupy-12698736	2	Gupy	3	ANALISTA SEGURANCA PL
+gupy-12772456	1	Gupy	3	Analista Segurança Informação Jr
+gupy-12762832	1	Gupy	2	Analista Segurança Informação Pl
+gupy-12659285	1	Gupy	2	Analista Segurança Jr. - 09h às 21h
+gupy-12410855	1	Gupy	1	Analista Segurança Patrimonial
+gupy-12703703	1	Gupy	1	Analista Segurança Patrimonial - Jr.
+gupy-12603591	1	Gupy	1	Analista Segurança Pleno
+gupy-12659146	1	Gupy	2	Analista Segurança Pleno - 09h às 21h
+gupy-12658391	1	Gupy	2	Analista Segurança Pleno - 21h às 09h
+infojobs-12009858	1	InfoJobs	0	Analista Seleção E Desenvolvimento
+gupy-12289693	1	Gupy	3	ANALISTA SERVICO CLIENTE SR - SALVADOR
+gupy-12513140	2	Gupy/Sólides	1	ANALISTA SISTEMA DA QUALIDADE
+solides-923128	1	Sólides	0	ANALISTA SISTEMA QUALIDADE - BETIM/MG
+gupy-12457513	1	Gupy	5	ANALISTA SOLUCOES JR
+gupy-12673576	1	Gupy	0	Analista Soluções Tecnologia Operacional Júnior | TO Agrícola
+catho-38820808	1	Catho	0	ANALISTA SR (AUTOMAÇÃO - AIDC)
+gupy-12653638	1	Gupy	5	Analista Sr de Inteligência de Mercado - Dados
+gupy-12733828	1	Gupy	3	Analista SR Soluções Digitais - Melhoria Continua
+gupy-11171601	1	Gupy	2	Analista Sr. de Pricing – Rede Hospitalar
+solides-87760	1	Sólides	0	Analista Sucesso do Cliente - TESTE
+gupy-12482138	1	Gupy	1	Analista Suporte Acadêmico Jr. Temporário (Maple Bear - São Paulo/SP)
+gupy-12517695	1	Gupy	1	Analista Suporte ao Cliente Júnior
+gupy-11593171	1	Gupy	0	Analista Suporte Comercial (Sucursal Campinas) - Afirmativa para Pessoas com Deficiência
+gupy-12417772	1	Gupy	1	Analista Suporte Comercial 8H | Exclusiva para Pessoas com Deficiência
+gupy-12710783	1	Gupy	1	Analista Suporte Comercial 8H | PRAIA DA COSTA
+gupy-12458924	1	Gupy	1	Analista Suporte Comercial 8H | SHOPPING BOULEVARD ES | Exclusiva para Pessoas com Deficiências
+gupy-12687193	1	Gupy	1	Analista Suporte Comercial 8H | Uberlândia
+gupy-12707907	1	Gupy	1	Analista Sênior Contábil | Foco em Sistemas, Dados e Automação (PJ)
+gupy-12380524	1	Gupy	0	Analista Sênior de Criação e IA
+gupy-12765190	1	Gupy	4	Analista Sênior de CRM
+gupy-12693857	1	Gupy	4	Analista Sênior de Crédito e Risco
+gupy-12532982	1	Gupy	1	Analista Sênior de Desenvolvimento Humano e Organizacional
+catho-38501575	1	Catho	0	Analista sênior de folha de pagamento totvs protheus rh - sigagpe
+infojobs-12037265	1	InfoJobs	0	ANALISTA SÊNIOR DE FOLHA DE PAGAMENTO | TOTVS PROTHEUS RH – SIGAGPE
+gupy-12314548	1	Gupy	0	Analista Sênior de Inteligência de Mercado e Dados
+solides-936716	1	Sólides	3	Analista Sênior de Inteligência de Mercado e Negócios
+gupy-12653637	1	Gupy	3	Analista Sênior de Inteligência de Mercado e Precificação – Grãos
+gupy-12680224	1	Gupy	0	Analista Sênior de Marketing de Produto | Vaga Afirmativa para Pessoas Negras (Temporário)
+infojobs-12112005	1	InfoJobs	0	Analista Sênior De Marketing Digital & Performance
+infojobs-12149597	2	Catho/InfoJobs	1	Analista Sênior De Marketing Digital E Performance
+gupy-12774065	1	Gupy	1	Analista Sênior de Marketing Digital e Performance - RJ
+catho-38817320	1	Catho	1	Analista Sênior de Marketing Digital Performance
+catho-38616462	1	Catho	0	Analista Sênior de Planejamento e Programação de Transportes
+gupy-12394234	1	Gupy	3	Analista Sênior de Planejamento Financeiro
+gupy-12440583	1	Gupy	3	Analista Sênior de Preços & Índices
+catho-38616407	1	Catho	2	Analista Sênior de Produtos - Receitas Auxiliares
+infojobs-12081771	1	InfoJobs	0	Analista Sênior De Redes Sociais
+infojobs-11933642	2	Catho/InfoJobs	1	Analista Sênior De Treinamento & Desenvolvimento
+gupy-12763225	1	Gupy	1	Analista Sênior de Treinamento e Desenvolvimento- Universidade Corporativa
+catho-38399143	1	Catho	1	Analista Sênior/Lead de CRM, Revenue Operations e Automação
+solides-913199	1	Sólides	3	Analista TAM SR
+gupy-12675925	1	Gupy	1	Analista Tax Digital / Tax Compliance - Rio de Janeiro
+solides-940175	1	Sólides	3	ANALISTA TECNICO DE PRODUTO JR — LUMI MEDICA
+gupy-12613059	1	Gupy	7	Analista Telecom Júnior - Plataformas - Exclusiva para PcD
+solides-936654	2	Sólides	1	ANALISTA TESTE
+gupy-11782410	1	Gupy	0	Analista TI Sr (Implementação de ERP | Compras)
+gupy-12763823	1	Gupy	1	Analista Treinamento e Desenvolvimento
+infojobs-12149239	2	Catho/InfoJobs	1	Analista Treinamento E Desenvolvimento Sr
+catho-38615315	1	Catho	0	Analista Tributario Fiscal/Rede Varejista Supermercadista
+gupy-12760263	1	Gupy	3	Analista Tributário SR
+solides-899853	1	Sólides	3	Analista Tributário Sênior - Curitiba/PR
+infojobs-12067190	2	Catho/InfoJobs	0	Analista Tributário Sênior - SAP Retail / J1btax (Projeto Temporário)
+solides-Z1DKvM0jEs	1	Sólides	0	Analista Técnico de Automação
+catho-37930819	1	Catho	1	Analista técnico de Produto #1067
+gupy-12741045	1	Gupy	0	Analista Técnico de Produto - Engenharia de Veículos Especiais
+catho-38752970	1	Catho	0	Analista Técnico de Produtos Sênior
+gupy-12715388	1	Gupy	0	Analista Técnico de Projetos I (Automação) - Vistoria
+solides-879715	1	Sólides	3	Analista Técnico Funcional Sênior
+catho-38703900	1	Catho	3	Analista Técnico Sustentação
+gupy-12747691	1	Gupy	4	Analista | Serv Compart | Anália Franco
+catho-38831182	1	Catho	3	Analistade de Dados e Automação
+infojobs-12126606	2	Catho/InfoJobs	2	Analistas De Sistemas II
+gupy-12545392	1	Gupy	1	Animale | Assistente de Planejamento de Produto
+gupy-12667978	1	Gupy	5	ANL CONTROLADORIA SR
+gupy-10996059	1	Gupy	3	Anl de Negócios Pleno (Afirmativa para Pessoas com Deficiência)
+gupy-12159974	1	Gupy	2	ANL PRODUTOS MARKETS SR - EXPERIENCIA E PRODUTOS MARKETS
+catho-37917887	1	Catho	1	ANL. SUPORTE I
+catho-37793884	1	Catho	0	Aplicador Técnico de Produtos
+infojobs-12142603	1	InfoJobs	0	APN -Técnico De Segurança Do Trabalho III
+catho-38944266	1	Catho	0	APN Técnico de Segurança do Trabalho III
+solides-936733	1	Sólides	0	Application - Especialista de Produto Jr
+infojobs-12000287	1	InfoJobs	0	Aprendiz (P&D - Pesquisa E Desenvolvimento)
+catho-38336991	1	Catho	1	Aprendiz (PD Pesquisa e Desenvolvimento)
+infojobs-12111230	2	Catho/InfoJobs	0	Aprendiz - Governança / Sistemas
+solides-mGcaM2dngG	1	Sólides	1	APRENDIZ - INFRAESTRUTURA PREDIAL (HOSPITAL UNIMED)
+gupy-12659830	1	Gupy	1	APRENDIZ - SEGURANÇA DO TRABALHO
+infojobs-12066785	1	InfoJobs	1	Aprendiz - Setor EHS (Segurança Ou Meio Ambiente
+infojobs-12098618	1	InfoJobs	0	Aprendiz Adm E Segurança Do Trabalho - Prado (Iperó)
+catho-38749444	1	Catho	0	Aprendiz Adm e Segurança do Trabalho Prado (Iperó)
+gupy-12741152	1	Gupy	0	Aprendiz de Curtimento - JBS Couros | Programa Evoluir
+catho-37818581	1	Catho	0	Aprendiz de Desenvolvimento Humano
+gupy-12449904	1	Gupy	1	Aprendiz de Pesquisa e Desenvolvimento
+gupy-12512528	1	Gupy	0	Aprendiz em Suporte Logístico
+gupy-12719066	1	Gupy	0	Aprendiz em Suporte Logístico (+18)
+catho-38937082	1	Catho	1	Aprendiz em Vendas - Suporte Administrativo
+gupy-12770635	1	Gupy	0	Aprendiz Operador(a) de Loja - Digital - Jardim Progresso (506303)
+gupy-12770626	1	Gupy	0	Aprendiz Operador(a) de Loja - Digital - São Sebastião (583329)
+gupy-12492720	1	Gupy	0	Aprendiz Operador(a) de Loja Digital- Bairro Vila Buarque- (580041)
+gupy-12689921	1	Gupy	0	Aprendiz Operador(a) de Loja- Digital - Bertioga - (582019)
+gupy-12495504	1	Gupy	0	Aprendiz Operador(a) de Loja-Digital-Bertioga 580059)
+infojobs-12126800	2	Catho/InfoJobs	0	Aprendiz Produtos Financeiros
+catho-38618981	1	Catho	1	Aprendiz Setor EHS (Segurança ou Meio Ambiente
+solides-903010	1	Sólides	1	APRENDIZ | SEGURANÇA DO TRABALHO (S202669)
+gupy-12263489	1	Gupy	1	APRENDIZ- Monitoração Redes Clientes
+catho-38934217	1	Catho	1	Apresentador(a) de Conteúdo Digital - PE
+gupy-11543565	1	Gupy	1	Apresentador(a) e Produtor(a) de Videocast - Brasília - DF
+gupy-11543561	1	Gupy	1	Apresentador(a) e Produtor(a) de Videocast - Fortaleza - CE
+gupy-11543559	1	Gupy	1	Apresentador(a) e Produtor(a) de Videocast - Rio de Janeiro - RJ
+gupy-11543558	1	Gupy	1	Apresentador(a) e Produtor(a) de Videocast - São Paulo - SP
+gupy-11543557	1	Gupy	1	Apresentador(a) e Produtor(a) de Videocast - Teresina - PI
+infojobs-12134825	1	InfoJobs	0	Apresentadora De Live E Redes Sociais
+catho-38916819	1	Catho	0	Apresentadora de Live e Redes Sociais Presencial
+solides-512658	1	Sólides	0	ARARAQUARA | PROGRAMA JOVEM APRENDIZ
+solides-825647	1	Sólides	0	Arcoverde - Enfermeiro, Técnico de enfermagem, Farmacêutico, Administrativo, T.I., Recepcionista, Manutenção, Auxiliares e Serviços Gerais
+gupy-12768152	1	Gupy	0	Arquiteto (a) de Produto
+infojobs-12043075	2	Catho/InfoJobs	0	Arquiteto De Produto
+gupy-12686662	1	Gupy	3	Arquiteto de Telecom e Conectividade
+infojobs-11902699	2	Catho/InfoJobs	0	Arquiteto(A) / Designer De Produto Pleno
+infojobs-11958363	1	InfoJobs	0	Arquiteto(A) De Obras E Segurança Contra Incêndio
+infojobs-10674263	1	InfoJobs	0	Arte Final-Estamparia - Conhecimento Em Programas Como Coreldraw/ Photoshop
+catho-37178319	1	Catho	0	Arte Final-Estamparia - Conhecimento Em Programas Como Coreldraw/ Photoshop em São Paulo - SP
+solides-893609	1	Sólides	0	ASS. DE ECOMMERCE E ATEND. DIGITAL
+solides-791370	1	Sólides	1	Assessor de investimentos Digital - Presencial Florianópolis-SC
+solides-910870	1	Sólides	0	ASSESSOR DE INVESTIMENTOS EM DESENVOLVIMENTO BH
+solides-911244	1	Sólides	0	ASSESSOR DE INVESTIMENTOS EM DESENVOLVIMENTO SP
+gupy-12587363	1	Gupy	1	Assessor de Negócios (Produtos e Soluções) | Cresol Transformação (SC)
+gupy-12733637	1	Gupy	1	Assessor de Produtos e Serviços - Unicred Ampla - Juiz de Fora
+infojobs-12133799	2	Catho/InfoJobs	0	ASSESSOR DE PRODUTOS E SERVIÇOS FINANCEIROS
+catho-38026432	1	Catho	1	Assessor de Suporte ao Cliente I
+gupy-11336727	1	Gupy	1	Assessor(a) Comercial Externo | SIM REDE - Região de Porto Alegre/RS
+gupy-12760873	1	Gupy	1	Assessor(a) de Locações Externo | SIM REDE - PR/SC
+solides-913679	1	Sólides	1	Assessor(a) de Programa - Boa Vista/RR
+solides-939591	1	Sólides	0	Assessor(a) em IA Jurídica
+solides-5885	1	Sólides	0	Assiste teste
+infojobs-11977891	1	InfoJobs	0	ASSISTENDE DE VENDAS - PRODUTOS EROTICOS
+catho-36600698	1	Catho	0	Assistente / Analista / Especialista em Qualidade e Segurança do alimento
+solides-762890	1	Sólides	1	ASSISTENTE ADM - SUPORTE COMERCIAL
+catho-38349022	2	Catho	1	Assistente Administrativo (Faturamento e Suporte Comercial e Qualidade) - Belenzinho - São Paulo
+solides-566069	1	Sólides	1	Assistente Administrativo (Foco em Acompanhamento de Dados, Cobranças Internas e SAC Ativo)
+gupy-12739801	1	Gupy	0	Assistente Administrativo (Infraestrutura e Tecnologia) | Cresol Ativa (Tangará/SC)
+gupy-12751921	1	Gupy	1	Assistente Administrativo (Produtos e serviços) | Cresol Progresso | Cascavel/PR
+infojobs-11872674	2	Catho/InfoJobs	0	Assistente Administrativo (Segurança Do Trabalho)
+catho-37753446	1	Catho	1	Assistente Administrativo (Suporte Comercial)
+infojobs-12147353	1	InfoJobs	0	Assistente Administrativo - Assistente E-Commerce - Cadastro De Produtos
+solides-PUjWCMl0kL	1	Sólides	0	Assistente Administrativo - Atendimento Produtos Consignado
+catho-38060141	1	Catho	1	Assistente administrativo - Consignado produtos médicos
+gupy-12721393	1	Gupy	1	ASSISTENTE ADMINISTRATIVO - GESTÃO DE REDE NITEROI
+gupy-12584050	1	Gupy	1	Assistente Administrativo - Infraestrutura
+catho-38533935	1	Catho	1	Assistente Administrativo - Suporte ao Cliente e Sinistro
+infojobs-11653905	1	InfoJobs	0	Assistente Administrativo - Suporte Ao Cliente Online E-Commerce
+gupy-12587062	1	Gupy	1	Assistente Administrativo - TI
+solides-903235	1	Sólides	0	Assistente Administrativo - TI | Salvador-Ba
+solides-885027	1	Sólides	0	Assistente Administrativo - VAGA TESTE
+infojobs-12119716	1	InfoJobs	1	Assistente Administrativo Comercial - Tecnologia
+gupy-12623775	1	Gupy	1	Assistente Administrativo de Ativação e Suporte- Cuiabá MT 🚀
+gupy-12623696	1	Gupy	1	Assistente Administrativo De Operações De Rede
+gupy-12678981	1	Gupy	1	ASSISTENTE ADMINISTRATIVO DE SUPORTE
+solides-913655	1	Sólides	1	Assistente Administrativo de Suporte ao Cliente
+catho-37892063	1	Catho	0	Assistente Administrativo de Suporte Comercial - Atacadista - Pari
+solides-815940	1	Sólides	0	Assistente Administrativo de Suporte e Patrimônio
+catho-38622429	2	Catho	2	Assistente Administrativo de TI
+catho-38916510	1	Catho	1	Assistente Administrativo em Segurança do Trabalho
+catho-38114226	1	Catho	0	Assistente Administrativo em TI
+catho-38834255	2	Catho	3	Assistente administrativo ii
+catho-38552218	1	Catho	1	Assistente Administrativo Segurança Patrimonial
+solides-fRG3snlaCU	1	Sólides	3	assistente administrativo senior
+infojobs-12056227	1	InfoJobs	1	Assistente Administrativo Suporte Ao Comercial - Unimed
+gupy-12769233	1	Gupy	1	Assistente Administrativo T.I - Grupo Marquise
+gupy-12697324	1	Gupy	1	Assistente Administrativo | Acolhimento e suporte aos pacientes | Recife
+gupy-12689828	1	Gupy	1	Assistente Administrativo | Segurança do Trabalho | Temporário
+gupy-12437007	1	Gupy	1	Assistente Administrativo | Tecnologia de Redes
+solides-937844	1	Sólides	1	Assistente Administrativo(a) – Contratos, Logística e Infraestrutura
+solides-910874	1	Sólides	0	ASSISTENTE AUTOMAÇÃO
+gupy-12694075	1	Gupy	1	ASSISTENTE BDR OUTBOUND - DESENVOLVIMENTO DE NEGÓCIOS
+catho-38235788	1	Catho	1	Assistente Comercial - Medicina e Segurança do Trabalho
+catho-37822375	1	Catho	0	Assistente Comercial - Prospecção e Desenvolvimento Comercial
+infojobs-11899372	1	InfoJobs	0	Assistente Comercial - Venda Digital E Consultiva
+infojobs-11950363	2	Catho/InfoJobs	0	ASSISTENTE COMERCIAL /VENDAS INTERNAS COM PERFÍL EM EMPRESA DE SEGURANÇA TRABALHAR EM BARUERI
+gupy-12722954	1	Gupy	1	Assistente Comercial de Produtos
+infojobs-12144480	1	InfoJobs	0	ASSISTENTE COMERCIAL DIGITAL
+infojobs-11926697	1	InfoJobs	0	ASSISTENTE COMERCIAL E MARKETING DIGITAL
+solides-936637	1	Sólides	0	ASSISTENTE COMERCIAL I - (TÉCNICO EM ELÉTRICA OU AUTOMAÇÃO)
+infojobs-11877202	1	InfoJobs	0	Assistente Comercial Interno - Loja De Incensos E Produtos Esotéricos
+gupy-12687155	1	Gupy	1	Assistente Comercial IV - Digital
+solides-899681	1	Sólides	0	Assistente Comercial Júnior (Redes Sociais)
+catho-38334368	1	Catho	1	Assistente Comercial ramo de Automação
+catho-38916292	1	Catho	1	Assistente Comercial- Suporte
+catho-37955061	1	Catho	0	Assistente Contábil (automação e processos)
+solides-892409	1	Sólides	0	Assistente Contábil e Fiscal - Suporte ao Cliente.
+catho-38834765	1	Catho	1	Assistente de adm clínico e suporte de pós operatório - vaga afirmativa para mulheres
+catho-38002201	1	Catho	0	Assistente de Alvarás e Licenças - Produtos Controlados
+catho-38002222	1	Catho	0	Assistente de Assuntos Regulatórios em Segurança Privada
+infojobs-11906531	2	Catho/InfoJobs	0	Assistente De Atendimento (Produtos Financeiros) - Brasília/DF
+infojobs-11979670	2	Catho/InfoJobs	0	ASSISTENTE DE ATENDIMENTO (PRODUTOS FINANCEIROS) - MOGI MIRIM - SP
+infojobs-12078764	2	Catho/InfoJobs	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - AMERICANA - SP
+infojobs-11955041	2	Catho/InfoJobs	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - ARARAS - SP
+catho-38934212	1	Catho	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - ARAÇATUBA - SP
+infojobs-12110213	2	Catho/InfoJobs	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - AVARÉ - SP
+infojobs-12075110	2	Catho/InfoJobs	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - BARRA BONITA - SP
+infojobs-12128956	2	Catho/InfoJobs	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - BAURU - SP
+infojobs-12128957	2	Catho/InfoJobs	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - BEBEDOURO - SP
+catho-38737932	1	Catho	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - BOITUVA - SP
+infojobs-12125380	3	Catho/InfoJobs	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - BOTUCATU - SP
+catho-38869728	1	Catho	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - CAPIVARI - SP
+catho-38903944	1	Catho	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - CERQUILHO- SP
+infojobs-12084728	2	Catho/InfoJobs	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - ESPIRITO SANTO DO PINHAL - SP
+infojobs-11955036	2	Catho/InfoJobs	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - FRANCA - SP
+catho-38869698	1	Catho	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - GUAÍRA - SP
+catho-38670414	1	Catho	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - ITU - SP
+infojobs-12125416	2	Catho/InfoJobs	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - ITUPEVA - SP
+infojobs-11955081	2	Catho/InfoJobs	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - ITUVERAVA - SP
+infojobs-11842338	2	Catho/InfoJobs	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - JAÚ - SP
+infojobs-11851439	1	InfoJobs	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - LENÇÓIS PAULISTA - SP
+infojobs-12083760	2	Catho/InfoJobs	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - NOVA ODESSA - SP
+catho-38870054	1	Catho	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - OURINHOS - SP
+infojobs-12145070	2	Catho/InfoJobs	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - PIRACICABA - SP
+infojobs-12078748	2	Catho/InfoJobs	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - PIRAJU- SP
+infojobs-11689309	2	Catho/InfoJobs	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - PIRASSUNUNGA- SP
+infojobs-11581192	1	InfoJobs	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - PORTO FELIZ - SP
+infojobs-11800837	2	Catho/InfoJobs	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - RIBEIRÃO PRETO - SP
+infojobs-12078912	2	Catho/InfoJobs	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - RIO CLARO- SP
+infojobs-12075099	2	Catho/InfoJobs	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - SANTA BÁRBARA D'oeste - SP
+catho-38972874	1	Catho	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - SANTA CRUZ DO RIO PARDO - SP
+catho-38275698	1	Catho	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - SERTÃOZINHO - SP
+infojobs-12128958	2	Catho/InfoJobs	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - SÃO JOSÉ DO RIO PARDO - SP
+catho-38667198	1	Catho	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - TAQUARITINGA - SP
+infojobs-11562926	2	Catho/InfoJobs	0	ASSISTENTE DE ATENDIMENTO (VENDAS DE PRODUTOS FINANCEIROS) - VOTUPORANGA - SP
+infojobs-12081782	1	InfoJobs	0	Assistente De Atendimento - Redes Sociais
+gupy-12664723	1	Gupy	0	ASSISTENTE DE ATENDIMENTO - REDES SOCIAIS | TEMPORÁRIO NATAL 2026
+catho-38733678	1	Catho	4	Assistente de Atendimento ao Cliente
+solides-918842	1	Sólides	1	Assistente de atendimento digital
+gupy-12705678	1	Gupy	1	Assistente de Atendimento Digital (Banco de Talentos)
+catho-38813829	1	Catho	0	Assistente de Atendimento Digital (Remoto)
+gupy-12727120	1	Gupy	0	Assistente de Atendimento Digital (Vaga Afirmativa para Profissionais com Deficiência)
+gupy-12680388	1	Gupy	0	ASSISTENTE DE ATENDIMENTO DIGITAL - Central de Agendamento ao Paciente (Temporária)
+catho-38452559	1	Catho	0	Assistente de Atendimento e Operações - Suporte às Unidades
+catho-37701235	1	Catho	0	Assistente de Atendimento e Suporte
+catho-38501714	1	Catho	1	Assistente de Atendimento e Suporte Comercial
+gupy-12417776	1	Gupy	1	Assistente de Atendimento e Suporte Telecom N1 - Araruama RJ/ Santa Maria RS 🚀💙
+infojobs-11883919	2	Catho/InfoJobs	0	Assistente De Atendimento Jr (Produtos Financeiros) - Campo Grande/MS
+catho-38932511	1	Catho	0	assistente de atendimento online e marketing digital
+catho-37947165	1	Catho	0	Assistente de Atendimento Volante ( Produtos Financeiros) - CHAPECÓ - GUAPORÉ - SC
+infojobs-12066079	2	Catho/InfoJobs	0	Assistente De Atendimento, Marketing E Conteúdo Digital
+infojobs-12039961	2	Catho/InfoJobs	0	Assistente De Atendimento- Venda De Produtos Financeiros
+gupy-10962685	2	Gupy	0	Assistente De Ativacao E Suporte
+gupy-12726912	1	Gupy	0	Assistente de Ativação e Suporte Field- Garibaldi e Região 🚀💙
+gupy-12719721	1	Gupy	1	Assistente de Auditoria, Processos e Sistemas
+gupy-11595430	4	Catho/Gupy/InfoJobs/Sólides	0	Assistente de Automação
+catho-37791701	1	Catho	0	Assistente de Automação Industrial
+catho-38872075	1	Catho	0	ASSISTENTE DE CABELELEIRO - REDE DE SALÕES DE BELEZA | JARDINS (ZONA OESTE)
+infojobs-12126936	1	InfoJobs	0	ASSISTENTE DE CABELELEIRO – REDE DE SALÕES DE BELEZA | JARDINS (ZONA OESTE)
+infojobs-12146309	1	InfoJobs	0	Assistente De Cadastro De Produto
+infojobs-12002347	1	InfoJobs	0	Assistente De Cadastro De Produtos
+gupy-12699295	1	Gupy	1	Assistente de Cadastro de Produtos para E-commerce
+solides-722996	1	Sólides	0	Assistente de Cadastros e Produtos
+catho-37784504	1	Catho	0	Assistente de Central de Suporte à Frota
+catho-38399247	1	Catho	0	Assistente de certificação digital
+catho-38640826	1	Catho	1	Assistente de Cobrança Rede Mater Dei de Saúde
+catho-38131352	1	Catho	0	Assistente de Compras de Produtos Eletrônicos
+gupy-12707067	1	Gupy	1	Assistente de Compras | Suprimentos de Tecnologia da Informação (TI)
+solides-13975	1	Sólides	0	Assistente de Comunicação - WEB
+infojobs-11977921	1	InfoJobs	0	Assistente De Comunicação Digital - Comunicação & Design
+gupy-12500345	1	Gupy	0	Assistente de Comunicação e Marketing (Conteúdo, Design & IA) - Vinhedo/SP
+infojobs-12152404	1	InfoJobs	0	Assistente De Conteúdo Digital
+solides-96718	1	Sólides	0	Assistente de Conteúdo Digital #102021
+solides-868226	1	Sólides	0	Assistente de conteúdo digital - Ipanema
+gupy-12446366	1	Gupy	3	Assistente de Controladoria
+catho-38829279	1	Catho	0	Assistente de criação de conteúdo digital
+gupy-12552469	1	Gupy	1	ASSISTENTE DE CUSTOMER EXPERIENCE | ATENDIMENTO E SUPORTE AO CLIENTE
+gupy-11542911	1	Gupy	0	Assistente de Dados (Comercial)
+solides-878179	2	Catho/Sólides	1	ASSISTENTE DE DESENVOLVIMENTO
+gupy-12495951	1	Gupy	0	Assistente de Desenvolvimento - Ficha Técnica
+infojobs-12089003	3	Catho/InfoJobs	1	Assistente De Desenvolvimento Comercial
+catho-38834590	1	Catho	1	Assistente de Desenvolvimento Comercial e Operações Digitais
+gupy-12717787	1	Gupy	1	Assistente de Desenvolvimento de Negócios (Investimentos) - São José do Rio Preto - SP
+gupy-12776202	1	Gupy	1	Assistente de Desenvolvimento de Negócios - Seguros | Sicredi Integração PR/SC - Curitiba/PR
+gupy-12575207	1	Gupy	1	Assistente de Desenvolvimento de Negócios - Sicredi Integração PR/SC - Curitiba/PR
+solides-912765	1	Sólides	0	Assistente de Desenvolvimento de Novos Produtos
+catho-38520740	2	Catho	0	Assistente de Desenvolvimento de Produto
+solides-942798	1	Sólides	0	Assistente de Desenvolvimento de Produto - Estilo
+catho-37718188	1	Catho	1	Assistente de Desenvolvimento de Produto Têxtil
+infojobs-12047007	2	Catho/InfoJobs	0	Assistente De Desenvolvimento De Produtos - Curitiba
+solides-7626	1	Sólides	1	Assistente de desenvolvimento de RH
+infojobs-12108635	2	InfoJobs	0	Assistente De Desenvolvimento De Vendas
+solides-610085	1	Sólides	0	ASSISTENTE DE DESENVOLVIMENTO DE VENDAS - SDR
+gupy-12766553	1	Gupy	1	Assistente de Desenvolvimento do Cooperativismo - São José do Rio Preto - SP
+catho-38138383	1	Catho	0	Assistente de Desenvolvimento Familiar e Comunitário
+solides-vMZW5h5K6i	3	Catho/InfoJobs/Sólides	1	ASSISTENTE DE DESENVOLVIMENTO HUMANO
+gupy-12748203	1	Gupy	1	Assistente de Desenvolvimento Humano - Inec - Imperatriz - MA
+catho-38648521	1	Catho	1	Assistente de Desenvolvimento Imobiliário
+gupy-12725664	1	Gupy	0	Assistente de Desenvolvimento Instrucional
+solides-THVWmjlECG	1	Sólides	0	Assistente de Desenvolvimento Junior - Call Center
+infojobs-11979852	2	Catho/InfoJobs	0	Assistente De Desenvolvimento Organizacional
+solides-kCZ6sjtpSV	2	Sólides	1	ASSISTENTE DE DESENVOLVIMENTO ORGANIZACIONAL - DHO
+solides-937724	1	Sólides	1	Assistente de Desenvolvimento Profissional - (Instrutor de Aprendizagem) - São Gonçalo - RJ
+solides-941106	1	Sólides	2	Assistente de Desenvolvimento Profissional - (Instrutor de Aprendizagem) Temporário - Volta Redonda - RJ
+gupy-12739932	1	Gupy	1	ASSISTENTE DE DESENVOLVIMENTO – CADASTRO DE PROVAS
+solides-934551	2	Sólides	0	Assistente de digital
+catho-38813678	1	Catho	0	Assistente de Digital e Performance
+catho-38063288	1	Catho	0	ASSISTENTE DE DIGITALIZAÇÃO DE DOCUMENTOS
+catho-38670413	1	Catho	0	ASSISTENTE DE DIVULGAÇÃO (PRODUTOS FINANCEIROS) - ARTUR NOGUEIRA - SP
+infojobs-12093964	2	Catho/InfoJobs	0	ASSISTENTE DE DIVULGAÇÃO (VENDAS DE PRODUTOS FINANCEIROS) - CABREÚVA- SP
+infojobs-12093966	2	Catho/InfoJobs	0	ASSISTENTE DE DIVULGAÇÃO (VENDAS DE PRODUTOS FINANCEIROS) - COSMÓPOLIS - SP
+solides-ZHYAaSIVhY	1	Sólides	1	Assistente de E-commerce - Cadastro de Produtos
+catho-38949665	1	Catho	0	Assistente de E-commerce - Marketing Digital e Produção de Conteúdo
+infojobs-11988649	1	InfoJobs	0	Assistente De E-Commerce E CADASTRO DE PRODUTOS - Assistente De E-Commerce E CADASTRO DE PRODUTOS
+catho-38212982	1	Catho	0	Assistente de E-commerce, Marketplaces e Redes Sociais
+infojobs-12099772	2	Catho/InfoJobs	0	Assistente De Ecommerce E Marketing Digital Cod 1091
+infojobs-12075879	1	InfoJobs	1	Assistente De Endomarketing | Desenvolvimento E Cultura
+gupy-12775332	5	Catho/Gupy/InfoJobs	0	Assistente de Engenharia de Produto
+catho-38233203	1	Catho	1	Assistente de Engenharia Elétrica ou Automação
+infojobs-12079322	1	InfoJobs	0	Assistente De Facilities/Infraestrutura Predial - Capão Redondo
+infojobs-12152390	1	InfoJobs	0	Assistente De Gestão De Pedidos E Validação De Dados - Home Office
+solides-937927	1	Sólides	1	Assistente de Implantação - Suporte ao Cliente
+gupy-12622132	2	Gupy	0	Assistente de Importação - Suporte ao cliente
+infojobs-12039719	2	Catho/InfoJobs	0	Assistente De Informática / Auxiliar De Produção
+infojobs-12068240	1	InfoJobs	0	ASSISTENTE DE INSTALAÇÃO DE SISTEMAS FOTOVOLTAICOS (ENERGIA SOLAR)
+gupy-12652107	1	Gupy	1	Assistente De Insuficiência De Rede - Relacionamento Com Prestador
+gupy-12454859	1	Gupy	0	Assistente de Inteligência Comercial (Dados)
+solides-787144	1	Sólides	0	Assistente de IRPF / Produtor Rural
+catho-38449394	1	Catho	0	Assistente de Logística (Programação administrativa)
+catho-38863100	1	Catho	0	Assistente de Logística - Programação de Entregas
+infojobs-12124606	1	InfoJobs	0	Assistente De Logística Programação De Entregas - Programação De Entregas - Programação De Entregas
+infojobs-12060115	1	InfoJobs	0	Assistente De Loja - OMS / Canal Digital
+catho-38933610	1	Catho	0	Assistente de Loja - REDE Center Shopping Uberlândia
+infojobs-12041192	2	Catho/InfoJobs	0	Assistente De Loja - REDE Divinópolis
+catho-38869532	1	Catho	0	Assistente de Loja - REDE Eldorado
+catho-38872144	1	Catho	0	Assistente de Loja - REDE Ibirité
+infojobs-12126617	2	Catho/InfoJobs	0	Assistente De Loja - REDE Nova Contagem
+infojobs-12041172	2	Catho/InfoJobs	0	Assistente De Loja - REDE Patos De Minas
+infojobs-12094578	2	Catho/InfoJobs	0	Assistente De Loja - REDE Pouso Alegre
+infojobs-12139493	2	Catho/InfoJobs	0	Assistente De Loja - REDE Sete Lagoas
+catho-38872180	1	Catho	0	Assistente de Loja - REDE Shopping Contagem
+infojobs-12126623	2	Catho/InfoJobs	0	Assistente De Loja - REDE Via Do Minério
+catho-38601273	1	Catho	0	Assistente de Loja OMS / Canal Digital
+gupy-12453534	1	Gupy	0	Assistente De Manutenção E Instalação De Redes De Telecom
+gupy-12719922	1	Gupy	0	Assistente De Manutenção E Instalação De Redes De Telecom - Primavera do Leste e Região MT
+gupy-12623818	1	Gupy	0	Assistente De Manutenção E Instalação De Redes De Telecom- Sinop e Região MT 🚀
+solides-927708	1	Sólides	0	ASSISTENTE DE MARKETING - CONTEÚDO E REDES SOCIAIS
+gupy-12336187	1	Gupy	1	ASSISTENTE DE MARKETING - DADOS/ BA
+infojobs-11916540	1	InfoJobs	0	Assistente De Marketing - E-Commerce, Fotografia E Edição De Produtos
+solides-824604	2	Sólides	1	Assistente de Marketing - Rede de Franquias
+catho-38701746	1	Catho	0	Assistente de Marketing - Redes Sociais
+catho-38464085	1	Catho	1	Assistente de Marketing de Produto
+gupy-12728172	29	Catho/Gupy/InfoJobs/Sólides	1	Assistente de Marketing Digital
+catho-38763388	1	Catho	0	Assistente de Marketing Digital (ZONA NORTE)
+gupy-12559543	1	Gupy	0	Assistente de Marketing Digital - Centro Administrativo
+infojobs-12145897	1	InfoJobs	0	Assistente De Marketing Digital - Redes Sociais E Tráfego
+infojobs-12144622	1	InfoJobs	0	Assistente De Marketing Digital - Social Media E Influenciad| Remoto
+solides-928063	1	Sólides	2	Assistente de Marketing Digital B2B
+infojobs-11961338	1	InfoJobs	0	Assistente De Marketing Digital E Conteúdo
+catho-38829241	1	Catho	0	Assistente de Marketing Digital e Mídias Sociais
+infojobs-12118117	2	Catho/InfoJobs	1	Assistente De Marketing Digital E Vendas #1269
+solides-850834	1	Sólides	0	Assistente de Marketing Digital Júnior
+solides-930052	1	Sólides	0	Assistente de Marketing Digital – Conteúdo, IA e Performance
+catho-36896440	1	Catho	0	assistente de marketing digital/ comercial
+infojobs-12137827	1	InfoJobs	0	Assistente De Marketing E Conteudo Digital
+catho-38854255	1	Catho	1	ASSISTENTE DE MARKETING E DESENVOLVIMENTO COMERCIAL
+infojobs-11905558	1	InfoJobs	0	Assistente De Marketing E Social Media - Conteúdo E Redes Sociais
+catho-38361146	1	Catho	0	Assistente de Monitoria e Suporte
+catho-36720800	1	Catho	0	ASSISTENTE DE MONTAGEM / AUTOMAÇÃO INDUSTRIAL
+catho-38813536	1	Catho	0	Assistente de Mídia Digital
+gupy-12763333	1	Gupy	0	Assistente de Negócios (PF) I Agência de Relacionamento Digital: Sede Sicredi Sul - Criciúma/SC - Atuação Híbrida
+gupy-12716377	1	Gupy	1	Assistente de Negócios- Agência Digital
+solides-r6Z2wPsUk3	1	Sólides	1	ASSISTENTE DE OPERACOES REDES
+gupy-11990774	1	Gupy	3	Assistente de Operações Administrativa
+gupy-7426138	1	Gupy	0	Assistente de Operações Audiovisuais | Hub Operações de Conteúdo - Mais mulheres na tecnologia! 👩
+catho-38970419	1	Catho	3	ASSISTENTE DE OPERAÇÕES DE SERVIÇOS
+gupy-12597482	1	Gupy	1	ASSISTENTE DE OPERAÇÕES E PRODUTOS DE CRÉDITO
+catho-38333899	1	Catho	1	Assistente de Operações e Suporte
+solides-839392	1	Sólides	0	Assistente de P&D - Pesquisa e Desenvolvimento - Hortolândia/SP
+infojobs-12150505	2	Catho/InfoJobs	0	ASSISTENTE DE PCM (PROGRAMAÇÃO DE CONTROLE DE MANUNTENÇÃO)
+gupy-12724407	1	Gupy	3	Assistente de PCP - Fortaleza (CE)
+catho-38097591	1	Catho	0	Assistente de PCP / Programador de Produção
+gupy-12724739	3	Catho/Gupy	1	Assistente de Pesquisa e Desenvolvimento
+solides-845233	1	Sólides	0	Assistente de Pesquisa e Desenvolvimento (P&D)
+solides-940482	1	Sólides	0	Assistente de Pesquisa e Desenvolvimento (P&D) de Alimentos
+infojobs-11925963	1	InfoJobs	0	Assistente De Pesquisa E Desenvolvimento I
+solides-ibS3lGDW2z	1	Sólides	1	ASSISTENTE DE PESSOAS - TREINAMENTO E DESENVOLVIMENTO
+infojobs-12151566	2	Catho/InfoJobs	3	Assistente De Planejamento De Vendas (Dados)
+catho-37718544	1	Catho	0	Assistente de Planejamento e Manutenção (Suporte)
+infojobs-12057668	1	InfoJobs	0	Assistente De Planejamento E Programação
+solides-890789	1	Sólides	0	Assistente de Processamento de Dados/Fiscal 2026
+catho-37911024	1	Catho	0	ASSISTENTE DE PROCESSOS E NEGÓCIOS - Administração de Suporte Operacional - PCP
+catho-36822177	5	Catho	1	Assistente de Produto
+gupy-12410282	1	Gupy	1	Assistente de Produto - Banco de Talentos
+catho-38737053	1	Catho	0	Assistente de Produto - Confecção Estamparia
+gupy-12663327	1	Gupy	1	Assistente de Produto - Exclusiva para Pessoas com Deficiência
+gupy-12777170	1	Gupy	1	Assistente de Produto Júnior
+gupy-4210695	1	Gupy	1	Assistente de Produtos
+catho-37733224	1	Catho	1	Assistente de Produtos - Pacaembu
+gupy-12692459	1	Gupy	0	Assistente de Produtos - Rio de Janeiro, RJ
+solides-924081	1	Sólides	1	Assistente de Produtos Bancários
+catho-36705172	1	Catho	0	Assistente de Produtos de Publicidade
+solides-929048	1	Sólides	1	Assistente de Produtos e Negócios I (Temporário 09 meses)
+gupy-12761799	1	Gupy	1	Assistente de Produtos e Negócios II | Foco em venda de seguros
+gupy-12307712	1	Gupy	0	Assistente de Produtos Financeiro
+gupy-12619497	8	Catho/Gupy/InfoJobs	0	Assistente de produtos financeiros
+gupy-12765834	1	Gupy	0	Assistente de produtos financeiros(Crediario) Renner
+solides-940867	1	Sólides	1	ASSISTENTE DE PRODUTOS III
+catho-37930460	1	Catho	0	Assistente de Produtos on line
+gupy-12533279	1	Gupy	0	Assistente de Produção - Infraestrutura
+catho-37905137	1	Catho	0	Assistente de Produção de Conteúdo - Vídeos de Produtos
+catho-37725126	1	Catho	1	Assistente de produção de Eventos e Suporte Executivo (PJ)
+catho-36125044	1	Catho	0	assistente de programacao e controle de manutencao pcm
+solides-817871	1	Sólides	0	Assistente de Programas e Projetos - Esporte que Transforma
+solides-936561	3	Catho/Sólides	2	Assistente de Programação
+catho-37824779	1	Catho	1	Assistente de Programação de Manutenção
+solides-CPQUk2TRBp	1	Sólides	1	ASSISTENTE DE PROGRAMAÇÃO DE PEDIDOS
+catho-38421569	1	Catho	0	Assistente de Programação de Transporte Jr
+infojobs-11987500	2	Catho/InfoJobs	4	Assistente De Projetos E Inteligência De Dados / ABC Santo André
+infojobs-12131224	1	InfoJobs	0	Assistente De Prospecção Digital — Social Selling - Social Selling
+infojobs-12028455	2	Catho/InfoJobs	1	Assistente De QSMS (Qualidade, Segurança, Meio Ambiente E Saúde)
+infojobs-12028438	2	Catho/InfoJobs	1	Assistente De QSMS (Qualidade, Segurança, Meio Ambiente E Saúde) (Exclusivo PCD)
+infojobs-11926481	1	InfoJobs	0	Assistente De Qualidade De Produto
+gupy-12559639	1	Gupy	0	Assistente de Qualidade de Produto (Moda Feminina) :: Niterói/RJ
+solides-unEUkyZS6a	1	Sólides	0	ASSISTENTE DE QUALIDADE DE PRODUTOS ACABADOS
+infojobs-11998635	1	InfoJobs	0	Assistente De Recursos Humanos - Integração E Sistemas
+gupy-12767490	1	Gupy	1	Assistente de Rede Credenciada
+gupy-11168891	1	Gupy	0	ASSISTENTE DE REDE DE OFICINAS - OSASCO
+infojobs-12115151	2	Catho/InfoJobs	1	Assistente De Rede Prestadora
+catho-38316346	2	Catho	0	Assistente de Redes Sociais
+catho-38269656	1	Catho	0	Assistente de Redes Sociais e Produto
+catho-38768319	2	Catho	0	Assistente de relacionamento banco digital
+solides-919523	2	Catho/Sólides	0	Assistente de Relacionamento e Suporte ao Cliente
+infojobs-12116383	1	InfoJobs	0	Assistente De Relacionamento | BANCO DIGITAL
+infojobs-12137620	1	InfoJobs	0	ASSISTENTE DE RELACIONAMENTOS DIGITAIS CSC - Redes Sociais
+catho-38923396	2	Catho	0	Assistente de relacionamentos digitais csc redes sociais
+infojobs-12046741	1	InfoJobs	0	Assistente De RH (Foco Documetação/Auditoria) - Rede Hospitalar - Alphaville Industrial / SP
+infojobs-12055619	2	Catho/InfoJobs	1	ASSISTENTE DE RH (FOCO EM ADMISSÃO/SISTEMA DOMÍNIO)
+infojobs-12125568	1	InfoJobs	0	Assistente De RH (Foco Em Cadastro) - Rede Hospitalar - Rio De Janeiro
+infojobs-11938946	1	InfoJobs	1	Assistente De RH - Foco Em Treinamento E Desenvolvimento
+solides-885445	1	Sólides	0	ASSISTENTE DE RH/DHO (DESENVOLVIMENTO HUMANO E ORGANIZACIONAL) - RIO DE JANEIRO/COPACABANA
+catho-37892011	1	Catho	0	Assistente de Saúde e Segurança do Trabalho
+solides-C3mfzbgwhJ	1	Sólides	1	ASSISTENTE DE SEGURANCA DE TRANSPORTES
+infojobs-12080634	1	InfoJobs	1	Assistente De Segurança
+infojobs-12146832	3	Catho/InfoJobs	0	Assistente De Segurança De Trabalho
+gupy-12435988	42	Catho/Gupy/InfoJobs/Sólides	1	Assistente de Segurança do Trabalho
+solides-856714	1	Sólides	1	ASSISTENTE DE SEGURANÇA DO TRABALHO (SOC)
+solides-864348	1	Sólides	1	Assistente de Segurança do Trabalho - Saúde Ocupacional
+gupy-12695231	1	Gupy	0	Assistente de Segurança do Trabalho I - Sumaré
+solides-OocKqBLlQ8	1	Sólides	0	ASSISTENTE DE SEGURANÇA DO TRABALHO JR
+gupy-12739545	1	Gupy	1	Assistente de Segurança do Trabalho | Caçador SC
+solides-e9DWXEoLQB	1	Sólides	1	ASSISTENTE DE SEGURANÇA E SAÚDE OCUPACIONAL
+catho-37940834	1	Catho	1	Assistente de Segurança no Trabalho
+gupy-12530902	4	Catho/Gupy/InfoJobs	1	Assistente de Segurança Patrimonial
+gupy-12669762	1	Gupy	0	ASSISTENTE DE SEGURANÇA PATRIMONIAL - PARANAGUA
+gupy-12700041	1	Gupy	0	Assistente de Segurança Patrimonial - Unidade São Bento
+solides-927710	1	Sólides	0	Assistente de Serviços (Suporte)
+infojobs-12090572	1	InfoJobs	0	Assistente De Sistema De Gestão De Qualidade
+gupy-12672486	1	Gupy	0	ASSISTENTE DE SISTEMAS DE SEGURANÇA ELETRÔNICA
+gupy-11153098	1	Gupy	1	ASSISTENTE DE SOM (SUPORTE EM AUDITÓRIO)
+infojobs-11924650	1	InfoJobs	0	ASSISTENTE DE SUPORTE (MECÂNICA AUTOMOTIVA)
+gupy-12684205	1	Gupy	1	ASSISTENTE DE SUPORTE A VENDAS | RIO DE JANEIRO | RJ
+solides-934154	7	Catho/Sólides	1	Assistente de Suporte ao Cliente
+solides-672807	1	Sólides	1	Assistente de Suporte ao Cliente - Documentação
+solides-794089	2	Sólides	1	Assistente de Suporte ao Cliente - Temporário
+solides-930793	1	Sólides	0	Assistente de Suporte ao Cliente [Temporário]
+catho-38467093	1	Catho	0	Assistente de suporte ao cliente itajaí / sc
+infojobs-11592144	1	InfoJobs	0	Assistente De Suporte Ao Corban
+infojobs-12095246	10	Catho/InfoJobs	1	Assistente De Suporte Comercial
+infojobs-11983233	2	Catho/InfoJobs	1	Assistente De Suporte Comercial (Campanhas) - VAGA EXCLUSIVA PCD
+gupy-12177886	1	Gupy	1	Assistente de Suporte Comercial - Flytour Eventos - BeFly
+gupy-12707063	2	Gupy	1	Assistente de Suporte Comercial- Afirmativa para Pessoa com Deficiência
+solides-899964	1	Sólides	1	Assistente de Suporte Comercial- Espumoso
+infojobs-12104738	1	InfoJobs	0	Assistente De Suporte Comercial-Zona Oeste
+infojobs-12104746	2	InfoJobs	0	Assistente De Suporte Comercial-Zona Sul
+gupy-12674796	1	Gupy	1	ASSISTENTE DE SUPORTE VENDAS SEMINOVOS | PORTO VELHO | RO
+gupy-12756423	1	Gupy	4	Assistente de Suprimentos Sênior | Rio de Janeiro, RJ
+solides-116524	1	Sólides	0	Assistente de Testes
+gupy-12629225	1	Gupy	0	Assistente de Trade Marketing Digital
+catho-36283743	1	Catho	0	assistente de treinamento desenvolvimento td
+solides-939924	14	Catho/InfoJobs/Sólides	1	Assistente de Treinamento e Desenvolvimento
+solides-721864	1	Sólides	1	Assistente de Treinamento e Desenvolvimento - (Cópia)
+solides-936781	1	Sólides	1	Assistente de Treinamento e Desenvolvimento - Campinas - São José/SC.
+infojobs-12064648	1	InfoJobs	1	Assistente De Treinamento E Desenvolvimento - Hering E Levis
+infojobs-12064706	2	InfoJobs	1	Assistente De Treinamento E Desenvolvimento - Interior(MG)
+catho-38430125	1	Catho	1	ASSISTENTE DE TREINAMENTO E DESENVOLVIMENTO COMERCIAL I
+catho-38605499	1	Catho	1	Assistente de treinamento e desenvolvimento em Consoóircio
+catho-38615396	1	Catho	1	Assistente de Treinamento e Desenvolvimento Hering e Levis
+catho-37717650	2	Catho	1	Assistente de Treinamento e Desenvolvimento Interior(MG)
+solides-858031	1	Sólides	0	Assistente de Treinamentos - Pesquisa e Desenvolvimento - 113
+gupy-1846759	1	Gupy	1	Assistente de Tráfego Digital
+infojobs-11899595	1	InfoJobs	0	ASSISTENTE DE TÉC. EM SEGURANÇA DO TRABALHO | VALINHOS/SP
+infojobs-12145574	5	InfoJobs	0	Assistente De Técnico Em Segurança Do Trabalho
+infojobs-12136736	3	Catho/InfoJobs	0	Assistente De Vendas (Automação Comercial) - Casa Verde - São Paulo
+catho-38738245	1	Catho	0	Assistente de Vendas (Digital)
+catho-37958055	1	Catho	0	Assistente de Vendas e Atendimento Digital
+catho-36266213	1	Catho	0	assistente de vendas suporte comercial interno
+infojobs-11864340	1	InfoJobs	0	Assistente De Vendas Volante - Produtos Financeiros - Valença
+infojobs-12014932	2	Catho/InfoJobs	1	Assistente Desenvolvimento Organizacional
+gupy-12506563	1	Gupy	2	ASSISTENTE DIGITALIZACAO E JORNADA DO CLIENTE
+solides-930811	1	Sólides	1	Assistente em Segurança do Trabalho - Temporário
+gupy-12644299	1	Gupy	3	Assistente Ensino Distância - NEAD (Núcleo de Educação a Distância)
+solides-693055	1	Sólides	0	Assistente escrita fiscal - sistema dominio
+solides-930212	1	Sólides	3	Assistente Financeiro (Apuração de Técnicos)
+gupy-12436551	1	Gupy	3	Assistente Financeiro (Automação)
+catho-37824211	1	Catho	1	ASSISTENTE FINANCEIRO - EMPRESA DE SEGURANÇA
+solides-662202	1	Sólides	1	Assistente Financeiro | Especialista em TOTVS Winthor
+solides-ynsWeXh0Pq	1	Sólides	1	Assistente Fiscal (Suporte)
+solides-835642	1	Sólides	0	Assistente Fiscal de Tecnologia
+solides-322105	1	Sólides	0	Assistente Marketing Digital
+infojobs-11915310	1	InfoJobs	1	Assistente Operacional - - EMPRESA DE SEGURANÇA
+solides-IIAr2KY3jU	1	Sólides	1	Assistente Operacional - Foco em Segurança e Facilites
+infojobs-11921367	1	InfoJobs	1	Assistente Operacional - Obras E Suporte À Produção
+solides-910244	1	Sólides	1	Assistente Operacional - Suporte a Instalações de Internet
+solides-929992	1	Sólides	0	Assistente Operacional de Redes
+gupy-12481184	1	Gupy	1	Assistente Planejamento Desenvolvimento Produto Bilíngue
+infojobs-12081773	1	InfoJobs	0	Assistente Processos/Produtos
+catho-38523703	2	Catho	0	Assistente Produto Financeiro Lojas Renner
+catho-38100743	1	Catho	0	Assistente Produto Financeiro Renner
+gupy-12758952	1	Gupy	0	Assistente Relacionamento Rede I
+gupy-12747273	1	Gupy	1	Assistente Saúde Segurança Ocupacional - Fazenda Palmares (BA)
+solides-630309	8	Catho/InfoJobs/Sólides	1	ASSISTENTE SEGURANÇA DO TRABALHO
+infojobs-12083009	2	Catho/InfoJobs	1	Assistente Serv De Infraestrutura II - Cascavel/PR
+solides-tAg7f3HZxO	1	Sólides	1	Assistente Suporte Conectado - Linha Agrícola
+gupy-12747430	1	Gupy	0	ASSISTENTE TEC INFRAESTRUTURA I
+infojobs-12150909	3	Catho/InfoJobs	1	ASSISTENTE TECNICO DE SEGURANÇA DO TRABALHO
+catho-38125124	1	Catho	0	Assistente técnico / planejamento de obras - empresa de equipamentos e sistemas de incêndio
+infojobs-12033078	2	Catho/InfoJobs	0	Assistente Técnico Automação
+gupy-12436828	1	Gupy	0	Assistente Técnico de CFTV e Segurança Eletrônica | São Paulo
+infojobs-12131229	3	Catho/InfoJobs	1	Assistente Técnico De Segurança Do Trabalho
+infojobs-12073782	2	Catho/InfoJobs	1	ASSISTENTE TÉCNICO DE SEGURANÇA DO TRABALHO - BELO HORIZONTE/MG
+infojobs-12073728	2	Catho/InfoJobs	1	ASSISTENTE TÉCNICO DE SEGURANÇA DO TRABALHO - BOTAFOGO/RJ
+solides-909715	1	Sólides	1	Assistente Técnico de Segurança do Trabalho - São Paulo
+gupy-11452193	1	Gupy	1	Assistente Técnico de Segurança do Trabalho | Guaianases / São Paulo
+catho-38157715	4	Catho	1	Assistente Técnico em Segurança do Trabalho
+gupy-11035921	1	Gupy	0	Assistente Técnico em Tecnologia de Rastreamento
+catho-37992935	1	Catho	1	ASSISTENTE TÉCNICO SEGURANÇA DO TRABALHO
+infojobs-11886741	1	InfoJobs	0	Assistente Virtual Bilíngue (Inglês) | Atendimento E Suporte Administrativo
+catho-38645587	1	Catho	0	Assistente/Analista de Treinamento e Desenvolvimento | RH
+catho-38015728	1	Catho	0	Assisteste de Pós Venda - CS
+infojobs-11961717	1	InfoJobs	0	ASSITENTE DE LOJA - SUPORTE ADMINISTRATIVO
+solides-732337	1	Sólides	0	Assitente de Plano de Saúde - Rede Credenciada
+catho-37796120	1	Catho	0	ATEND A SUPORTE BANK #1181
+catho-37722065	4	Catho	0	Atendende de Suporte Receptivo via Voz Osasco
+infojobs-11842390	3	Catho/InfoJobs	0	ATENDENTE (REX METRÔ CCR AACD SERVIDOR)
+infojobs-12045747	1	InfoJobs	0	Atendente - Backup De Falta
+catho-38432890	1	Catho	0	Atendente - Empório de Produtos Naturais
+infojobs-11895746	1	InfoJobs	0	Atendente - Loja De Produtos Naturais
+infojobs-11905549	1	InfoJobs	0	Atendente - Loja Grande Rede De Açaí | Diversas Unidades - SP
+infojobs-11949514	1	InfoJobs	0	Atendente - RAGAZZO EXPRESS METRÔ AACD SERVIDOR
+infojobs-12061637	2	Catho/InfoJobs	0	Atendente - REDE Center Shopping Uberlândia
+catho-38940385	1	Catho	0	Atendente - REDE Divinópolis
+infojobs-12094504	2	Catho/InfoJobs	0	Atendente - REDE Lavras
+infojobs-12111062	2	Catho/InfoJobs	0	Atendente - REDE Pouso Alegre
+catho-38869498	1	Catho	0	Atendente - REDE Ressaca
+catho-38933595	1	Catho	0	Atendente - REDE Sete Lagoas 4
+infojobs-12126622	2	Catho/InfoJobs	0	Atendente - REDE Shopping Contagem
+infojobs-12139515	2	Catho/InfoJobs	0	Atendente - REDE Uberlândia II
+catho-38869583	1	Catho	0	Atendente - REDE Via Shopping Barreiro
+infojobs-12152137	1	InfoJobs	0	Atendente - Suporte Ou Vendas
+solides-GJipHYF4fT	14	Sólides	0	ATENDENTE BACKUP
+solides-qSnVRLoP0m	1	Sólides	0	ATENDENTE BACKUP (Eusébio)
+solides-k4rjJoqSe9	1	Sólides	0	ATENDENTE BACKUP (Varzea Alegre)
+solides-MvJiNRQx1D	1	Sólides	0	ATENDENTE BACKUP - Camaragibe
+solides-20KNlm08gh	1	Sólides	0	ATENDENTE BACKUP - Caruaru
+solides-wHIzUkxuWe	1	Sólides	0	Atendente Backup - Juazeiro do Norte (Banco de Talentos)
+solides-TksTaiNFTh	1	Sólides	0	Atendente Backup 6h
+infojobs-11970552	1	InfoJobs	0	Atendente Comercial - VENDAS ATIVAS PRESENCIAL E DIGITAL
+infojobs-12016485	2	Catho/InfoJobs	0	ATENDENTE DE A&B PARA REDE DE PADARIA ARTESANAL INAUGURAÇÃO DE UNIDADE EM VILA MADALENA - ZO
+infojobs-11871731	1	InfoJobs	0	Atendente De Cafeteria E Loja De Produtos Naturais
+infojobs-11981555	1	InfoJobs	0	Atendente De Crédito Consignado - Habilidades Em Informática
+gupy-12674919	1	Gupy	0	Atendente de Loja - Produtos e Serviços Financeiros - Loja Macapá Marco Zero
+catho-37796064	1	Catho	0	Atendente de loja de informática
+catho-38104049	1	Catho	0	Atendente de Loja de Produtos Naturais
+catho-36016241	1	Catho	0	Atendente de loja de Suplementos e Produtos Naturais
+solides-73659	1	Sólides	0	Atendente de Loja/ Produtos Naturais
+solides-13518	1	Sólides	0	Atendente de Redes Sociais
+solides-918413	1	Sólides	0	Atendente de Redes Sociais e Moderação
+catho-38371475	1	Catho	0	ATENDENTE DE RESTAURANTE COM OU SEM EXPERIÊNCIA | METRÔ AACD SERVIDOR NA VILA CLEMENTINO
+infojobs-12131492	1	InfoJobs	0	ATENDENTE DE SAC - SUPORTE AO CLIENTE
+infojobs-12152010	1	InfoJobs	0	Atendente De SAC Digital | Home Office
+catho-38404134	1	Catho	0	Atendente de SAC Produtos de Beleza Cosméticos
+catho-37340652	1	Catho	1	Atendente de Saúde Ocupacional - Suporte
+solides-901386	2	Sólides	0	Atendente de Suporte ao Cliente
+infojobs-12014178	1	InfoJobs	0	Atendente De Suporte Ao Cliente (Canais Digitais) - -- A Vaga Não Possui Atendimento Telefônico --
+infojobs-11930179	1	InfoJobs	0	Atendente De Suporte Ao Cliente / Teleatendimento Receptivo
+solides-938396	1	Sólides	0	Atendente de Suporte ao Cliente – Chat
+infojobs-11966316	1	InfoJobs	0	Atendente De Suporte Ou Vendas - Telemarketing (5X2)
+catho-38175307	1	Catho	0	Atendente de suporte ou vendas Telemarketing (5x2)
+gupy-1000019260	1	Gupy	0	Atendente de Telemarketing Ativo de Vendas – Produtos Financeiros
+catho-38364460	3	Catho	0	Atendente de Voz para Suporte Receptivo Osasco
+solides-888166	2	Catho/Sólides	0	Atendente Digital
+solides-827870	1	Sólides	1	ATENDENTE DIGITAL (HOME OFFICE)
+solides-942362	1	Sólides	0	Atendente digital - Matriz
+catho-38601353	1	Catho	0	Atendente Digital Temporário
+gupy-12621503	1	Gupy	1	ATENDENTE DIGITAL | BELO HORIZONTE/MG
+gupy-12657127	1	Gupy	1	ATENDENTE DIGITAL | CENTER NORTE - SÃO PAULO/SP
+catho-38300268	1	Catho	0	Atendente grão em grão produtos naturais e suplementos
+solides-81zgeDDdt2	1	Sólides	0	ATENDENTE JUNIOR Energisa- backup - NOVA ALVORADA DO SUL
+gupy-11095683	1	Gupy	1	Atendente Multitarefa | Campo Largo (Teste)
+infojobs-12091843	1	InfoJobs	1	Atendente Operacional I - Suporte
+gupy-12334394	1	Gupy	0	Atendente Receptivo Sac - Digital
+gupy-12684697	2	Gupy	0	ATENDENTE SUPORTE AO CLIENTE
+gupy-12684765	1	Gupy	0	ATENDENTE SUPORTE AO CLIENTE - AFIRMATIVA PCD
+catho-38549694	1	Catho	0	Atendente Vendedor - Em loja de Informática, Papelaria e Utilidades
+gupy-11659169	1	Gupy	0	Atendimento - Suporte Cliente
+gupy-11658911	1	Gupy	0	Atendimento - Suporte Helpper
+catho-38678221	1	Catho	1	Atendimento ao cliente e suporte
+gupy-12764259	1	Gupy	0	Atendimento ao Cliente para Coleta de Dados - Cidade Jardim/GO (220h)
+gupy-12744782	1	Gupy	0	Atendimento ao Cliente para Coleta de Dados - Cristalina/GO (200h)
+gupy-12749951	1	Gupy	0	Atendimento ao Cliente para Coleta de Dados - Detran Sede/GO (200h)
+gupy-12732793	1	Gupy	0	Atendimento ao Cliente para Coleta de Dados - Portal Shopping/GO (100h)
+infojobs-12126329	1	InfoJobs	0	Atendimento Ao Cliente Receptivo | CSU Digital
+infojobs-12060377	2	Catho/InfoJobs	1	ATENDIMENTO AO CLIENTE, SUPORTE, TREINAMENTO, ATENDIMENTO EXTERNO, CONSULTOR
+infojobs-12010351	1	InfoJobs	0	Atendimento Ao Público Banca De Jornal - Atendimento Ao Público, Venda De Produtos, Organização De Produtos E Estoque.
+infojobs-12126168	1	InfoJobs	0	ATENDIMENTO BANCÁRIO - VAREJO NACIONAL | NEGOCIAÇÃO E SUPORTE | ATENDIMENTO VOZ
+infojobs-12126519	1	InfoJobs	0	ATENDIMENTO BANCÁRIO - VAREJO NACIONAL | SUPORTE | ATENDIMENTO VOZ
+catho-38865976	1	Catho	0	Atendimento bancário varejo nacional negociação e suporte atendimento voz
+catho-38866274	1	Catho	0	Atendimento bancário varejo nacional suporte atendimento voz
+solides-871793	1	Sólides	1	Atendimento Comercial Pl - Locadora de Equipamentos e Produtora de Filme
+solides-941888	1	Sólides	1	Atendimento de Suporte
+infojobs-12085248	2	Catho/InfoJobs	0	Atendimento De Suporte Ao Cliente
+catho-38093090	7	Catho	1	Atendimento de Suporte Ao Cliente (SAC) Taboão da Serra
+catho-38932362	1	Catho	0	Atendimento de suporte ao cliente brb sac vaga também destinada a pcd
+catho-38919333	1	Catho	0	Atendimento de suporte ao cliente smiles crc vaga também destinada a pcd
+infojobs-12138729	1	InfoJobs	0	ATENDIMENTO DE SUPORTE AO CLIENTE| BRB SAC| VAGA TAMBÉM DESTINADA A PCD
+infojobs-12135867	1	InfoJobs	0	ATENDIMENTO DE SUPORTE AO CLIENTE| SMILES CRC| VAGA TAMBÉM DESTINADA A PCD
+catho-38134982	3	Catho	0	Atendimento de Suporte Receptivo via Voz Osasco
+catho-38282771	1	Catho	0	Atendimento Digital - Reclame Aqui 5x2 Lapa/SP
+infojobs-12132638	1	InfoJobs	0	Atendimento Digital Ao Cliente – Imóveis Exclusivos
+catho-38742962	1	Catho	1	Atendimento Digital e Suporte Comercial
+infojobs-11990465	1	InfoJobs	0	Atendimento Digital – Reclame Aqui | 5X2 -Lapa/SP
+infojobs-12052199	2	Catho/InfoJobs	1	Atendimento E Suporte Ao Cliente
+catho-37999461	1	Catho	0	Atendimento Financeiro Segurança e Prevenção a Fraudes - Lapa
+infojobs-11923898	1	InfoJobs	0	Atendimento Financeiro | Segurança E Prevenção A Fraudes – Lapa
+catho-38899412	1	Catho	1	Atendimento Publicitário- Agência de Marketing Digital
+catho-38496797	2	Catho	0	Atendimento Receptivo (Suporte) Osasco
+infojobs-12031908	2	InfoJobs	0	Atendimento Receptivo | CSU DIGITAL
+catho-38950962	1	Catho	0	Atendimento sac - suporte ao cliente vaga também destinada a pcd
+catho-38820364	2	Catho	1	Atendimento sac suportevaga exlusiva pcd
+infojobs-12112964	2	InfoJobs	1	ATENDIMENTO SAC SUPORTE|VAGA EXLUSIVA PCD
+catho-38407734	1	Catho	0	ATENDIMENTO SAC | SUPORTE AO CLIENTE|TAMBEM PARA PCD
+infojobs-12146696	1	InfoJobs	0	ATENDIMENTO SAC – SUPORTE AO CLIENTE | VAGA TAMBÉM DESTINADA A PCD
+solides-922066	1	Sólides	0	Atendimento Suporte Externo (Instalação e manutenção)
+gupy-12774480	1	Gupy	0	ATENTO ESCALADA - Analista PL Linguista Computacional - Home Office
+gupy-12746308	1	Gupy	0	ATENTO ESCALADA - Especialista Relacionamento Cliente III (Rede Linha de Frente) - Unidade São Bento
+gupy-12761309	1	Gupy	0	ATENTO ESCALADA - Especialista Relacionamento Digital III (EMPS SEM GERENTE) - Unidade Uruguai
+gupy-12738327	1	Gupy	0	ATENTO ESCALADA - Especialista Relacionamento Digital III (Itaú Libras) - Unidade São Bento
+gupy-12770319	1	Gupy	1	ATENTO ESCALADA - Técnico de Segurança do Trabalho - Unidade Del Castilho
+infojobs-12051846	1	InfoJobs	0	Ativo De Vendas - Produtos Naturais
+infojobs-12127567	2	Catho/InfoJobs	2	Audit, Compliance & Controls Analyst Sênior
+gupy-12573895	1	Gupy	4	Auditor Interno Pleno
+gupy-12383009	1	Gupy	3	Auditor Interno Sênior - Acessível também para Pessoas com Deficiência
+gupy-12550218	1	Gupy	3	Auditor Pleno
+gupy-12680690	1	Gupy	2	Auditor Pleno (Dados e Modelagem)
+gupy-12407976	1	Gupy	4	Auditor(a) Pleno
+gupy-12502826	1	Gupy	3	Auditor(a) Pleno - Negócios Financeiros
+catho-37787912	1	Catho	0	Auditoria e inspeção de produtos
+gupy-12424148	1	Gupy	3	Automation Engineer (Pessoa Consultora de Integração)
+solides-9195	1	Sólides	0	Automação Industrial
+catho-38455526	1	Catho	0	Aux de Desenvolvimento de fabrica calçadista.
+solides-918790	1	Sólides	0	Aux. de Produção/ Desenvolvimento
+catho-37845079	1	Catho	0	AUX. DE SUPORTE T. I.
+infojobs-12144648	1	InfoJobs	0	Aux. De Suprimentos - Grande Rede Hospitalar - São Caetano
+infojobs-12119806	1	InfoJobs	0	AUXILIAR - DE INSTALAÇÃO DE EQUIPAMENTO DE SEGURANÇA ELETRONICA
+catho-37748953	1	Catho	0	Auxiliar Adm - Programa de Aprendizagem
+infojobs-11927204	1	InfoJobs	0	Auxiliar ADM Programação
+gupy-12738521	1	Gupy	1	Auxiliar Administrativo (Produtos&Serviços) | Cresol Fronteiras PR/SC/SP/ES
+gupy-12706813	1	Gupy	1	Auxiliar Administrativo (Segurança do Trabalho) - Oportunidade Exclusiva para PCD
+solides-746647	1	Sólides	1	Auxiliar Administrativo (Suporte Comercial)
+solides-884968	1	Sólides	1	Auxiliar Administrativo (Tecnologia da Informação)
+gupy-12480304	1	Gupy	0	Auxiliar Administrativo - 2°T (Programação)
+infojobs-12081352	3	Catho/InfoJobs	1	Auxiliar Administrativo - Assistência Técnica (Automação Comercial) - Casa Verde - São Paulo
+catho-38963358	1	Catho	1	Auxiliar Administrativo - Atendimento e Suporte Operacional
+catho-38834844	1	Catho	1	Auxiliar Administrativo - Distribuidora de Produtos Hospitalares
+catho-38116553	1	Catho	1	Auxiliar Administrativo - Facilities/Infraestrutura - Zona Sul SP
+solides-935069	1	Sólides	1	AUXILIAR ADMINISTRATIVO - FRANCA | AGÊNCIA DIGITAL
+catho-37847421	1	Catho	1	Auxiliar Administrativo - Logística Perfil Suporte e Cálculos Embrapol Jandira
+infojobs-11827283	1	InfoJobs	0	Auxiliar Administrativo - Loja De Produtos Para Festas E Decoração
+gupy-12700634	1	Gupy	0	Auxiliar Administrativo - Marketing e Produtos - 6064
+infojobs-12101369	1	InfoJobs	0	Auxiliar Administrativo - Produtos
+gupy-12481431	2	Gupy	1	AUXILIAR ADMINISTRATIVO - PROGRAMAS
+catho-38163601	1	Catho	1	Auxiliar Administrativo - Recepção e Assistência Técnica (Automação Comercial) - Casa Verde - São Paulo
+catho-38877554	1	Catho	1	Auxiliar Administrativo - Redes Sociais
+gupy-12761291	5	Catho/Gupy/InfoJobs	1	Auxiliar Administrativo - Segurança do Trabalho
+catho-38717456	1	Catho	1	Auxiliar Administrativo - Segurança Eletrônica e Suprimentos
+infojobs-12021216	1	InfoJobs	1	Auxiliar Administrativo - Sistema BLING - 45 Dias Experiência
+solides-15651	1	Sólides	0	Auxiliar Administrativo - Sistema de Gestão da Qualidade
+catho-38337041	1	Catho	1	Auxiliar administrativo - Suporte ao cliente
+infojobs-12095541	1	InfoJobs	1	Auxiliar Administrativo - Suporte De Pós Venda.
+gupy-12764839	1	Gupy	1	AUXILIAR ADMINISTRATIVO - SUPORTE OPERACIONAL | BAURU/SP
+solides-694182	1	Sólides	0	Auxiliar Administrativo - Suporte Pós Venda
+catho-38217009	1	Catho	1	Auxiliar Administrativo - Suporte Área Comercial
+gupy-12586604	1	Gupy	1	Auxiliar Administrativo - TI
+infojobs-12103807	1	InfoJobs	0	Auxiliar Administrativo - Vendas E Redes Sociais
+solides-909236	1	Sólides	1	AUXILIAR ADMINISTRATIVO CONTÁBIL | REDE DE VESTUÁRIO
+solides-867360	1	Sólides	1	Auxiliar Administrativo de Infraestrutura
+solides-894986	1	Sólides	1	Auxiliar Administrativo de Infraestrutura e Facilities
+solides-866084	1	Sólides	1	Auxiliar Administrativo de Suporte ao Cliente
+infojobs-12100952	1	InfoJobs	1	Auxiliar Administrativo De TI - Pirituba/Jaraguá
+catho-37891555	1	Catho	1	Auxiliar Administrativo Generalista - Conhecimentos em IA
+catho-38317255	1	Catho	1	Auxiliar Administrativo JR - Foco em Gestão de Produtos
+catho-38464340	1	Catho	1	Auxiliar Administrativo Operacional - Suporte
+catho-37855037	2	Catho	1	Auxiliar administrativo segurança do trabalho
+catho-37946381	1	Catho	3	Auxiliar administrativo vaga exclusiva para pessoas com deficiência
+solides-811451	1	Sólides	1	Auxiliar Administrativo | Backup | Presencial | São José dos Campos - (Cópia)
+infojobs-11971173	1	InfoJobs	0	Auxiliar Administrativo | Segurança Do Trabalho
+infojobs-11940221	1	InfoJobs	1	Auxiliar Administrativo – Logística -Perfil Suporte E Cálculos - Embrapol - Jandira
+catho-38562740	1	Catho	0	Auxiliar Comercial (Pré-vendas de TI)
+infojobs-12146179	1	InfoJobs	1	Auxiliar Comercial - Tecnologia E Informática
+gupy-12667743	3	Gupy	0	Auxiliar Construção Reparo Rede Gás I
+gupy-12666485	1	Gupy	0	Auxiliar Controle de Qualidade [JAPI]
+infojobs-12132682	2	Catho/InfoJobs	0	Auxiliar Da Padaria - Rede Sonda / Meio Periodo Manhã
+solides-772623	1	Sólides	0	AUXILIAR DE ACABAMENTO DE PRODUTO
+solides-TCWX5SHgij	1	Sólides	0	AUXILIAR DE ALMOXARIFADO I TESTE
+solides-744469	1	Sólides	0	AUXILIAR DE ALMOXARIFADO PCD - REDE HOSPITAL CASA - RJ/CLT
+solides-926932	1	Sólides	1	AUXILIAR DE ARQUIVO - DIGITALIZAÇÃO
+infojobs-11958404	1	InfoJobs	0	Auxiliar De Atendimento - Produtos
+solides-907220	1	Sólides	0	Auxiliar de atendimento - Suporte
+infojobs-12071249	1	InfoJobs	1	Auxiliar De Atendimento A Clientes - Suporte
+gupy-4727891	1	Gupy	0	Auxiliar de Atendimento de Suporte
+solides-805609	1	Sólides	0	AUXILIAR DE ATENDIMENTO DE SUPORTE - SAC
+infojobs-12132803	2	Catho/InfoJobs	0	Auxiliar De Atendimento Digital - CRM | Concessionária - DF
+infojobs-11994941	2	Catho/InfoJobs	0	Auxiliar De Automação
+solides-650470	1	Sólides	0	Auxiliar de Automação Industrial/Presencial/Ampére - PR
+catho-38345537	1	Catho	1	AUXILIAR DE CADASTRO DE PRODUTOS
+catho-38343536	1	Catho	0	Auxiliar de CFTV / Segurança Eletrônica
+gupy-12736744	1	Gupy	0	Auxiliar de Coleta | Laboratório | Rede D'Or - RJ
+infojobs-11924106	1	InfoJobs	0	Auxiliar De Colorista - Rede De Loja De Tintas - São João De Meriti - RJ
+gupy-12435183	1	Gupy	0	AUXILIAR DE CONSTRUCAO DE REDE OPTICA - (LANÇAMENTO)
+infojobs-11650305	2	Catho/InfoJobs	0	Auxiliar De Construção De Rede Opticas (Fusão)
+catho-38623360	1	Catho	0	Auxiliar de construção de rede opticas (Lançamento)
+gupy-12151229	1	Gupy	0	Auxiliar de construção e reparo rede gás I - Espirito Santo
+infojobs-12035490	1	InfoJobs	0	Auxiliar De Contabilidade - Conhecer O Sistema Domínio
+infojobs-12118990	1	InfoJobs	0	Auxiliar De Conteúdo Digital - Home Office
+solides-887021	1	Sólides	0	Auxiliar de Cozinha | Rede de Restaurante | So_Lo e Venga ( Copacabana, Ipanema, Leblon, Lagoa )
+catho-37689748	1	Catho	1	Auxiliar de desenvolvimento
+catho-38118879	1	Catho	0	Auxiliar de Desenvolvimento - Engenharia
+infojobs-12019045	2	Catho/InfoJobs	0	Auxiliar De Desenvolvimento Agronômico
+catho-38352281	4	Catho	0	Auxiliar de Desenvolvimento de Produto
+solides-603986	1	Sólides	0	Auxiliar de Desenvolvimento de Produtos
+infojobs-12128412	2	Catho/InfoJobs	0	Auxiliar De Desenvolvimento E Acabamento
+gupy-10515174	1	Gupy	0	Auxiliar de Desenvolvimento Educacional - Maceió/AL
+infojobs-12097156	2	Catho/InfoJobs	1	Auxiliar De Desenvolvimento Humano (DHO)
+gupy-12733800	1	Gupy	1	Auxiliar de Desenvolvimento Humano e Organizacional
+gupy-12677819	26	Catho/Gupy/InfoJobs/Sólides	1	Auxiliar de Desenvolvimento Infantil
+gupy-12684586	1	Gupy	0	Auxiliar de Desenvolvimento Infantil (Children)
+gupy-12419324	1	Gupy	0	Auxiliar de Desenvolvimento Infantil (Eusébio)
+infojobs-12001019	2	Catho/InfoJobs	0	Auxiliar De Desenvolvimento Infantil (PCD)
+gupy-12511519	1	Gupy	0	Auxiliar de Desenvolvimento Infantil - (Temporária)
+infojobs-11916630	1	InfoJobs	1	Auxiliar De Desenvolvimento Infantil - Auxiliar De Limpeza E Copa - PIRITUBA
+infojobs-12137174	1	InfoJobs	1	Auxiliar De Desenvolvimento Infantil - ESCOLA
+solides-922810	3	Sólides	0	AUXILIAR DE DESENVOLVIMENTO INFANTIL - RECEPÇÃO/ PEDAGÓGICO
+catho-38970964	1	Catho	0	auxiliar de desenvolvimento infantil pcd
+infojobs-11954592	1	InfoJobs	0	Auxiliar De Desenvolvimento Infantil/Recreadora
+gupy-12737565	1	Gupy	0	Auxiliar de digitalização
+catho-38244195	1	Catho	0	Auxiliar de Embalagem - Produtos para Manicures
+infojobs-12078555	1	InfoJobs	0	Auxiliar De Enfermagem Ocupacional - Medicina Ocupacional E Segurança Do Trabalho
+infojobs-11972154	1	InfoJobs	0	Auxiliar De Estoque - Atendimento Digital
+infojobs-12087898	1	InfoJobs	0	Auxiliar De Expedição - Possuir Experiência Com Expedida Notas Fiscais, Separação E Embalagem De Produtos.
+solides-917483	1	Sólides	0	AUXILIAR DE FARMÁCIA DE MANIPULAÇÃO SETOR SUPORTE INICIAL (Inclusão, Edição e Impressão de Fichas e Rótulos)
+catho-38854516	1	Catho	0	Auxiliar de Farmácia para a Rede Hospitalar Santa Marcelina - Externo
+solides-744468	1	Sólides	0	AUXILIAR DE FARMÁCIA PCD - REDE HOSPITAL CASA - CLT/RJ
+solides-912589	1	Sólides	0	AUXILIAR DE FORMULAÇÃO - PRODUTOS DE SANEANTES
+gupy-12661950	1	Gupy	0	Auxiliar de Implantação de Redes | ALT - Chapecó SC
+gupy-12664760	1	Gupy	0	Auxiliar de Implantação de Redes | ALT - Florianópolis SC
+gupy-12664634	1	Gupy	0	Auxiliar de Implantação de Redes | ALT - Joaçaba SC
+catho-37480655	1	Catho	0	Auxiliar de Impressão Digital
+solides-923794	1	Sólides	0	Auxiliar de Infraestrutura e Obras I
+solides-911303	1	Sólides	0	AUXILIAR DE INFRAESTRUTURA – PORTARIA E MANUTENÇÃO
+solides-929792	2	Sólides	0	Auxiliar de Inspeção – Rede de Fibra Óptica
+infojobs-12079667	1	InfoJobs	0	Auxiliar De Instalador De Alarmes - Auxiliar De Instalação De Sistemas De Segurança
+infojobs-11958230	2	Catho/InfoJobs	0	AUXILIAR DE INSTALADOR DE SEGURANÇA ELETRONICA
+infojobs-12077915	1	InfoJobs	0	Auxiliar De Instalação - De Redes E Telas De Proteção
+infojobs-12070320	1	InfoJobs	0	Auxiliar De Instalação - Segurança Eletrônica
+infojobs-11949235	1	InfoJobs	0	Auxiliar De Instalação - SEGURANÇA ELETRÔNICA - CFTV, Controle De Acesso, Alarme
+infojobs-12000844	1	InfoJobs	0	Auxiliar De Instalação - Sistemas De Segurança Eletrônica
+infojobs-11946114	2	Catho/InfoJobs	0	AUXILIAR DE INSTALAÇÃO / INFRAESTRUTURA - BANCO DE TALENTOS
+catho-37186943	1	Catho	0	Auxiliar de Instalação de Equipamentos de Segurança
+catho-38707767	1	Catho	0	Auxiliar de instalação de redes e telas de proteção
+infojobs-12015327	2	Catho/InfoJobs	0	Auxiliar De Instalação De Segurança Eletrônica
+infojobs-11908600	2	Catho/InfoJobs	0	Auxiliar De Instalação De Sistema De Segurança
+catho-37689067	2	Catho	0	Auxiliar de Instalação de Sistemas de Segurança
+infojobs-11923722	1	InfoJobs	0	Auxiliar De Instalação E Manutenção De Sistemas Eletrônicos
+catho-38113929	1	Catho	0	AUXILIAR DE INSTALAÇÃO- SEGURANÇA ELETRÔNICA
+solides-585931	1	Sólides	0	Auxiliar de Laboratório de Pesquisa e Desenvolvimento
+solides-796687	1	Sólides	0	AUXILIAR DE LABORATÓRIO PESQUISA E DESENVOLVIMENTO
+catho-37655658	1	Catho	0	AUXILIAR DE LIMPEZA - REDE DE PADARIAS ARTESANAIS - LAPA
+catho-37685862	1	Catho	0	AUXILIAR DE LIMPEZA - REDE DE PADARIAS ARTESANAIS - VILA RO
+solides-kSeJA3eojl	1	Sólides	0	Auxiliar de Limpeza - Rede ICC Saúde
+infojobs-12137511	1	InfoJobs	0	Auxiliar De Logística - Auxiliar De Triagem De Produtos.
+catho-37088343	1	Catho	0	AUXILIAR DE LOGÍSTICO - RECEBIMENTO E MANUTENÇÃO DE PRODUTOS
+infojobs-12148444	1	InfoJobs	0	Auxiliar De Loja - Rede De Loja De Tintas - São João De Meriti - RJ
+gupy-12704546	1	Gupy	0	Auxiliar de Loja | Vans Lapi
+solides-761268	1	Sólides	0	AUXILIAR DE MANUT. REDES TELECOM
+gupy-12739721	1	Gupy	0	Auxiliar De Manutencao De Redes
+gupy-11626930	1	Gupy	0	Auxiliar de Manutenção - Infraestrutura - Nova Iguaçu
+catho-37891752	1	Catho	0	Auxiliar de Manutenção - Predial e Infraestrutura
+infojobs-11893817	1	InfoJobs	0	Auxiliar De Manutenção - Rede De Loja De Tintas - São João De Meriti - RJ
+solides-j0Xo38fJ1C	1	Sólides	0	Auxiliar de Manutenção - Rede ICC Saúde
+infojobs-11454481	1	InfoJobs	0	Auxiliar De Manutenção - Segurança Eletrônica
+infojobs-12138292	1	InfoJobs	0	Auxiliar De Manutenção - Zona Azul Digital
+infojobs-11976603	2	Catho/InfoJobs	0	Auxiliar De Manutenção De Redes
+catho-37177977	1	Catho	0	Auxiliar de manutenção e instalação de sistema eletrônicos.
+infojobs-11942263	2	InfoJobs	0	Auxiliar De Manutenção II – Sistemas Fotovoltaicos
+infojobs-11942265	1	InfoJobs	0	Auxiliar De Manutenção II – Sistemas Fotovoltaicos (Zona Sul)
+catho-36450935	6	Catho	1	Auxiliar de Marketing Digital
+infojobs-12137296	1	InfoJobs	0	AUXILIAR DE MARKETING DIGITAL - REVENDA DE VEÍCULOS
+solides-890338	1	Sólides	0	Auxiliar de Marketing Digital / Social Media – Banco de Talentos | Grupo LL
+infojobs-12131573	1	InfoJobs	0	Auxiliar De Marketing Digital E Multimidia - Ecommerce
+infojobs-12004229	2	Catho/InfoJobs	0	Auxiliar De Marketing Digital E Social Media
+catho-38703803	1	Catho	1	Auxiliar de marketing digital tráfego pago jr meio período
+infojobs-12107765	1	InfoJobs	0	Auxiliar De Marketing E Suporte Comercial
+solides-865094	1	Sólides	4	Auxiliar de Monitoramento
+catho-37717451	1	Catho	0	AUXILIAR DE MONITORAÇÃO DE SISTEMAS DE SEGURANÇA
+solides-747814	4	Sólides	0	Auxiliar de Mídia Digital
+catho-38619103	1	Catho	0	Auxiliar de Oficial de redes
+infojobs-11964884	1	InfoJobs	0	Auxiliar De Painel Digital - São Paulo - Lapa
+infojobs-12123536	1	InfoJobs	0	Auxiliar De Panificação - Rede Verde Mar
+catho-38860148	1	Catho	0	Auxiliar de Panificação Rede Verde Mar
+gupy-12491314	1	Gupy	0	Auxiliar de PCP - Conf. de Dados 2T - NV
+infojobs-12011527	1	InfoJobs	0	Auxiliar De Produto
+catho-37189935	1	Catho	0	Auxiliar de Produtos
+infojobs-12116964	1	InfoJobs	0	Auxiliar De Produção (Produtos Pet)
+catho-38060651	1	Catho	0	Auxiliar de Produção - Automação
+infojobs-11949627	1	InfoJobs	0	Auxiliar De Produção - Montagem, Verificação E Embalagem Dos Produtos
+gupy-12753572	1	Gupy	0	Auxiliar de Produção - Recuperação de Produtos
+infojobs-11971282	1	InfoJobs	0	Auxiliar De Produção Alimentícia - Auxiliar De Produtos Perecíveis
+solides-904268	1	Sólides	0	Auxiliar de Produção de Produtos Manipulados (Sem Experiência) | St. Oeste em Goiânia - GO
+infojobs-12074301	2	Catho/InfoJobs	0	Auxiliar De Produção De Tecnologia
+infojobs-11923039	2	Catho/InfoJobs	0	Auxiliar De Produção Digital
+infojobs-12077296	1	InfoJobs	0	Auxiliar De Produção Montador De Produtos - Moto Peças
+catho-37794507	2	Catho	0	Auxiliar de programa Auto CAD - 1119
+infojobs-11724356	2	Catho/InfoJobs	0	AUXILIAR DE PROGRAMAÇÃO - 1014
+solides-920131	1	Sólides	0	AUXILIAR DE PROGRAMAÇÃO - MANAUS
+solides-14615	2	Sólides	1	Auxiliar de Programação HTML
+solides-13715	1	Sólides	1	Auxiliar de Programação produzir jogos digitais
+catho-37822332	1	Catho	0	Auxiliar de Rede para provedor de internet
+solides-895334	2	Catho/Sólides	1	AUXILIAR DE SAÚDE BUCAL (REDE SANTA SAÚDE - Estância, SE)
+solides-y0vdZoOHxI	9	Sólides	0	AUXILIAR DE SEGURANCA PRIVADA
+infojobs-12058962	1	InfoJobs	0	Auxiliar De Segurança
+infojobs-12121767	1	InfoJobs	0	Auxiliar De Segurança - Caxias Do Sul
+gupy-11526139	1	Gupy	0	Auxiliar de Segurança - HSI
+catho-38850848	1	Catho	0	Auxiliar de Segurança Caxias do Sul
+gupy-10738192	27	Catho/Gupy/InfoJobs/Sólides	1	Auxiliar de Segurança do Trabalho
+solides-799035	1	Sólides	0	AUXILIAR DE SEGURANÇA DO TRABALHO - BELO HORIZONTE
+solides-jf6fHNBSK7	1	Sólides	0	AUXILIAR DE SEGURANÇA DO TRABALHO - M03800 - VOPAK
+solides-726493	1	Sólides	1	Auxiliar de Segurança do Trabalho - Saúde Ocupacional
+gupy-12589990	1	Gupy	1	Auxiliar de Segurança do Trabalho e Meio Ambiente
+solides-924158	1	Sólides	1	Auxiliar de Segurança do Trabalho Trainee - Niterói
+infojobs-12033940	2	Catho/InfoJobs	0	Auxiliar De Segurança Eletrônica
+gupy-11985471	1	Gupy	0	Auxiliar de Segurança Eletrônica | Central de Monitoramento
+gupy-12744204	21	Catho/Gupy/InfoJobs	0	Auxiliar de Segurança Patrimonial
+gupy-12584135	1	Gupy	1	AUXILIAR DE SEGURANÇA PATRIMONIAL - VAGA AFIRMATIVA PARA PESSOA COM DEFICIÊNCIA-PcD
+catho-37827604	1	Catho	0	Auxiliar de Segurança Patrimonial ASP
+catho-37717918	2	Catho	0	Auxiliar de segurança patrimonial triagem
+gupy-12584375	1	Gupy	0	Auxiliar de Segurança Patrimonial | Controle de Acesso
+catho-37736896	1	Catho	1	Auxiliar de Seguros - Suporte (Goiânia/GO)
+catho-38850835	1	Catho	1	Auxiliar de Seguros Suporte
+infojobs-11862647	2	Catho/InfoJobs	0	Auxiliar De Serviço Patrimonial (Segurança E Portaria)
+infojobs-12042275	1	InfoJobs	0	Auxiliar De Serviços Gerais (Foco Em Desenvolvimento Para Logística) Em São Leop
+gupy-12767675	1	Gupy	0	AUXILIAR DE SERVIÇOS GERAIS - BACKUP/FERISTA
+infojobs-12023972	2	Catho/InfoJobs	0	Auxiliar De Serviços Gerais - REDE Pouso Alegre
+infojobs-12126314	2	Catho/InfoJobs	0	Auxiliar De Serviços Gerais - REDE Shopping Itaú
+infojobs-12066027	1	InfoJobs	0	Auxiliar De Serviços Gerais Atendimento E Suporte - 12X36 Dia
+infojobs-12122029	3	Catho/InfoJobs	0	AUXILIAR DE SERVIÇOS GERAIS PARA REDE DE CAFETEIRA DE ALTO PADRÃO EM MOEMA (MANHÃ/TARDE))
+infojobs-12121942	3	Catho/InfoJobs	0	AUXILIAR DE SERVIÇOS GERAIS PARA REDE DE CAFETEIRA DE ALTO PADRÃO EM MOEMA (TARDE/NOITE)
+solides-744476	1	Sólides	0	AUXILIAR DE SERVIÇOS GERAIS PCD - REDE HOSPITAL CASA - DIVERSOS LOCAIS - RIO DE JANEIRO
+catho-38737199	1	Catho	1	Auxiliar de SGI (sistema de gestão integrada)
+gupy-12621377	1	Gupy	0	Auxiliar de Subproduto
+gupy-12617411	1	Gupy	1	Auxiliar de Suporte Acadêmico
+solides-818397	2	Catho/Sólides	1	Auxiliar de Suporte ao cliente
+solides-510951	1	Sólides	0	Auxiliar de Suporte ao Cliente - Cotia
+infojobs-12108344	2	Catho/InfoJobs	0	AUXILIAR DE SUPORTE AO CLIENTE - PORTO ALEGRE/RS
+infojobs-11912291	1	InfoJobs	0	Auxiliar De Suporte Ao Cliente Jr
+catho-38151261	2	Catho	0	Auxiliar De Suporte Ao Cliente Jr em Campinas - SP
+solides-938567	1	Sólides	3	Auxiliar de Suporte ao Cliente_São Francisco, Curitiba
+infojobs-12051292	1	InfoJobs	0	Auxiliar De Suprimentos - Grande Rede Hospitalar - Santo André/SP
+solides-iQJ1waNrP5	1	Sólides	0	Auxiliar de Suprimentos - Rede ICC Saúde
+catho-38733226	1	Catho	0	Auxiliar de Suprimentos Grande Rede Hospitalar Santo André/SP
+gupy-12708948	1	Gupy	0	Auxiliar de Suprimentos | Centro de Distribuição | Rede D'Or (Brasília)
+solides-117366	1	Sólides	0	Auxiliar de Teste
+catho-38919088	1	Catho	0	Auxiliar de Testes de Produtos Eletrônicos
+catho-37939511	1	Catho	0	Auxiliar de TI (Auxiliar Técnico Eletrônico)
+infojobs-11888834	11	Catho/InfoJobs	1	Auxiliar De Treinamento E Desenvolvimento
+gupy-12771150	1	Gupy	1	Auxiliar de Treinamento e Desenvolvimento - PCD
+gupy-11277060	1	Gupy	0	Auxiliar de Turma - Coleguium Rede de Ensino
+catho-37840475	1	Catho	1	Auxiliar de Vendas ( Automação Industrial)
+catho-38940508	1	Catho	1	Auxiliar de Vendas (Suporte Comercial e Tributário / Cálculos)
+infojobs-11928937	1	InfoJobs	0	Auxiliar De Vendas (Suporte Cálculos ) - Jandira
+infojobs-12150325	1	InfoJobs	0	Auxiliar De Vendas - Rede De Lojas De Tintas - São João De Meriti - RJ
+infojobs-11940222	1	InfoJobs	0	Auxiliar De Vendas -Perfil Suporte E Cálculos - Embrapol - Jandira
+infojobs-11871946	1	InfoJobs	0	Auxiliar De Vendas De Loja - SEGMENTO PRODUTOS NATURAIS
+catho-37847413	1	Catho	1	Auxiliar de Vendas Perfil Suporte e Cálculos Embrapol Jandira
+gupy-12665976	1	Gupy	0	Auxiliar Desenvolvimento Técnico Campo
+infojobs-12095113	1	InfoJobs	0	Auxiliar Eletricista Predial - Infraestrutura E Montagem
+infojobs-12102124	1	InfoJobs	0	Auxiliar Em Eletrônica - Experiência Com Segurança Eletrônica
+solides-938721	5	Catho/InfoJobs/Sólides	0	AUXILIAR EM SEGURANÇA DO TRABALHO
+catho-37631317	1	Catho	1	Auxiliar em Segurança do Trabalho - Administrativo
+infojobs-12152480	1	InfoJobs	0	Auxiliar Em Técnico De Segurança Do Trabalho
+solides-872898	1	Sólides	0	Auxiliar Externo de Infraestrutura TELECOM - Tijucas/SC
+catho-38817330	1	Catho	1	Auxiliar Financeiro / Programação de Pagamento
+catho-38813804	1	Catho	3	Auxiliar financeiro campinas
+catho-38920083	1	Catho	1	Auxiliar Industrial de Infraestrutura
+solides-OyF5pGGe9e	2	Sólides	0	AUXILIAR INSTALADOR DE REDES TELEFONICAS E COMUNIC
+catho-37796028	1	Catho	0	auxiliar loja de informática
+catho-37704612	1	Catho	0	Auxiliar Mecânico (Rede de Gás)
+solides-920333	1	Sólides	0	Auxiliar Mecânico - Programa Técnicos do Futuro - Escandinavia Ribeirão Preto
+catho-38666574	1	Catho	1	Auxiliar no Suporte do Cliente
+catho-37082523	1	Catho	0	Auxiliar Oficial de redes
+gupy-11598781	1	Gupy	0	AUXILIAR OPERACIONAL DE LOGÍSTICA (ITAITINGA CE) | BANCO DE DADOS
+gupy-12463462	2	Gupy	0	AUXILIAR OPERADOR SISTEMAS (ETA/ETC/ETE)
+infojobs-11947412	1	InfoJobs	0	Auxiliar PCP - Planejamento, Controle E Programação Da Produção
+infojobs-12005623	3	Catho/InfoJobs	0	Auxiliar Programador De CNC (Indústria De Ferramentas) - Parque Novo Mundo - São Paulo
+solides-tqPX0NBS2k	1	Sólides	0	AUXILIAR SEGURANCA DO TRABALHO
+gupy-12297006	1	Gupy	0	AUXILIAR SEGURANÇA DO TRABALHO (hidrolandia/GO)
+catho-36999490	1	Catho	1	Auxiliar Segurança do Trabalho - Saúde Ocupacional
+infojobs-12051133	1	InfoJobs	0	Auxiliar Segurança Eletronica
+catho-37749239	2	Catho	0	Auxiliar Segurança Trabalho
+gupy-12676274	1	Gupy	0	Auxiliar SIG (Sistema de Informações Geográficas) | Diretoria Florestal | Três Lagoas/MS
+infojobs-12086115	2	Catho/InfoJobs	0	AUXILIAR TEC. DE SEGURANCA DO TRABALHO
+solides-oHQrcOcyt1	6	Catho/Sólides	0	AUXILIAR TECNICO DE REDE
+gupy-4427359	1	Gupy	1	Auxiliar Tecnico de Segurança do Trabalho
+solides-299768	1	Sólides	0	AUXILIAR TECNICO DE SEGURANÇA DO TRABALHO (ORÇAMENTISTA)
+infojobs-11864777	2	Catho/InfoJobs	0	AUXILIAR TECNICO EM REDE - CHAPECO(SC)
+catho-38318398	1	Catho	0	AUXILIAR TECNICO EM REDE - RIBEIRÃO PRETO/SP
+catho-38318427	1	Catho	0	AUXILIAR TECNICO EM REDE - SÃO PAULO/SP
+solides-935995	1	Sólides	0	AUXILIAR TÉCNICO (A) EM SEGURANÇA DO TRABALHO- SÃO PAULO/SP
+infojobs-12149141	2	Catho/InfoJobs	0	Auxiliar Técnico (Instalação De Sistemas CFTV) - #1093
+catho-36225358	1	Catho	0	Auxiliar Técnico - Automação
+catho-37533080	1	Catho	0	Auxiliar Técnico - Automação e Teleoperação de Equipamentos
+infojobs-11118021	1	InfoJobs	0	Auxiliar Técnico - Instalação De CFTV - Instalação De Sistema De Segurança Eletrônica
+gupy-12729945	1	Gupy	0	Auxiliar Técnico de Automação
+solides-896728	2	Sólides	0	AUXILIAR TÉCNICO DE BACKBONE - INFRAESTRUTURA
+catho-37927914	1	Catho	0	Auxiliar Técnico de Desenvolvimento
+solides-892549	1	Sólides	0	Auxiliar Técnico de Infraestrutura e Segurança Eletrônica
+solides-941138	2	Sólides	0	Auxiliar técnico de instalação de sistemas de segurança
+catho-37895913	1	Catho	0	Auxiliar Técnico de Motores e Automação
+gupy-12741142	1	Gupy	0	Auxiliar Técnico de Produto - Blumenau/SC (Salto do Norte)
+solides-876447	1	Sólides	0	Auxiliar Técnico de rede e Infraestrutura
+solides-4F47YyyTIG	1	Sólides	0	AUXILIAR TÉCNICO DE REDE EXTERNA
+solides-883652	1	Sólides	0	AUXILIAR TÉCNICO DE REDE I - BACKBONE / INFRAESTRUTURA
+infojobs-11885999	2	Catho/InfoJobs	0	Auxiliar Técnico De Segurança
+infojobs-12062538	1	InfoJobs	0	Auxiliar Técnico De Segurança - Pinhalzinho / SP
+infojobs-12146724	2	Catho/InfoJobs	1	Auxiliar Técnico De Segurança De Trabalho
+solides-889548	20	Catho/InfoJobs/Sólides	1	Auxiliar Técnico de Segurança do Trabalho
+infojobs-11955725	1	InfoJobs	0	Auxiliar Técnico De Sistemas De Segurança Eletrônica
+catho-38604855	1	Catho	0	AUXILIAR TÉCNICO ELETRICISTA / ELETROTÉCNICO / ELETRICISTA PREDIAL / TI INFORMATICA
+infojobs-11905575	2	Catho/InfoJobs	1	Auxiliar Técnico Em Automação
+solides-925293	1	Sólides	0	Auxiliar Técnico em Fibra Óptica (Infraestrutura)
+solides-706658	1	Sólides	0	Auxiliar Técnico em GO (Automação)
+catho-38970421	1	Catho	0	Auxiliar técnico em instalação e manutenção de sistemas de segurança eletrônica
+infojobs-11907550	2	Catho/InfoJobs	0	AUXILIAR TÉCNICO EM REDE - São Paulo
+solides-915979	1	Sólides	0	AUXILIAR TÉCNICO EM REDE DE TELECOMUNICAÇÕES - MTA
+solides-868725	1	Sólides	0	AUXILIAR TÉCNICO EM REDE DE TELECOMUNICAÇÕES - STM
+solides-877710	9	Catho/InfoJobs/Sólides	1	AUXILIAR TÉCNICO EM SEGURANÇA DO TRABALHO
+catho-38899768	1	Catho	1	Auxiliar Técnico em Segurança do Trabalho (Lapa-São Paulo/SP)
+solides-933007	4	Catho/InfoJobs/Sólides	0	Auxiliar técnico em Segurança eletronica
+solides-414438	1	Sólides	0	AUXILIAR TÉCNICO EM SEGURANÇA ELETRONICA / EMPRESA DE SEGURANÇA E MONITORAMENTO
+catho-38212983	1	Catho	0	Auxiliar técnico em segurança eletrônica
+infojobs-11899024	1	InfoJobs	0	Auxiliar Técnico Em Segurança Eletrônica - Soar Sistemas De Segurança
+catho-37790626	2	Catho	0	Auxiliar Técnico JR Automação Industrial (BF) Curitiba
+gupy-12677601	3	Catho/Gupy/InfoJobs	1	Auxiliar Técnico Segurança do Trabalho
+catho-38164303	1	Catho	0	Auxiliar/ Produtor de Salgados Vaga Masculina
+infojobs-11963889	1	InfoJobs	0	Auxiliar/ Produtor De Salgados- Vaga Masculina
+catho-38950195	1	Catho	0	AUXULIAR DE ESTOQUE - PRODUTOS NATURAIS - SEG A SEX
+solides-942428	1	Sólides	0	Auxíliar de Checagem (Confirmação de dados)
+catho-38517101	1	Catho	0	Avaliador de produtos
+gupy-12680441	1	Gupy	0	Avaliador(a) de Experiência do Cliente | Freelancer | Programa de Excelência | ITAUEIRA - PI
+gupy-12724797	1	Gupy	0	AZZAS F&L | Assistente de Produto | Operações Ateliê
+gupy-12732404	1	Gupy	0	AZZAS F&L | Coordenador de Atendimento Digital | Digital
+gupy-11627980	1	Gupy	1	B2B Product & Engineering - Especialista Desenv. de Negócios IOT
+gupy-12741284	1	Gupy	0	B2B Product & Engineering - Especialista em Soluções Senior
+gupy-12718211	1	Gupy	1	Bacharel em direito Controladoria - Sistemas - VAGA PRESENCIAL EM BELO HORIZONTE
+catho-38251175	1	Catho	1	Backoffice- Suporte Operacional
+solides-yXEScIwJsh	1	Sólides	0	Backup Temporário
+infojobs-12141214	1	InfoJobs	1	Balconista - Loja De Informatica
+solides-Kytr6nOUMf	1	Sólides	0	BANCO DE CURRÍCULOS - COORDENADOR(A) DE SISTEMAS ELÉTRICOS
+solides-B7y0imwwad	1	Sólides	0	BANCO DE DADOS
+solides-586567	1	Sólides	0	Banco de Dados - Auxiliar de geologia - Santa Bárbara
+solides-647544	1	Sólides	0	Banco de Dados - Auxiliar de Mina Subterrânea- Unidade Pilar
+solides-650535	1	Sólides	0	BANCO DE DADOS - AUXILIAR DE PRODUÇÃO
+gupy-10596182	1	Gupy	0	BANCO DE DADOS - MOTORISTA DE CAMINHÃO
+solides-832204	1	Sólides	1	Banco de Dados - Piloto Agrícola Air Tractor
+solides-909934	1	Sólides	0	Banco de dados Estágio de educação Física- Uvaranas Oficinas Jardim Carvalho e Centro
+gupy-12638059	1	Gupy	0	Banco de Oportunidades | Técnico de Lubrificação - REDE SIM
+gupy-12409053	1	Gupy	0	Banco de Talentos - Agente Atendimento e Segurança
+infojobs-12108276	1	InfoJobs	0	BANCO DE TALENTOS - Analista De Atendimento Eletrônico Formação Em Tecnologia – (AIWA)
+gupy-10492418	1	Gupy	3	Banco de Talentos - Analista de Negócios
+solides-473521	1	Sólides	0	Banco de Talentos - Analista de Social Listening / Monitoramento de rede | PJ
+gupy-12730147	1	Gupy	0	Banco de Talentos - Assist Produtos Financeiros
+solides-868627	1	Sólides	0	Banco de Talentos - Assistente de Produto
+gupy-12650404	1	Gupy	0	BANCO DE TALENTOS - Auditor(a) (Biotecnologia)
+gupy-12671320	1	Gupy	0	BANCO DE TALENTOS - Auxiliar de Desenvolvimento Educacional - Maceió/AL
+gupy-8205057	1	Gupy	2	Banco de Talentos - Centro de Inteligência (Dados)
+gupy-3834577	1	Gupy	4	Banco de Talentos - Diversidade Racial/ Étnica
+solides-887709	1	Sólides	0	BANCO DE TALENTOS - ENGENHARIA E INFRAESTRUTURA
+gupy-12046137	1	Gupy	0	BANCO DE TALENTOS - ENGENHEIRO DE SEGURANCA DO TRABALHO - OURO BRANCO (MG)
+gupy-12319724	1	Gupy	0	BANCO DE TALENTOS - ENGENHEIRO DE SEGURANÇA DO TRABALHO (VAGAS PARA O ESTADO DO PARÁ)
+solides-925524	1	Sólides	0	BANCO DE TALENTOS - ESPECIALISTA DE PLANEJAMENTO DE PARADAS PROGRAMADAS - RIO DE JANEIRO/RJ
+gupy-9632383	1	Gupy	2	Banco de Talentos - Executivo de Vendas - Cibersegurança
+gupy-11576712	1	Gupy	1	Banco de Talentos - Inteligência de Dados Mais Diversidade
+gupy-12337254	1	Gupy	0	BANCO DE TALENTOS - MARKETING (BRANDING & PRÉ-VENDAS/PRODUTOS)
+solides-NElYStjSO6	1	Sólides	0	BANCO DE TALENTOS - Operador de Atendimento/SAC Digital
+gupy-3590796	1	Gupy	3	Banco de Talentos - Pessoa Instrutora de Ensino Front-end [Vaga Afirmativa para Mulheres]
+gupy-1939256	1	Gupy	0	Banco de Talentos - Product Design
+gupy-7427343	1	Gupy	0	Banco de Talentos - Produtos
+gupy-7485471	1	Gupy	1	BANCO DE TALENTOS - PROFESSOR CURSO TECNICO INFORMÁTICA | ESTÁCIO CARAPICUÍBA
+gupy-7514922	1	Gupy	1	BANCO DE TALENTOS - PROFESSOR DO ENSINO PROFISSIONALIZANTE TECNICO EM SEGURANÇA DO TRABALHO - ESTACIO ABDIAS DE CARVALHO
+gupy-7510797	1	Gupy	1	BANCO DE TALENTOS - PROFESSOR DO ENSINO PROFISSIONALIZANTE TÉCNICO ADMINISTRAÇÃO, INFORMÁTICA E SEGURANÇA DO TRABALHO - ESTÁCIO NATAL
+gupy-10042315	1	Gupy	1	BANCO DE TALENTOS - Professor(a) Educação Infantil - Rede de Educação Notre Dame
+gupy-10061350	1	Gupy	1	BANCO DE TALENTOS - Professor(a) Ensino Fundamental Anos Finais - Rede de Educação Notre Dame
+gupy-10050947	1	Gupy	1	BANCO DE TALENTOS - Professor(a) Ensino Fundamental Anos Iniciais - Rede de Educação Notre Dame
+gupy-10070557	1	Gupy	1	BANCO DE TALENTOS - Professor(a) Ensino Médio - Rede de Educação Notre Dame
+gupy-11054733	1	Gupy	0	BANCO DE TALENTOS - PROGRAMA 50 ANOS
+gupy-10879724	1	Gupy	0	Banco de talentos - Programa Aprendiz
+gupy-11246723	1	Gupy	1	Banco de Talentos - Programa de Aprendizagem - Exclusiva para Pessoas com Deficiência
+solides-822057	1	Sólides	1	Banco de talentos - Programa de Estagio Webler
+gupy-4578714	5	Gupy	0	Banco de Talentos - Programa de Estágio
+gupy-12685245	1	Gupy	1	BANCO DE TALENTOS - PROGRAMA DE ESTÁGIO NA CART
+gupy-9173827	1	Gupy	3	Banco de Talentos - Programa de Estágio SuperSim
+gupy-10023462	1	Gupy	1	Banco de Talentos - Programa de Estágio TIM
+gupy-8940625	1	Gupy	0	Banco de Talentos - Programa de Estágio | Pluxee
+infojobs-11845130	1	InfoJobs	0	Banco De Talentos - Programa IEL De Estágio - Balsas E Região
+infojobs-11845118	1	InfoJobs	0	Banco De Talentos - Programa IEL De Estágio - Imperatriz E Região
+infojobs-11845097	1	InfoJobs	0	Banco De Talentos - Programa IEL De Estágio - São Luís E Região
+gupy-5631602	1	Gupy	0	BANCO DE TALENTOS - Programa Internacional de Enfermagem
+catho-37740518	1	Catho	1	BANCO DE TALENTOS - Programa Jovem Aprendiz
+gupy-10309721	1	Gupy	1	Banco de Talentos - Programa Jovem Aprendiz 2026 | Grupo Azzurra
+gupy-11841700	1	Gupy	1	BANCO DE TALENTOS - PROGRAMA JOVEM APRENDIZ CART (BAURU E ASSIS)
+gupy-9426225	1	Gupy	1	BANCO DE TALENTOS - PROGRAMA SAFRA DE TALENTOS TRAINEES COMERCIAIS
+gupy-12548499	1	Gupy	1	Banco de Talentos - Programador de Produção
+solides-720862	1	Sólides	1	BANCO DE TALENTOS - PROGRAMAÇÃO
+gupy-5296545	1	Gupy	0	Banco de Talentos - Próxima edição Programa de Estágio
+gupy-11285232	1	Gupy	0	BANCO DE TALENTOS - PÓS VENDAS BYD ITAVEMA RIO DE JANEIRO - MECÂNICO / CONSULTOR TÉCNICO / ASS. DE QUALIDADE / PILOTO DE TESTE / AUX. MECÂNICO
+solides-896404	1	Sólides	1	Banco de Talentos - RH, Financeiro e Tecnologia
+infojobs-12107722	1	InfoJobs	0	Banco De Talentos - SAC -SUPORTE -ATIVO-COBRANÇA
+gupy-12040542	1	Gupy	1	Banco de Talentos - Segurança do Trabalho
+gupy-9258116	1	Gupy	3	Banco de Talentos - Squad Leader - Híbrido
+infojobs-12143951	1	InfoJobs	0	Banco De Talentos - Suporte Ao Cliente
+infojobs-11584087	1	InfoJobs	0	Banco De Talentos - Suporte Ao Cliente - Pcd
+gupy-10991968	1	Gupy	0	BANCO DE TALENTOS - TECH E PRODUTO
+gupy-12046696	1	Gupy	1	BANCO DE TALENTOS - TECNICO DE SEGURANCA DO TRABALHO - OURO BRANCO (MG)
+gupy-12602023	1	Gupy	0	BANCO DE TALENTOS - TUTOR - TECNOLOGIA
+gupy-11090179	2	Gupy	1	Banco de Talentos - Técnico de Segurança do Trabalho
+gupy-10695703	1	Gupy	1	BANCO DE TALENTOS - TÉCNICO DE SEGURANÇA DO TRABALHO (VAGAS PARA O ESTADO DO PARÁ)
+gupy-11830630	1	Gupy	0	Banco de Talentos - Técnico de Segurança do Trabalho Pleno
+gupy-12756972	1	Gupy	0	BANCO DE TALENTOS - TÉCNICO DE SEGURANÇA DO TRABALHO PLENO - CANAÃ DOS CARAJÁS
+gupy-7897860	1	Gupy	1	Banco de talentos - Técnico Segurança do Trabalho
+gupy-12089629	1	Gupy	1	Banco de Talentos - TÉCNICO SEGURANÇA TRABALHO (Joinville)
+solides-787107	1	Sólides	3	BANCO DE TALENTOS - VERIFICADOR DE INSTRUMENTAÇÃO (OFFSHORE) - VITÓRIA/ES
+solides-787419	1	Sólides	0	Banco de Talentos - Área Suporte ao Cliente
+gupy-4653310	1	Gupy	1	Banco de Talentos - Áreas de Suporte
+gupy-11408301	1	Gupy	1	Banco de Talentos 2027 - Docentes | Rede Batista de Educação - Unidade Alphaville em Nova Lima | Minas Gerais
+gupy-11407580	1	Gupy	1	Banco de Talentos 2027 - Docentes | Rede Batista de Educação - Unidade Betim | Minas Gerais
+gupy-11408492	1	Gupy	1	Banco de Talentos 2027 - Docentes | Rede Batista de Educação - Unidade Lagoa Santa | Minas Gerais
+gupy-11597293	1	Gupy	1	Banco de Talentos 2027 - Docentes | Rede Batista de Educação - Unidade Manaus - Amazonas
+gupy-11407297	1	Gupy	1	Banco de Talentos 2027 - Docentes | Rede Batista de Educação - Unidade Ouro Branco | Minas Gerais
+gupy-11409086	1	Gupy	1	Banco de Talentos 2027 - Docentes | Rede Batista de Educação - Unidade Porto Alegre - Rio Grande do Sul
+gupy-11408387	1	Gupy	1	Banco de Talentos 2027 - Docentes | Rede Batista de Educação - Unidade Poços de Caldas | Minas Gerais
+gupy-11408247	1	Gupy	1	Banco de Talentos 2027 - Docentes | Rede Batista de Educação - Unidade Sete Lagoas | Minas Gerais
+gupy-11408642	1	Gupy	1	Banco de Talentos 2027 - Docentes | Rede Batista de Educação - Unidade Vila Mariana | São Paulo - SP
+gupy-11409270	1	Gupy	1	Banco de Talentos 2027 - Docentes | Rede Batista de Educação - Unidade Vila Velha | Espírito Santo
+gupy-12456526	1	Gupy	1	Banco de Talentos 2027 - Docentes | Rede Batista de Educação - Unidade Vitória | Espiríto Santo
+gupy-11408986	1	Gupy	1	Banco de Talentos 2027 - Docentes | Rede Batista de Educação - Unidade Volta Redonda - Rio de Janeiro
+gupy-11408800	1	Gupy	1	Banco de Talentos 2027 - Docentes | Rede Batista de Educação - Unidades João Pessoa - PB
+gupy-11408071	1	Gupy	1	Banco de Talentos 2027 - Docentes | Rede Batista de Educação - Unidades Uberlândia - MG
+gupy-11407885	1	Gupy	1	Banco de Talentos 2027 - Docentes | Rede Batista de Educação | Unidades Belo Horizonte - MG
+gupy-7873427	1	Gupy	0	Banco de Talentos _ Operador de Maquinas de Infraestrutura
+catho-38060956	2	Catho	0	Banco de talentos analista de atendimento eletrônico formação em tecnologia - (aiwa)
+gupy-4032034	1	Gupy	0	Banco de Talentos Assistente de Desenvolvimento
+gupy-3145435	1	Gupy	0	Banco de Talentos Auxiliar de Desenvolvimento Infantil
+gupy-9944896	1	Gupy	1	BANCO DE TALENTOS CDH - AUXILIAR DE DESENVOLVIMENTO INFANTIL
+gupy-11831504	1	Gupy	1	Banco de talentos de analistas de desenvolvimento de produto - Teste automotivo
+gupy-753944	1	Gupy	1	Banco de Talentos Digital - Vem Ser HeadMind!
+gupy-11345167	1	Gupy	5	Banco de Talentos Estágio Brasília - 2026
+gupy-11342559	1	Gupy	5	Banco de Talentos Estágio Campinas - 2026
+gupy-11605586	1	Gupy	0	Banco de Talentos I Área de Pesquisa e Desenvolvimento
+gupy-11849214	1	Gupy	1	Banco de Talentos Jovem Aprendiz – Programa Semeia
+solides-893684	1	Sólides	1	Banco de Talentos Jovem Aprendiz – Tecnologia e Administrativo
+gupy-3834373	1	Gupy	4	Banco de Talentos LGBTQIAPN+
+gupy-12078019	1	Gupy	1	Banco de Talentos para Instrutor(a) - Tecnologia da Informação
+gupy-8175710	1	Gupy	0	Banco de Talentos para Professor de Programação de Games para Ensino Fundamental
+gupy-12527584	1	Gupy	0	Banco de Talentos Pessoa com Deficiência - Vagas Comercial ( Cibersegurança)
+gupy-11482120	1	Gupy	1	Banco de Talentos Programa de Estágio PDA | Rio de Janeiro/RJ
+gupy-11587508	1	Gupy	0	BANCO DE TALENTOS PROGRAMA JOVEM APRENDIZ I UNIDADES GUARULHOS SP
+gupy-10702960	1	Gupy	1	Banco de Talentos Programa Jovem Aprendiz | Pluxee
+infojobs-11752528	1	InfoJobs	0	Banco De Talentos Rede De Vendas | Oportunidades Em Todo Brasil
+catho-38801782	1	Catho	0	Banco de talentos sac suporte ativocobrança
+gupy-3020289	3	Catho/Gupy/InfoJobs	1	Banco de Talentos Técnico de Segurança do Trabalho
+solides-940877	1	Sólides	0	Banco de Talentos | Advogado Consultivo e Transacional- Com foco Direito e Tecnologia
+gupy-11424559	1	Gupy	1	Banco de Talentos | Analista de Produtos e Negócios (Foco em meios de pagamento)
+solides-695917	3	Sólides	1	BANCO DE TALENTOS | Consultor e Instrutor Autodesk - Infraestrutura
+solides-869689	1	Sólides	0	Banco de Talentos | DESENVOLVIMENTO
+solides-880440	1	Sólides	0	Banco de Talentos | Digital
+solides-925063	1	Sólides	1	Banco de Talentos | Educação – Rede Salvatoriana
+gupy-11393162	1	Gupy	0	Banco de Talentos | Eletricista de Rede Aérea
+gupy-11612223	1	Gupy	0	Banco de Talentos | Engenheiro(a) de Produto
+gupy-8714753	1	Gupy	1	Banco de talentos | Gestão & Desenvolvimento
+gupy-8507007	1	Gupy	1	Banco de Talentos | Produtos e Alocação
+gupy-11775223	3	Catho/Gupy/InfoJobs	1	BANCO DE TALENTOS | Programa 50+ | Corsan | Rio Grande do Sul
+gupy-11575498	1	Gupy	0	Banco de Talentos | Programa de Aprendizagem
+gupy-8825292	1	Gupy	1	Banco de talentos | Programa de Estágio
+gupy-9139789	1	Gupy	1	Banco de Talentos | Programa de Estágio #EletroTeam
+gupy-12384552	1	Gupy	1	Banco de Talentos | PROGRAMA DE ESTÁGIO - LIMPPANO
+gupy-10042434	1	Gupy	0	Banco de Talentos | Programa de Estágio AG
+gupy-11879463	1	Gupy	1	Banco de Talentos | Programa de Estágio Honda Automóveis
+gupy-1144300	1	Gupy	0	Banco de Talentos | Programa de Estágio Semeando o Futuro
+gupy-11544895	1	Gupy	0	BANCO DE TALENTOS | PROGRAMA DE ESTÁGIOS
+gupy-8563244	1	Gupy	1	Banco de Talentos | Programa de Jovem Aprendiz AlmavivA Solutions
+gupy-12465564	1	Gupy	0	BANCO DE TALENTOS | PROGRAMA ESCALADA - ESTAGIÁRIOS
+gupy-10890213	1	Gupy	1	Banco de Talentos | Programa Geração 50+ I RS
+gupy-10890120	1	Gupy	1	Banco de Talentos | Programa Geração 50+ I SC
+gupy-10890353	1	Gupy	1	Banco de Talentos | Programa Geração 50+ I SP
+gupy-10757884	1	Gupy	0	Banco de Talentos | Programa Jovem Aprendiz
+solides-869699	1	Sólides	0	Banco de Talentos | SUPORTE
+gupy-12516319	1	Gupy	0	BANCO DE TALENTOS | SUPORTE DE USINAGEM
+solides-A1TnaWzXcG	1	Sólides	0	BANCO DE TALENTOS | TIME DE DADOS - ETUS
+gupy-12479882	1	Gupy	1	Banco de Talentos | TÉCNICO SEGURANÇA TRABALHO (Barra Velha e Região)
+solides-900281	1	Sólides	2	Banco de Talentos | Área de Dados
+gupy-4149214	1	Gupy	1	Banco de Talentos Áreas Administrativa/ Financeira/ Contábil e TI - Curitiba e região metropolitana
+gupy-8132676	1	Gupy	0	Banco de Talentos – Empresa do Ramo de Infraestrutura de Concessão de Rodovias | Uberaba/MG
+gupy-11241047	1	Gupy	0	Banco de Talentos – Programa de Estágio
+gupy-10040653	1	Gupy	6	Banco de Talentos — Exclusivo para Pessoas com Deficiência (PcD)
+solides-776871	1	Sólides	2	BANCO DE TALENTOS: Analista Contábil _ Suporte do Cliente.
+gupy-10014218	1	Gupy	0	Banco de Talentos: Analista de Produto - Acabamento Interno e Externo - Resende/RJ
+gupy-11176062	1	Gupy	1	Banco de Talentos: Equipe Administrativa e de Segurança Obras
+solides-752347	1	Sólides	1	BANCO DE TALENTOS: Estagiário(a) de Segurança do Trabalho | Vaga Exclusiva para Moradores de Camaçari
+gupy-9912563	1	Gupy	0	Banco de Talentos: Programa de Estágio - Barra-funda/São Paulo
+solides-752414	1	Sólides	1	BANCO DE TALENTOS: Técnico em Segurança do Trabalho | Vaga Exclusiva para Moradores de Camaçari
+gupy-11326752	1	Gupy	1	Banco de Talentos| Estagiariamente 2026 - Programa de Estágio Núclea
+gupy-11953186	1	Gupy	0	Banco de Talentos| Product Designer
+gupy-12301981	1	Gupy	1	BANCO RESERVA | SENAI -Instrutor(a) Educação Profissional Técnica | Eletroeletrônica (Sistemas Elétricos) - Colatina/ES
+gupy-10224727	1	Gupy	0	Banco: Coordenador de produto House - Sorocaba, São Paulo e Campinas.
+gupy-7399888	1	Gupy	0	BAR RAISER - Teste para automação
+infojobs-12141058	3	Catho/InfoJobs	0	BARISTA PARA REDE DE PADARIA ARTESANAL INAUGURAÇÃO UNIDADE VILA MADALENA - ZO
+infojobs-11922995	1	InfoJobs	0	BBR - Técnico De Segurança Do Trabalho III
+catho-37998689	1	Catho	0	BBR Técnico de Segurança do Trabalho III
+infojobs-10968157	1	InfoJobs	0	BDR - Representante De Desenvolvimento De Negócios
+solides-862928	1	Sólides	0	BDR / SDR | Ativa.Ai Comunicação Multimídia
+catho-38337871	1	Catho	0	BDR / VENDAS DE ERP
+catho-38920341	1	Catho	1	BDR Representante de Desenvolvimento e Negócios
+solides-935661	1	Sólides	0	BDR – Desenvolvimento de Negócios
+solides-816388	1	Sólides	1	BDR/SDR - Desenvolvimento de Negócios
+catho-38217831	1	Catho	1	BDR/SDR - Desenvolvimento de Novos Negócios [Setor de Brindes]
+gupy-11581225	1	Gupy	1	BI - AUXILIAR ADMINISTRATIVO (EXCLUSIVA PCD)
+gupy-11662703	2	Gupy	0	BI - CORRETOR PJ
+gupy-12770244	1	Gupy	0	BI - Recepcionista Atendente
+gupy-12438394	1	Gupy	0	BILD | PROGRAMA ESCALADA - ESTÁGIO EM ENGENHARIA CIVIL (OBRA SOMMET)
+gupy-12777585	1	Gupy	0	BOLSISTA - Desenvolvimento tecnológico e prototipagem
+catho-38549981	1	Catho	1	Bolsista de Desenvolvimento e Inovação
+solides-886894	1	Sólides	1	Bolsista de Desenvolvimento — Engenharia Eletrônica e de Telecomunicações
+solides-886899	1	Sólides	0	Bolsista de Desenvolvimento — Engenharia Elétrica
+infojobs-12150798	10	Catho/InfoJobs	0	Bolsista De Iniciação Científica E Desenvolvimento Tecnológico E Industrial - Robótica
+infojobs-12026565	2	Catho/InfoJobs	0	Bolsista De Iniciação Científica E Desenvolvimento Tecnológico E Industrial - UFSC
+infojobs-12025651	2	Catho/InfoJobs	0	Bolsista De Iniciação Científica E Desenvolvimento Tecnológico E Industrial - Unochapecó
+infojobs-12072522	2	Catho/InfoJobs	1	Bolsista Graduado [Desenvolvimento De Projetos, Integração De Sistema] Vibra Energia
+infojobs-11842460	1	InfoJobs	0	Bolsista Graduado [Desenvolvimento E Registros De Insumos Farmacêuticos] Biolab Sanus Farmacêutica
+infojobs-12034288	2	Catho/InfoJobs	0	Bolsista Graduado [Desenvolvimento, Design Para Custos, Lean Manufacturing] Bosch
+infojobs-12015934	2	Catho/InfoJobs	0	Bolsista Graduado [Eng Mecânica; Redução De Custo Do Produto; Materiais Metálicos] Bosch
+infojobs-12119103	2	Catho/InfoJobs	0	Bolsista GRADUADO [P&D Em Produtos Cosméticos ] Natura
+infojobs-11969853	2	Catho/InfoJobs	0	Bolsista Graduado [Polimerização. Ésteres. Produtos Hidrogenados. Borracha Nitrílica ] Elekeiroz
+infojobs-11973331	1	InfoJobs	0	Bolsista Graduado P&D – Desenvolvimento De Espumas PIR (Dow Brasil)
+infojobs-12045322	2	Catho/InfoJobs	0	Bolsista Graduado[Avaliação E Validação De Testes Point-Of-Care (POCT)] FLEURY
+infojobs-11942974	1	InfoJobs	0	Bolsista Mestre (Personas Sintéticas (Digital Twins) ) ICT ITAÚ
+infojobs-12068632	2	Catho/InfoJobs	0	Bolsista Mestre [ Memória Computacional, CRM Cognitivo, Agentes Inteligentes] ICT ITAÚ
+infojobs-11942010	2	Catho/InfoJobs	0	Bolsista Mestre [Cromatografia Gasosa (GC FID), Métodos Analíticos, Produtos Sustentáveis] Rhodia
+infojobs-11961995	2	Catho/InfoJobs	0	Bolsista Mestre [Desenvolvimento De Processos, Produtos Renováveis E Químicos Renováveis] BRASKEM
+infojobs-12096676	1	InfoJobs	0	Bolsista Mestre [P&D Desenvolvimento De Formulações Cosméticas ] COTY
+infojobs-11867506	2	Catho/InfoJobs	0	Bolsista Tech Graduado [Química Analítica, Biotecnologia] BRASKEM
+infojobs-11881735	1	InfoJobs	0	BOMBEIRO HIDRAULICO - INFRA ESTRUTURA
+catho-38101285	1	Catho	0	BORDADOR / BORDADORA DE BORDADO ELETRÔNICO COM PROGRAMAÇÃO
+infojobs-11878834	1	InfoJobs	0	Bordador Em Máquina Computadorizada - Colocação Da Peça Com Bastidor Na Máquina Com Arquivo Programado E Acompanhamento Do Bordado
+gupy-11573998	1	Gupy	2	BR - Assistente de Desenvolvimento Humano - Para PCD
+gupy-12420696	2	Gupy	0	BR - Consultor de Desenvolvimento de Marcas
+gupy-11466867	1	Gupy	1	BR - Técnico Segurança do Trabalho
+gupy-12641529	1	Gupy	3	BRAVEO - Analista de CRM (E-commerce) - São Paulo/SP
+solides-921655	1	Sólides	0	BRINGEL MEDICAL - ESPECIALISTA EM AUDIOVISUAL, MOTION DESIGN & AI - MANAUS / AM
+solides-919089	1	Sólides	2	BRINGEL MEDICAL - MÉDICO - TESTE ERGOMÉTRICO MANAUS/AM
+solides-869230	1	Sólides	2	BRINGEL MEDICAL - TÉCNICO EM SUPORTE E EQUIPAMENTO - MANAUS / AM
+gupy-11045431	2	Gupy	3	Business Analyst
+gupy-6922371	1	Gupy	1	Business Analyst Intern
+gupy-12721143	1	Gupy	3	Business Analyst- Fiscal
+gupy-12699636	1	Gupy	4	Business System Analyst
+infojobs-12083493	2	Catho/InfoJobs	0	Cabeleireira(O) - REDE BARREIRO
+infojobs-12083494	2	Catho/InfoJobs	0	Cabeleireira(O) - REDE BETÂNIA
+infojobs-12083485	2	Catho/InfoJobs	0	Cabeleireira(O) - REDE BH E REGIÃO METROPOLITANA
+infojobs-12083486	2	Catho/InfoJobs	0	Cabeleireira(O) - REDE IBIRITÉ
+infojobs-12083490	2	Catho/InfoJobs	0	Cabeleireira(O) - REDE SANTA MÔNICA
+infojobs-12126264	2	Catho/InfoJobs	0	Cabeleireira(O) - REDE SHOPPING DELREY
+infojobs-12083489	2	Catho/InfoJobs	0	Cabeleireira(O) - REDE TIRADENTES
+infojobs-12083498	2	Catho/InfoJobs	0	Cabeleireira(O) - REDE VENDA NOVA
+infojobs-12083496	3	Catho/InfoJobs	0	Cabeleireira(O) - REDE VESPASIANO
+infojobs-11778552	1	InfoJobs	0	Cabista - Oficial De Rede
+infojobs-12128190	1	InfoJobs	0	Cabista / Técnico De Cabeamento – Fibra Óptica E Rede (PJ)
+solides-e7NtMjy1Ol	1	Sólides	0	Cadastro de reserva- Estágio em Desenvolvimento e Qualidade
+infojobs-12094109	1	InfoJobs	0	Cadista - Empresa De Sistemas Contra Incêndio
+gupy-12777463	1	Gupy	1	CAIO BARRA BONITA - Programa de Estágio 2027 / Áreas LOGÍSTICA, MÉTODOS E PROCESSOS, PCM
+gupy-11447719	1	Gupy	0	CAIO BOTUCATU - Analista de Automação Sr.
+infojobs-12113130	1	InfoJobs	0	Caixa De Loja - Auxiliar Na Reposição De Produtos Manipulados E Bebidas
+infojobs-12095118	3	Catho/InfoJobs	0	CAIXA PARA REDE DE CAFETEIRA DE ALTO PADRÃO EM MOEMA
+infojobs-11963478	3	Catho/InfoJobs	0	CAIXA PARA REDE DE PADARIA ARTESANAL INAUGURAÇÃO UNIDADE VILA MADALENA - ZO
+gupy-12689952	1	Gupy	0	Caretaker - Auxiliar de Desenvolvimento Infantil
+solides-14550	1	Sólides	0	Cargo de Teste - Processo Seletivo: Copy
+solides-846430	1	Sólides	1	Cargo Teste
+solides-451813	1	Sólides	0	CARGO TESTE novo 1 - leo e sabrina 1
+catho-38364688	1	Catho	1	Cargo técnico em segurança eletrônica
+infojobs-12008776	1	InfoJobs	0	Cargo- TÉCNICO EM SEGURANÇA ELETRÔNICA

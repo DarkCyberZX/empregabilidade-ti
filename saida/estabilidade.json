@@ -1,0 +1,162 @@
+{
+ "setembro": {
+  "vagas": 8374,
+  "por_fonte": {
+   "Gupy": 3870,
+   "Sólides": 2662,
+   "InfoJobs": 1842
+  },
+  "graduacao": 51.5,
+  "concluido": 27.5,
+  "cursando": 17.6,
+  "ingles": 14.6,
+  "entrada": 19.6,
+  "entrada_experiencia": 46.6,
+  "pj": 14.0,
+  "media_tecnicas": 4.1,
+  "remoto_informado": 18.5
+ },
+ "outubro_3": {
+  "vagas": 7988,
+  "por_fonte": {
+   "Gupy": 3747,
+   "Sólides": 2543,
+   "InfoJobs": 1698
+  },
+  "graduacao": 52.7,
+  "concluido": 28.2,
+  "cursando": 18.4,
+  "ingles": 15.2,
+  "entrada": 19.4,
+  "entrada_experiencia": 47.1,
+  "pj": 14.0,
+  "media_tecnicas": 4.2,
+  "remoto_informado": 18.8
+ },
+ "outubro_4": {
+  "vagas": 11082,
+  "por_fonte": {
+   "Gupy": 3747,
+   "Catho": 3094,
+   "Sólides": 2543,
+   "InfoJobs": 1698
+  },
+  "graduacao": 48.4,
+  "concluido": 25.1,
+  "cursando": 18.9,
+  "ingles": 18.6,
+  "entrada": 19.3,
+  "entrada_experiencia": 48.4,
+  "pj": 16.3,
+  "media_tecnicas": 3.9,
+  "remoto_informado": 18.8
+ },
+ "so_catho": {
+  "vagas": 3579,
+  "por_fonte": {
+   "Catho": 3579
+  },
+  "graduacao": 38.5,
+  "concluido": 18.1,
+  "cursando": 20.3,
+  "ingles": 25.1,
+  "entrada": 18.3,
+  "entrada_experiencia": 52.1,
+  "pj": 21.3,
+  "media_tecnicas": 3.1,
+  "remoto_informado": NaN
+ },
+ "variacao_vagas_pct": -4.6,
+ "novas_em_outubro": 3395,
+ "pct_novas": 42.5,
+ "set_x_out3": {
+  "spearman": 0.997,
+  "primeiras_na_mesma_posicao": 8,
+  "top10_em_comum": 9,
+  "maior_diferenca_pp": 1.1,
+  "competencia_maior_diferenca": "IA / LLM"
+ },
+ "set_x_out3_so_novas": {
+  "spearman": 0.984,
+  "primeiras_na_mesma_posicao": 2,
+  "top10_em_comum": 8,
+  "maior_diferenca_pp": 4.4,
+  "competencia_maior_diferenca": "IA / LLM"
+ },
+ "out3_x_out4": {
+  "spearman": 0.996,
+  "primeiras_na_mesma_posicao": 2,
+  "top10_em_comum": 10,
+  "maior_diferenca_pp": 1.8,
+  "competencia_maior_diferenca": "IA / LLM"
+ },
+ "out3_x_catho": {
+  "spearman": 0.956,
+  "primeiras_na_mesma_posicao": 0,
+  "top10_em_comum": 8,
+  "maior_diferenca_pp": 6.6,
+  "competencia_maior_diferenca": "API REST"
+ },
+ "top10": [
+  {
+   "competencia": "Comunicação",
+   "setembro": 30.2,
+   "outubro_3": 30.3,
+   "outubro_4": 30.5
+  },
+  {
+   "competencia": "Redes (TCP/IP)",
+   "setembro": 26.4,
+   "outubro_3": 26.6,
+   "outubro_4": 27.8
+  },
+  {
+   "competencia": "API REST",
+   "setembro": 24.6,
+   "outubro_3": 24.9,
+   "outubro_4": 23.2
+  },
+  {
+   "competencia": "SQL",
+   "setembro": 24.0,
+   "outubro_3": 24.4,
+   "outubro_4": 23.6
+  },
+  {
+   "competencia": "Resolução de problemas",
+   "setembro": 23.5,
+   "outubro_3": 24.2,
+   "outubro_4": 25.0
+  },
+  {
+   "competencia": "Trabalho em equipe",
+   "setembro": 20.7,
+   "outubro_3": 20.4,
+   "outubro_4": 19.2
+  },
+  {
+   "competencia": "Proatividade",
+   "setembro": 17.7,
+   "outubro_3": 18.2,
+   "outubro_4": 18.8
+  },
+  {
+   "competencia": "Python",
+   "setembro": 16.3,
+   "outubro_3": 16.9,
+   "outubro_4": 15.9
+  },
+  {
+   "competencia": "Scrum/Ágil",
+   "setembro": 16.1,
+   "outubro_3": 16.2,
+   "outubro_4": 14.8
+  },
+  {
+   "competencia": "Git",
+   "setembro": 15.9,
+   "outubro_3": 15.4,
+   "outubro_4": 13.7
+  }
+ ]
+}

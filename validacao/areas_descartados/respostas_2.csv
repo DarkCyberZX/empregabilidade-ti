@@ -1,0 +1,925 @@
+﻿item;correta;area_sugerida;obs
+760;SIM;;
+761;SIM;;
+762;NAO;Recursos humanos;função principal é RH
+763;SIM;;
+764;SIM;;
+765;SIM;;
+766;SIM;;
+767;SIM;;
+768;SIM;;
+769;SIM;;
+770;SIM;;
+771;SIM;;
+772;NAO;Varejo e lojas;função principal é VAR
+773;SIM;;
+774;SIM;;
+775;SIM;;
+776;SIM;;
+777;SIM;;
+778;SIM;;
+779;SIM;;
+780;SIM;;
+781;SIM;;
+782;NAO;Manutenção, elétrica, mecânica e telecom de campo;função principal é MAN
+783;SIM;;
+784;SIM;;
+785;SIM;;
+786;SIM;;
+787;SIM;;
+788;SIM;;
+789;SIM;;
+790;NAO;Manutenção, elétrica, mecânica e telecom de campo;função principal é MAN
+791;NAO;Manutenção, elétrica, mecânica e telecom de campo;função principal é MAN
+792;NAO;Manutenção, elétrica, mecânica e telecom de campo;função principal é MAN
+793;SIM;;
+794;SIM;;
+795;SIM;;
+796;SIM;;
+797;SIM;;
+798;SIM;;
+799;SIM;;
+800;SIM;;
+801;SIM;;
+802;SIM;;
+803;SIM;;
+804;SIM;;
+805;SIM;;
+806;SIM;;
+807;SIM;;
+808;SIM;;
+809;SIM;;
+810;NAO;Manutenção, elétrica, mecânica e telecom de campo;função principal é MAN
+811;SIM;;
+812;SIM;;
+813;SIM;;
+814;SIM;;
+815;SIM;;
+816;SIM;;
+817;SIM;;
+818;SIM;;
+819;SIM;;
+820;SIM;;
+821;NAO;Alimentação, hotelaria e eventos;função principal é ALI
+822;SIM;;
+823;SIM;;
+824;SIM;;
+825;SIM;;
+826;SIM;;
+827;SIM;;
+828;SIM;;
+829;SIM;;
+830;SIM;;
+831;SIM;;
+832;SIM;;
+833;NAO;Construção, engenharia e segurança do trabalho;função principal é CON
+834;SIM;;
+835;SIM;;
+836;SIM;;
+837;SIM;;
+838;SIM;;
+839;SIM;;
+840;SIM;;
+841;NAO;Manutenção, elétrica, mecânica e telecom de campo;função principal é MAN
+842;SIM;;
+843;SIM;;
+844;SIM;;
+845;SIM;;
+846;SIM;;
+847;SIM;;
+848;SIM;;
+849;SIM;;
+850;SIM;;
+851;SIM;;
+852;SIM;;
+853;SIM;;
+854;SIM;;
+855;SIM;;
+856;SIM;;
+857;SIM;;
+858;SIM;;
+859;NAO;Administrativo, financeiro, contábil e jurídico;função principal é ADM
+860;NAO;Outras áreas;função principal é OUT
+861;SIM;;
+862;SIM;;
+863;NAO;Saúde, bem-estar e beleza;função principal é SAU
+864;SIM;;
+865;NAO;Saúde, bem-estar e beleza;função principal é SAU
+866;NAO;Assistência social, pesquisa e outros serviços técnicos;função principal é ASS
+867;SIM;;
+868;NAO;Saúde, bem-estar e beleza;função principal é SAU
+869;SIM;;
+870;SIM;;
+871;NAO;Saúde, bem-estar e beleza;função principal é SAU
+872;NAO;Atendimento, telemarketing e recepção;função principal é ATE
+873;NAO;Construção, engenharia e segurança do trabalho;função principal é CON
+874;NAO;Alimentação, hotelaria e eventos;função principal é ALI
+875;NAO;Administrativo, financeiro, contábil e jurídico;função principal é ADM
+876;SIM;;
+877;NAO;Administrativo, financeiro, contábil e jurídico;função principal é ADM
+878;SIM;;
+879;SIM;;
+880;SIM;;
+881;NAO;Administrativo, financeiro, contábil e jurídico;função principal é ADM
+882;SIM;;
+883;NAO;Administrativo, financeiro, contábil e jurídico;função principal é ADM
+884;NAO;Administrativo, financeiro, contábil e jurídico;função principal é ADM
+885;NAO;Alimentação, hotelaria e eventos;função principal é ALI
+886;NAO;Administrativo, financeiro, contábil e jurídico;função principal é ADM
+887;NAO;Administrativo, financeiro, contábil e jurídico;função principal é ADM
+888;NAO;Administrativo, financeiro, contábil e jurídico;função principal é ADM
+889;NAO;Administrativo, financeiro, contábil e jurídico;função principal é ADM
+890;NAO;Saúde, bem-estar e beleza;função principal é SAU
+891;NAO;Saúde, bem-estar e beleza;função principal é SAU
+892;NAO;Saúde, bem-estar e beleza;função principal é SAU
+893;NAO;Saúde, bem-estar e beleza;função principal é SAU
+894;NAO;Saúde, bem-estar e beleza;função principal é SAU
+895;NAO;Saúde, bem-estar e beleza;função principal é SAU
+896;NAO;Saúde, bem-estar e beleza;função principal é SAU
+897;NAO;Saúde, bem-estar e beleza;função principal é SAU
+898;NAO;Saúde, bem-estar e beleza;função principal é SAU
+899;NAO;Manutenção, elétrica, mecânica e telecom de campo;função principal é MAN
+900;NAO;Educação;função principal é EDU
+901;NAO;Limpeza, conservação, segurança patrimonial e serviços gerais;função principal é LIM
+902;NAO;Administrativo, financeiro, contábil e jurídico;função principal é ADM
+903;NAO;Atendimento, telemarketing e recepção;função principal é ATE
+904;NAO;Automotivo, posto e estacionamento;função principal é AUT
+905;NAO;Construção, engenharia e segurança do trabalho;função principal é CON
+906;SIM;;
+907;NAO;Logística, estoque e transporte;função principal é LOG
+908;SIM;;
+909;SIM;;
+910;SIM;;
+911;SIM;;
+912;SIM;;
+913;SIM;;
+914;SIM;;
+915;SIM;;
+916;NAO;Varejo e lojas;função principal é VAR
+917;SIM;;
+918;SIM;;
+919;SIM;;
+920;NAO;Educação;função principal é EDU
+921;SIM;;
+922;NAO;Educação;função principal é EDU
+923;SIM;;
+924;SIM;;
+925;SIM;;
+926;SIM;;
+927;NAO;Alimentação, hotelaria e eventos;função principal é ALI
+928;SIM;;
+929;SIM;;
+930;SIM;;
+931;SIM;;
+932;SIM;;
+933;SIM;;
+934;SIM;;
+935;SIM;;
+936;SIM;;
+937;SIM;;
+938;SIM;;
+939;SIM;;
+940;SIM;;
+941;SIM;;
+942;SIM;;
+943;SIM;;
+944;SIM;;
+945;SIM;;
+946;SIM;;
+947;SIM;;
+948;SIM;;
+949;SIM;;
+950;SIM;;
+951;SIM;;
+952;SIM;;
+953;SIM;;
+954;SIM;;
+955;SIM;;
+956;NAO;Gestão e operações (cargo genérico, sem área no título);função principal é GES
+957;SIM;;
+958;SIM;;
+959;SIM;;
+960;SIM;;
+961;SIM;;
+962;SIM;;
+963;SIM;;
+964;SIM;;
+965;SIM;;
+966;SIM;;
+967;SIM;;
+968;SIM;;
+969;SIM;;
+970;SIM;;
+971;SIM;;
+972;SIM;;
+973;SIM;;
+974;SIM;;
+975;NAO;Automotivo, posto e estacionamento;função principal é AUT
+976;NAO;Automotivo, posto e estacionamento;função principal é AUT
+977;SIM;;
+978;SIM;;
+979;SIM;;
+980;SIM;;
+981;SIM;;
+982;SIM;;
+983;SIM;;
+984;SIM;;
+985;SIM;;
+986;SIM;;
+987;SIM;;
+988;SIM;;
+989;SIM;;
+990;SIM;;
+991;SIM;;
+992;SIM;;
+993;SIM;;
+994;SIM;;
+995;SIM;;
+996;SIM;;
+997;SIM;;
+998;SIM;;
+999;SIM;;
+1000;NAO;Alimentação, hotelaria e eventos;função principal é ALI
+1001;NAO;Manutenção, elétrica, mecânica e telecom de campo;função principal é MAN
+1002;NAO;Manutenção, elétrica, mecânica e telecom de campo;função principal é MAN
+1003;NAO;Indústria e produção;função principal é IND
+1004;SIM;;
+1005;NAO;Gestão e operações (cargo genérico, sem área no título);função principal é GES
+1006;NAO;Indústria e produção;função principal é IND
+1007;NAO;Indústria e produção;função principal é IND
+1008;NAO;Indústria e produção;função principal é IND
+1009;NAO;Limpeza, conservação, segurança patrimonial e serviços gerais;função principal é LIM
+1010;NAO;Gestão e operações (cargo genérico, sem área no título);função principal é GES
+1011;NAO;Indústria e produção;função principal é IND
+1012;NAO;Indústria e produção;função principal é IND
+1013;NAO;Gestão e operações (cargo genérico, sem área no título);função principal é GES
+1014;NAO;Indústria e produção;função principal é IND
+1015;SIM;;
+1016;NAO;Gestão e operações (cargo genérico, sem área no título);função principal é GES
+1017;NAO;Gestão e operações (cargo genérico, sem área no título);função principal é GES
+1018;SIM;;
+1019;SIM;;
+1020;SIM;;
+1021;SIM;;
+1022;SIM;;
+1023;SIM;;
+1024;SIM;;
+1025;SIM;;
+1026;SIM;;
+1027;SIM;;
+1028;SIM;;
+1029;SIM;;
+1030;SIM;;
+1031;SIM;;
+1032;SIM;;
+1033;SIM;;
+1034;SIM;;
+1035;SIM;;
+1036;SIM;;
+1037;SIM;;
+1038;SIM;;
+1039;SIM;;
+1040;SIM;;
+1041;SIM;;
+1042;SIM;;
+1043;SIM;;
+1044;SIM;;
+1045;SIM;;
+1046;SIM;;
+1047;SIM;;
+1048;SIM;;
+1049;SIM;;
+1050;SIM;;
+1051;SIM;;
+1052;SIM;;
+1053;SIM;;
+1054;SIM;;
+1055;SIM;;
+1056;SIM;;
+1057;SIM;;
+1058;SIM;;
+1059;SIM;;
+1060;SIM;;
+1061;NAO;Manutenção, elétrica, mecânica e telecom de campo;função principal é MAN
+1062;NAO;Manutenção, elétrica, mecânica e telecom de campo;função principal é MAN
+1063;SIM;;
+1064;SIM;;
+1065;SIM;;
+1066;SIM;;
+1067;SIM;;
+1068;SIM;;
+1069;SIM;;
+1070;SIM;;
+1071;SIM;;
+1072;SIM;;
+1073;NAO;Indústria e produção;função principal é IND
+1074;SIM;;
+1075;SIM;;
+1076;SIM;;
+1077;SIM;;
+1078;SIM;;
+1079;SIM;;
+1080;SIM;;
+1081;SIM;;
+1082;SIM;;
+1083;SIM;;
+1084;SIM;;
+1085;SIM;;
+1086;SIM;;
+1087;NAO;Construção, engenharia e segurança do trabalho;função principal é CON
+1088;SIM;;
+1089;SIM;;
+1090;SIM;;
+1091;SIM;;
+1092;SIM;;
+1093;SIM;;
+1094;SIM;;
+1095;SIM;;
+1096;SIM;;
+1097;SIM;;
+1098;SIM;;
+1099;SIM;;
+1100;SIM;;
+1101;NAO;Automotivo, posto e estacionamento;função principal é AUT
+1102;NAO;Automotivo, posto e estacionamento;função principal é AUT
+1103;NAO;Construção, engenharia e segurança do trabalho;função principal é CON
+1104;SIM;;
+1105;SIM;;
+1106;SIM;;
+1107;SIM;;
+1108;SIM;;
+1109;SIM;;
+1110;SIM;;
+1111;SIM;;
+1112;NAO;Construção, engenharia e segurança do trabalho;função principal é CON
+1113;NAO;Construção, engenharia e segurança do trabalho;função principal é CON
+1114;NAO;Construção, engenharia e segurança do trabalho;função principal é CON
+1115;NAO;Construção, engenharia e segurança do trabalho;função principal é CON
+1116;NAO;Construção, engenharia e segurança do trabalho;função principal é CON
+1117;SIM;;
+1118;SIM;;
+1119;SIM;;
+1120;NAO;Construção, engenharia e segurança do trabalho;função principal é CON
+1121;SIM;;
+1122;SIM;;
+1123;SIM;;
+1124;SIM;;
+1125;SIM;;
+1126;SIM;;
+1127;SIM;;
+1128;SIM;;
+1129;NAO;Automotivo, posto e estacionamento;função principal é AUT
+1130;SIM;;
+1131;NAO;Automotivo, posto e estacionamento;função principal é AUT
+1132;NAO;Automotivo, posto e estacionamento;função principal é AUT
+1133;NAO;Automotivo, posto e estacionamento;função principal é AUT
+1134;NAO;Automotivo, posto e estacionamento;função principal é AUT
+1135;SIM;;
+1136;SIM;;
+1137;SIM;;
+1138;SIM;;
+1139;NAO;Automotivo, posto e estacionamento;função principal é AUT
+1140;SIM;;
+1141;SIM;;
+1142;NAO;Automotivo, posto e estacionamento;função principal é AUT
+1143;SIM;;
+1144;SIM;;
+1145;SIM;;
+1146;SIM;;
+1147;SIM;;
+1148;SIM;;
+1149;SIM;;
+1150;SIM;;
+1151;SIM;;
+1152;NAO;Construção, engenharia e segurança do trabalho;função principal é CON
+1153;NAO;Construção, engenharia e segurança do trabalho;função principal é CON
+1154;SIM;;
+1155;SIM;;
+1156;SIM;;
+1157;SIM;;
+1158;SIM;;
+1159;SIM;;
+1160;SIM;;
+1161;SIM;;
+1162;SIM;;
+1163;SIM;;
+1164;SIM;;
+1165;SIM;;
+1166;SIM;;
+1167;SIM;;
+1168;SIM;;
+1169;SIM;;
+1170;SIM;;
+1171;SIM;;
+1172;SIM;;
+1173;SIM;;
+1174;SIM;;
+1175;SIM;;
+1176;SIM;;
+1177;SIM;;
+1178;SIM;;
+1179;SIM;;
+1180;SIM;;
+1181;SIM;;
+1182;SIM;;
+1183;SIM;;
+1184;SIM;;
+1185;SIM;;
+1186;SIM;;
+1187;SIM;;
+1188;SIM;;
+1189;SIM;;
+1190;SIM;;
+1191;NAO;Logística, estoque e transporte;função principal é LOG
+1192;SIM;;
+1193;SIM;;
+1194;SIM;;
+1195;SIM;;
+1196;SIM;;
+1197;SIM;;
+1198;SIM;;
+1199;SIM;;
+1200;SIM;;
+1201;SIM;;
+1202;SIM;;
+1203;SIM;;
+1204;SIM;;
+1205;SIM;;
+1206;SIM;;
+1207;SIM;;
+1208;NAO;Construção, engenharia e segurança do trabalho;função principal é CON
+1209;SIM;;
+1210;SIM;;
+1211;SIM;;
+1212;SIM;;
+1213;SIM;;
+1214;SIM;;
+1215;SIM;;
+1216;SIM;;
+1217;SIM;;
+1218;SIM;;
+1219;SIM;;
+1220;SIM;;
+1221;NAO;Logística, estoque e transporte;função principal é LOG
+1222;SIM;;
+1223;SIM;;
+1224;SIM;;
+1225;SIM;;
+1226;SIM;;
+1227;SIM;;
+1228;SIM;;
+1229;SIM;;
+1230;SIM;;
+1231;SIM;;
+1232;SIM;;
+1233;SIM;;
+1234;SIM;;
+1235;SIM;;
+1236;SIM;;
+1237;SIM;;
+1238;SIM;;
+1239;SIM;;
+1240;SIM;;
+1241;SIM;;
+1242;SIM;;
+1243;SIM;;
+1244;SIM;;
+1245;SIM;;
+1246;SIM;;
+1247;SIM;;
+1248;SIM;;
+1249;SIM;;
+1250;NAO;Indústria e produção;função principal é IND
+1251;NAO;Manutenção, elétrica, mecânica e telecom de campo;função principal é MAN
+1252;NAO;Banco de talentos e vagas genéricas;função principal é BAN
+1253;NAO;Indústria e produção;função principal é IND
+1254;NAO;Construção, engenharia e segurança do trabalho;função principal é CON
+1255;NAO;Saúde, bem-estar e beleza;função principal é SAU
+1256;NAO;Marketing, e-commerce, design e comunicação;função principal é MKT
+1257;SIM;;
+1258;NAO;Assistência social, pesquisa e outros serviços técnicos;função principal é ASS
+1259;NAO;Alimentação, hotelaria e eventos;função principal é ALI
+1260;NAO;Construção, engenharia e segurança do trabalho;função principal é CON
+1261;NAO;Administrativo, financeiro, contábil e jurídico;função principal é ADM
+1262;NAO;Atendimento, telemarketing e recepção;função principal é ATE
+1263;NAO;Marketing, e-commerce, design e comunicação;função principal é MKT
+1264;NAO;Administrativo, financeiro, contábil e jurídico;função principal é ADM
+1265;NAO;Assistência social, pesquisa e outros serviços técnicos;função principal é ASS
+1266;NAO;Vendas e comercial;função principal é VEN
+1267;NAO;Atendimento, telemarketing e recepção;função principal é ATE
+1268;NAO;Educação;função principal é EDU
+1269;NAO;Banco de talentos e vagas genéricas;função principal é BAN
+1270;NAO;Educação;função principal é EDU
+1271;NAO;Construção, engenharia e segurança do trabalho;função principal é CON
+1272;NAO;Manutenção, elétrica, mecânica e telecom de campo;função principal é MAN
+1273;NAO;Banco de talentos e vagas genéricas;função principal é BAN
+1274;NAO;Limpeza, conservação, segurança patrimonial e serviços gerais;função principal é LIM
+1275;NAO;Limpeza, conservação, segurança patrimonial e serviços gerais;função principal é LIM
+1276;NAO;Indústria e produção;função principal é IND
+1277;NAO;Vendas e comercial;função principal é VEN
+1278;SIM;;
+1279;NAO;Manutenção, elétrica, mecânica e telecom de campo;função principal é MAN
+1280;NAO;Vendas e comercial;função principal é VEN
+1281;NAO;Vendas e comercial;função principal é VEN
+1282;NAO;Vendas e comercial;função principal é VEN
+1283;NAO;Logística, estoque e transporte;função principal é LOG
+1284;NAO;Vendas e comercial;função principal é VEN
+1285;NAO;Alimentação, hotelaria e eventos;função principal é ALI
+1286;NAO;Vendas e comercial;função principal é VEN
+1287;NAO;Indústria e produção;função principal é IND
+1288;NAO;Indústria e produção;função principal é IND
+1289;NAO;Banco de talentos e vagas genéricas;função principal é BAN
+1290;NAO;Banco de talentos e vagas genéricas;função principal é BAN
+1291;NAO;Saúde, bem-estar e beleza;função principal é SAU
+1292;NAO;Varejo e lojas;função principal é VAR
+1293;NAO;Varejo e lojas;função principal é VAR
+1294;NAO;Banco de talentos e vagas genéricas;função principal é BAN
+1295;NAO;Banco de talentos e vagas genéricas;função principal é BAN
+1296;NAO;Indústria e produção;função principal é IND
+1297;NAO;Banco de talentos e vagas genéricas;função principal é BAN
+1298;NAO;Alimentação, hotelaria e eventos;função principal é ALI
+1299;NAO;Saúde, bem-estar e beleza;função principal é SAU
+1300;NAO;Gestão e operações (cargo genérico, sem área no título);função principal é GES
+1301;NAO;Assistência social, pesquisa e outros serviços técnicos;função principal é ASS
+1302;NAO;Vendas e comercial;função principal é VEN
+1303;SIM;;
+1304;SIM;;
+1305;NAO;Vendas e comercial;função principal é VEN
+1306;NAO;Indústria e produção;função principal é IND
+1307;NAO;Alimentação, hotelaria e eventos;função principal é ALI
+1308;NAO;Alimentação, hotelaria e eventos;função principal é ALI
+1309;NAO;Indústria e produção;função principal é IND
+1310;NAO;Saúde, bem-estar e beleza;função principal é SAU
+1311;NAO;Logística, estoque e transporte;função principal é LOG
+1312;NAO;Saúde, bem-estar e beleza;função principal é SAU
+1313;NAO;Indústria e produção;função principal é IND
+1314;NAO;Alimentação, hotelaria e eventos;função principal é ALI
+1315;NAO;Alimentação, hotelaria e eventos;função principal é ALI
+1316;NAO;Indústria e produção;função principal é IND
+1317;NAO;Indústria e produção;função principal é IND
+1318;SIM;;
+1319;NAO;Educação;função principal é EDU
+1320;NAO;Banco de talentos e vagas genéricas;função principal é BAN
+1321;NAO;Varejo e lojas;função principal é VAR
+1322;NAO;Assistência social, pesquisa e outros serviços técnicos;função principal é ASS
+1323;NAO;Alimentação, hotelaria e eventos;função principal é ALI
+1324;NAO;Educação;função principal é EDU
+1325;NAO;Manutenção, elétrica, mecânica e telecom de campo;função principal é MAN
+1326;NAO;Logística, estoque e transporte;função principal é LOG
+1327;NAO;Logística, estoque e transporte;função principal é LOG
+1328;NAO;Logística, estoque e transporte;função principal é LOG
+1329;NAO;Logística, estoque e transporte;função principal é LOG
+1330;NAO;Construção, engenharia e segurança do trabalho;função principal é CON
+1331;NAO;Gestão e operações (cargo genérico, sem área no título);função principal é GES
+1332;NAO;Limpeza, conservação, segurança patrimonial e serviços gerais;função principal é LIM
+1333;NAO;Indústria e produção;função principal é IND
+1334;NAO;Indústria e produção;função principal é IND
+1335;NAO;Saúde, bem-estar e beleza;função principal é SAU
+1336;NAO;Banco de talentos e vagas genéricas;função principal é BAN
+1337;NAO;Indústria e produção;função principal é IND
+1338;NAO;Indústria e produção;função principal é IND
+1339;SIM;;
+1340;NAO;Gestão e operações (cargo genérico, sem área no título);função principal é GES
+1341;NAO;Indústria e produção;função principal é IND
+1342;NAO;Manutenção, elétrica, mecânica e telecom de campo;função principal é MAN
+1343;NAO;Alimentação, hotelaria e eventos;função principal é ALI
+1344;NAO;Limpeza, conservação, segurança patrimonial e serviços gerais;função principal é LIM
+1345;NAO;Indústria e produção;função principal é IND
+1346;NAO;Marketing, e-commerce, design e comunicação;função principal é MKT
+1347;NAO;Administrativo, financeiro, contábil e jurídico;função principal é ADM
+1348;SIM;;
+1349;SIM;;
+1350;SIM;;
+1351;SIM;;
+1352;SIM;;
+1353;SIM;;
+1354;SIM;;
+1355;SIM;;
+1356;SIM;;
+1357;NAO;Administrativo, financeiro, contábil e jurídico;função principal é ADM
+1358;SIM;;
+1359;SIM;;
+1360;SIM;;
+1361;SIM;;
+1362;SIM;;
+1363;SIM;;
+1364;SIM;;
+1365;SIM;;
+1366;SIM;;
+1367;SIM;;
+1368;SIM;;
+1369;SIM;;
+1370;SIM;;
+1371;SIM;;
+1372;SIM;;
+1373;SIM;;
+1374;SIM;;
+1375;SIM;;
+1376;SIM;;
+1377;SIM;;
+1378;SIM;;
+1379;SIM;;
+1380;SIM;;
+1381;SIM;;
+1382;SIM;;
+1383;SIM;;
+1384;SIM;;
+1385;SIM;;
+1386;SIM;;
+1387;SIM;;
+1388;SIM;;
+1389;SIM;;
+1390;SIM;;
+1391;SIM;;
+1392;NAO;Vendas e comercial;função principal é VEN
+1393;SIM;;
+1394;SIM;;
+1395;SIM;;
+1396;SIM;;
+1397;SIM;;
+1398;SIM;;
+1399;NAO;Marketing, e-commerce, design e comunicação;função principal é MKT
+1400;SIM;;
+1401;SIM;;
+1402;NAO;Vendas e comercial;função principal é VEN
+1403;SIM;;
+1404;SIM;;
+1405;SIM;;
+1406;SIM;;
+1407;NAO;Marketing, e-commerce, design e comunicação;função principal é MKT
+1408;NAO;Administrativo, financeiro, contábil e jurídico;função principal é ADM
+1409;SIM;;
+1410;SIM;;
+1411;SIM;;
+1412;SIM;;
+1413;SIM;;
+1414;SIM;;
+1415;SIM;;
+1416;SIM;;
+1417;SIM;;
+1418;NAO;Manutenção, elétrica, mecânica e telecom de campo;função principal é MAN
+1419;SIM;;
+1420;SIM;;
+1421;NAO;Construção, engenharia e segurança do trabalho;função principal é CON
+1422;NAO;Administrativo, financeiro, contábil e jurídico;função principal é ADM
+1423;SIM;;
+1424;SIM;;
+1425;SIM;;
+1426;SIM;;
+1427;SIM;;
+1428;SIM;;
+1429;SIM;;
+1430;SIM;;
+1431;SIM;;
+1432;NAO;Administrativo, financeiro, contábil e jurídico;função principal é ADM
+1433;SIM;;
+1434;SIM;;
+1435;SIM;;
+1436;SIM;;
+1437;SIM;;
+1438;SIM;;
+1439;SIM;;
+1440;SIM;;
+1441;SIM;;
+1442;SIM;;
+1443;NAO;Limpeza, conservação, segurança patrimonial e serviços gerais;função principal é LIM
+1444;SIM;;
+1445;SIM;;
+1446;SIM;;
+1447;SIM;;
+1448;NAO;Alimentação, hotelaria e eventos;função principal é ALI
+1449;SIM;;
+1450;SIM;;
+1451;SIM;;
+1452;SIM;;
+1453;SIM;;
+1454;SIM;;
+1455;SIM;;
+1456;SIM;;
+1457;SIM;;
+1458;SIM;;
+1459;SIM;;
+1460;SIM;;
+1461;SIM;;
+1462;SIM;;
+1463;SIM;;
+1464;SIM;;
+1465;SIM;;
+1466;SIM;;
+1467;SIM;;
+1468;SIM;;
+1469;SIM;;
+1470;SIM;;
+1471;SIM;;
+1472;SIM;;
+1473;SIM;;
+1474;SIM;;
+1475;SIM;;
+1476;SIM;;
+1477;SIM;;
+1478;NAO;Construção, engenharia e segurança do trabalho;função principal é CON
+1479;SIM;;
+1480;SIM;;
+1481;SIM;;
+1482;SIM;;
+1483;SIM;;
+1484;SIM;;
+1485;SIM;;
+1486;SIM;;
+1487;NAO;Educação;função principal é EDU
+1488;NAO;Educação;função principal é EDU
+1489;NAO;Atendimento, telemarketing e recepção;função principal é ATE
+1490;NAO;Atendimento, telemarketing e recepção;função principal é ATE
+1491;NAO;Atendimento, telemarketing e recepção;função principal é ATE
+1492;NAO;Administrativo, financeiro, contábil e jurídico;função principal é ADM
+1493;SIM;;
+1494;SIM;;
+1495;SIM;;
+1496;SIM;;
+1497;SIM;;
+1498;SIM;;
+1499;SIM;;
+1500;SIM;;
+1501;SIM;;
+1502;SIM;;
+1503;SIM;;
+1504;SIM;;
+1505;SIM;;
+1506;NAO;Manutenção, elétrica, mecânica e telecom de campo;função principal é MAN
+1507;SIM;;
+1508;SIM;;
+1509;SIM;;
+1510;SIM;;
+1511;SIM;;
+1512;SIM;;
+1513;SIM;;
+1514;SIM;;
+1515;SIM;;
+1516;NAO;Vendas e comercial;função principal é VEN
+1517;SIM;;
+1518;SIM;;
+1519;NAO;Assistência social, pesquisa e outros serviços técnicos;função principal é ASS
+1520;SIM;;
+1521;SIM;;
+1522;SIM;;
+1523;SIM;;
+1524;SIM;;
+1525;SIM;;
+1526;SIM;;
+1527;SIM;;
+1528;SIM;;
+1529;SIM;;
+1530;SIM;;
+1531;SIM;;
+1532;SIM;;
+1533;SIM;;
+1534;SIM;;
+1535;SIM;;
+1536;SIM;;
+1537;NAO;Logística, estoque e transporte;função principal é LOG
+1538;NAO;Logística, estoque e transporte;função principal é LOG
+1539;SIM;;
+1540;SIM;;
+1541;SIM;;
+1542;SIM;;
+1543;SIM;;
+1544;SIM;;
+1545;SIM;;
+1546;SIM;;
+1547;SIM;;
+1548;SIM;;
+1549;SIM;;
+1550;SIM;;
+1551;SIM;;
+1552;SIM;;
+1553;SIM;;
+1554;SIM;;
+1555;SIM;;
+1556;SIM;;
+1557;SIM;;
+1558;SIM;;
+1559;SIM;;
+1560;SIM;;
+1561;SIM;;
+1562;SIM;;
+1563;SIM;;
+1564;SIM;;
+1565;SIM;;
+1566;SIM;;
+1567;SIM;;
+1568;SIM;;
+1569;SIM;;
+1570;SIM;;
+1571;SIM;;
+1572;SIM;;
+1573;SIM;;
+1574;SIM;;
+1575;SIM;;
+1576;SIM;;
+1577;SIM;;
+1578;SIM;;
+1579;SIM;;
+1580;SIM;;
+1581;SIM;;
+1582;SIM;;
+1583;SIM;;
+1584;SIM;;
+1585;SIM;;
+1586;SIM;;
+1587;NAO;Vendas e comercial;função principal é VEN
+1588;SIM;;
+1589;SIM;;
+1590;SIM;;
+1591;SIM;;
+1592;SIM;;
+1593;SIM;;
+1594;SIM;;
+1595;SIM;;
+1596;SIM;;
+1597;SIM;;
+1598;SIM;;
+1599;SIM;;
+1600;SIM;;
+1601;SIM;;
+1602;SIM;;
+1603;SIM;;
+1604;SIM;;
+1605;SIM;;
+1606;SIM;;
+1607;SIM;;
+1608;NAO;Atendimento, telemarketing e recepção;função principal é ATE
+1609;SIM;;
+1610;SIM;;
+1611;SIM;;
+1612;SIM;;
+1613;SIM;;
+1614;SIM;;
+1615;SIM;;
+1616;SIM;;
+1617;SIM;;
+1618;SIM;;
+1619;SIM;;
+1620;SIM;;
+1621;SIM;;
+1622;SIM;;
+1623;SIM;;
+1624;SIM;;
+1625;SIM;;
+1626;SIM;;
+1627;SIM;;
+1628;SIM;;
+1629;SIM;;
+1630;SIM;;
+1631;SIM;;
+1632;SIM;;
+1633;SIM;;
+1634;SIM;;
+1635;SIM;;
+1636;SIM;;
+1637;SIM;;
+1638;SIM;;
+1639;SIM;;
+1640;SIM;;
+1641;NAO;Administrativo, financeiro, contábil e jurídico;função principal é ADM
+1642;SIM;;
+1643;SIM;;
+1644;SIM;;
+1645;SIM;;
+1646;SIM;;
+1647;SIM;;
+1648;SIM;;
+1649;SIM;;
+1650;NAO;Atendimento, telemarketing e recepção;função principal é ATE
+1651;SIM;;
+1652;SIM;;
+1653;SIM;;
+1654;SIM;;
+1655;SIM;;
+1656;SIM;;
+1657;SIM;;
+1658;SIM;;
+1659;SIM;;
+1660;SIM;;
+1661;SIM;;
+1662;SIM;;
+1663;SIM;;
+1664;SIM;;
+1665;SIM;;
+1666;SIM;;
+1667;SIM;;
+1668;SIM;;
+1669;SIM;;
+1670;SIM;;
+1671;SIM;;
+1672;SIM;;
+1673;SIM;;
+1674;SIM;;
+1675;SIM;;
+1676;SIM;;
+1677;SIM;;
+1678;SIM;;
+1679;SIM;;
+1680;SIM;;
+1681;SIM;;
+1682;SIM;;
+1683;SIM;;

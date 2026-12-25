@@ -1,0 +1,110 @@
+[
+ {
+  "etapa": "coletados",
+  "rotulo": "Anúncios coletados (todas as áreas)",
+  "Gupy": 82646,
+  "Sólides": 72606,
+  "InfoJobs": 125208,
+  "Catho": 215755,
+  "Total": 496215
+ },
+ {
+  "etapa": "exterior",
+  "rotulo": "Anúncios de outros países (Gupy)",
+  "Gupy": 200,
+  "Sólides": 0,
+  "InfoJobs": 0,
+  "Catho": 0,
+  "Total": 200
+ },
+ {
+  "etapa": "sem_termo_ti",
+  "rotulo": "Título sem nenhum termo de TI",
+  "Gupy": 77755,
+  "Sólides": 69149,
+  "InfoJobs": 122133,
+  "Catho": 209806,
+  "Total": 478843
+ },
+ {
+  "etapa": "excluido",
+  "rotulo": "Termo de TI no título, mas cargo de outra área (lista de exclusão)",
+  "Gupy": 286,
+  "Sólides": 269,
+  "InfoJobs": 534,
+  "Catho": 864,
+  "Total": 1953
+ },
+ {
+  "etapa": "ambiguo_rejeitado",
+  "rotulo": "Título ambíguo ou genérico, descrição sem tecnologias de TI suficientes",
+  "Gupy": 643,
+  "Sólides": 574,
+  "InfoJobs": 659,
+  "Catho": 1198,
+  "Total": 3074
+ },
+ {
+  "etapa": "ti_titulo",
+  "rotulo": "Aceito pelas regras: cargo de TI no título",
+  "Gupy": 3725,
+  "Sólides": 2593,
+  "InfoJobs": 1875,
+  "Catho": 3866,
+  "Total": 12059
+ },
+ {
+  "etapa": "ti_descricao",
+  "rotulo": "Aceito pelas regras: título ambíguo confirmado pela descrição",
+  "Gupy": 37,
+  "Sólides": 21,
+  "InfoJobs": 7,
+  "Catho": 21,
+  "Total": 86
+ },
+ {
+  "etapa": "retirados_revisao",
+  "rotulo": "Revisão dos títulos: aceitos que não eram de TI (retirados)",
+  "Gupy": 212,
+  "Sólides": 164,
+  "InfoJobs": 208,
+  "Catho": 410,
+  "Total": 994
+ },
+ {
+  "etapa": "incluidos_revisao",
+  "rotulo": "Revisão dos títulos: rejeitados que eram de TI (incluídos)",
+  "Gupy": 197,
+  "Sólides": 93,
+  "InfoJobs": 28,
+  "Catho": 102,
+  "Total": 420
+ },
+ {
+  "etapa": "ti_antes_das_repetidas",
+  "rotulo": "Vagas de TI identificadas",
+  "Gupy": 3747,
+  "Sólides": 2543,
+  "InfoJobs": 1702,
+  "Catho": 3579,
+  "Total": 11571
+ },
+ {
+  "etapa": "repetidas",
+  "rotulo": "Repetidas em outra plataforma (removidas)",
+  "Gupy": 0,
+  "Sólides": 0,
+  "InfoJobs": 4,
+  "Catho": 485,
+  "Total": 489
+ },
+ {
+  "etapa": "ti_unicas",
+  "rotulo": "Vagas de TI únicas (base do trabalho)",
+  "Gupy": 3747,
+  "Sólides": 2543,
+  "InfoJobs": 1698,
+  "Catho": 3094,
+  "Total": 11082
+ }
+]

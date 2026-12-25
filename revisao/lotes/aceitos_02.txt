@@ -1,0 +1,1401 @@
+id_exemplo	anuncios	plataformas	grupos_ti_na_descricao	titulo
+gupy-12450387	1	Gupy	1	Analista de sistemas Jr (TI Sistemas Backoffice)
+infojobs-12131390	2	Catho/InfoJobs	0	Analista De Sistemas JR - Joinville
+solides-jqmyqyrzxU	1	Sólides	3	Analista de Sistemas Jr - Rede ICC Saúde
+gupy-12391721	1	Gupy	1	Analista de Sistemas Jr - Sênior HCM
+gupy-12564582	1	Gupy	2	Analista de Sistemas Jr - Vila Olímpia
+gupy-12756496	1	Gupy	0	Analista de Sistemas JR em Cobrança e Arrecadação
+gupy-12679450	2	Gupy	1	Analista De Sistemas Jr | Viveo | São Paulo/SP
+gupy-12749046	1	Gupy	1	Analista De Sistemas Jr | Viveo | São Paulo/SP | Vaga afirmativa PCD
+catho-38536226	1	Catho	3	Analista de Sistemas Jr.
+gupy-12626162	1	Gupy	3	Analista de Sistemas Jr. (Sustentação)
+infojobs-12052813	2	Catho/InfoJobs	2	Analista De Sistemas Jr. - Home Office
+gupy-12489164	3	Catho/Gupy/Sólides	5	Analista de Sistemas Junior
+gupy-12668036	1	Gupy	4	Analista de Sistemas Junior - João Pessoa/PB
+gupy-12699884	3	Gupy/Sólides	4	Analista de Sistemas Júnior
+gupy-12708809	1	Gupy	0	Analista de Sistemas Júnior - Vaga Afirmativa para Pessoas Com Deficiência
+gupy-12554188	1	Gupy	5	Analista de Sistemas Júnior Java | Exclusiva para Mulheres PcD
+catho-38579089	1	Catho	2	Analista de Sistemas Júnior Sistemas e Operação de TI Mater Dei Nova Lima
+infojobs-12058290	1	InfoJobs	2	Analista De Sistemas Júnior | Sistemas E Operação De TI | Mater Dei Nova Lima
+gupy-12587311	1	Gupy	8	ANALISTA DE SISTEMAS LINUX SR (DEMANDAS)
+catho-38698356	1	Catho	0	Analista de Sistemas Matriz / MG
+solides-942nLHEsst	2	Sólides	2	ANALISTA DE SISTEMAS MOBILE
+infojobs-11782877	1	InfoJobs	3	Analista De Sistemas N - Presencial
+solides-30328	1	Sólides	1	ANALISTA DE SISTEMAS PHP - LAURO DE FREITAS
+gupy-12391629	5	Catho/Gupy/InfoJobs/Sólides	4	Analista de Sistemas PL
+gupy-11278132	1	Gupy	3	Analista de Sistemas PL (PROTHEUS)
+gupy-12461248	1	Gupy	5	Analista de Sistemas PL (Web)
+gupy-12747578	1	Gupy	0	Analista de Sistemas PL - Serviços Financeiros
+gupy-12757403	1	Gupy	2	Analista de Sistemas Pl - São Bento (Hibrido)
+infojobs-12055865	2	Catho/InfoJobs	1	Analista De Sistemas Pl Protheus
+gupy-12414622	2	Catho/Gupy	6	Analista de Sistemas Pl.
+gupy-11618252	1	Gupy	2	Analista de Sistemas PL/SQL - Implantação
+gupy-12304830	2	Gupy	5	ANALISTA DE SISTEMAS PL/SQL SR (003355)
+gupy-11494442	14	Catho/Gupy/InfoJobs/Sólides	11	Analista de Sistemas Pleno
+catho-38493319	1	Catho	3	Analista de Sistemas Pleno (ERP Protheus) | Presencial | Sete Lagoas/MG
+solides-863570	1	Sólides	2	Analista de Sistemas Pleno (foco em Implantação e Evolução de Sistemas Corporativos)
+solides-850393	1	Sólides	2	Analista de Sistemas Pleno (foco em suporte)
+gupy-11516940	1	Gupy	1	Analista de Sistemas Pleno (Implantação de projetos)
+solides-9DkJpo4x93	1	Sólides	2	Analista de Sistemas Pleno (Protheus)
+solides-932135	1	Sólides	4	ANALISTA DE SISTEMAS PLENO (SAP - SALESFORCE)
+gupy-12547986	1	Gupy	5	Analista de Sistemas Pleno - Matriz Cuiabá
+gupy-12680060	1	Gupy	1	Analista de Sistemas Pleno - SAP SD
+catho-38962979	1	Catho	7	Analista de Sistemas Pleno Vaga afirmativa para PcD s
+gupy-12744805	1	Gupy	5	Analista de Sistemas Pleno | Hospital Regional de Mato Grosso do Sul
+gupy-12596259	1	Gupy	5	Analista de Sistemas Pleno | Integrações & Sistemas Hospitalares
+gupy-12595911	1	Gupy	4	Analista de Sistemas Pleno | Tasy Assistencial – Ambulatórios
+solides-bCFX46fqia	1	Sólides	3	Analista de Sistemas Pleno | Tecnologia da Informação
+gupy-12412451	1	Gupy	3	Analista de Sistemas Pleno | TOTVS RM
+infojobs-12148165	1	InfoJobs	7	Analista De Sistemas Pleno | Vaga Afirmativa Para Pcd ́S
+solides-867697	1	Sólides	2	Analista de Sistemas Pleno – Implantação de ERP e Processos de TI"
+gupy-12425633	1	Gupy	0	Analista de Sistemas Pleno – Tasy | Módulo Assistencial
+solides-MDmvm0dQSK	1	Sólides	1	Analista de Sistemas Pleno — ERP Senior Sistemas
+infojobs-12086273	2	Catho/InfoJobs	0	ANALISTA DE SISTEMAS PROTHEUS
+infojobs-12104396	1	InfoJobs	2	Analista De Sistemas Protheus - Backoffice
+catho-38937714	1	Catho	5	Analista de Sistemas Protheus - ERP TOTVS
+infojobs-12104397	1	InfoJobs	2	Analista De Sistemas Protheus - Frotas E TMS
+catho-38752641	1	Catho	2	Analista de Sistemas Protheus Backoffice
+catho-38749082	1	Catho	2	Analista de Sistemas Protheus Frotas e TMS
+gupy-3842229	1	Gupy	2	ANALISTA DE SISTEMAS PROTHEUS PL
+infojobs-12086431	1	InfoJobs	2	Analista De Sistemas Protheus Pleno
+gupy-12629710	1	Gupy	2	Analista de Sistemas Protheus Sênior
+gupy-12577800	1	Gupy	2	Analista de Sistemas Protheus | Materiais, Logística e Qualidade
+catho-38740354	1	Catho	0	Analista de Sistemas Ribeirão Preto SP
+gupy-12515813	4	Gupy/InfoJobs/Sólides	3	Analista de Sistemas SAP
+infojobs-12148264	2	Catho/InfoJobs	2	Analista De Sistemas SAP FI
+gupy-11304694	3	Catho/Gupy/InfoJobs	1	ANALISTA DE SISTEMAS SAP MM
+solides-924651	1	Sólides	0	Analista de Sistemas SAP PM
+gupy-12638068	1	Gupy	7	Analista de Sistemas Senior
+catho-37840027	2	Catho	3	ANALISTA DE SISTEMAS SMART GRID E IOT SR
+gupy-12694936	4	Gupy/Sólides	2	Analista de Sistemas Sr
+infojobs-11854836	2	Catho/InfoJobs	2	Analista De Sistemas Sr #1288
+solides-931403	1	Sólides	3	Analista de Sistemas Sr (PJ)
+gupy-12319171	1	Gupy	3	Analista de Sistemas SR (Squad Crédito Consignado)
+gupy-12766649	1	Gupy	4	Analista de Sistemas Sr (TOTVS Protheus)
+catho-37788189	1	Catho	1	Analista de Sistemas Sr - Software Básico - z/OS
+infojobs-11873974	1	InfoJobs	1	Analista De Sistemas Sr - Software Básico – Z/OS
+gupy-12757517	1	Gupy	2	Analista de Sistemas Sr - São Bento (Hibrido)
+gupy-12586013	1	Gupy	2	Analista de Sistemas Sr - TI - Ibirapuera
+gupy-12607163	1	Gupy	3	Analista de Sistemas SR | Foco em MV
+gupy-12595860	1	Gupy	2	Analista de Sistemas SR | PEP/SOUL MV – Assistencial
+gupy-12596725	1	Gupy	2	Analista de Sistemas SR | Tasy BackOffice – Ciclo de Receita
+solides-929463	1	Sólides	5	ANALISTA DE SISTEMAS SR- JUNDIAÍ/SP
+infojobs-12106202	2	Catho/InfoJobs	4	Analista De Sistemas Sr.
+gupy-11591179	21	Catho/Gupy/InfoJobs/Sólides	7	Analista de Sistemas Sênior
+gupy-12655531	1	Gupy	1	ANALISTA DE SISTEMAS SÊNIOR ( TASY)
+gupy-12428176	1	Gupy	3	Analista de Sistemas Sênior (Engenheiro de Dados)
+gupy-11007768	1	Gupy	1	Analista de Sistemas Sênior (Fepweb)
+gupy-11008468	1	Gupy	0	Analista de Sistemas Sênior (Projetos Câmbio)
+gupy-12541602	1	Gupy	0	Analista de Sistemas Sênior (SalesForce)
+gupy-12480890	1	Gupy	1	Analista de Sistemas Sênior (São Paulo)
+catho-38470754	1	Catho	4	Analista de Sistemas Sênior - ERP Millennium
+gupy-12555345	1	Gupy	2	Analista de Sistemas Sênior - Foco em CRM e Cadastro
+gupy-12536319	1	Gupy	5	Analista de Sistemas Sênior - Inteligência Artificial
+gupy-12766843	1	Gupy	4	Analista de Sistemas Sênior OUT26
+gupy-11413732	1	Gupy	4	Analista de Sistemas Sênior | Dynamics CRM (Suporte/Melhoria de projetos)
+gupy-11675800	1	Gupy	1	Analista de Sistemas Sênior | SAP SuccessFactors
+solides-q7A4pUVAbh	1	Sólides	2	Analista de Sistemas Sênior | Tecnologia da Informação
+infojobs-12034323	1	InfoJobs	4	Analista De Sistemas Sênior – ERP Millennium
+infojobs-12036827	1	InfoJobs	5	Analista De Sistemas TI - WMS - 100% PRESENCIAL/BARUERI - SP.
+catho-38501159	1	Catho	5	Analista de sistemas ti tms 100 presencial/barueri sp.
+catho-38501254	1	Catho	5	Analista de sistemas ti wms 100 presencial/barueri sp.
+gupy-12684739	3	Catho/Gupy/InfoJobs	3	Analista de Sistemas TMS
+catho-37811596	1	Catho	3	Analista de Sistemas TOTVS
+catho-38546923	1	Catho	3	Analista de sistemas totvs (protheus)
+gupy-11924320	1	Gupy	0	Analista de Sistemas TOTVS RM - CAD
+gupy-12760820	1	Gupy	3	Analista de Sistemas TOTVS Sênior
+solides-43528	1	Sólides	3	ANALISTA DE SISTEMAS Vsoft 2020.5
+solides-910021	1	Sólides	6	ANALISTA DE SISTEMAS | DESENVOLVEDOR
+gupy-12753343	1	Gupy	1	Analista de Sistemas | MV Soul
+gupy-12595787	1	Gupy	3	Analista de Sistemas | MV/SOUL MV
+gupy-12484342	2	Gupy	2	Analista de Sistemas | Scrum Master
+gupy-12748706	1	Gupy	0	Analista de Sistemas | SISTEMAS 6 | Cresol Confederação
+gupy-12596011	1	Gupy	1	Analista de Sistemas | Sistemas Hospitalares (MV)
+gupy-12516429	1	Gupy	2	Analista de Sistemas | Sênior (Presencial - Porto Alegre/RS)
+gupy-12597225	1	Gupy	2	Analista de Sistemas | Tasy BackOffice – Demandas Legais
+gupy-12753160	1	Gupy	0	Analista de Sistemas | TOTVS Protheus
+gupy-11824588	1	Gupy	3	ANALISTA DE SISTEMAS – ERP PROTHEUS (TOTVS)
+solides-935513	1	Sólides	0	Analista de Sistemas — ERP e Integrações
+solides-908414	2	Catho/Sólides	5	Analista De Sistemas, Automação e IA
+solides-929766	1	Sólides	3	Analista de Sistemas, Integrações e Automação | Santo Cristo - RJ
+gupy-12620974	1	Gupy	5	ANALISTA DE SISTEMAS/REQUISITOS SR
+gupy-4741110	1	Gupy	0	Analista de Sistemas/Soluções (Telecomunicação)
+gupy-12409951	1	Gupy	6	Analista de SOAR
+gupy-12491284	1	Gupy	5	Analista de SOC (Diurno)
+gupy-11921308	1	Gupy	5	Analista de SOC (NOTURNO)
+solides-915806	1	Sólides	4	Analista de Soc - (Cópia) - (Cópia)
+gupy-12619129	1	Gupy	2	Analista de SOC - Tier III
+gupy-12748339	1	Gupy	0	Analista de SOC Jr
+solides-923370	1	Sólides	5	Analista de SOC Jr 1
+infojobs-11944034	1	InfoJobs	2	Analista De SOC N
+gupy-12748252	1	Gupy	1	Analista de SOC Pleno
+solides-923473	1	Sólides	3	Analista de SOC Pleno (N2)
+infojobs-12001029	1	InfoJobs	1	Analista De Software - Genoma
+gupy-12432247	1	Gupy	4	Analista de Software Embarcado/Otimização
+infojobs-11973376	2	Catho/InfoJobs	3	Analista De Software QA Tester Pleno - Porto Alegre RS
+gupy-12413755	1	Gupy	5	Analista de Software/Mentor de Tecnologia - Java, Backend e IA
+gupy-12725098	1	Gupy	0	Analista de Soluções (Product Owner) | Cresol Confederação
+gupy-9124277	1	Gupy	3	Analista de Soluções de Dados e Inteligência Artificial
+infojobs-12130481	3	Catho/InfoJobs	2	Analista De Soluções Jr TI | Administrador De Redes
+gupy-12625987	1	Gupy	6	Analista de SRE Sr (vaga remota)
+gupy-12566261	1	Gupy	8	Analista de SRE Sênior
+solides-724748	1	Sólides	3	Analista de Storage Sênior
+gupy-4890558	92	Catho/Gupy/InfoJobs/Sólides	6	Analista de Suporte
+solides-938415	1	Sólides	0	Analista de Suporte (CS) | Presencial Alphaville/SP
+catho-38017389	1	Catho	0	ANALISTA DE SUPORTE (INFORMÁTICA) - SÃO PAULO, SP
+gupy-12422434	1	Gupy	1	Analista de Suporte (N1) Jr - JBS
+catho-38407943	1	Catho	1	Analista de Suporte (PCD)
+catho-36350190	1	Catho	3	Analista de Suporte (Pleno)
+catho-38536902	1	Catho	0	Analista de Suporte (Rio Claro)
+gupy-12726431	1	Gupy	5	Analista de Suporte (Service Desk)
+catho-38317086	1	Catho	3	Analista de Suporte (São Luís - MA) - Pleno/Sênior
+solides-901911	1	Sólides	1	Analista de Suporte (T.I)
+solides-809846	1	Sólides	6	Analista de Suporte (T.I.)
+gupy-12689262	2	Gupy/Sólides	4	Analista de Suporte (TI)
+gupy-12701552	1	Gupy	1	ANALISTA DE SUPORTE (TI) PLENO P/C8- TJMG (BH-REGIÃO METROPOLITANA)
+catho-38902806	1	Catho	4	Analista de Suporte (VMware Horizon) - Sênior Presencial em Londrina/PR
+solides-747478	1	Sólides	4	Analista de Suporte - Acesso Cloud
+catho-38654418	1	Catho	3	Analista de Suporte - Administrador de Contas de TI
+gupy-11924013	1	Gupy	0	Analista de Suporte - Centro Administrativo Rede Damas
+solides-908334	2	InfoJobs/Sólides	0	Analista de Suporte - Contabilidade
+infojobs-11962309	1	InfoJobs	0	Analista De Suporte - De Aplicações
+infojobs-12093101	1	InfoJobs	0	Analista De Suporte - Erp
+gupy-12418472	1	Gupy	4	Analista de Suporte - Field Service
+infojobs-11846103	1	InfoJobs	1	Analista De Suporte - Help Desk
+infojobs-12123760	1	InfoJobs	0	Analista De Suporte - Híbrido 3.5K +1K VR/VA + 500 Bônus
+infojobs-11949841	1	InfoJobs	0	Analista De Suporte - Implantador
+gupy-12683099	1	Gupy	1	Analista de Suporte - JR
+infojobs-12101228	1	InfoJobs	2	Analista De Suporte - Junior
+solides-923420	1	Sólides	0	ANALISTA DE SUPORTE - LINS
+gupy-12705288	1	Gupy	3	ANALISTA DE SUPORTE - MATRIZ - SÃO PAULO/SP
+solides-918575	1	Sólides	3	Analista de Suporte - Nivel 1
+catho-37493359	1	Catho	5	Analista de Suporte - NOC
+solides-15463	1	Sólides	1	Analista de Suporte - Outsourcing
+infojobs-12116864	3	InfoJobs	6	Analista De Suporte - Pleno
+catho-38333656	1	Catho	4	ANALISTA DE SUPORTE - Segmento: Desenvolvimento de Software
+infojobs-11932655	1	InfoJobs	1	Analista De Suporte - Sistemas
+catho-37939372	1	Catho	0	Analista de Suporte - Tecnologia da Informação
+infojobs-12103221	1	InfoJobs	1	Analista De Suporte - TI
+catho-37703852	1	Catho	2	Analista de Suporte / Sustentação
+infojobs-12100691	2	Catho/InfoJobs	1	Analista De Suporte A Franquias
+solides-909374	1	Sólides	0	Analista de Suporte a Produto (Pleno)
+solides-906437	1	Sólides	4	Analista de Suporte a Produto | Terça-Feira a Sábado
+solides-927717	1	Sólides	2	ANALISTA DE SUPORTE A SISTEMAS
+solides-941188	1	Sólides	2	Analista de Suporte a Sistemas de Investimentos (N1/N2) | Pleno
+catho-37688236	1	Catho	0	Analista de Suporte a Sistemas Junior
+gupy-12699241	1	Gupy	1	Analista de Suporte ao Colaborador Júnior
+gupy-12158470	1	Gupy	1	Analista de Suporte ao Multifranqueado
+solides-934801	1	Sólides	0	ANALISTA DE SUPORTE AO PRODUTO
+solides-866136	1	Sólides	0	Analista de Suporte ao Produto Interno
+gupy-12621184	1	Gupy	1	Analista de Suporte ao Produto Pleno
+catho-38920020	1	Catho	1	Analista de Suporte ao Usuário
+infojobs-12048677	2	Catho/InfoJobs	1	Analista De Suporte Asterisk (IPBX)
+gupy-11514567	1	Gupy	0	Analista De Suporte Atendimento Logístico I
+infojobs-11937635	2	Catho/InfoJobs	2	Analista De Suporte Atendimento PL
+catho-38051352	1	Catho	1	Analista de Suporte Atendimento PL - Vila Leopoldina - São Paulo SP
+catho-38830979	1	Catho	0	ANALISTA DE SUPORTE BILINGUE JR
+gupy-12392890	1	Gupy	3	Analista de Suporte Bilíngue - Formiga/MG ou Belo Horizonte/MG
+infojobs-11953116	1	InfoJobs	1	ANALISTA DE SUPORTE CAV
+infojobs-12152515	1	InfoJobs	3	Analista De Suporte Cloud SR #1067
+solides-943056	1	Sólides	3	Analista de Suporte Cloud SR - Cooperado
+solides-878109	1	Sólides	3	Analista de Suporte Cloud Sênior – Cooperado
+solides-uJ4sY6kYlh	2	Catho/Sólides	5	ANALISTA DE SUPORTE COMPUTACIONAL
+catho-38333694	1	Catho	1	Analista de Suporte Computacional - Local de atuação Cajamar - Centro
+solides-883103	1	Sólides	4	Analista de Suporte Computacional Backup e Armazenamento - Sr
+solides-892830	1	Sólides	2	Analista de Suporte Computacional Backup e Armazenamento Pleno - RJ
+solides-928971	1	Sólides	2	Analista de Suporte Computacional II (Belo Horizonte - MG)
+solides-924799	1	Sólides	2	Analista de Suporte Computacional II (Pouso Alegre - MG)
+catho-38698451	1	Catho	5	Analista de Suporte Computacional Sênior
+gupy-11114668	1	Gupy	1	Analista de Suporte Computacional | Backup – Sênior
+solides-777191	1	Sólides	0	Analista de Suporte CRM e Automação
+catho-38161317	1	Catho	0	Analista de Suporte de Aplicações
+solides-243780	1	Sólides	2	Analista de Suporte de Armazenamento e Backup Sênior - Modelo Hibrido
+catho-38349596	1	Catho	0	Analista de Suporte de Produto
+catho-38616373	1	Catho	7	Analista de Suporte de Redes
+catho-38704525	1	Catho	4	Analista de Suporte de Redes e Infraestrutura - Pleno
+infojobs-12005011	1	InfoJobs	1	Analista De Suporte De Serviços - Belo Horizonte
+catho-38352353	1	Catho	1	Analista de suporte de Serviços Belo Horizonte
+solides-778437	1	Sólides	0	ANALISTA DE SUPORTE DE SISTEMA
+gupy-12708879	10	Catho/Gupy/InfoJobs/Sólides	2	Analista de Suporte de Sistemas
+solides-658166	1	Sólides	0	Analista de Suporte de Sistemas - Banco de Talentos
+gupy-11546290	1	Gupy	1	Analista de Suporte de Sistemas e Fornecedores
+solides-934134	1	Sólides	1	Analista de Suporte de Sistemas JR - Joinvile
+gupy-12467186	1	Gupy	2	ANALISTA DE SUPORTE DE SISTEMAS JUNIOR
+gupy-12753000	1	Gupy	3	Analista de Suporte de Sistemas Júnior
+gupy-12675520	1	Gupy	2	ANALISTA DE SUPORTE DE SISTEMAS PLENO (NOTURNO)
+solides-3cO2CM8TMW	1	Sólides	1	Analista de Suporte de Sistemas SAP Pleno (PP/PM/QM)
+solides-3ws5ZlZslE	1	Sólides	1	Analista de Suporte de Sistemas SAP Pleno (TM & Satélites Logísticos)
+solides-uQyB7iyqsa	1	Sólides	1	Analista de Suporte de Sistemas SAP Pleno (TRM)
+solides-qfTvbOMJrH	1	Sólides	1	Analista de Suporte de Sistemas SAP Sênior (Fiscal & Compliance)
+solides-ClNDkomGxR	1	Sólides	1	Analista de Suporte de Sistemas SAP Sênior (SD/ACM/CM)
+solides-4huOqxx7Qc	1	Sólides	1	Analista de Suporte de Sistemas SAP Sênior (TM & Satélites Logísticos)
+solides-KrzXvsgX73	1	Sólides	0	Analista de Suporte de Sistemas SAP – Pleno (Fiscal & Compliance)
+solides-MdmdNS305e	1	Sólides	1	Analista de Suporte de Sistemas SAP – Sênior (FI/CO)
+catho-38634766	1	Catho	5	Analista de Suporte De Sistemas Sr.
+solides-902331	1	Sólides	3	Analista de Suporte de Sistemas – SQL e Banco de Dados
+solides-919201	1	Sólides	0	Analista de Suporte de T&I - N1 (PJ)
+solides-888688	1	Sólides	3	Analista de Suporte de T.I - São Paulo (SP)
+infojobs-11942752	2	Catho/InfoJobs	3	Analista De Suporte De T.I PL
+gupy-12457414	1	Gupy	0	Analista de Suporte de T.I. Externo (Muriaé / MG) | Cresol Confederação
+gupy-12457368	1	Gupy	0	Analista de Suporte de T.I. Externo (Porto Alegre / RS) | Cresol Confederação
+gupy-12739453	1	Gupy	0	Analista de Suporte de T.I. | Cresol União dos Vales
+gupy-12618192	27	Catho/Gupy/InfoJobs/Sólides	6	Analista de Suporte de TI
+solides-937682	1	Sólides	1	Analista de Suporte de TI - 12x36
+solides-920153	1	Sólides	2	Analista de suporte de TI - Field Services
+infojobs-12107323	1	InfoJobs	2	Analista De Suporte De TI - Nível 1 (N1)
+catho-37891634	1	Catho	1	Analista de Suporte de TI / Infraestrutura
+catho-37678291	1	Catho	5	Analista de Suporte de TI I - Tecnologia da Informação
+infojobs-12152162	1	InfoJobs	3	Analista De Suporte De TI II
+solides-769243	2	Sólides	1	Analista de Suporte de TI Jr
+gupy-12546070	1	Gupy	1	Analista de Suporte de TI Jr - Paraiso do Tocantins/TO
+catho-38973101	1	Catho	0	Analista de Suporte de TI Júnior
+gupy-12416740	1	Gupy	0	Analista de Suporte de TI Júnior | ARGENTA
+solides-819694	1	Sólides	0	Analista de Suporte de TI N1 (Campo / Home Office)
+gupy-12618693	1	Gupy	6	ANALISTA DE SUPORTE DE TI PL (RIBEIRÃO PRETO)
+gupy-12723785	1	Gupy	4	Analista de Suporte de TI Pleno
+infojobs-11911487	1	InfoJobs	3	Analista De Suporte De TI Pleno - Analista De TI
+gupy-12041448	1	Gupy	2	Analista de Suporte de TI Pleno | Holding
+solides-932783	1	Sólides	5	Analista de Suporte de TI Sênior
+infojobs-12137965	1	InfoJobs	0	Analista De Suporte DMS - (Concessionária De Veículos)
+infojobs-11899112	1	InfoJobs	2	Analista De Suporte Do Sistema – Datasul/EMS
+catho-37755850	1	Catho	0	Analista de Suporte e Atendimento ao Cliente (ERP Educacional)
+gupy-12680745	1	Gupy	1	Analista de Suporte e Dados
+solides-925273	1	Sólides	1	Analista de Suporte e Implantação
+solides-924564	1	Sólides	2	Analista de Suporte e Implantação - Hospitalar
+solides-905763	1	Sólides	2	Analista de Suporte e Implantação - Ponta Grossa - PR
+solides-936795	1	Sólides	1	Analista de Suporte e Implantação - Presencial em Itaúna
+gupy-11479481	1	Gupy	3	Analista de Suporte e Implantação de Redes e Automação Pleno - Olli - (Florianópolis-SC)
+infojobs-11925292	1	InfoJobs	1	Analista De Suporte E Implantação Sistema Erp Descrição:
+solides-905700	3	Catho/Sólides	6	ANALISTA DE SUPORTE E INFRAESTRUTURA DE TI
+infojobs-12106456	1	InfoJobs	6	Analista De Suporte E Infraestrutura Pleno
+gupy-12642363	1	Gupy	1	Analista de Suporte e Manutenção Júnior
+solides-899124	1	Sólides	0	Analista de Suporte e Marketing Pleno
+catho-37995337	1	Catho	0	Analista de Suporte e Onboarding
+infojobs-12039732	1	InfoJobs	1	Analista De Suporte E Operações De Ead
+infojobs-11887210	2	Catho/InfoJobs	0	Analista De Suporte E Qualidade (Junior)
+solides-831454	1	Sólides	0	Analista de Suporte e Redes N1 Júnior
+infojobs-12124557	2	Catho/InfoJobs	1	Analista De Suporte E TI
+gupy-4712374	1	Gupy	0	Analista de Suporte em campo
+solides-GMTHOlmsIP	1	Sólides	0	Analista de Suporte em Franquias
+infojobs-11038579	1	InfoJobs	9	ANALISTA DE SUPORTE EM INFRAESTRUTURA DE TI (Pleno)
+gupy-12620970	1	Gupy	1	Analista de Suporte em Palestras e Treinamento
+solides-856580	2	InfoJobs/Sólides	6	Analista de Suporte em TI
+catho-38232609	1	Catho	0	Analista de Suporte em TI Bilíngue - Inglês
+catho-38232623	1	Catho	1	Analista de Suporte em TI de Campo (Infra e Redes)
+gupy-12645887	1	Gupy	3	Analista de Suporte em TIC Júnior
+solides-922252	7	Catho/InfoJobs/Sólides	3	Analista de Suporte ERP
+solides-936819	1	Sólides	1	Analista de Suporte ERP Pleno
+solides-938000	1	Sólides	8	ANALISTA DE SUPORTE EXTERNO N2
+infojobs-12115687	5	Catho/InfoJobs	4	Analista De Suporte Field
+infojobs-12132652	1	InfoJobs	1	Analista De Suporte Field - Florianópolis-SC
+catho-38906477	1	Catho	1	Analista de Suporte Field FlorianópolisSC
+catho-38223909	1	Catho	3	Analista de Suporte Field Service N2
+solides-qSTFsW3GMi	1	Sólides	0	Analista de Suporte Fiscal
+infojobs-12078594	2	Catho/InfoJobs	0	Analista De Suporte Gestão De Ativos
+solides-104287	1	Sólides	0	Analista de Suporte GO
+infojobs-12128246	2	Catho/InfoJobs	3	Analista De Suporte Help Desk
+catho-38950064	1	Catho	4	Analista de Suporte Help Desk Júnior
+catho-38170899	1	Catho	0	Analista de Suporte Help Desk- São Bernardo do Campo/SP
+catho-38622511	1	Catho	0	Analista de Suporte Helpdesk de Campo
+gupy-12704637	10	Catho/Gupy/InfoJobs/Sólides	4	Analista de Suporte I
+gupy-12701976	1	Gupy	3	Analista de Suporte I - Governança de T.I
+infojobs-12100488	1	InfoJobs	5	Analista De Suporte I - PRESENCIAL
+catho-38759608	1	Catho	1	Analista de Suporte IAM JR
+solides-933528	6	Catho/InfoJobs/Sólides	5	Analista de Suporte II
+catho-38900497	1	Catho	0	ANALISTA DE SUPORTE II(VOLANTE)
+catho-37795009	1	Catho	1	Analista de Suporte Informática
+catho-37794325	1	Catho	1	Analista de Suporte Informática (Externo)
+catho-38818139	1	Catho	5	Analista de Suporte Infra
+infojobs-12146594	2	Catho/InfoJobs	4	Analista De Suporte Infra Jr
+solides-937952	1	Sólides	5	ANALISTA DE SUPORTE INTERNO N1
+gupy-12466462	16	Catho/Gupy/InfoJobs/Sólides	4	Analista de suporte Jr
+infojobs-11988872	1	InfoJobs	0	ANALISTA DE SUPORTE JR - (APM Monitoramento De Aplicações)
+gupy-12434431	1	Gupy	0	Analista de Suporte JR - (CD-SP)
+solides-928046	1	Sólides	0	Analista de Suporte JR - (Cópia)
+gupy-12317362	3	Gupy	0	ANALISTA DE SUPORTE JR - (NOC MONITORAMENTO de TI e TELECOM)
+solides-914014	2	Sólides	0	Analista de Suporte JR - Atendimento
+gupy-12545899	1	Gupy	1	Analista de Suporte Jr - Automação
+solides-920526	1	Sólides	2	ANALISTA DE SUPORTE JR - FORTALEZA
+infojobs-12085146	1	InfoJobs	0	Analista De Suporte JR - Impressoras
+gupy-12553930	1	Gupy	1	Analista de Suporte JR - NOC
+solides-942800	1	Sólides	0	Analista de Suporte JR - Noturno
+gupy-12702175	1	Gupy	2	Analista de Suporte JR - PIR | Grupo
+solides-126554	1	Sólides	2	Analista de Suporte Jr - São Paulo
+infojobs-12074840	6	Catho/InfoJobs	3	Analista De Suporte Jr / Pleno
+catho-38899500	2	Catho	0	Analista de Suporte Jr Atendimento Técnico
+catho-38946868	1	Catho	1	Analista de suporte jr ti
+infojobs-12132592	1	InfoJobs	0	Analista De Suporte Jr | Atendimento Técnico
+gupy-11603591	1	Gupy	2	Analista de Suporte Jr | Rio de Janeiro
+gupy-12533287	1	Gupy	2	Analista de Suporte Jr – Área Contabilidade
+gupy-12419963	4	Catho/Gupy/InfoJobs/Sólides	5	Analista de Suporte Jr.
+gupy-12747913	1	Gupy	0	ANALISTA DE SUPORTE JR. – PLANTÃO NOTURNO: Niterói /RJ
+solides-YoF6Ai1r7s	14	Catho/InfoJobs/Sólides	2	ANALISTA DE SUPORTE JUNIOR
+solides-918561	1	Sólides	4	Analista de Suporte Junior (Híbrido/Alphaville)
+gupy-12691741	1	Gupy	1	Analista de Suporte Junior (Remoto)
+solides-939081	1	Sólides	1	Analista de Suporte Junior - Teresina PI
+solides-649316	1	Sólides	1	Analista de Suporte Junior II
+solides-912392	1	Sólides	5	Analista de Suporte Junior II [Curitiba]
+gupy-12420784	18	Catho/Gupy/InfoJobs/Sólides	3	Analista de Suporte Júnior
+gupy-12776556	1	Gupy	1	Analista de Suporte Júnior (Bilíngue)
+catho-38260387	1	Catho	1	Analista de Suporte Júnior (ERP Protheus)
+infojobs-12129805	2	Catho/InfoJobs	0	Analista De Suporte Júnior (Infraestrutura Tecnologia)
+solides-940802	1	Sólides	7	Analista de Suporte Júnior (N1)
+solides-136125	1	Sólides	0	Analista de Suporte Júnior (PCD)
+gupy-12449434	1	Gupy	0	Analista de Suporte Júnior - Analítico
+infojobs-12024433	1	InfoJobs	2	ANALISTA DE SUPORTE JÚNIOR - CLT
+infojobs-11928511	1	InfoJobs	1	Analista De Suporte Júnior - Ou Analista
+solides-942230	1	Sólides	3	Analista de Suporte Júnior II
+catho-38317207	1	Catho	1	Analista de Suporte Júnior N1
+solides-912088	1	Sólides	1	Analista de Suporte Júnior/ Híbrido - Florianópolis
+gupy-12598006	1	Gupy	1	Analista de Suporte Linux Pleno - São Paulo
+gupy-12699936	4	Catho/Gupy/Sólides	3	ANALISTA DE SUPORTE N1
+solides-931378	1	Sólides	3	Analista de Suporte N1 (Presencial) - Florianópolis
+catho-38370338	1	Catho	1	Analista de suporte N1 - Campinas
+solides-925429	1	Sólides	0	Analista de Suporte N1 - Goiania/GO
+gupy-12516638	4	Gupy	1	ANALISTA DE SUPORTE N1 B2B
+gupy-12336469	1	Gupy	0	ANALISTA DE SUPORTE N1 | B2B
+gupy-12706655	5	Gupy/InfoJobs/Sólides	4	Analista de Suporte N2
+gupy-12601488	1	Gupy	6	Analista de Suporte N2 - (Bahia)
+catho-38604467	1	Catho	0	Analista de Suporte N2 B2B
+gupy-12675010	2	Gupy/InfoJobs	3	ANALISTA DE SUPORTE N2 PLENO
+solides-937007	1	Sólides	8	ANALISTA DE SUPORTE N2 PLENO III
+gupy-12764809	1	Gupy	2	Analista de Suporte N2 Pleno | Risco e Antifraude
+solides-921472	1	Sólides	1	ANALISTA DE SUPORTE N2 | HIBRÍDO | PJ — LONDRINA/PR
+solides-739739	1	Sólides	1	Analista de Suporte N2 – Redes
+solides-927152	1	Sólides	3	Analista de Suporte N2 – Redes/Infraestrutura ou Microsoft 365
+solides-926450	1	Sólides	2	Analista de Suporte N3
+infojobs-11852782	1	InfoJobs	0	ANALISTA DE SUPORTE N3 - TI #1428
+catho-38773081	1	Catho	3	ANALISTA DE SUPORTE NOC & Monitoramento - SÃO PAULO/SP
+solides-937615	1	Sólides	0	Analista de Suporte NOC - Júnior
+gupy-11565684	1	Gupy	3	Analista de Suporte NOC 12x36 Noturno - Outsourcing
+infojobs-12013364	2	Catho/InfoJobs	1	ANALISTA DE SUPORTE NOC JR
+catho-38236065	2	Catho	1	Analista de Suporte Nível 1 (Júnior) - Híbrido
+infojobs-12120360	1	InfoJobs	3	Analista De Suporte Nível 1 - São Paulo / SP
+catho-38266417	1	Catho	7	Analista de Suporte Nível 2 (Service Desk)
+solides-677283	1	Sólides	1	Analista de Suporte Nível 2 Junior
+catho-38897241	1	Catho	0	Analista de Suporte Operacional
+catho-38138962	1	Catho	1	ANALISTA DE SUPORTE OPERACIONAL - CCO
+gupy-12748036	1	Gupy	1	Analista de Suporte Operacional Júnior | Centro de Serviços Compartilhados
+gupy-6780769	1	Gupy	0	Analista de Suporte para WMS
+infojobs-11850624	2	Catho/InfoJobs	0	Analista De Suporte PJ JR
+gupy-12712088	5	Catho/Gupy/InfoJobs	10	ANALISTA DE SUPORTE PL
+infojobs-12069409	2	Catho/InfoJobs	0	ANALISTA DE SUPORTE PL - SÃO BERNARDO DO CAMPO/SP
+gupy-12416248	1	Gupy	0	Analista de Suporte Pl.
+gupy-12738732	29	Catho/Gupy/InfoJobs/Sólides	7	ANALISTA DE SUPORTE PLENO
+solides-11324	1	Sólides	0	Analista de Suporte Pleno (Microsoft SQL Server) - Leandro Ruwer
+solides-940812	1	Sólides	9	Analista de Suporte Pleno (N2)
+solides-937922	1	Sólides	6	Analista de Suporte Pleno - Cidade de Macapá/AP
+gupy-12465636	1	Gupy	10	ANALISTA DE SUPORTE PLENO - DEVOPS
+gupy-12754682	1	Gupy	4	Analista de Suporte Pleno - N2
+gupy-11571331	1	Gupy	0	Analista De Suporte Pleno - Soluções em Agronegócio
+gupy-12567061	1	Gupy	4	Analista de Suporte Pleno - Telecom
+gupy-12695253	1	Gupy	1	Analista de Suporte Pleno - TI - Ribeirão D'Or
+infojobs-12011498	1	InfoJobs	2	Analista De Suporte Pleno - Zona Sul
+infojobs-12040565	1	InfoJobs	1	Analista De Suporte Pleno / Help Desk -Também Destinada Para PCD
+catho-38113575	2	Catho	1	Analista de suporte pleno / Help desk Também destinada para PCD
+catho-38399648	1	Catho	7	Analista de Suporte Pleno I
+gupy-12766269	1	Gupy	3	Analista de Suporte Pleno l SD-WAN
+solides-oCZDzXZHGV	1	Sólides	1	Analista de Suporte Pleno — ERP Senior Sistemas
+solides-925385	1	Sólides	2	Analista de Suporte Presencial | Brumadinho/Minas Gerais
+infojobs-12011931	2	Catho/InfoJobs	0	Analista De Suporte Protheus
+catho-37669085	4	Catho	0	Analista de Suporte Receptivo Osasco
+catho-38277439	1	Catho	0	Analista de Suporte Receptivo por Voz Osasco
+solides-927642	1	Sólides	0	Analista de Suporte Remoto Jr A (PRESENCIAL)
+gupy-12733802	1	Gupy	1	Analista de Suporte RPA
+gupy-12533348	1	Gupy	0	Analista de Suporte Rural
+gupy-12676820	1	Gupy	2	Analista de Suporte SAP Business One
+infojobs-12108317	2	Catho/InfoJobs	1	Analista De Suporte SAP Pleno
+gupy-12582420	1	Gupy	5	Analista de Suporte SCCM PL
+catho-38232716	1	Catho	1	Analista de Suporte Service Desk
+catho-38565593	1	Catho	2	Analista de Suporte Service Desk Júnior
+solides-802852	1	Sólides	0	ANALISTA DE SUPORTE SERVICE DESK PLENO I/FIELD
+infojobs-12075022	2	Catho/InfoJobs	1	Analista De Suporte Sr (Master Data)
+catho-38820217	1	Catho	5	ANALISTA DE SUPORTE SRE
+gupy-12443207	3	Catho/Gupy/Sólides	6	Analista de Suporte Sênior
+gupy-12726840	1	Gupy	8	ANALISTA DE SUPORTE SÊNIOR | MIDDLEWARE | BILÍNGUE ESPANHOL
+gupy-12695188	1	Gupy	1	Analista de Suporte Sênior | TI | Ribeirão D'Or
+solides-905872	1	Sólides	0	Analista de Suporte T.I
+gupy-12214302	3	Catho/Gupy/InfoJobs	1	ANALISTA DE SUPORTE TECNICO
+infojobs-12122956	1	InfoJobs	0	ANALISTA DE SUPORTE TECNICO (INFORMÁTICA) - SÃO PAULO/SP
+solides-111167	1	Sólides	1	ANALISTA DE SUPORTE TECNICO E CONTABIL JUNIOR
+solides-935657	1	Sólides	0	Analista de Suporte Tecnico Junior
+gupy-12724219	1	Gupy	3	ANALISTA DE SUPORTE TECNICO PL
+infojobs-12138435	1	InfoJobs	0	ANALISTA DE SUPORTE TECNICO WORKPLACE - OSASCO/SP
+solides-935129	4	Catho/Sólides	5	Analista de Suporte TI
+gupy-11878771	1	Gupy	0	Analista de Suporte TI (Ativos de TI) | Cresol Confederação (Pato de Minas - MG)
+infojobs-12124456	1	InfoJobs	0	Analista De Suporte TI - Colatina/ES
+infojobs-12099563	1	InfoJobs	0	Analista De Suporte TI - FIELD (Caxias Do Sul)
+solides-917750	1	Sólides	0	ANALISTA DE SUPORTE TI - JUNIOR
+infojobs-12049180	1	InfoJobs	0	ANALISTA DE SUPORTE TI - PLENO
+solides-912561	1	Sólides	5	Analista de Suporte TI - Pleno | Curitiba/PR
+infojobs-12103358	1	InfoJobs	0	Analista De Suporte TI - São Paulo/SP
+infojobs-12124550	1	InfoJobs	0	Analista De Suporte TI - Vila Velha/ES
+catho-38772412	1	Catho	0	Analista de Suporte TI Mater Dei Santo Agostinho
+catho-38765606	1	Catho	0	Analista de Suporte TI São Paulo/SP
+catho-38862682	1	Catho	0	Analista de Suporte TI Vila Velha/ES
+catho-38269895	1	Catho	0	ANALISTA DE SUPORTE TRAINEE
+gupy-12690213	69	Catho/Gupy/InfoJobs/Sólides	7	Analista de Suporte Técnico
+catho-37790972	1	Catho	1	Analista de Suporte Técnico #1276
+gupy-12678516	1	Gupy	4	Analista de Suporte Técnico (Field Services)
+solides-96263	1	Sólides	0	Analista de Suporte Técnico (Lívia)
+catho-38836861	1	Catho	0	Analista de Suporte Técnico (Ribeirão Preto)
+catho-37812857	1	Catho	2	Analista de Suporte Técnico (softwares, sistemas, aplicações)
+catho-38410212	1	Catho	1	ANALISTA DE SUPORTE TÉCNICO (T.I) - SANTOS, SP
+infojobs-12077141	1	InfoJobs	2	Analista De Suporte Técnico (Tapira)
+solides-484842	1	Sólides	0	Analista de Suporte Técnico (TI)
+infojobs-12077162	1	InfoJobs	2	Analista De Suporte Técnico (Uberaba)
+solides-885847	1	Sólides	0	Analista de Suporte Técnico - (Cópia)
+infojobs-11884784	1	InfoJobs	1	Analista De Suporte Técnico - Barueri-SP
+gupy-12500452	1	Gupy	0	Analista de Suporte Técnico - Campo Grande/MS
+infojobs-12055474	1	InfoJobs	0	Analista De Suporte Técnico - Em Votuporanga
+solides-728393	1	Sólides	1	Analista de Suporte Técnico - Ferista
+catho-37943532	1	Catho	0	Analista de Suporte Técnico - Field
+catho-38717697	1	Catho	1	Analista de Suporte Técnico - Field Service
+catho-38433415	1	Catho	0	Analista de Suporte Técnico - Field Services
+solides-856811	1	Sólides	4	Analista de Suporte Técnico - Gentil Negócios | Natal/RN
+solides-516739	1	Sólides	1	Analista de suporte técnico - I
+solides-328536	1	Sólides	0	Analista de suporte técnico - II
+catho-38170187	1	Catho	2	Analista de Suporte Técnico - Integrações e APIs
+catho-38848003	1	Catho	0	ANALISTA DE SUPORTE TÉCNICO - MÓVEIS PLANEJADOS
+solides-942450	1	Sólides	1	Analista de Suporte Técnico - Pleno
+gupy-12719013	1	Gupy	0	Analista de Suporte Técnico - Porto Velho / RO
+catho-37923869	1	Catho	2	Analista de Suporte Técnico - Próximo estação Vila Olímpia
+solides-769495	1	Sólides	6	Analista de Suporte Técnico - Rio de Janeiro/RJ
+gupy-4779753	1	Gupy	0	Analista de Suporte Técnico - SDK
+catho-37858489	1	Catho	1	Analista de Suporte Técnico - Sistemas de RH/eSocial
+catho-38507649	1	Catho	1	Analista de Suporte Técnico - Sistemas Integrados em Gestão Pública - VAGA PARA POÇOS DE CALDAS - MG
+catho-38505033	1	Catho	1	Analista de Suporte Técnico - Sistemas Integrados em Gestão Pública - VAGA PARA SÃO CARLOS-SP
+solides-910829	1	Sólides	5	Analista de Suporte Técnico - T.I
+gupy-12748055	1	Gupy	0	Analista de Suporte Técnico - Teresina/PI
+infojobs-11943857	2	Catho/InfoJobs	1	Analista De Suporte Técnico - Vila Galvão
+gupy-12642183	2	Gupy	1	Analista de Suporte Técnico ao Cliente
+catho-37827352	1	Catho	1	Analista de Suporte Técnico BarueriSP
+catho-38946590	1	Catho	1	Analista de Suporte Técnico Bilíngue (Português e Espanhol)
+solides-932827	1	Sólides	0	Analista de Suporte Técnico CAM - Jr.
+infojobs-12074936	1	InfoJobs	2	Analista De Suporte Técnico De Campo (Jacareacanga/PA)
+catho-38920421	1	Catho	2	Analista de Suporte Técnico de Equipamentos Eletrônicos
+gupy-12214253	1	Gupy	1	Analista de Suporte Técnico de Informática Junior
+solides-894466	1	Sólides	3	Analista de Suporte Técnico de Redes - Pleno
+infojobs-12124644	1	InfoJobs	2	Analista De Suporte Técnico Em Campo Jr.
+gupy-4254642	1	Gupy	2	Analista de Suporte Técnico em Telecom
+solides-RijMCDusmf	1	Sólides	1	Analista De Suporte Técnico Erp
+catho-38652219	1	Catho	2	Analista de Suporte Técnico I
+solides-922405	1	Sólides	1	Analista de Suporte Técnico I - B
+catho-36723869	1	Catho	0	Analista de Suporte Técnico I - Áudio e Vídeo (SP)
+solides-896518	1	Sólides	2	ANALISTA DE SUPORTE TÉCNICO II
+catho-38834068	1	Catho	0	Analista de Suporte Técnico Impressoras, Scanners e Redes
+solides-939482	8	Catho/InfoJobs/Sólides	2	Analista de Suporte Técnico JR
+gupy-12735900	1	Gupy	0	Analista de Suporte Técnico Jr (Rollout de TI) – Goiana/PE
+gupy-12686103	1	Gupy	0	Analista de Suporte Técnico Jr. (ERP OMIE)
+gupy-12733867	1	Gupy	0	Analista de Suporte Técnico Jr. – Projeto de Rollout (BH)
+solides-932841	2	Sólides	0	Analista de Suporte Técnico Junior
+gupy-12721900	11	Catho/Gupy/Sólides	3	ANALISTA DE SUPORTE TÉCNICO JÚNIOR
+catho-38302010	1	Catho	0	ANALISTA DE SUPORTE TÉCNICO JÚNIOR / PLENO
+gupy-12666785	1	Gupy	1	Analista de Suporte Técnico Júnior | Sucesso do Cliente
+solides-927905	1	Sólides	3	Analista de Suporte Técnico N1 / TI
+solides-924323	1	Sólides	3	Analista de Suporte Técnico N1 | Atendimento, Redes e VoIP – Connec Telecom
+catho-37325020	1	Catho	2	Analista de Suporte Técnico N1 | Impressoras e Scanners
+solides-838394	1	Sólides	2	Analista de Suporte Técnico N1 – Desenvolvimento para Referência Técnica
+solides-928437	1	Sólides	4	Analista de Suporte Técnico N2 | Redes, VoIP e Omnichannel – Connec Telecom
+infojobs-12032757	1	InfoJobs	1	Analista De Suporte Técnico Nível - Software ERP
+catho-38669912	1	Catho	2	Analista de Suporte Técnico Nível 1 - Alocado em Cliente - RH Berrini
+catho-38669923	1	Catho	4	Analista de Suporte Técnico Nível 2 - Alocado em Cliente - RH Berrini
+gupy-6027292	3	Gupy/InfoJobs	4	ANALISTA DE SUPORTE TÉCNICO PL
+gupy-12709361	2	Gupy	1	ANALISTA DE SUPORTE TÉCNICO PL I
+gupy-12714754	13	Catho/Gupy/InfoJobs/Sólides	4	ANALISTA DE SUPORTE TÉCNICO PLENO
+solides-BsFXIIGVvr	1	Sólides	1	ANALISTA DE SUPORTE TÉCNICO PLENO II
+solides-942350	1	Sólides	2	Analista de Suporte Técnico Pleno | Mesa de Operações – Mercado de Capitais | Presencial São Paulo
+gupy-12714661	1	Gupy	6	ANALISTA DE SUPORTE TÉCNICO PLENO | TECNOLOGIA DA INFORMAÇÃO
+gupy-10700185	1	Gupy	1	Analista de Suporte Técnico Residente - Banco de talentos | Presencial | São Paulo - SP
+gupy-12709668	1	Gupy	2	Analista de Suporte Técnico Residente - Presencial em Belém
+gupy-12709727	1	Gupy	2	Analista de Suporte Técnico Residente - Presencial em Maceió
+gupy-12709715	1	Gupy	2	Analista de Suporte Técnico Residente - Presencial em Manaus
+gupy-12604131	1	Gupy	0	Analista de Suporte Técnico Sr (Barueri/SP)
+solides-855635	2	Catho/Sólides	3	ANALISTA DE SUPORTE TÉCNICO SÊNIOR
+catho-38349934	1	Catho	0	ANALISTA DE SUPORTE TÉCNICO TI (12X36 DIURNO) - SÃO PAULO, SP
+solides-877072	1	Sólides	2	Analista de Suporte Técnico | Domingo a Quinta-Feira
+solides-881258	1	Sólides	2	Analista de Suporte Técnico | Terça-Feira a Sábado
+infojobs-12152406	1	InfoJobs	0	ANALISTA DE SUPORTE TÉCNICO – MÓVEIS PLANEJADOS
+solides-143444	1	Sólides	1	Analista de Suporte Técnico- área imobiliária
+catho-38035574	1	Catho	1	Analista de Suporte Técnico/Biomédico Júnior
+catho-38035667	1	Catho	1	Analista de Suporte Técnico/Biomédico Pleno
+solides-935395	1	Sólides	5	Analista de Suporte Ténico - Pleno [PRESENCIAL]
+solides-AV7dvYmizY	1	Sólides	1	Analista de Suporte WEB — Meta WhatsApp Business
+catho-38704324	1	Catho	3	Analista de Suporte Winthor
+gupy-12395929	1	Gupy	0	Analista de Suporte Wireless Pleno - Porto Alegre
+infojobs-11847644	1	InfoJobs	0	ANALISTA DE SUPORTE WP SR - (DIVERSAS REGIÕES) SÃO PAULO, SP
+catho-37711251	1	Catho	0	ANALISTA DE SUPORTE WP SR - (NOTURNO) SÃO PAULO, SP
+solides-822177	1	Sólides	1	Analista de Suporte | SaaS
+gupy-12429077	1	Gupy	0	Analista de Suporte | Telecomunicações | Niterói/RJ
+catho-38150959	1	Catho	1	Analista de Suporte à Gestão
+solides-905720	1	Sólides	0	Analista de Suporte à Produtos Pleno
+infojobs-11939540	1	InfoJobs	1	Analista De Suporte – Líder De Atendimento
+gupy-11386397	1	Gupy	1	Analista de Supply Chain (Foco em Dados e IA)
+gupy-11770043	1	Gupy	2	Analista de Suprimentos PL (Foco em IA)
+infojobs-11867731	1	InfoJobs	1	Analista De Sustentação - Salesforce
+gupy-4228665	1	Gupy	8	Analista de sustentação DBA Junior
+gupy-4228970	1	Gupy	9	Analista de sustentação DBA Sênior
+catho-38232986	1	Catho	6	Analista de Sustentação de Automações (RPA) - Pleno
+gupy-12677938	1	Gupy	5	Analista de Sustentação de Sistemas Pleno
+gupy-12679694	1	Gupy	1	Analista de Sustentação de Sistemas | Observabilidade (Noturno)
+solides-110306	1	Sólides	5	Analista de Sustentação Jr (Temporário/Remoto)
+catho-37736764	1	Catho	1	ANALISTA DE T.I
+solides-373122	1	Sólides	0	ANALISTA DE T.I (Alagoinhas, BA)
+solides-916089	2	Sólides	2	Analista de T.I - SISTEMA
+catho-37718577	1	Catho	3	Analista de T.I Junior
+solides-158012	3	Catho/InfoJobs/Sólides	6	Analista de T.I Júnior
+infojobs-12044992	1	InfoJobs	5	Analista De T.I Pleno - Nível I (Helpdesk/Infraestrutura)
+catho-38524155	1	Catho	5	Analista de T.I Pleno Nível I (Helpdesk/Infraestrutura)
+catho-37722323	1	Catho	0	Analista de T.I Sênior
+solides-851611	3	Catho/Sólides	2	ANALISTA DE T.I.
+infojobs-12096214	2	InfoJobs	2	Analista De T.I. - TOTVS PROTHEUS
+catho-37905067	1	Catho	5	Analista de T.I. Júnior
+solides-925754	1	Sólides	3	Analista de T.I. Pleno
+solides-925771	1	Sólides	3	Analista de T.I. Sênior
+catho-38737001	2	Catho	2	Analista de t.i. totvs protheus
+solides-920520	1	Sólides	6	ANALISTA DE TECNOLOGIA (FULL STACK)
+gupy-12627409	1	Gupy	3	Analista de Tecnologia - Desenvolvedor(a) Mobile React Native
+solides-939381	36	Catho/InfoJobs/Sólides	7	Analista de Tecnologia da Informação
+solides-709227	1	Sólides	2	Analista de tecnologia da informação (gestão de incidentes)
+solides-703768	1	Sólides	2	Analista de tecnologia da informação (Suporte a adoção de serviços e processos de TIC)
+solides-484574	1	Sólides	0	Analista de Tecnologia da Informação (TI)
+catho-37930666	1	Catho	4	Analista de Tecnologia da Informação - Infraestrutura Pleno
+catho-38919834	1	Catho	3	Analista de Tecnologia da Informação - Oracle
+catho-38631258	1	Catho	4	Analista de Tecnologia da Informação fluig
+catho-38269634	1	Catho	7	Analista de Tecnologia da Informação Jr
+infojobs-11904776	1	InfoJobs	2	Analista De Tecnologia Da Informação Jr - EXCLUSIVO PCD
+catho-38044062	6	Catho	6	Analista de Tecnologia da Informação Júnior
+infojobs-12147984	2	Catho/InfoJobs	3	Analista De Tecnologia Da Informação PL | Sistema MV (Módulo Assistencial)
+infojobs-12131465	2	Catho/InfoJobs	4	Analista De Tecnologia Da Informação PL | Sistema MV (Módulo SUPRIMENTOS)
+catho-37722226	4	Catho	3	Analista de Tecnologia da Informação Pleno
+catho-38346439	3	Catho	5	Analista de Tecnologia da Informação Sênior
+gupy-12436773	1	Gupy	1	Analista de Tecnologia de Redes
+gupy-12614279	1	Gupy	1	Analista de Tecnologia de Redes II
+infojobs-12139783	2	Catho/InfoJobs	3	Analista De Tecnologia E Produto Sr.
+gupy-12304384	1	Gupy	4	Analista de Tecnologia e Projetos
+catho-38254494	1	Catho	3	Analista de Tecnologia e Sistemas
+gupy-12738499	1	Gupy	2	Analista de Tecnologia Júnior - Governança (TEMPORÁRIO)
+gupy-12569223	1	Gupy	4	Analista de Tecnologia Júnior - Salesforce
+solides-876701	1	Sólides	7	ANALISTA DE TECNOLOGIA PLENO
+gupy-12696752	1	Gupy	8	Analista de Tecnologia Pleno (Engenharia de Software)
+gupy-10892680	1	Gupy	2	Analista de Tecnologia Pleno | Foco em DevOps
+gupy-12419219	1	Gupy	4	Analista de Telecom Jr NOC - EQTL TELECOM
+gupy-11892125	5	Gupy/Sólides	2	ANALISTA DE TESTE
+gupy-12413662	1	Gupy	0	Analista de Teste - Campo
+gupy-12756439	1	Gupy	5	Analista de Teste Automatizados | QA
+solides-915824	1	Sólides	0	Analista de Teste de CIs Sênior
+infojobs-12149327	2	Catho/InfoJobs	5	Analista De Teste De Sistemas
+solides-779288	3	Catho/Sólides	5	Analista de Teste de Software
+solides-943036	1	Sólides	1	Analista de Teste de Software Jr.
+solides-8709	1	Sólides	0	Analista de teste Júnior
+catho-38753471	1	Catho	3	Analista de Teste Pleno
+solides-eMT1CNpA0i	12	Catho/Sólides	3	ANALISTA DE TESTES
+solides-795080	1	Sólides	2	Analista de Testes / Q.A (Java / Typescript)
+gupy-12739237	1	Gupy	0	Analista de Testes / QA
+gupy-12634882	1	Gupy	1	Analista de Testes Automatizados
+solides-YamjBCLmWP	1	Sólides	2	Analista de Testes de Intrusão (Pentest)
+gupy-12423224	2	Gupy/InfoJobs	4	Analista de Testes de Software
+solides-863641	1	Sólides	1	Analista de Testes de Software (QA) - Híbrido - Bauru/SP
+solides-934176	1	Sólides	1	Analista de Testes de Software (QA) Pleno
+gupy-12701974	1	Gupy	3	Analista de Testes de Software Sênior
+solides-JRAaL0728Y	1	Sólides	0	ANALISTA DE TESTES E CONTROLE DE QUALIDADE
+infojobs-12131546	1	InfoJobs	1	Analista De Testes E Qualidade - Carrão/SP
+catho-38903105	1	Catho	1	Analista de Testes e Qualidade Carrão/SP
+catho-38834792	1	Catho	1	Analista de Testes e Qualidade Pleno
+gupy-12594277	1	Gupy	3	Analista de Testes e Validação
+catho-38540432	1	Catho	1	Analista de Testes Júnior - Red Hat Middleware - SP
+gupy-12767906	1	Gupy	1	Analista de Testes Júnior | Tricents Tosca
+infojobs-12047677	1	InfoJobs	1	Analista De Testes Júnior — Red Hat Middleware - SP
+catho-38813332	1	Catho	0	Analista de Testes Manuais - SAP PM
+solides-943253	4	Catho/Sólides	5	Analista de Testes Pleno
+solides-718889	1	Sólides	2	Analista de Testes Pleno - (Cópia)
+gupy-12543694	1	Gupy	0	Analista de Testes Pleno - Soluções em Agronegócio
+infojobs-12072440	1	InfoJobs	1	Analista De Testes Pleno | Presencial - Extrema MG | Mandarim Fluente
+gupy-12746388	1	Gupy	0	ANALISTA DE TESTES SR (100% REMOTO) - RHA4191
+gupy-12746386	1	Gupy	0	ANALISTA DE TESTES SR (CTFL) - RHA4192
+solides-879457	1	Sólides	4	Analista de Testes Sênior
+gupy-12146680	2	Gupy	0	Analista de Testes | Cresol Confederação
+gupy-12664394	1	Gupy	6	Analista de Testes/ QA
+solides-940910	1	Sólides	4	ANALISTA DE TESTES/QA JÚNIOR N2
+catho-38421525	1	Catho	1	Analista de Testes/Qualidade
+gupy-12601310	1	Gupy	0	Analista de Testes/Qualidade – Sênior
+gupy-12690092	1	Gupy	6	Analista de Threat Hunting / SIEM
+gupy-11139208	1	Gupy	0	Analista de Threat Intelligence Pleno
+gupy-12661763	91	Catho/Gupy/InfoJobs/Sólides	6	Analista de TI
+catho-38032619	1	Catho	0	ANALISTA DE TI (1 PERIODO)
+infojobs-12143289	1	InfoJobs	1	Analista De TI (ALUMINIO - SP)
+catho-38946471	1	Catho	1	Analista de ti (aluminio sp)
+solides-80636	1	Sólides	0	Analista de TI (Desenvolvedor Mobile)
+infojobs-12104079	3	Catho/InfoJobs	0	Analista De TI (Help Desk)
+solides-724453	1	Sólides	3	Analista de TI (sistemas)
+catho-37794294	1	Catho	2	Analista de TI - 1023
+solides-890277	1	Sólides	0	Analista de TI - Barra do Garças/MT
+gupy-12765503	1	Gupy	5	Analista de TI - Campo Grande/MS
+solides-23033	1	Sólides	1	ANALISTA DE TI - COM FOCO EM ANÁLISE DE MERCADO
+solides-158739	1	Sólides	1	Analista de TI - Cópia
+infojobs-11881785	1	InfoJobs	2	Analista De TI - Datacenter
+infojobs-12147076	2	Catho/InfoJobs	4	Analista De TI - Embu Das Artes
+gupy-12745290	1	Gupy	2	ANALISTA DE TI - HRAS
+infojobs-12102901	1	InfoJobs	0	Analista De TI - Indústria
+solides-P5NVNF6gXq	1	Sólides	9	ANALISTA DE TI - INFRAESTRUTURA
+solides-941083	1	Sólides	2	Analista de TI - Infraestrutura - Goiânia - Go
+solides-284175	1	Sólides	1	ANALISTA DE TI - MARKETPLACE
+solides-524481	1	Sólides	0	Analista de TI - N2
+gupy-4153039	1	Gupy	1	Analista de TI - NOC
+catho-37859624	1	Catho	5	ANALISTA DE TI - NOC (PLENO)
+infojobs-11891238	2	Catho/InfoJobs	5	ANALISTA DE TI - NOC (SENIOR)
+solides-902534	1	Sólides	3	ANALISTA DE TI - NOVA LIMA /MG -
+infojobs-12064398	1	InfoJobs	1	ANALISTA DE TI - OESTE
+solides-707835	1	Sólides	1	Analista de TI - Suporte
+catho-38002276	1	Catho	4	Analista de TI - Suporte N2 e Sustentação de Sistemas
+infojobs-11640256	1	InfoJobs	1	Analista De TI - Suporte Técnico | Centro De SP E Osasco
+solides-739010	1	Sólides	2	Analista de TI / Infraestrutura N1
+gupy-12691561	1	Gupy	3	Analista de TI Cloud JR
+catho-37814955	1	Catho	2	Analista de TI Datacenter
+catho-35051409	1	Catho	0	analista de ti desenvolvedor front end
+solides-873648	1	Sólides	1	Analista de TI e Inteligência Operacional
+solides-802358	1	Sólides	0	ANALISTA DE TI E SCADA
+gupy-12278717	1	Gupy	0	Analista de TI III - Qualidade de Software
+solides-876775	1	Sólides	8	ANALISTA DE TI III DESENVOLVIMENTO
+gupy-12747835	1	Gupy	5	Analista de TI III | Tesouraria e Conciliação - Exclusiva para Pessoas com Deficiência (CÓPIA)
+gupy-12754754	1	Gupy	6	ANALISTA DE TI INDUSTRIAL (IT/OT) E TRANSFORMAÇÃO DIGITAL SR
+gupy-12588697	4	Catho/Gupy/InfoJobs	3	Analista de TI Jr
+gupy-12691410	1	Gupy	0	ANALISTA DE TI JR - ATENDIMENTO INTERNO
+solides-941282	1	Sólides	2	Analista de TI JR.
+catho-36512708	4	Catho	5	Analista de TI Júnior
+infojobs-12142392	2	InfoJobs	4	Analista De TI Júnior (Cloud E On-Premise)
+catho-38940066	2	Catho	4	Analista de TI Júnior (Cloud e Onpremise)
+gupy-12649173	1	Gupy	0	Analista de TI Júnior (Suporte / Help Desk)
+solides-924422	1	Sólides	2	Analista de TI Júnior - Tempo Determinado
+catho-37921662	1	Catho	6	ANALISTA DE TI N2
+solides-921457	1	Sólides	0	Analista de TI N2 - Cascavel/PR
+solides-728088	1	Sólides	0	Analista de TI N2 - Maringá
+solides-816311	1	Sólides	0	Analista de TI N2 - Ponta Grossa
+catho-38836940	1	Catho	10	Analista de TI N3(Infraestrutura) Porto Alegre
+solides-uolSuSzFxi	1	Sólides	3	ANALISTA DE TI PL
+gupy-12269108	1	Gupy	3	Analista de TI PL. - Com foco em Business Intelligence
+solides-793200	8	Catho/InfoJobs/Sólides	9	Analista de TI Pleno
+solides-903725	1	Sólides	3	Analista de TI Pleno - Canasvieiras
+gupy-12716978	1	Gupy	5	Analista de TI Pleno - Dados
+gupy-12576064	2	Gupy	7	Analista de TI Pleno - Foco em Infraestrutura (Empresa no Rio de Janeiro, RJ)
+gupy-12682086	1	Gupy	0	Analista de TI Senior - Swift | Corporativo
+solides-eljxAVTnLg	2	Sólides	8	ANALISTA DE TI SR
+gupy-12397184	1	Gupy	3	Analista de TI Sr (Tecnologia UiPath e Automação)
+gupy-12428007	1	Gupy	7	Analista de TI SR. - Desenvolvedor Sênior
+gupy-12268704	1	Gupy	3	Analista de TI SR. - Foco em Business Intelligence
+solides-524201	1	Sólides	5	Analista de TI Sênior (Redes) - Curitiba/PR
+solides-524286	1	Sólides	3	Analista de TI Sênior (Suporte) - Curitiba/PR
+gupy-12725632	1	Gupy	1	Analista de TI Sênior - SAP
+gupy-12693321	1	Gupy	1	Analista de TI | Cruz - CE
+solides-927280	1	Sólides	5	Analista de TI | Presencial | Palhoça
+solides-930637	1	Sólides	4	Analista de TI – Sistemas
+infojobs-11924474	1	InfoJobs	4	Analista De TI — Suporte N2 E Sustentação De Sistemas
+solides-867971	1	Sólides	4	ANALISTA DE TIC III
+gupy-12699095	1	Gupy	2	Analista de Trade Marketing (Foco em Dados e Power B.I)
+infojobs-12127618	2	Catho/InfoJobs	0	Analista De Transferência De Tecnologia E Otimização De Processos
+gupy-12770063	2	Gupy/Sólides	3	Analista de Transformação Digital
+infojobs-12129424	2	Catho/InfoJobs	0	Analista De Transformação Digital PL
+gupy-12697785	1	Gupy	0	Analista de Transformação Digital Sênior
+catho-38536994	1	Catho	0	Analista de UX
+gupy-12251448	1	Gupy	0	Analista de UX - Pleno (Presencial)
+gupy-6163479	1	Gupy	0	Analista de UX Designer Pleno
+gupy-12682495	2	Catho/Gupy	0	Analista de UX/UI
+gupy-12726550	1	Gupy	1	ANALISTA DE UX/UI PLENO
+solides-912436	1	Sólides	1	Analista de Virtualização Sr
+solides-936840	1	Sólides	3	Analista de Web Analytics Senior
+solides-133461	1	Sólides	3	Analista de Web Analytics Sênior
+gupy-12022490	3	Catho/Gupy/Sólides	6	Analista Desenvolvedor
+gupy-12753841	1	Gupy	0	Analista Desenvolvedor (a) Android Pleno - SuperApp
+solides-vo4paAh0vV	1	Sólides	2	Analista Desenvolvedor (Anápolis/GO)
+solides-9399	1	Sólides	3	ANALISTA DESENVOLVEDOR - Mogi das Cruzes/SP
+gupy-12415709	1	Gupy	3	Analista Desenvolvedor - Ênfase em Java e JavaScript - Pleno
+solides-12534	1	Sólides	0	Analista Desenvolvedor .NET
+gupy-12636232	1	Gupy	6	Analista Desenvolvedor .Net Pleno
+gupy-12651866	1	Gupy	6	Analista Desenvolvedor .Net Sênior
+catho-37684811	2	Catho	2	Analista Desenvolvedor ADVP
+infojobs-12101757	7	Catho/InfoJobs	4	Analista Desenvolvedor ADVPL
+gupy-11748609	1	Gupy	3	Analista Desenvolvedor Automação com IA JR
+solides-692857	1	Sólides	5	Analista Desenvolvedor Back End
+infojobs-11699247	1	InfoJobs	0	Analista Desenvolvedor Back End .NET 8 + React | Sênior
+solides-772825	1	Sólides	2	ANALISTA DESENVOLVEDOR BACK-END PLENO
+gupy-12474985	1	Gupy	0	ANALISTA DESENVOLVEDOR COBOL PL
+solides-10671	1	Sólides	0	Analista Desenvolvedor de Relatórios Pleno
+gupy-11892375	1	Gupy	2	ANALISTA DESENVOLVEDOR DE SISTEMAS
+solides-907222	1	Sólides	0	Analista Desenvolvedor de Sistemas Junior
+solides-924652	1	Sólides	4	ANALISTA DESENVOLVEDOR DE SOLUÇÕES
+gupy-12737067	1	Gupy	2	ANALISTA DESENVOLVEDOR DELPHI SR
+gupy-12478025	2	Gupy	6	Analista Desenvolvedor ETL/BI
+solides-815666	1	Sólides	7	Analista Desenvolvedor Full Stack Java Sênior
+gupy-12597274	1	Gupy	5	ANALISTA DESENVOLVEDOR FULLSTACK SR (JAVA + Angular) - RHA3979
+gupy-12378629	1	Gupy	3	Analista Desenvolvedor Java Júnior
+gupy-11612254	6	Gupy	10	ANALISTA DESENVOLVEDOR JAVA PL
+solides-668699	1	Sólides	3	Analista Desenvolvedor Java Pleno
+solides-695535	1	Sólides	3	Analista Desenvolvedor Java Sênior
+gupy-12701253	1	Gupy	4	ANALISTA DESENVOLVEDOR JR (Aplicativos Móveis)
+solides-441076	1	Sólides	0	Analista Desenvolvedor Maker
+gupy-1736791	1	Gupy	3	Analista desenvolvedor mobile (Android & IOS)
+catho-38335107	1	Catho	6	Analista Desenvolvedor PL
+gupy-12738082	1	Gupy	1	ANALISTA DESENVOLVEDOR PL (Cobol)
+gupy-12321199	1	Gupy	4	ANALISTA DESENVOLVEDOR PL (JAVA EE)
+solides-VpFj4NnYnS	1	Sólides	1	ANALISTA DESENVOLVEDOR PL (MATRIZ)
+gupy-12392976	1	Gupy	2	ANALISTA DESENVOLVEDOR PL - Adobe Experience Manager (AEM)
+gupy-12627884	1	Gupy	4	Analista Desenvolvedor PL / IA Generativa
+gupy-12723011	1	Gupy	3	ANALISTA DESENVOLVEDOR PL Front-end (Angular | Mobile)
+gupy-12513352	6	Catho/Gupy/InfoJobs/Sólides	6	Analista Desenvolvedor Pleno
+infojobs-12092098	1	InfoJobs	5	Analista Desenvolvedor Pleno (Full Stack)
+infojobs-12095606	1	InfoJobs	2	Analista Desenvolvedor Pleno - Back-End
+gupy-12699530	1	Gupy	7	ANALISTA DESENVOLVEDOR PLENO - PHP/Node.js
+solides-882450	1	Sólides	2	ANALISTA DESENVOLVEDOR PLENO 417667
+infojobs-12148033	2	Catho/InfoJobs	7	Analista Desenvolvedor RPA
+infojobs-12081778	1	InfoJobs	2	Analista Desenvolvedor RPA Jr
+gupy-12663567	1	Gupy	2	ANALISTA DESENVOLVEDOR RPA SR
+gupy-12763747	1	Gupy	2	Analista Desenvolvedor Salesforce Pleno
+gupy-12506965	1	Gupy	2	Analista Desenvolvedor SAP ABAP Pleno | Sustentação AMS
+infojobs-12012830	2	Catho/InfoJobs	7	Analista Desenvolvedor Senior
+gupy-11890555	8	Gupy/Sólides	7	ANALISTA DESENVOLVEDOR SR
+solides-880061	2	Catho/Sólides	7	Analista Desenvolvedor Sênior
+gupy-11926347	1	Gupy	3	Analista Desenvolvedor Sênior - 11926347
+gupy-3630295	1	Gupy	2	Analista Desenvolvedor Sênior - ADVPL Protheus
+solides-11557	1	Sólides	0	Analista Desenvolvedor Web
+solides-9137	1	Sólides	1	Analista Desenvolvedor Web em Florianópolis - SC - Brasil
+infojobs-12113939	2	Catho/InfoJobs	7	Analista Desenvolvedor Web Sênior
+gupy-12725139	1	Gupy	1	Analista Desenvolvedor(a) C#/.NET Pleno
+infojobs-11754196	1	InfoJobs	5	Analista Desenvolver ERP Sankhya
+gupy-12283818	1	Gupy	4	ANALISTA DESENVOLVIMENTO DE SISTEMAS I
+gupy-12656140	1	Gupy	5	Analista Desenvolvimento de Sistemas Pl (PL/SQL)
+solides-EzfqkzieYn	1	Sólides	5	ANALISTA DESENVOLVIMENTO JR
+gupy-11926558	1	Gupy	4	ANALISTA DESENVOLVIMENTO SOFTWARE EMBARCADO PL | ARAÇATUBA - SP
+gupy-12671810	1	Gupy	6	ANALISTA DESENVOLVIMENTO SOFTWARE II
+gupy-12453471	1	Gupy	1	ANALISTA DESIGNER UI/UX JR
+gupy-12666435	1	Gupy	0	Analista Designer UX / Produto – Júnior
+gupy-12674681	1	Gupy	0	Analista Designer UX / Produto – Pleno
+gupy-12396060	1	Gupy	0	ANALISTA DEV. AGRONOMICO PL - GRÃOS E FIBRAS | SINOP - MT
+solides-RCqJCMbYuA	1	Sólides	4	Analista Dev. Protheus
+gupy-12746380	1	Gupy	6	ANALISTA DEV. SR (Fullstack Java, Angular, SpringBoot) - RHA4237
+gupy-12746377	1	Gupy	6	ANALISTA DEV. SR (Fullstack Java, Angular, SpringBoot) - RHA4238
+gupy-12614793	5	Catho/Gupy/Sólides	9	Analista DevOps
+solides-906896	1	Sólides	6	Analista DevOps - Cloud e IA
+gupy-1736565	1	Gupy	5	Analista Devops - SRE
+gupy-12379836	1	Gupy	2	Analista DevOps III | Grupo Autoglass
+solides-816039	1	Sólides	2	Analista DevOps Pleno - Remoto
+gupy-12148433	4	Gupy	6	Analista DevOps SR
+gupy-12437543	2	Gupy	10	Analista DevOps Sênior
+catho-38432336	1	Catho	5	Analista DevOps Sênior (Exclusiva para Pessoas com Deficiência)
+gupy-11826512	1	Gupy	4	Analista Devops | Operações de Sistemas
+gupy-12677804	1	Gupy	2	Analista em B.I - Business Intelligence
+catho-38865802	1	Catho	9	Analista em Ciência de Dados
+infojobs-11997710	2	Catho/InfoJobs	1	Analista Em Dados E Digitalização De Processos
+solides-912543	1	Sólides	2	Analista em Dados e Inovação (Goiânia/GO)
+gupy-11626732	1	Gupy	1	Analista em Informações Gerenciais - Timbó
+catho-37994861	1	Catho	3	Analista em Inteligência de Dados e Planejamento Estratégico
+solides-892904	1	Sólides	2	Analista em Segurança da Informação | PCI
+infojobs-11858767	2	Catho/InfoJobs	3	Analista Em Sistemas De Manufatura Sr.
+gupy-12724676	1	Gupy	4	Analista em Sistemas de Saúde e Segurança I
+catho-38470663	1	Catho	1	Analista em Tecnologia e Inovação - Protheus
+gupy-12776342	1	Gupy	6	Analista Engenharia de Software Pleno
+catho-37704286	1	Catho	5	Analista ERP Sankhya - Atacadista
+catho-37892553	1	Catho	1	Analista Financeiro Sênior - Foco em Tesouraria e Contas a Pagar (Segmento de energia - SAP B1)
+solides-898607	1	Sólides	4	Analista Financeiro Sênior - IA/Dados Financeiros
+solides-911599	1	Sólides	3	Analista Finops SR - Cooperado
+solides-924756	1	Sólides	8	Analista Full Stack Júnior / Pleno
+gupy-12732732	1	Gupy	8	Analista Full Stack Sênior | Contagem/MG
+solides-855487	1	Sólides	7	Analista FullStack.NET + Angular
+infojobs-12055523	3	Catho/InfoJobs	3	Analista Funcional
+gupy-12716704	1	Gupy	0	ANALISTA FUNCIONAL - LDB
+catho-38329406	1	Catho	4	Analista Funcional com experiência em Desenvolvimento -PJ
+catho-38250431	1	Catho	2	Analista Funcional de ERP - Júnior
+infojobs-11962373	2	Catho/InfoJobs	0	Analista Funcional De TI
+infojobs-12065993	1	InfoJobs	2	Analista Funcional ERP - Sistemas Farmacêuticos
+gupy-12217481	1	Gupy	0	Analista Funcional II - SAP CO - Vaga exclusiva PcD (pessoa com deficiência)
+gupy-12288275	1	Gupy	3	ANALISTA FUNCIONAL PL - Oracle EBS
+gupy-12732466	1	Gupy	1	Analista Funcional Pleno
+gupy-12733425	1	Gupy	1	Analista Funcional RPA
+catho-38449383	1	Catho	2	Analista Funcional SAP
+infojobs-12134920	1	InfoJobs	2	Analista Funcional SAP FI
+gupy-11742849	1	Gupy	0	Analista Funcional SAP FI Sênior
+gupy-10992349	1	Gupy	1	ANALISTA FUNCIONAL SAP HCM SR
+gupy-12053394	1	Gupy	0	ANALISTA FUNCIONAL SAP MM
+gupy-12412701	1	Gupy	0	Analista Funcional SAP MM Pleno/Sênior
+catho-38936476	1	Catho	0	Analista Funcional SAP MM/QM Rio de Janeiro - RJ
+infojobs-12140747	1	InfoJobs	0	Analista Funcional SAP MM/QM | Rio De Janeiro – RJ
+catho-38437173	1	Catho	0	Analista Funcional SAP RE
+infojobs-12086033	2	Catho/InfoJobs	0	Analista Funcional SAP SD
+gupy-12597930	2	Gupy	3	Analista Funcional SR
+gupy-12401690	1	Gupy	1	Analista Funcional Sênior
+solides-625878	1	Sólides	1	ANALISTA GENESYS CLOUD SÊNIOR
+gupy-12695565	1	Gupy	1	ANALISTA GOVERNANCA TI JR
+gupy-12550506	1	Gupy	2	ANALISTA GOVERNANÇA DE TI JR
+gupy-12683019	1	Gupy	2	ANALISTA GOVERNANÇA DE TI PL (RJ)
+gupy-12676241	1	Gupy	2	ANALISTA GOVERNANÇA TI JUNIOR I GOIÃNIA/GO
+infojobs-12110018	2	Catho/InfoJobs	3	Analista Help Desk
+catho-38631529	1	Catho	1	Analista Help Desk Júnior
+infojobs-12131467	2	Catho/InfoJobs	0	Analista Help Desk Júnior - ERP PDV
+catho-38151823	2	Catho	5	Analista I e II - SEBRAE/RJ - Gerência de Tecnologia
+gupy-11448537	1	Gupy	4	Analista IA - LLMs e Machine Learning
+gupy-12500336	1	Gupy	1	Analista IA Aplicada | TI
+catho-38251349	1	Catho	1	ANALISTA II - HELP DESK
+gupy-12335801	1	Gupy	1	Analista III - TI
+gupy-12620775	1	Gupy	3	Analista III Suporte Técnico e Sustentação (Engenharia Plataforma)
+infojobs-12112683	2	Catho/InfoJobs	2	Analista Implantação De Sistemas
+gupy-12725696	1	Gupy	5	Analista Implantação Redes Sr.
+infojobs-12028181	2	Catho/InfoJobs	1	ANALISTA INFORMACOES GERENCIAIS PL
+gupy-12725769	4	Catho/Gupy/InfoJobs	2	ANALISTA INFORMACOES GERENCIAIS SR
+gupy-12622547	1	Gupy	0	ANALISTA INFORMATICA JR
+gupy-12719863	1	Gupy	1	Analista Informações Gerenciais (Custos e Metas)
+gupy-12574340	1	Gupy	3	Analista Informações Gerenciais Jr. (Ribeirão Preto/SP)
+solides-827955	1	Sólides	6	Analista Infraestrura e Suporte
+solides-915757	2	Sólides	5	Analista Infraestrutura
+gupy-12684422	1	Gupy	9	ANALISTA INFRAESTRUTURA CLOUD PLENO
+gupy-12544967	1	Gupy	6	Analista Infraestrutura de TI Sr. (Ribeirão Preto/SP)
+solides-928383	1	Sólides	1	Analista Infraestrutura I
+solides-3fUNrywOjQ	1	Sólides	3	Analista Infraestrutura JR
+gupy-12670343	5	Gupy	6	ANALISTA INFRAESTRUTURA PL
+solides-930785	3	Catho/Sólides	7	Analista Infraestrutura Pleno
+catho-37689035	1	Catho	1	Analista Inteligencia Artificial
+gupy-12458997	1	Gupy	3	Analista Inteligência de Dados Pleno
+gupy-12716932	1	Gupy	1	Analista Inteligência de Dados Sênior (Inspetoria)
+gupy-12634062	1	Gupy	5	Analista Inteligência Informações SR (Engenharia de Dados)
+gupy-12596040	1	Gupy	2	Analista IT Risk Pl
+infojobs-12063596	1	InfoJobs	2	Analista JR De BI
+gupy-12506582	3	Catho/Gupy/InfoJobs	3	Analista Jr. de Dados / BI ( Business Intelligence )
+infojobs-12104868	1	InfoJobs	1	Analista Jr. Suporte - ERP
+infojobs-12024387	1	InfoJobs	1	Analista Jr. Suporte - Helpdesk
+solides-923642	1	Sólides	5	Analista Junior - Infraestrutura e Segurança Cibernética
+gupy-12511618	1	Gupy	2	Analista Junior de BI
+infojobs-12071000	1	InfoJobs	0	ANALISTA JUNIOR DE TECNOLOGIA
+gupy-12484744	1	Gupy	3	Analista Junior de Viagens, Despesas e BI
+catho-38417216	1	Catho	0	Analista Júnior - Produto & IA
+gupy-12729900	1	Gupy	5	ANALISTA LINUX SR
+infojobs-11859280	2	Catho/InfoJobs	3	Analista Logístico De Dados
+gupy-7407340	1	Gupy	2	Analista Machine Learning/Python
+gupy-12442475	1	Gupy	0	Analista Mainframe Pleno
+gupy-12442482	1	Gupy	0	ANALISTA MAINFRAME SR - Vision Plus
+gupy-12464686	1	Gupy	0	ANALISTA MARKETING DADOS PL
+gupy-12614127	1	Gupy	0	ANALISTA MARKETING DADOS SR
+catho-37901282	1	Catho	3	Analista Master Data Management Pl
+catho-37901289	1	Catho	1	Analista Master Data Management SR (bACKGROUND)
+catho-37901286	1	Catho	2	Analista Master Data Management SR (documentação)
+gupy-12699621	1	Gupy	0	Analista Microinformática Júnior - Unidade Cabula
+gupy-12761162	1	Gupy	1	Analista Microinformática Júnior - Unidade Prado -Belo Horizonte - Presencial
+catho-38320330	1	Catho	5	Analista Middleware Pleno
+gupy-12520833	1	Gupy	4	ANALISTA MIS PL
+infojobs-12048381	1	InfoJobs	1	Analista MIS Pleno
+solides-UOCYw6jLT6	1	Sólides	3	ANALISTA NEGOCIOS DE TI
+gupy-12561588	1	Gupy	2	Analista Negócios TI Sênior
+solides-909619	1	Sólides	1	Analista network Jr.
+solides-934169	1	Sólides	2	Analista NOC II
+gupy-12724846	1	Gupy	7	Analista NOC Jr (São Paulo/SP)
+infojobs-12135113	1	InfoJobs	2	ANALISTA NOC JR - SANTANA DE PARNAÍBA/SP
+gupy-12621745	1	Gupy	2	Analista NOC Júnior (Redes) - São Paulo
+catho-38063814	1	Catho	0	Analista NOC Telecom e Voz Jr
+catho-38051782	1	Catho	0	Analista Noc Telecom Pleno
+catho-38061457	1	Catho	0	Analista Noc Telecom Sênior
+catho-37946583	1	Catho	0	Analista NOC Telecomunicações e Voz Pleno
+catho-37946550	2	Catho	0	Analista NOC Telecomunicações e Voz Sênior
+solides-71463	1	Sólides	2	Analista OIC Oracle Integration Cloud
+gupy-12433118	1	Gupy	5	ANALISTA OPERACAO E SEGURANCA I
+catho-37685274	1	Catho	1	ANALISTA PARA SUPORTE TÉCNICO
+infojobs-12121902	1	InfoJobs	1	Analista People Business Partner Sênior (People Analytics) - Araçariguama, SP
+infojobs-11879955	1	InfoJobs	1	Analista People Business Partner Sênior (People Analytics) - Araçariguama, SP - JP-182201
+catho-38850951	1	Catho	1	Analista People Business Partner Sênior (People Analytics) Araçariguama, SP
+catho-37810772	1	Catho	1	Analista People Business Partner Sênior (People Analytics) Araçariguama, SP JP182201
+gupy-5220454	1	Gupy	1	Analista PL de produtos SafraPay ( Analytics)
+infojobs-12012483	2	Catho/InfoJobs	3	Analista PL/SQL
+solides-882190	1	Sólides	6	ANALISTA PLENO DE AUTOMAÇÃO, IA E ENGENHARIA DE DADOS
+gupy-12776673	1	Gupy	2	Analista Pleno de Controles Internos de TI (ITGC)
+catho-38829532	1	Catho	6	Analista Pleno de Engenharia de Dados São Paulo
+gupy-12695301	1	Gupy	0	Analista Pleno de Growth Performance & Analytics | Venda Direta [São Paulo/SP]
+catho-37891909	1	Catho	3	Analista Pleno de Redes e Segurança da Informação
+infojobs-12129356	1	InfoJobs	0	Analista Pleno De Salesforce - PCS
+catho-38899422	1	Catho	0	Analista Pleno de Salesforce PCS
+gupy-12643896	1	Gupy	3	Analista Pleno de Segurança da Informação
+infojobs-12121029	2	Catho/InfoJobs	0	Analista Pleno De T.I. (SAP HCM / RP)
+gupy-12740769	1	Gupy	0	Analista Pleno de UX/UI Pleno
+gupy-5001906	1	Gupy	0	Analista Pleno QA
+gupy-12720263	1	Gupy	2	Analista Pleno Salesforce Marketing Cloud
+infojobs-12129734	2	Catho/InfoJobs	5	Analista Power BI
+gupy-12456185	1	Gupy	3	Analista Power BI (Pl)
+solides-918838	1	Sólides	0	ANALISTA PRICING IM/IA
+gupy-12513339	1	Gupy	0	ANALISTA PRODUCT OWNER PLENO- MTZ
+gupy-12221997	1	Gupy	2	Analista Produtos | TI
+solides-32951	2	Catho/Sólides	2	Analista Programador
+gupy-12213797	1	Gupy	1	Analista Programador (Delphi) Júnior - Soluções em Agronegócio
+gupy-12657709	1	Gupy	1	ANALISTA PROGRAMADOR (INFRAESTRUTURA)
+gupy-4074863	1	Gupy	4	Analista Programador - Java Pleno
+catho-38558172	1	Catho	2	Analista Programador C++
+gupy-12770165	1	Gupy	4	Analista Programador Jr - C# / ASP.NET
+infojobs-11994046	7	Catho/InfoJobs	2	Analista Programador PHP
+catho-37943156	1	Catho	1	Analista Programador Pl II
+infojobs-12054135	2	Catho/InfoJobs	5	Analista Programador Pleno
+gupy-12699488	1	Gupy	6	Analista Programador RPA SR
+catho-37685863	1	Catho	5	Analista Programador Sênior
+catho-38757160	1	Catho	0	Analista Projetos Jr | TI
+gupy-12433704	1	Gupy	2	ANALISTA PROJETOS T.I. SENIOR I GOIÂNIA/GO
+infojobs-12105872	1	InfoJobs	0	Analista Projetos TI Sênior
+solides-796240	4	Catho/InfoJobs/Sólides	3	ANALISTA PROTHEUS
+infojobs-12128117	1	InfoJobs	2	Analista Protheus - Junior
+catho-38830062	1	Catho	0	Analista Protheus Contábil Sênior
+solides-859822	1	Sólides	2	Analista Protheus Júnior | Backoffice
+solides-112669	1	Sólides	1	Analista Pré-Vendas Desenvolvedor
+solides-592453	1	Sólides	3	Analista QA
+gupy-12552597	3	Catho/Gupy/InfoJobs	2	Analista QA Pleno
+gupy-12572682	1	Gupy	0	Analista QA Sênior
+gupy-12634236	1	Gupy	5	Analista Qualidade de Dados JR
+gupy-12634189	1	Gupy	5	Analista Qualidade de Dados SR
+gupy-11782572	1	Gupy	0	Analista Qualidade Sr (ERP SAP | QA testes)
+solides-807074	1	Sólides	1	Analista Redes - N2
+gupy-12685578	1	Gupy	1	ANALISTA REDES PL
+gupy-12569252	1	Gupy	1	ANALISTA REDES SR
+gupy-12767818	1	Gupy	3	Analista Redes Sr (com Broker de Pacotes e Anti-DDoS) - Remoto
+gupy-12678071	2	Gupy	3	Analista Redes Sr (com Broker de Pacotes e Anti-DDoS) - Rio de Janeiro
+gupy-12678170	1	Gupy	3	Analista Redes Sr (com roteamento de Backbone e Jump Servers Linux e Windows) - Rio de Janeiro
+gupy-12777341	1	Gupy	5	Analista Redes Sênior (Backbone e Jump)
+gupy-12775167	1	Gupy	3	Analista Redes Sênior (Firewalls) - Hibrído
+gupy-12777281	1	Gupy	5	Analista Redes Sênior (Infraestrutura de Redes com Acesso Remoto)
+solides-887964	1	Sólides	0	Analista RM TOTVS – TAA / TCOP
+catho-38467612	2	Catho	1	Analista Salesforce Marketing Cloud
+gupy-12509716	1	Gupy	1	Analista SalesForce Pleno
+infojobs-12110800	2	Catho/InfoJobs	2	Analista SAP FI
+gupy-12680513	1	Gupy	2	Analista SAP FI/CO Sênior - Goiânia/GO
+gupy-12706786	2	Gupy	0	Analista SAP Generalista Pleno
+gupy-12687597	1	Gupy	1	Analista SAP Júnior – MM/SD ou FI/CO - Goiânia/GO
+solides-938881	1	Sólides	0	Analista SAP PL
+gupy-12687408	1	Gupy	2	Analista SAP PM Sênior – Conhecimentos em PP e QM - Goiânia/GO
+gupy-11623232	1	Gupy	0	Analista SAP SR
+gupy-12396546	1	Gupy	0	ANALISTA SEGURANCA DA INFORMAÇÃO SR
+gupy-12396553	1	Gupy	1	ANALISTA SEGURANCA GRC SR
+gupy-11145566	1	Gupy	6	Analista Seguranca Informacao Pl
+gupy-11145510	2	Gupy	6	Analista Seguranca Informacao Sr
+gupy-11553650	1	Gupy	6	Analista Segurança da Informação Jr. (Ribeirão Preto/SP)
+gupy-12670410	2	Gupy	6	Analista Segurança da Informação Pleno
+gupy-12744426	2	Gupy	3	Analista Segurança Redes SR
+gupy-12775296	1	Gupy	3	Analista Segurança Redes Sênior (Infraestrutura de Redes com Proxy) - Híbrido
+gupy-12731563	1	Gupy	5	ANALISTA SEGURANÇA SR
+gupy-12692346	1	Gupy	2	Analista Segurança Sr - ZTNA (Foco em Palo Alto)
+gupy-12602020	1	Gupy	4	Analista Segurança Sr. - Pentest
+solides-882181	1	Sólides	7	ANALISTA SENIOR DE AUTOMAÇÃO, IA E ENGENHARIA DE DADOS
+catho-38248384	1	Catho	1	Analista Service Desk
+infojobs-11852909	8	Catho/InfoJobs	1	Analista Sistema Gestão Pleno
+solides-Knt1oOZtLk	1	Sólides	0	ANALISTA SISTEMA PL
+solides-853347	1	Sólides	7	ANALISTA SISTEMA SR
+gupy-12739103	1	Gupy	8	Analista Sistemas de Faturamento SR | IA Aplicada, Automação, Dados e Cloud.
+gupy-12734794	1	Gupy	4	Analista Sistemas ERP Sênior
+gupy-12645308	1	Gupy	2	Analista Sistemas Funcional Pleno | Sistemas RH
+solides-916488	1	Sólides	3	Analista Sistemas III
+gupy-12702109	1	Gupy	0	ANALISTA SISTEMAS JR
+gupy-12684420	1	Gupy	3	Analista Sistemas PeopleSoft Sr. HCM
+gupy-12459704	1	Gupy	3	Analista Sistemas Pleno
+gupy-12741691	1	Gupy	4	Analista Sistemas Pleno - Desenvolvedor (a)
+gupy-12438255	2	Gupy	3	Analista Sistemas SR
+gupy-12300930	1	Gupy	1	ANALISTA SISTEMAS SR (Unisys)
+gupy-12694392	1	Gupy	1	Analista Sistemas Sr - (Mainframe/Unisys)
+gupy-12465735	1	Gupy	7	ANALISTA SISTEMAS SR - Fullstack
+gupy-11674940	1	Gupy	3	Analista Sistemas Sênior | Dynamics CRM (Projeto de implementação)
+catho-38917095	1	Catho	6	Analista SOC - NOC (HOMEOFFICE)
+solides-919861	1	Sólides	2	Analista SOC Jr (Governança)
+gupy-12714647	1	Gupy	1	Analista SOC Júnior
+gupy-12690088	1	Gupy	4	Analista SOC N2 – Monitoramento
+gupy-12666898	1	Gupy	1	Analista SOC N2/N3
+gupy-12730259	1	Gupy	7	Analista Sr de Infraestrutura e Cloud Sênior
+gupy-10753835	1	Gupy	0	Analista SR de Segurança da Informação (Sustentação e Engenharia)
+gupy-12453993	1	Gupy	2	Analista Sr Planejamento de Abastecimento (Python)
+gupy-12425947	1	Gupy	0	Analista Sr. de Marketing Analytics & Performance [São Paulo/SP]
+gupy-11749789	1	Gupy	7	Analista SRE Azure
+gupy-12723093	1	Gupy	3	Analista SRE Sênior
+gupy-12508511	1	Gupy	0	ANALISTA SUPORTE BILINGUE JR
+gupy-12681140	1	Gupy	4	ANALISTA SUPORTE BILINGUE JR N1
+gupy-12762314	1	Gupy	1	ANALISTA SUPORTE BILINGUE PL - Blumenau/SC
+gupy-12694410	1	Gupy	0	ANALISTA SUPORTE BILINGUE SR
+gupy-12702389	1	Gupy	4	ANALISTA SUPORTE BILINGUE SR (Inglês OU Espanhol)
+gupy-12641541	1	Gupy	4	Analista Suporte de Infraestrutura TI Sênior
+infojobs-11950197	2	Catho/InfoJobs	3	Analista Suporte De TI - Monte Mor - SP
+solides-920580	1	Sólides	0	Analista Suporte de TI jr.
+gupy-12752093	1	Gupy	5	Analista Suporte Especialista Windows
+gupy-12299892	2	Gupy	0	ANALISTA SUPORTE I
+gupy-12300601	1	Gupy	5	ANALISTA SUPORTE I *
+gupy-11952150	6	Gupy/InfoJobs	5	ANALISTA SUPORTE II
+gupy-12650116	1	Gupy	5	ANALISTA SUPORTE II *
+gupy-12393018	1	Gupy	3	Analista Suporte II - Digital
+gupy-12698221	7	Gupy	2	ANALISTA SUPORTE JR
+gupy-12739736	1	Gupy	3	ANALISTA SUPORTE JR - Santo André
+gupy-12704705	1	Gupy	0	ANALISTA SUPORTE JR N1
+gupy-12411520	1	Gupy	0	ANALISTA SUPORTE JR N2
+gupy-12714701	1	Gupy	3	ANALISTA SUPORTE JR | ARAÇATUBA - SP
+gupy-12555197	1	Gupy	0	Analista Suporte Micro Jr
+gupy-12343899	1	Gupy	1	Analista Suporte Negocio Sênior | Contratos
+gupy-12603138	1	Gupy	1	Analista Suporte Network - ( Experiência com equipamentos CISCO)
+solides-Bh2YynsR1o	1	Sólides	0	ANALISTA SUPORTE PASTORAL
+gupy-12753594	2	Gupy	3	ANALISTA SUPORTE PL
+gupy-12746135	1	Gupy	0	Analista Suporte PL - Corporativo
+gupy-12683650	1	Gupy	2	ANALISTA SUPORTE PL N2
+gupy-12675090	2	Gupy	1	Analista Suporte Pleno
+gupy-12466511	1	Gupy	1	Analista Suporte Redes Jr
+gupy-12589277	1	Gupy	4	Analista Suporte Redes Jr - Pessoa com deficiência
+gupy-12444725	1	Gupy	3	Analista Suporte Redes Jr - São Carlos
+gupy-12724431	1	Gupy	0	Analista Suporte Redes Jr.
+gupy-12603421	2	Gupy	2	Analista Suporte Redes Pleno
+gupy-12447813	1	Gupy	3	Analista Suporte Redes Pleno - São Carlos
+gupy-12603246	1	Gupy	0	Analista Suporte Redes Sr - Belo Horizonte
+gupy-12701941	1	Gupy	0	ANALISTA SUPORTE SR
+solides-914672	1	Sólides	2	Analista Suporte Staff I
+infojobs-12072253	2	Catho/InfoJobs	8	Analista Suporte Sênior
+catho-38970235	2	Catho	0	Analista Suporte Tecnico
+catho-37948905	1	Catho	1	Analista Suporte TI
+solides-929701	1	Sólides	0	ANALISTA SUPORTE TI - BETIM/MG
+catho-38316485	1	Catho	3	Analista Suporte TI - Desenvolvedor
+gupy-12686927	1	Gupy	1	ANALISTA SUPORTE TI JR
+gupy-12724784	1	Gupy	0	Analista Suporte TI Jr.
+infojobs-12111629	1	InfoJobs	0	Analista Suporte Técnico
+infojobs-11946143	1	InfoJobs	0	Analista Suporte Técnico - Software
+gupy-12705944	1	Gupy	0	Analista Suporte Técnico Comercial - Ribeirão Preto
+infojobs-12114175	1	InfoJobs	2	Analista Suporte Técnico N1/N2 Conhecimento Em Redes Switch
+infojobs-11992679	1	InfoJobs	2	Analista Suporte Técnico TI
+infojobs-12116264	2	Catho/InfoJobs	0	Analista Suporte WP
+gupy-12692776	1	Gupy	1	ANALISTA SUPORTE WP JR - CIDADE ARCOVERDE/PE
+gupy-12693009	2	Gupy	1	ANALISTA SUPORTE WP JR - CIDADE CARUARU/PE
+gupy-12692508	1	Gupy	1	ANALISTA SUPORTE WP JR - CIDADE DE SERRA TALHADA/PE
+gupy-12693790	1	Gupy	1	ANALISTA SUPORTE WP JR -Cidade Base: IGARASSU
+gupy-12693688	1	Gupy	1	ANALISTA SUPORTE WP JR- Cidade Base: IPOJUCA
+gupy-12693138	1	Gupy	1	ANALISTA SUPORTE WP JR- Cidade VITÓRIA DE SANTO ANTÃO /PE
+gupy-12693075	1	Gupy	1	ANALISTA SUPORTE WP JR-Cidade Base: GARANHUNS
+gupy-12438497	1	Gupy	0	ANALISTA SUPORTE WP PL
+gupy-12752092	1	Gupy	0	ANALISTA SUPORTE WP SR
+gupy-11651420	2	Gupy	5	Analista Sênior - Cloud & Platform Engineering – Bradesco
+gupy-12412692	2	Gupy	2	Analista Sênior de Analytics | Advanced Analytics
+gupy-12468000	1	Gupy	2	Analista Sênior de BI/Performance (Digital Commerce) - Híbrido/RJ
+infojobs-11892613	2	Catho/InfoJobs	1	Analista Sênior De Consumer And Business Intelligence
+gupy-12701040	1	Gupy	0	Analista Sênior de Dados e Operações de Licenciamento
+catho-38147344	1	Catho	1	Analista Sênior de Data & Analytics
+gupy-12061298	1	Gupy	5	Analista Sênior de Engenharia de Dados e IA
+solides-916357	1	Sólides	5	Analista Sênior de Infraestrutura Microsoft | Azure, Microsoft 365 e SharePoint
+infojobs-12136162	4	Catho/InfoJobs	1	Analista Sênior De P.O. Management
+gupy-12486825	1	Gupy	5	Analista Sênior de Planejamento (BI & Automação de Processos)
+gupy-12533238	1	Gupy	5	Analista Sênior de Pricing – Modelagem e Machine Learning | Seguros
+gupy-12709975	1	Gupy	1	Analista Sênior de Produto (PO) — Jornadas Telco | Temporário
+gupy-12694668	1	Gupy	1	Analista Sênior de Projetos em Cibersegurança
+infojobs-11901047	2	Catho/InfoJobs	8	Analista Sênior De Redes E Infraestrutura
+gupy-12664699	1	Gupy	6	Analista Sênior de Redes e Infraestrutura de TI
+infojobs-12004426	2	Catho/InfoJobs	1	Analista Sênior De Segurança Da Informação (Indústria Automotiva)
+catho-38632543	1	Catho	0	ANALISTA SÊNIOR DE SEGURANÇA DA INFORMAÇÃO - IAM
+solides-854900	1	Sólides	3	ANALISTA SÊNIOR DE SEGURANÇA DA INFORMAÇÃO COM FOCO EM ENDPOINT, ANTISPAM E DLP
+catho-37888883	1	Catho	2	ANALISTA SÊNIOR DE SISTEMAS - ERP DATASUL
+catho-38957072	1	Catho	2	Analista Sênior de Suporte de TI - Trilíngue (Português, Espanhol e Inglês)
+gupy-12675863	1	Gupy	2	Analista Sênior em Inteligência Artificial e Advanced Analytics
+gupy-12424729	1	Gupy	1	Analista Sênior – Technical Product Owner | Sistemas Comerciais
+catho-37685091	1	Catho	0	Analista Tasy - Cadastro de Glosas e Ocorrências
+gupy-12288085	3	Gupy	5	ANALISTA TESTES PL
+catho-38157436	1	Catho	3	ANALISTA TI
+infojobs-12070913	1	InfoJobs	4	Analista TI (Suporte N1)
+solides-NKpVbnE8JX	1	Sólides	1	ANALISTA TI JR
+solides-803568	1	Sólides	1	Analista TI JR- R260305- Banco de Talentos
+solides-xoFmjQXeJm	1	Sólides	2	Analista TI Jr.
+gupy-11605623	1	Gupy	3	Analista Ti Pl
+solides-822941	1	Sólides	2	Analista TI Sistemas
+gupy-12496233	1	Gupy	1	Analista Ti Sr
+gupy-12771850	1	Gupy	2	Analista Técnico de Redes | Sustenta Telecom
+catho-38954097	1	Catho	1	Analista Técnico de Tecnologia da Informação
+gupy-12675890	1	Gupy	3	Analista Técnico de TI
+catho-38464868	1	Catho	1	Analista Técnico de Website, WordPress e Conteúdo Digital
+gupy-12704530	1	Gupy	0	Analista Técnico Tecnologia iPlace - Brasília/DF (Park Shopping)
+gupy-12508464	1	Gupy	0	Analista Técnico Tecnologia iPlace - Cuiabá/MT (Shopping Estação Cuiabá)
+gupy-12407409	1	Gupy	0	Analista Técnico Tecnologia iPlace - Fortaleza/CE (Shopping Iguatemi)
+gupy-12622039	1	Gupy	0	Analista Técnico Tecnologia iPlace - Novo Hamburgo/RS (I Fashion Outlet)
+gupy-12684822	1	Gupy	0	Analista Técnico Tecnologia iPlace - Rio de Janeiro/RJ (Barra Shopping)
+gupy-12773490	1	Gupy	0	Analista Técnico Tecnologia iPlace - São Caetano do Sul/SP (Park Shopping São Caetano)
+gupy-12454845	1	Gupy	0	Analista Técnico Tecnologia iPlace - São Paulo/SP (Shopping Anália Franco)
+gupy-12454773	1	Gupy	0	Analista Técnico Tecnologia iPlace - São Paulo/SP (Shopping Eldorado)
+gupy-12507127	1	Gupy	0	Analista Técnico Tecnologia iPlace - São Paulo/SP (Shopping Ibirapuera)
+gupy-12762644	1	Gupy	0	Analista UI/UX Jr ✨🚀
+solides-813091	1	Sólides	0	Analista UX/UI
+gupy-12555391	1	Gupy	0	Analista UX/UI Sênior
+infojobs-12094477	1	InfoJobs	0	Analista Web - E-Commerce
+solides-689374	1	Sólides	2	Analista – Centro de Gerência de Redes
+infojobs-11639769	1	InfoJobs	0	Analista/Assistente De Suporte Técnico TI
+gupy-9460495	1	Gupy	2	Analista/Auxiliar de Sistema ERP
+catho-38250286	1	Catho	5	Analista/Consultor de Testes - QA
+solides-789909	1	Sólides	3	ANALISTA/ESPECIALISTA DE TI
+catho-38949877	1	Catho	5	Analista/Suporte em Redes e Servidores
+gupy-4052216	1	Gupy	3	Analista\Desenvolvedor Oracle Forms Pl (2o turno)
+infojobs-12114413	1	InfoJobs	4	Analistade De Dados E Automação
+gupy-12694683	1	Gupy	1	Analistas Júnior de SOC
+gupy-12397440	1	Gupy	0	Analyst CRM Pleno (Marketing Cloud) (Remoto)
+infojobs-12096784	1	InfoJobs	4	Analytics Engineer
+infojobs-12148597	2	Catho/InfoJobs	4	Analytics Engineer Sênior
+gupy-12512385	1	Gupy	4	ANL ENGENHARIA TI JR - DADOS
+gupy-12675420	1	Gupy	6	ANL ENGENHARIA TI PL - CARTOES NEGOCIOS PJ - 835019
+gupy-12686724	1	Gupy	1	Anl Projetos TI Pl
+infojobs-11945293	1	InfoJobs	0	Anl Recursos Humanos Sr | People Analytics
+solides-927948	1	Sólides	3	Applied AI Engineer – Machine Learning & NLP
+gupy-11931220	1	Gupy	1	Applied Data Scientist / AI Engineer
+gupy-12398603	1	Gupy	3	APRENDIZ (ÁREA DE TECNOLOGIA DA INFORMAÇÃO)
+catho-37818577	1	Catho	1	Aprendiz de TI
+catho-38615743	1	Catho	0	Aprendiz de TI em Suporte/Infraestrutura
+infojobs-12093742	2	Catho/InfoJobs	0	Aprendiz Em Tecnologia
+solides-934212	1	Sólides	0	Aprendiz em Tecnologia - São Paulo
+gupy-12523491	1	Gupy	1	aprendiz TI
+catho-38540477	1	Catho	1	Aprendiz TI - Field Service
+infojobs-12048123	1	InfoJobs	1	Aprendiz TI – Field Service
+solides-818575	1	Sólides	0	ARARAQUARA | ESTAGIÁRIO EM SUPORTE DE TI
+solides-887200	1	Sólides	1	Arcadea Group | Product Owner
+solides-885326	1	Sólides	4	Arcadea Group | QA Engineer – AI-Driven Test Automation
+gupy-4739013	1	Gupy	4	Arquiteto /Programador Sr. .NET
+solides-712189	1	Sólides	4	Arquiteto Azure
+solides-uGX4I1P5bF	1	Sólides	3	ARQUITETO CLOUD
+solides-18190	1	Sólides	1	Arquiteto de APIs e Microserviços
+gupy-12697908	1	Gupy	5	Arquiteto de Aplicações Cloud - Pleno
+gupy-12670540	1	Gupy	4	ARQUITETO DE CLOUD
+catho-37704658	2	Catho	2	Arquiteto de Dados
+gupy-12675216	1	Gupy	0	Arquiteto de Dados Corporativo
+gupy-11319127	1	Gupy	5	Arquiteto de Dados Especialista AWS
+gupy-11247572	1	Gupy	2	Arquiteto de Dados I - Estratégia de Dados | Grupo Autoglass
+gupy-12570078	3	Catho/Gupy/InfoJobs	3	Arquiteto de Dados Sênior
+solides-930708	1	Sólides	0	Arquiteto de Dados Sênior | IA (Remoto)
+solides-210008	1	Sólides	2	Arquiteto de DevOps #5181
+infojobs-12114185	2	Catho/InfoJobs	5	Arquiteto De IA
+solides-935469	1	Sólides	1	Arquiteto de IA e Integração
+gupy-12641640	1	Gupy	2	ARQUITETO DE IA SR
+gupy-12686318	1	Gupy	3	Arquiteto de Infraestrutura - Cloud e Plataformas
+gupy-12572857	1	Gupy	0	Arquiteto de Infraestrutura — Canais Físicos
+gupy-12741736	1	Gupy	3	Arquiteto de Integrações - DevSecOps / Plataforma OpenShift
+solides-808182	1	Sólides	3	Arquiteto de Nuvem (Cloud Architect) – Multicloud
+gupy-12411475	1	Gupy	3	Arquiteto de Plataforma DevSecOps – OpenShift/Kubernetes
+gupy-12629664	1	Gupy	1	ARQUITETO DE SEGURANÇA DA INFORMAÇÃO
+gupy-12570017	1	Gupy	0	Arquiteto de Segurança em TI - Mobilidade
+gupy-4972521	1	Gupy	1	Arquiteto de Segurança Sr.
+infojobs-12048761	3	Catho/InfoJobs	4	Arquiteto De Sistemas
+gupy-12698172	1	Gupy	3	Arquiteto de Sistemas Salesforce
+gupy-1729070	4	Gupy/Sólides	6	ARQUITETO DE SOFTWARE
+infojobs-11877258	2	Catho/InfoJobs	5	Arquiteto De Software (AWS, IA E Desenvolvimento Assistido Por Inteligência Artificial)
+gupy-12569128	3	Gupy	4	Arquiteto de Software - Sênior
+solides-50562	1	Sólides	3	Arquiteto de Software Cloud / Devops/ Azure Sênior - Remoto
+gupy-12484319	1	Gupy	1	Arquiteto de Software IV - T.I Corporativa | Grupo Autoglass
+solides-50560	1	Sólides	2	Arquiteto de Software Java/ TibcoFTL/ SBE/Fix Sênior - Remoto
+catho-38862832	1	Catho	2	Arquiteto de Software Principal / Staff
+gupy-12627380	1	Gupy	7	ARQUITETO DE SOFTWARE SR
+infojobs-11874068	2	Catho/InfoJobs	1	Arquiteto De Software Sr - Administração De Produtos
+gupy-12715953	2	Gupy/Sólides	8	Arquiteto de Software Sênior
+gupy-12748774	1	Gupy	0	Arquiteto de Software Sênior | TRACK&FIELD
+solides-942489	1	Sólides	2	Arquiteto de Software – Meios de Pagamento
+gupy-12724746	1	Gupy	1	Arquiteto de Software/Soluções Java
+gupy-4642165	1	Gupy	3	Arquiteto de Solução
+gupy-4879079	1	Gupy	7	ARQUITETO DE SOLUÇÃO PLENO/SÊNIOR
+gupy-12691231	22	Catho/Gupy/InfoJobs/Sólides	7	Arquiteto de soluções
+solides-669580	1	Sólides	4	Arquiteto de Soluções - Especialista SUSE com Foco em Pré-venda
+gupy-12692242	1	Gupy	5	Arquiteto de Soluções - Sênior
+solides-879621	1	Sólides	7	Arquiteto de Soluções / Pré-vendas
+gupy-12315567	2	Gupy/Sólides	2	Arquiteto de Soluções Cloud
+solides-809687	1	Sólides	7	ARQUITETO DE SOLUÇÕES CLOUD SR
+gupy-12622264	1	Gupy	1	ARQUITETO DE SOLUÇÕES DE CIBERSEGURANÇA
+gupy-12725819	1	Gupy	2	Arquiteto de Soluções de Dados Especialista (Google Cloud e Aceleradores com IA)
+gupy-11652693	1	Gupy	2	Arquiteto de Soluções de Software MS
+gupy-12313863	1	Gupy	4	Arquiteto de Soluções de Tecnologia
+catho-38163950	1	Catho	3	Arquiteto de Soluções IA Foundry/Azure
+solides-924291	1	Sólides	1	Arquiteto de Soluções Júnior
+solides-896292	1	Sólides	2	Arquiteto de Soluções PL (Pré-Vendas)
+solides-907388	1	Sólides	1	Arquiteto de Soluções Protheus
+gupy-11862709	1	Gupy	5	Arquiteto de Soluções Pré-Vendas
+gupy-12625750	1	Gupy	2	Arquiteto de Soluções Senior
+gupy-12093490	1	Gupy	3	Arquiteto de Soluções SR
+gupy-12676158	1	Gupy	2	Arquiteto de Soluções Sr - Public Cloud
+gupy-6877638	4	Catho/Gupy/InfoJobs	8	Arquiteto de Soluções Sênior
+gupy-12763201	1	Gupy	4	Arquiteto de Soluções Sênior - Novembro - 2026
+solides-940966	1	Sólides	8	Arquiteto de Soluções Sênior | Azure e Microserviços (Presencial)
+gupy-12766768	1	Gupy	4	Arquiteto de Soluções | Cresol Confederação
+gupy-12762626	1	Gupy	1	ARQUITETO DE SOLUÇÕES | GOIÂNIA - GO
+gupy-12774536	1	Gupy	0	Arquiteto de Soluções — Arquitetura de Referência
+gupy-12571212	1	Gupy	3	Arquiteto de Soluções — Nuvem
+gupy-12694366	1	Gupy	2	Arquiteto de Soluções- Pré Vendas
+catho-38336946	1	Catho	4	Arquiteto Devops
+infojobs-12002150	1	InfoJobs	0	Arquiteto Devops Sr -Remoto
+catho-38345885	1	Catho	4	Arquiteto DevOps Sr Remoto
+solides-669060	1	Sólides	5	Arquiteto em Soluções em IA e Automação - Sênior
+solides-813955	1	Sólides	5	ARQUITETO MULTICLOUD – AWS | Azure | GCP
+catho-37708243	1	Catho	2	Arquiteto SAP Analytics
+gupy-12541445	1	Gupy	3	Arquiteto ServiceNow
+gupy-12465754	1	Gupy	2	Arquiteto Sistemas Especialista
+gupy-12723476	1	Gupy	3	ARQUITETO SOFTWARE II (JAVA)
+gupy-12701267	1	Gupy	6	ARQUITETO SOFTWARE III
+gupy-12542283	1	Gupy	2	ARQUITETO SOFTWARE SR - Líder COE
+gupy-11849769	2	Gupy	4	Arquiteto Solucoes Iii
+gupy-12723916	1	Gupy	1	Arquiteto Soluções Sênior - Foco em OMS
+solides-876249	1	Sólides	5	Arquiteto Sênior – Segurança Cibernética
+catho-37924469	1	Catho	2	Arquiteto(a) de Dados II
+gupy-12686648	1	Gupy	2	Arquiteto(a) de IA
+infojobs-11998892	2	Catho/InfoJobs	4	Arquiteto(A) De Integração
+gupy-11640018	1	Gupy	3	Arquiteto(a) de Integração I Modelo Híbrido
+solides-893130	1	Sólides	4	Arquiteto(a) de Nuvem
+gupy-12629666	1	Gupy	1	Arquiteto(a) de Pré-Vendas SAP
+infojobs-11854150	12	Catho/InfoJobs	1	Arquiteto(A) De Sistemas Delphi Pleno
+solides-868577	1	Sólides	0	Arquiteto(a) de Software
+gupy-12777181	1	Gupy	4	Arquiteto(a) de Solução
+solides-883560	1	Sólides	0	Arquiteto(a) de Soluções
+solides-913826	1	Sólides	0	Arquiteto(a) de Soluções Alteryx (Remoto)
+gupy-12698738	1	Gupy	3	Arquiteto(a) de Soluções Cloud - PRÉ VENDAS
+infojobs-12132926	2	Catho/InfoJobs	3	Arquiteto(A) De Soluções De IA E Automação
+catho-38902663	1	Catho	8	Arquiteto(a) de Soluções e Integrações Cloud
+gupy-12708505	1	Gupy	1	Arquiteto(a) de Soluções Pleno
+gupy-12719717	1	Gupy	2	Arquiteto(a) de Soluções Sênior
+gupy-12720084	1	Gupy	2	Arquiteto(a) de Soluções Sênior | Pré-Vendas Dados & IA
+solides-avgjVKGFaM	1	Sólides	4	Arquiteto(a) de Soluções – IA
+gupy-12080146	1	Gupy	2	Arquiteto(a) de TI Especialista | Produtos Financeiros
+gupy-11420916	1	Gupy	4	Arquiteto(a) ServiceNow (Plataforma Global)
+infojobs-11853481	1	InfoJobs	0	ASICS - Consultor SAP E SCM/ Matriz
+catho-37688510	1	Catho	0	Asics consultor sap e scm/ matriz
+gupy-12587262	1	Gupy	0	Assessor de Inteligência Artificial | Sede - Nova Petrópolis/RS
+infojobs-12117284	1	InfoJobs	0	Assessor Técnico De Análises Clínicas - Suporte E Implantação
+gupy-12676498	1	Gupy	1	Assistente / Analista / Desenvolvedor - GRUPO SEB
+gupy-12750047	1	Gupy	1	Assistente Administrativo - SAP
+gupy-12705254	1	Gupy	1	Assistente Administrativo SAP
+catho-38851462	1	Catho	1	Assistente Administrativo | Suporte Técnico
+gupy-12707507	1	Gupy	1	Assistente Administrativo – Suporte Técnico/AutoCAD | Newton Paiva Wyden
+catho-38269547	1	Catho	2	Assistente BI
+catho-37791978	1	Catho	0	Assistente com foco em Análise Regulatória e Ciência de Dados
+catho-38768361	1	Catho	1	Assistente Comercial e Suporte Técnico
+catho-38433509	1	Catho	0	Assistente Comercial Júnior - Software de Gestão Clínica
+gupy-12708643	1	Gupy	1	ASSISTENTE DE AGENDAMENTO - SOC
+gupy-12700806	1	Gupy	2	ASSISTENTE DE ANÁLISE DE DADOS I
+infojobs-11138469	1	InfoJobs	0	ASSISTENTE DE APOIO AO USUÁRIO DE INFORMÁTICA
+catho-37930834	1	Catho	0	Assistente de Atendimento ao Cliente - Suporte Técnico
+gupy-12198656	1	Gupy	1	Assistente de Atendimento Corporativo (CAC) Telecom/ Suporte N1- Santa Maria, Caçador, Araruama 🚀💙
+gupy-12538602	1	Gupy	0	ASSISTENTE DE ATENDIMENTO | SUPORTE TÉCNICO
+catho-38015150	1	Catho	3	ASSISTENTE DE AUTOMAÇÃO - IA
+solides-Q8wzfbHUeH	1	Sólides	4	ASSISTENTE DE B.I
+gupy-12304050	1	Gupy	1	ASSISTENTE DE B.I - TECNOLOGIA DA INFORMAÇÃO
+catho-38407456	1	Catho	1	ASSISTENTE DE BANCO DE DADOS
+catho-38015476	1	Catho	1	Assistente de Business Intelligence
+catho-38552155	1	Catho	1	Assistente de Condomínio com experiência no Software Ahreas
+infojobs-11749855	1	InfoJobs	1	Assistente De Credenciamento / Agendamento - Saúde Ocupacional - CONHECIMENTO SISTEMA SOC
+gupy-12686337	7	Catho/Gupy/InfoJobs/Sólides	6	Assistente de Dados
+catho-38100817	1	Catho	3	Assistente de Dados (foco em finanças)
+gupy-12727193	1	Gupy	0	Assistente de Dados (Vaga Afirmativa para Profissionais com Deficiência)
+infojobs-11890476	1	InfoJobs	1	ASSISTENTE DE DADOS - CONSOLAÇÃO | SÃO PAULO/SP
+gupy-12671439	1	Gupy	0	Assistente de Dados - Militar | Núcleo Elite
+solides-925787	1	Sólides	0	Assistente de Dados - O Boticário - São José do Rio Preto/SP
+infojobs-12013695	2	Catho/InfoJobs	1	Assistente De Dados - Vaga Afirmativa PCD
+catho-37847091	1	Catho	1	Assistente de dados consolação são paulo/sp
+solides-563990	1	Sólides	0	ASSISTENTE DE DADOS E DESENVOLVIMENTO DE TI
+infojobs-11539435	1	InfoJobs	0	Assistente De Dados Financeiros
+catho-38399505	1	Catho	0	Assistente de Dados PcD
+gupy-12678589	1	Gupy	0	Assistente de Dados | Salvador/BA
+gupy-12666637	1	Gupy	3	Assistente de Dados, Processos e Inovação
+infojobs-12012067	1	InfoJobs	0	Assistente De Dados- Pcd
+solides-903378	1	Sólides	1	Assistente de Data Analytics
+infojobs-12123534	2	Catho/InfoJobs	1	Assistente De Departamento Pessoal - Conhecimento Em Protheus
+gupy-12699837	1	Gupy	7	Assistente de desenvolvimento de software - Plataformas Digitais
+catho-38224062	1	Catho	0	Assistente de DP - TOTVS (Salvador)
+solides-865100	2	Sólides	1	Assistente de Help Desk
+gupy-11743954	1	Gupy	0	Assistente de Help Desk - HS Consórcios
+gupy-12722087	1	Gupy	0	Assistente de Help Desk | TI
+solides-7675	1	Sólides	0	Assistente De Help Desk/TI
+catho-37844642	2	Catho	3	Assistente de IA
+catho-38253393	1	Catho	1	Assistente de Implantação de Sistemas
+gupy-11493599	1	Gupy	1	ASSISTENTE DE INFORMATICA I
+solides-938172	3	Catho/InfoJobs/Sólides	1	Assistente de Informações Gerenciais
+gupy-2083089	5	Catho/Gupy/InfoJobs	1	Assistente de Informática
+gupy-12331638	1	Gupy	1	ASSISTENTE DE INFORMÁTICA - CAMPOS DOS GOYTACAZES
+infojobs-12063388	3	Catho/InfoJobs	0	Assistente De Informática - Itapevi - SP
+catho-37204217	1	Catho	0	Assistente de Informática - Samambaia
+infojobs-12141618	1	InfoJobs	0	Assistente De Informática - TI Infraestrutura
+catho-38937203	1	Catho	0	Assistente de Informática TI infraestrutura
+infojobs-12150967	4	Catho/InfoJobs	0	Assistente De Informática | ATACADÃO
+solides-tsK4Wu3GdP	4	Catho/InfoJobs/Sólides	2	ASSISTENTE DE INFRAESTRUTURA
+solides-889744	1	Sólides	1	ASSISTENTE DE INFRAESTRUTURA (EDIFICAÇÕES OU ESTRADAS) - (Cópia)
+gupy-12724506	1	Gupy	0	Assistente de Infraestrutura (Manutenção)
+gupy-12760458	1	Gupy	0	Assistente de Infraestrutura - Maceió
+gupy-12623716	1	Gupy	0	Assistente de Infraestrutura De Redes (Field) Cuiabá e Região MT 🚀
+gupy-12623781	1	Gupy	0	Assistente de Infraestrutura de Redes (Field)- Chapada dos Guimarães e Região - MT🚀
+gupy-12727174	1	Gupy	0	Assistente de Infraestrutura de Redes (Field)- Cuiabá - MT
+gupy-12623785	1	Gupy	0	Assistente de Infraestrutura de Redes (Field)- Guarulhos e região SP 🚀
+gupy-12216849	1	Gupy	0	Assistente De Infraestrutura De Redes - Santa Cruz do Sul- RS 🚀💙
+gupy-12188308	1	Gupy	0	Assistente De Infraestrutura De Redes -Telecom - Porto Alegre RS 🚀💙
+gupy-12374078	1	Gupy	0	Assistente De Infraestrutura De Redes Telecom Canoas RS 🚀💙
+gupy-12702211	1	Gupy	1	Assistente de Infraestrutura e Elétrica - Regional Sapezal
+solides-863739	1	Sólides	5	Assistente de Infraestrutura e Sistemas
+gupy-12746107	1	Gupy	0	Assistente de Infraestrutura e TI | Sede Nova Petrópolis/RS
+infojobs-12036794	3	Catho/InfoJobs	1	Assistente De Infraestrutura Noturno
+infojobs-12062261	1	InfoJobs	0	Assistente De Infraestrutura TELECOM
+catho-38060420	1	Catho	0	Assistente de Inteligência Artificial
+solides-935384	1	Sólides	0	Assistente de Inteligência de Dados
+catho-38016838	1	Catho	1	Assistente de monitoramento I (Suporte N1)
+solides-JWRPuYvg7S	1	Sólides	1	Assistente de NOC Junior
+infojobs-11957409	2	Catho/InfoJobs	1	ASSISTENTE DE PLANEJAMENTO NOC
+infojobs-11860429	2	Catho/InfoJobs	1	ASSISTENTE DE POWER BI
+catho-36930522	1	Catho	4	Assistente de Power BI (Guaianazes)
+infojobs-11907464	1	InfoJobs	1	ASSISTENTE DE POWER BI - COTIA
+catho-37924560	1	Catho	1	Assistente de power bi cotia
+catho-38420800	1	Catho	1	Assistente de Processamento de Dados
+gupy-12178842	1	Gupy	0	ASSISTENTE DE PROCESSAMENTO DE DADOS - CAMPOS DOS GOYTACAZES
+catho-38834853	1	Catho	2	Assistente de Processos / Suporte SAP Business One - Presencial
+infojobs-12137208	2	Catho/InfoJobs	1	Assistente De Projetos TI - Porto Alegre RS
+catho-37942962	1	Catho	1	Assistente de pré vendas (APN) TOTVS
+gupy-11596481	1	Gupy	3	ASSISTENTE DE QUALIDADE DE DADOS
+infojobs-12095879	1	InfoJobs	0	Assistente De Redes
+gupy-12622306	1	Gupy	0	Assistente de Redes (FIELD) Guarantã do Norte e Região MT 🚀
+gupy-12623807	1	Gupy	0	Assistente de Redes (FIELD) Vera e Região MT 🚀
+catho-38862330	1	Catho	0	Assistente de Redes Infraestrutura
+catho-38949696	1	Catho	1	Assistente de RH - People Analytics
+catho-38601758	2	Catho	2	Assistente de Segurança da Informação
+gupy-12748066	1	Gupy	1	Assistente de Segurança da Informação (SOC).
+gupy-12441612	2	Gupy	3	Assistente de Service Desk
+solides-810491	1	Sólides	1	Assistente de Service Desk (Suporte N1 - Telefonia)
+catho-37752433	1	Catho	0	Assistente de Service Desk Júnior.
+infojobs-12116665	2	Catho/InfoJobs	0	Assistente De Sistemas
+solides-3ZAUk4MjJU	1	Sólides	0	ASSISTENTE DE SISTEMAS (ERP)
+gupy-12700934	1	Gupy	2	Assistente de Sistemas - Lavras MG - Vaga também para PcD
+infojobs-12076282	1	InfoJobs	1	Assistente De Sistemas - Matriz/MG
+infojobs-12101764	1	InfoJobs	5	Assistente De Sistemas Da Controladoria Jurídica
+solides-832235	1	Sólides	3	Assistente de sistemas de TI
+catho-38862539	1	Catho	2	Assistente de Sistemas e Automação
+infojobs-12148436	2	Catho/InfoJobs	0	Assistente De Sistemas ERP
+catho-38651505	1	Catho	1	Assistente de Sistemas Matriz/MG
+catho-38236465	1	Catho	2	ASSISTENTE DE SISTEMAS, PROCESSOS E DADOS
+gupy-3937722	1	Gupy	1	Assistente de Software - Pessoa com deficiência [Banco de Talentos]
+gupy-12694242	21	Catho/Gupy/InfoJobs/Sólides	2	ASSISTENTE DE SUPORTE
+gupy-12321607	1	Gupy	1	Assistente de Suporte (ERP)- Vaga afirmativa PCD
+infojobs-12081047	1	InfoJobs	0	Assistente De Suporte - Afirmativa Para Pessoas Com Deficiência (Pcd)
+solides-v9xAi3F0fC	1	Sólides	0	ASSISTENTE DE SUPORTE - Nissey Participações
+solides-NmeIyU5DyZ	2	Sólides	0	ASSISTENTE DE SUPORTE - SISTEMAS
+gupy-12316488	1	Gupy	1	Assistente de Suporte - TecFood [BH]
+solides-936174	1	Sólides	0	Assistente de Suporte - Terça à sábado das 14h00 às 23h00
+solides-11719	1	Sólides	0	Assistente de Suporte -Estágio
+gupy-12682091	1	Gupy	0	Assistente de Suporte a Operação
+solides-942582	1	Sólides	0	ASSISTENTE DE SUPORTE AO PRODUTO
+infojobs-12129995	2	Catho/InfoJobs	1	ASSISTENTE DE SUPORTE AO PRODUTO (VENDAS)
+gupy-12415640	1	Gupy	1	Assistente de Suporte de Central de Atendimento - Curitiba/PR
+infojobs-12100339	1	InfoJobs	1	Assistente De Suporte De Crediário
+catho-38442575	1	Catho	1	Assistente de suporte de informática
+solides-941525	2	Sólides	1	Assistente de Suporte de Qualidade
+infojobs-12009362	2	Catho/InfoJobs	1	Assistente De Suporte De Sistemas
+solides-TxlbeWnWnh	1	Sólides	0	Assistente de Suporte de T.I (Infraestrutura)
+gupy-12416269	1	Gupy	1	ASSISTENTE DE SUPORTE DE T.I - CLÍNICAS
+infojobs-12129997	2	Catho/InfoJobs	1	Assistente De Suporte De Telemetria (Atendimento Ao Cliente)
+catho-37896231	1	Catho	1	Assistente de Suporte de Telemetria - Centro, Curitiba/PR
+infojobs-11898747	1	InfoJobs	1	Assistente De Suporte De Telemetria – Centro, Curitiba/PR
+gupy-12525234	9	Catho/Gupy/InfoJobs	2	Assistente de Suporte de TI
+gupy-12501901	1	Gupy	2	Assistente de Suporte de TI | Holding
+solides-861576	1	Sólides	0	Assistente de Suporte e Instalação
+solides-893108	1	Sólides	0	Assistente de Suporte e Monitoramento
+infojobs-12077253	2	Catho/InfoJobs	0	ASSISTENTE DE SUPORTE E OPERAÇÕES HOTELARIA
+catho-38101117	1	Catho	0	Assistente de suporte interno/externo
+gupy-12553867	1	Gupy	1	ASSISTENTE DE SUPORTE N1
+gupy-12470375	1	Gupy	1	ASSISTENTE DE SUPORTE N1 B2B
+catho-37859008	1	Catho	0	Assistente de Suporte Nível 2
+solides-749209	5	Catho/InfoJobs/Sólides	1	Assistente de Suporte Operacional
+gupy-12666412	1	Gupy	1	Assistente de Suporte Operacional - Maringá/PR
+infojobs-11971538	1	InfoJobs	0	Assistente De Suporte Pós-Venda 5X2
+catho-38208017	1	Catho	0	Assistente de Suporte PósVenda 5x2
+catho-38063498	20	Catho	0	Assistente de Suporte Receptivo via Voz Osasco
+infojobs-12140489	2	Catho/InfoJobs	0	Assistente De Suporte Telefonia Móvel
+catho-38615278	1	Catho	1	Assistente de Suporte TI
+gupy-12282581	1	Gupy	0	Assistente de Suporte TI - Pessoa com Deficiência
+solides-100793	1	Sólides	0	Assistente de Suporte TI I SER/FECAF
+gupy-12423837	22	Catho/Gupy/InfoJobs/Sólides	2	Assistente de Suporte Técnico
+infojobs-12142396	2	Catho/InfoJobs	5	Assistente De Suporte Técnico (Ti)
+gupy-12437524	1	Gupy	1	Assistente de Suporte Técnico - Banco de Talentos
+solides-937637	1	Sólides	0	ASSISTENTE DE SUPORTE TÉCNICO - CUIABÁ/MT
+gupy-12733039	1	Gupy	0	Assistente de Suporte Técnico - HT SOLUTIONS
+catho-38899158	1	Catho	0	Assistente de Suporte Técnico - Júnior/Pleno São Paulo - SP - Presencial (Zona sul)
+solides-867721	1	Sólides	0	ASSISTENTE DE SUPORTE TÉCNICO - N1
+catho-38195016	1	Catho	0	Assistente de Suporte Técnico - NOC
+gupy-11296508	2	Gupy/Sólides	3	Assistente de Suporte Técnico de TI
+gupy-12442231	1	Gupy	1	Assistente de Suporte Técnico I | GGNET - Caçador SC

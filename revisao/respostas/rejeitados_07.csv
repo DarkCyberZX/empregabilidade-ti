@@ -1,0 +1,34 @@
+﻿id_exemplo;titulo;veredito;consultou_descricao;motivo;termo_para_regra
+catho-38114703;Work From Home Agile Business Analyst;TI;sim;Analista de negócios no time de desenvolvimento: requisitos e testes de aceitação de software;agile business analyst
+catho-38118428;Work From Home Business Analyst;TI;sim;"Elo entre usuários e times de desenvolvimento; levanta requisitos e documentação funcional";business analyst
+catho-38114705;Work From Home Technical Business Analyst;TI;sim;"Elo entre usuários e times de desenvolvimento; requisitos de produto de software";technical business analyst
+catho-38114704;Work From Home Business Management Analyst;TI;sim;Descrição igual à do Agile Business Analyst: time de desenvolvimento, requisitos, UAT;business management analyst
+catho-38116941;Work From Home Data Analyst - Growth Marketing;TI;sim;Analista de dados: SQL, Python, dashboards Tableau e modelos preditivos;data analyst
+catho-38118385;Work From Home Distributed Training Engineer;TI;sim;Engenharia de machine learning: treinamento distribuído em GPU com PyTorch;training engineer
+catho-38118125;Work From Home ETL Engineer;TI;sim;Engenheiro de ETL, engenharia de dados;etl engineer
+catho-38116950;Work From Home Junior Palantir Foundry Analyst;TI;sim;Pipelines e modelagem de dados no Palantir Foundry com SQL/Python;palantir foundry
+catho-38116685;Work From Home Junior SDET;TI;sim;SDET: engenheiro de software em testes, QA automatizado;sdet
+catho-38114726;Work From Home Kotlin Engineer;TI;sim;Desenvolvedor Kotlin;kotlin engineer
+catho-38114683;Work From Home Marketing / Data Analyst;TI;sim;Analista de dados de marketing: dashboards, relatórios, trabalho com engenharia de dados;data analyst
+catho-38116607;Work From Home Palantir Foundry Engineer;TI;sim;Engenheiro de dados na plataforma Palantir Foundry: pipelines e modelos;palantir foundry
+catho-38116918;Work From Home Product Designer;TI;sim;Product designer UX/UI de plataforma SaaS: wireframes, protótipos, design system;product designer
+catho-38116957;Work From Home Risk & Governance Analyst;TI;sim;Governança de TI e riscos de segurança da informação (ISO 27001, COBIT);risk & governance analyst
+catho-38114702;Work From Home Ruby Engineer;TI;sim;Desenvolvedor Ruby;ruby engineer
+catho-38114784;Work From Home Ruby Junior Engineer;TI;sim;Desenvolvedor Ruby júnior;ruby junior engineer
+catho-38114521;Work From Home Ruby on Rails Engineer;TI;sim;Desenvolvedor Ruby on Rails;ruby on rails
+catho-38118170;Work From Home Ruby Senior Engineer;TI;sim;Desenvolvedor Ruby sênior;ruby senior engineer
+catho-38116686;Work From Home Semi Senior SDET;TI;sim;SDET: engenheiro de software em testes, QA automatizado;sdet
+catho-38118399;Work From Home Senior Data Analyst (HealthCare);TI;sim;Analista de dados sênior: Databricks, métricas e pipelines de dados;data analyst
+catho-38116687;Work From Home Senior SDET;TI;sim;SDET sênior: engenheiro de software em testes, QA automatizado;sdet
+catho-38116642;Work From Home Staff Database Engineer;TI;sim;Engenheiro de banco de dados: arquitetura, otimização de SQL e desempenho;database engineer
+catho-38118365;Work From Home Test Automation Engineer (Playwright);TI;sim;Engenheiro de automação de testes de software com Playwright;test automation engineer
+gupy-12699013;🟡Especialista em Criptografia e Segurança/ Produtos Criptográficos - PRESENCIAL|CAMPINAS/SP;TI;sim;Arquiteto de segurança e criptografia: protocolos, gestão de chaves, revisão de código;especialista em criptografia e seguranca
+catho-38116659;Work From Home Business Analyst Lead;LIMITROFE;sim;"Líder de análise de negócios em empresa de software; descrição genérica, cita TI";business analyst
+catho-38116660;Work From Home Business Analyst Manager;LIMITROFE;sim;"Gerente de análise de negócios; descrição genérica, cita integração de sistemas";business analyst
+catho-38116652;Work From Home Business Analyst Trainee;LIMITROFE;sim;Trainee de análise de negócios: requisitos, mas também pesquisa de mercado e relatórios;business analyst
+catho-38116668;Work From Home Junior Business Analyst at BairesDev;LIMITROFE;sim;Analista de negócios júnior: requisitos e apoio a times técnicos, descrição genérica;business analyst
+catho-38116692;Work From Home Semi Senior Business Analyst;LIMITROFE;sim;"Analista de negócios: requisitos para soluções técnicas, consulta a banco de dados; genérico";business analyst
+catho-38116964;Work From Home Talent Intelligence Analyst (TGHD);LIMITROFE;sim;"Análise de dados e dashboards de recrutamento; mistura BI com função de RH";talent intelligence analyst
+gupy-11004958;Vidalink - BANCO DE TALENTOS #ChegajuntoTECNOLOGIA;LIMITROFE;sim;Banco de talentos da área de Tecnologia (dev, QA, dados, infra), sem cargo definido;banco de talentos tecnologia
+gupy-11004843;Vidalink - BANCO DE TALENTOS #ChegaJuntoPRODUTOS;LIMITROFE;sim;"Banco de talentos de produtos digitais, sem cargo definido; requisito cita Customer Success";banco de talentos produtos
+gupy-12569690;📈Gerente de Projetos/Programa - Campinas/SP;LIMITROFE;sim;"Gerente de projetos/PMO em empresa de segurança da informação; roadmaps técnicos, descrição genérica";gerente de projetos

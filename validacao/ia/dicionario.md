@@ -1,0 +1,87 @@
+# Dicionário de competências do TCC (nome: expressão regular)
+
+## Técnicas
+- Python: `\bpython\b`
+- Java: `\bjava\b(?!\s*script)`
+- JavaScript: `\bjavascript\b|\bjs\b`
+- TypeScript: `\btypescript\b`
+- C#: `c#|c sharp`
+- .NET: `\.net\b|dotnet`
+- PHP: `\bphp\b`
+- Go: `\bgolang\b|\bgo lang\b`
+- Kotlin: `\bkotlin\b`
+- Swift: `\bswift\b`
+- C/C++: `\bc\+\+|\bc/c\+\+`
+- Ruby: `\bruby\b`
+- Dart/Flutter: `\bflutter\b|\bdart\b`
+- R: `\blinguagem r\b|\br studio\b|\brstudio\b`
+- COBOL: `\bcobol\b`
+- ABAP: `\babap\b`
+- SQL: `\bsql\b`
+- NoSQL: `\bnosql\b`
+- PostgreSQL: `postgres`
+- MySQL: `\bmysql\b`
+- SQL Server: `sql server`
+- Oracle: `\boracle\b`
+- MongoDB: `mongo`
+- React: `\breact\b|react\.?js`
+- React Native: `react native`
+- Angular: `\bangular\b`
+- Vue: `\bvue\b|vue\.?js`
+- Node.js: `\bnode\b|node\.?js`
+- Next.js: `next\.?js`
+- Spring: `\bspring\b`
+- Django: `\bdjango\b`
+- Flask: `\bflask\b`
+- FastAPI: `fastapi`
+- Laravel: `\blaravel\b`
+- HTML/CSS: `\bhtml\b|\bcss\b`
+- API REST: `\brest\b|restful|\bapis?\b`
+- Microsserviços: `micro.?servi`
+- Mensageria (Kafka/RabbitMQ): `kafka|rabbitmq|mensageria`
+- AWS: `\baws\b|amazon web services`
+- Azure: `\bazure\b`
+- GCP: `\bgcp\b|google cloud`
+- Docker: `\bdocker\b`
+- Kubernetes: `kubernetes|\bk8s\b`
+- Terraform: `terraform`
+- CI/CD: `ci/cd|ci ?& ?cd|\bci\b|jenkins|github actions|gitlab ci|azure devops|integra[cç][aã]o cont[ií]nua|entrega cont[ií]nua|deploy cont[ií]nuo`
+- Git: `\bgit\b|github|gitlab|bitbucket`
+- Linux: `\blinux\b`
+- Windows Server: `windows server`
+- Redes (TCP/IP): `tcp/ip|\bredes\b(?! sociais| neurais| de (?:lojas|varejo|supermercados?|farm[aá]cias|drogarias|cosm[eé]ticos|hot[eé]is|restaurantes|franquias|ensino|escolas|sa[uú]de|hospitais|cl[ií]nicas|laborat[oó]rios|parceiros|relacionamento|contatos|distribui|vendas|atendimento|postos|academias|concession|varejistas|empresas|unidades|filiais))|firewall|\bvpn\b|roteador|\bswitch(?:es)?\b|\blan\b|\bwan\b`
+- Active Directory: `active directory|\bad\b(?!-)`
+- ITIL: `\bitil\b`
+- Power BI: `power ?bi`
+- Excel: `\bexcel\b`
+- Tableau: `tableau`
+- Qlik: `\bqlik`
+- ETL: `\betl\b|\belt\b`
+- Spark: `\bspark\b`
+- Databricks: `databricks`
+- Airflow: `airflow`
+- Pandas: `\bpandas\b`
+- Machine Learning: `machine learning|aprendizado de m[aá]quina`
+- IA / LLM: `intelig[eê]ncia artificial|\bllms?\b|\bgenai\b|ia generativa|\bia\b`
+- Estatística: `estat[ií]stic`
+- Testes automatizados: `testes? automatizad|automa[cç][aã]o de testes|selenium|cypress|jest|junit`
+- Segurança (cyber): `seguran[cç]a da informa|cyber|ciberseg|pentest|\bsoc\b|\biso 27001`
+- Scrum/Ágil: `scrum|kanban|\bagile\b|(?:metodologias?|m[eé]todos?|pr[aá]ticas?|frameworks?|cerim[oô]nias?|times?|squads?|gest[aã]o|projetos?) [aá]ge?is\b|(?:metodologia|pr[aá]tica|gest[aã]o|abordagem|framework) [aá]gil\b`
+- Clean Code/SOLID: `clean code|solid\b|design patterns`
+- SAP: `\bsap\b`
+- Salesforce: `salesforce`
+- UX/UI: `\bux\b(?! writ)|(?<!material )(?<!material-)(?<!soap )(?<!testes de )(?<!teste de )\bui\b(?! builder| tests?\b)|\bfigma\b`
+- Android/iOS: `\bandroid\b|\bios\b`
+
+## Comportamentais
+- Comunicação: `(?:boa|excelente|[oó]tima|habilidades? de|habilidades? em|capacidade de|facilidade de|facilidade na|facilidade em) comunica[cç][aã]o|comunica[cç][aã]o (?:verbal|escrita|oral|clara|eficaz|eficiente|assertiva|interpessoal|objetiva)|comunicativ|(?:capacidade|facilidade|habilidade) (?:de|para|em) se comunicar|comunicar-se (?:bem|com clareza|de forma)`
+- Trabalho em equipe: `trabalh(?:o|ar) em (?:equipe|time|conjunto)|esp[ií]rito de (?:equipe|time)|(?:perfil|postura|atitude|esp[ií]rito|pessoa|profissional|forma|maneira|atua[cç][aã]o|modo) colaborativ[oa]|relacionamento interpessoal|colabora[cç][aã]o com (?:o time|a equipe|os times|as equipes|outras [aá]reas|outros times|outras equipes)`
+- Proatividade: `proativ`
+- Resolução de problemas: `resolu[cç][aã]o de problemas|resolver problemas|solu[cç][aã]o de problemas|solucionar problemas|capacidade (?:de|para) (?:resolver|solucionar)|problem solving`
+- Organização: `\borganizad[oa]|senso de organiza|capacidade de organiza|boa organiza|organiza[cç][aã]o (?:pessoal|e planejamento|e gest)`
+- Autonomia: `autonom[ií]a(?! para| e protagonismo)|(?:forma|maneira|perfil|profissional) aut[oô]nom[oa]|autodidat`
+- Liderança: `(?:capacidade|habilidades?|perfil|esp[ií]rito|experi[eê]ncia|viv[eê]ncia|compet[eê]ncias?|postura|papel|fun[cç][aã]o|atua[cç][aã]o|senso) (?:de|em|na|com|como) lideran[cç]a\b(?!s)|lideran[cç]a (?:de|da|do|das|dos) (?:equipes?|times?|pessoas|projetos?|squads?|profissionais)|lideran[cç]a (?:t[eé]cnica|situacional|servidora|inspiradora|de pessoas)|lidera(?:r|ndo) (?:equipes?|times?|pessoas|projetos?|squads?|uma equipe|um time|a equipe|o time)|gest[aã]o de (?:pessoas|equipes?|times?)`
+- Pensamento analítico: `(?:pensamento|perfil|vis[aã]o|capacidade|habilidade) anal[ií]tic|racioc[ií]nio (?:l[oó]gico|anal[ií]tico)`
+- Aprendizado contínuo: `aprendizado cont[ií]nuo|vontade de aprender|curios|autodesenvolv|aprender (?:coisas novas|continuamente|r[aá]pido)`
+- Adaptabilidade: `adaptabilidade|capacidade de adapta|facilidade de adapta|lidar com mudan`
+- Foco no cliente: `foco (?:no|em|do) clientes?|orienta[cç][aã]o (?:ao|para o) cliente|(?<!gest[aã]o de )(?<!gest[aã]o do )(?<!sistema de )(?<!sistemas de )(?<!plataforma de )(?<!plataformas de )relacionamento com (?:o |os )?clientes?(?! \(crm\))`

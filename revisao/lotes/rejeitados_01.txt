@@ -1,0 +1,1401 @@
+id_exemplo	anuncios	plataformas	grupos_ti_na_descricao	titulo
+solides-502595	1	Sólides	0	"Base teste" - analista de marketing
+solides-712751	1	Sólides	3	"Teste"
+gupy-5322992	1	Gupy	0	# 01 BANCO DE TALENTOS - BANCO DIGITAL BBC
+infojobs-12007051	2	Catho/InfoJobs	1	# 1231 Gerente De Desenvolvimento De Negócios II
+solides-VFWMySYw1j	1	Sólides	0	# 360774 Representante Comercial - Produtos de Jardinagem
+catho-37791197	1	Catho	0	#1066 - 119 - Auxiliar de Instalação de Sistemas de Segurança
+catho-37791031	1	Catho	0	#1066 - 119 - Instalador de Sistemas de Segurança
+catho-37795950	1	Catho	1	#1066 - Técnico de Segurança do Trabalho Offshore
+catho-37795533	1	Catho	1	#1066-16 - Especialista em Suporte ao cliente ES
+catho-37795233	1	Catho	1	#1066-16 - Especialista em Suporte ao cliente Macaé
+catho-37795047	1	Catho	0	#1079 - Monitor de Segurança - Operador de CFTV - Glória
+catho-37796204	1	Catho	0	#1094 Designer de produto
+catho-37841244	1	Catho	0	#1094 Técnico de Segurança do Trabalho
+catho-37718149	1	Catho	0	#1159 - ANALISTA DE DESENVOLVIMENTO DE PRODUTO SR (HARDWARE)
+infojobs-12094218	2	Catho/InfoJobs	0	#1369 - ELETRICISTA DE SISTEMA DE ALARME DE INCÊNDIO
+infojobs-12112454	2	Catho/InfoJobs	0	#1413 Técnico De Segurança Eletrônica
+catho-37928645	1	Catho	0	#153899 - VENDEDOR(A) LOJA PRODUTOS HOSPITALARES - JUNDIAÍ, SP
+solides-YSo9NKUxZn	1	Sólides	0	#360775 Representante Comercial - Produtos de Jardinagem
+solides-e4J02N6412	1	Sólides	0	#360781 Representante Comercial - Produtos de Jardinagem
+solides-718111	1	Sólides	1	#599 - Tecnico em Segurança do Trabalho
+solides-774711	1	Sólides	1	#599.1 - Tecnico em Segurança do Trabalho
+solides-802779	1	Sólides	0	#624 - Representante Comercial – Soluções em Tecnologia
+solides-805966	1	Sólides	1	#625 - Instrutor de Informática
+solides-824209	1	Sólides	0	#627 - Vendedor de sistema de Segurança e Telefonia - Externo
+solides-20795	1	Sólides	0	#GDP-500 - Estágio de Pesquisa em Redes
+solides-24932	1	Sólides	0	#GDP-591 - Estágio de Desenvolvimento
+solides-UGVMPJy9sR	1	Sólides	1	(Banco de Talentos) Assessor Especialista Generalista de Produtos – Sacre Investimentos
+gupy-12426444	1	Gupy	0	(BANCO DE TALENTOS) Live Marketing | Produtor(a) de Eventos Sênior
+solides-650482	1	Sólides	0	***teste envio de e-mailxcódico***
+infojobs-11892199	1	InfoJobs	0	- PROMOTOR(A) DE VENDAS C/CARRO - CURITIBA/PR (TECNOLOGIA)
+infojobs-11887748	1	InfoJobs	1	- SUPERVISOR(A) DE MERCHANDISING C/CARRO - CURITIBA/PR (TECNOLOGIA)
+catho-38666896	1	Catho	0	. programador de manutenção - pcm
+infojobs-12105164	1	InfoJobs	0	. PROGRAMADOR DE MANUTENÇÃO – PCM
+solides-821346	1	Sólides	3	000.3839523 - PESSOA ESTAGIÁRIA
+gupy-12705882	1	Gupy	1	0116 - Estágio Nível Superior - Relacionamento Digital Receptivo - Porto Alegre - RS
+infojobs-11624428	1	InfoJobs	0	01515/2026 - Especialista De Ensino II - Horista - Docência Em Segurança Do Trabalho
+infojobs-11696240	1	InfoJobs	1	01764/2026 - Especialista De Ensino I - Horista - Docência Em Tecnologia Da Informação
+infojobs-11736228	2	Catho/InfoJobs	1	01877/2026 - Especialista De Ensino I - Horista - Docência Em Tecnologia Da Informação
+solides-544118	1	Sólides	0	0225007 - Engenheiro sênior infraestrutura rodoviária - Itapetininga/ SP
+solides-544194	1	Sólides	0	0225008 - Engenheiro sênior infraestrutura rodoviária - S. J. do Rio Preto/ SP
+solides-544154	1	Sólides	0	0225009 - Engenheiro sênior infraestrutura rodoviária - Barretos/ SP
+infojobs-11934720	2	Catho/InfoJobs	1	02378/2026 - Especialista De Ensino II - Horista - Docência Em Elétrica/Automação Industrial
+infojobs-11962331	2	Catho/InfoJobs	1	02437/2026 - Especialista De Ensino II - Horista - Docência Em Automação Industrial
+infojobs-11996968	2	Catho/InfoJobs	1	02518/2026 - Especialista De Ensino II - Horista - Docência Em Segurança Do Trabalho
+catho-38719056	1	Catho	0	02616 2026 especialista de ensino ii mensalista docencia em automacao industrial
+infojobs-12104692	2	Catho/InfoJobs	0	02714/2026 - Engenheiro De Segurança Do Trabalho
+catho-38851819	1	Catho	1	02740/2026 - Analista em Pesquisa de Desenvolvimento Tecnológico e Inovação - Pleno
+infojobs-12121018	1	InfoJobs	2	02740/2026 - Analista Em Pesquisa De Desenvolvimento Tecnológico E Inovação – Pleno
+catho-38904274	1	Catho	0	02759/2026 - Analista em Pesquisa de Desenvolvimento Tecnológico e Inovação - Pleno
+infojobs-12129298	1	InfoJobs	0	02759/2026 - Analista Em Pesquisa De Desenvolvimento Tecnológico E Inovação – Pleno
+infojobs-12149082	2	Catho/InfoJobs	1	02785/2026 - Especialista De Ensino II - Horista - Docência Na Área De Saúde/Segurança Do Trabalho
+gupy-12726042	1	Gupy	1	0703 - Analista de Desenvolvimento de Negócios - Área de investimentos - Guarapuava/PR
+gupy-11725551	1	Gupy	0	0704/2026 - Técnico de Segurança do Trabalho JR - (SESI RONDONÓPOLIS/MT)
+gupy-12775116	1	Gupy	1	0719.001 Analista de Desenvolvimento de Negócios - Sede Regional Prudentópolis/Pr
+gupy-12774034	1	Gupy	1	0719.001 Assistente de Desenvolvimento de Negócios (Consórcio) - Sede Regional Prudentópolis/Pr
+gupy-12671269	1	Gupy	1	0812 - Assessor de Desenvolvimento do Cooperativismo - Manaus/AM
+gupy-12383643	1	Gupy	0	0812 - Assessor Pedagógico (terceirizado) - Programas Educacionais do Sicredi - Campo Verde/MT
+gupy-12383837	1	Gupy	0	0812 - Assessor Pedagógico (terceirizado) - Programas Educacionais do Sicredi - Manaus/AM
+gupy-12383520	1	Gupy	0	0812 - Assessor Pedagógico (terceirizado) - Programas Educacionais do Sicredi - Sorriso/MT
+gupy-11927526	1	Gupy	1	0812 - Assistente de Desenvolvimento de Negócios - Foco em Seguros / Sede Administrativa (Sorriso-MT)
+gupy-12619490	1	Gupy	1	0910/2026 - Estagiário - Ensino Superior - Economia (GERÊNCIA DE DESENVOLVIMENTO INDUSTRIAL - CUIABÁ/MT)
+gupy-12576003	1	Gupy	1	0913/2026 - Instrutor de Nível Técnico PL - Segurança do Trabalho (SESI RONDONÓPOLIS/MT)
+gupy-9556873	1	Gupy	1	1 # Programa de Talentos para Aprendizes - Comercial
+gupy-9444617	1	Gupy	0	1 # Programa de Talentos para Aprendizes com Deficiência
+catho-38823369	1	Catho	0	1043 - SUPERVISOR DE SEGURANÇA BILINGUE / Itaim Bibi
+infojobs-12096844	2	Catho/InfoJobs	1	1113 - Analista De Segurança Patrimonial Sênior
+infojobs-12125388	2	Catho/InfoJobs	0	1122 - Consultor De Plano De Saúde Digital (PJ)
+infojobs-12125646	6	Catho/InfoJobs	0	1122 - Vendedor(A) De Produtos Médico-Hospitalares (PJ)
+gupy-11638389	1	Gupy	0	118466 - Técnico(a) Rede II
+gupy-12482334	1	Gupy	2	12482334 - Especialista de Produto L2 - Júnior
+gupy-12627550	1	Gupy	7	12627550 - Engenheiro Kubernetes Sênior
+gupy-12645599	1	Gupy	7	12645599 - Analista de Performance Sênior
+gupy-12728266	1	Gupy	4	12728266 -ANALISTA DE NEGÓCIOS SÊNIOR
+gupy-12732299	1	Gupy	3	12732299 - Gerente de Pré-vendas
+infojobs-12138310	6	Catho/InfoJobs	0	13276 - Estágio Em Segurança Do Trabalho - Cachoeirinha/RS
+gupy-12729288	1	Gupy	0	15.10 Teste - São Paulo
+gupy-12723004	1	Gupy	0	2 - Programa Jovem Aprendiz
+gupy-12769177	1	Gupy	1	202 - Assistente de Negócios - Célula Digital - Caxias do Sul/RS
+infojobs-12050862	2	InfoJobs	0	2023 - Mecânico De Manut. Preventiva E Corretiva De Sistemas De Ar Condicionado E Ventilação
+gupy-12770956	1	Gupy	0	22.10 Vaga para etapa convocação - TESTE
+catho-37931171	1	Catho	0	2241 COMPRADOR SÊNIOR - T.I.
+catho-38016983	1	Catho	4	2247 PRODUCT COST CONTROLLER (33998)
+infojobs-11965199	1	InfoJobs	0	2260 ESPECIALISTA FINANCEIRO - CONTÁBIL - SAP
+catho-38167013	1	Catho	1	2260 especialista financeiro contábil sap
+gupy-12719089	1	Gupy	3	22661-Especialista Qualidade
+gupy-12416193	1	Gupy	1	2267946 - TÉCNICO DE SEGURANÇA DO TRABALHO
+infojobs-12024599	1	InfoJobs	0	2276 ANALISTA GESTÃO PESSOAS JR - DADOS E INDICADORES
+catho-38437420	1	Catho	0	2276 analista gestão pessoas jr dados e indicadores
+gupy-12642342	1	Gupy	1	2278035 - TÉCNICO EM SEGURANÇA DO TRABALHO
+infojobs-12036916	1	InfoJobs	0	2279 SPECIALIST ENGINEER - STEERING SYSTEMS (35228)
+catho-38501329	1	Catho	0	2279 specialist engineer steering systems (35228)
+infojobs-12044463	2	Catho/InfoJobs	0	2282 SENIOR SYSTEM PERFORMANCE ENGINEER (35131)
+gupy-12771694	1	Gupy	0	23.10 Vaga teste
+infojobs-12072502	1	InfoJobs	0	2307 SENIOR SYSTEM VERIFICATION ENGINEER - FW (35671)
+catho-38638135	1	Catho	1	2307 senior system verification engineer fw (35671)
+infojobs-12112032	2	Catho/InfoJobs	0	2317 TÉCNICO DE AUTOMAÇÃO INDUSTRIAL
+infojobs-12151628	1	InfoJobs	0	2327 TÉCNICO DE SEGURANÇA DO TRABALHO
+infojobs-12137945	1	InfoJobs	0	32/2026 - Analista Técnico I - COMUNICAÇÃO E MARKETING – REDES SOCIAIS
+gupy-11844777	1	Gupy	0	343725 - MAUA - ESTAGIARIO ENGENHARIA CONTROLE E AUTOMAÇÃO
+gupy-12540355	1	Gupy	1	375172 - SAO BERNARDO DO CAMPO - PROGRAMADOR PRODUCAO
+gupy-12714571	1	Gupy	1	382240 - SERTAOZINHO - TECNICO SEGURANCA DO TRABALHO-CTD
+solides-93004	1	Sólides	0	4121 - Analista de Marketing Digital (Home-Office)
+solides-921755	1	Sólides	1	466.6620912 - PESSOA TECNICO DE SEGURANCA PLENO
+solides-935821	1	Sólides	1	517.6972741 - PESSOA TECNICO DE SEGURANCA DO TRABALHO
+solides-939835	1	Sólides	1	529.7030937 - PESSOA TECNICO EM SEGURANCA DO TRABALHO ESPECIALISTA
+solides-877141	1	Sólides	1	530.5265824 - PESSOA TECNICO DE SEGURANÇA DO TRABALHO ESPECIALISTA
+solides-908676	1	Sólides	1	538.6163477 - PESSOA TECNICO DE SEGURANCA DO TRABALHO
+solides-837112	1	Sólides	1	550.5846127 - PESSOA TÉCNICO DE SEGURANCA DO TRABALHO
+solides-892788	1	Sólides	0	550.5848413 - PESSOA TÉCNICO DE DESENVOLVIMENTO DE MINA
+solides-905979	1	Sólides	1	550.6220607 - PESSOA TÉCNICO DE SEGURANCA DO TRABALHO
+solides-817406	1	Sólides	1	558.3753309 - PESSOA TECNICO DE SEGURANCA DO TRABALHO
+solides-858220	1	Sólides	1	558.4795107 - PESSOA TECNICO DE SEGURANCA DO TRABALHO (TEMPORARIA)
+solides-800557	1	Sólides	1	558.6153140 - PESSOA TECNICO DE SEGURANCA
+solides-836967	1	Sólides	0	560.4132447 - PESSOA TECNICO DE SEGURANCA DO TRABALHO ESPECIALIZADO
+solides-939609	1	Sólides	0	565.7091399 - PESSOA TECNICO DE SEGURANCA DO TRABALHO MASTER
+solides-939610	1	Sólides	0	565.7125400 - PESSOA TECNICO DE SEGURANCA DO TRABALHO MASTER
+solides-934950	1	Sólides	0	567.6944820 - PESSOA ENGENHEIRO DE SEGURANCA DO TRABALHO ESPECIALISTA (AFRICA)
+solides-903856	1	Sólides	1	571.4815802 - PESSOA TECNICO EM SEGURANCA DO TRABALHO PLENO III
+solides-903822	1	Sólides	0	571.4866005 TECNICO EM SEGURANCA DO TRABALHO MASTER II
+solides-903846	1	Sólides	1	571.4875533 - PESSOA TECNICO EM SEGURANCA DO TRABALHO PLENO III
+solides-903868	1	Sólides	1	571.4875707 - PESSOA TECNICO EM SEGURANCA DO TRABALHO PLENO III
+solides-904166	1	Sólides	0	571.4884932 - PESSOA TECNICO DE SEGURANCA DO TRABALHO SENIOR I
+solides-903014	1	Sólides	0	571.6051857 - PESSOA TECNICO DE SEGURANCA DO TRABALHO PLENO II
+infojobs-11938754	1	InfoJobs	0	5X2 - Atendente De Plataforma Digital
+infojobs-12089796	1	InfoJobs	0	5X2 - ATENDIMENTO DE PRODUTO DE BELEZA - SEPHORA
+infojobs-11942698	1	InfoJobs	0	5X2 - Suporte Ao Cliente | Vila Prudente (Sem Experiência)
+catho-38060168	1	Catho	0	5x2 Atendente de Plataforma Digital
+catho-38717954	1	Catho	0	5x2 atendimento de produto de beleza sephora
+catho-38077275	1	Catho	0	5x2 Suporte ao cliente Vila Prudente (Sem experiência)
+solides-879553	1	Sólides	2	[ VAGA ABERTA ] - Estágio em Produto & Inovação para Logística
+gupy-12735875	1	Gupy	0	[16.10] Template Testes - São Paulo
+gupy-12667759	1	Gupy	0	[ADTAIL] Media Analyst Full (Analista de Mídia Pleno)
+gupy-11309681	1	Gupy	0	[Ambev Tech] Gerente de Produto Associado.
+solides-58849	1	Sólides	1	[B&Partners] Analista de Negócios (Business Analyst)
+solides-gIIvzuUczs	1	Sólides	0	[Banco de Talentos] Atendente backup
+solides-fiuzOvk0gk	2	Sólides	0	[BANCO DE TALENTOS] AUXILIAR INSTALADOR DE REDES TEL. E COMUNICACAO DE DADOS
+solides-X7EVoaoKOz	2	Sólides	0	[BANCO DE TALENTOS] INSTALADOR DE REDES TEL. E COMUNICACAO DE DADOS
+gupy-7086758	1	Gupy	0	[BANCO DE TALENTOS] Técnico de Segurança do Trabalho Offshore - TFO - Macaé/RJ
+solides-684333	1	Sólides	0	[BANCO DE TALENTOS] Técnico(a) de Segurança do Trabalho - Região Sudeste
+solides-788693	1	Sólides	0	[BANCO DE TALENTOS] Técnico(a) em Segurança do Trabalho - Região Nordeste
+solides-622018	1	Sólides	0	[BANCO DE TALENTOS] Técnico(a) em Segurança do Trabalho - Região Sul
+catho-38641009	1	Catho	0	[DISTRIBUIÇÃO] PILOTO DE TESTE - CHERY IMBIRIBEIRA
+solides-504770	1	Sólides	1	[Freelancer | Sênior] Produtor Executivo de Eventos Corporativos | Híbrido - São Paulo/SP
+gupy-12722773	1	Gupy	1	[FRG] Técnico de Segurança do Trabalho I
+gupy-12669813	1	Gupy	4	[Frota] Estagiário de Frota
+solides-68257	1	Sólides	2	[Just a Little Data] Analista de DBM
+solides-68269	1	Sólides	2	[Just a Little Data] Especialista DBM
+solides-64553	1	Sólides	0	[Just a Little Data] Planner CRM
+solides-68265	1	Sólides	1	[Just a Little Data] Planner CRM Sr.
+solides-68243	1	Sólides	0	[Just a Little Data] Redator
+gupy-12431847	1	Gupy	0	[LOJAS RENNER] Supervisor de Produtos Financeiros - Goiânia
+gupy-12412714	1	Gupy	1	[LOPES] JOVEM APRENDIZ - Rede Lopes
+gupy-12540406	1	Gupy	0	[Manutenção de Rede] Supervisor de Manutenção de Rede
+gupy-11411782	1	Gupy	0	[Obras e Infraestrutura] Analista de Obras e Infraestrutura
+gupy-12533352	1	Gupy	0	[Obras e Infraestrutura] Técnico de Obras e Infraestrutura
+solides-51916	1	Sólides	0	[Score Group] - Especialista em Marketing Digital e E-commerce
+solides-52110	1	Sólides	1	[Score Group] - Estagiário de Marketing Digital
+solides-65864	1	Sólides	0	[SCORE] Atendimento Digital Trade
+solides-63516	1	Sólides	0	[SCORE] Estágio Digital
+gupy-12675730	1	Gupy	0	[Segurança do Trabalho] Técnico de Segurança do Trabalho - Exclusiva PCD
+gupy-12179256	1	Gupy	0	[SNS] INSPETOR(A) DE SEGURANÇA - TEMPORÁRIO
+gupy-12757218	1	Gupy	0	[Teste 20.10] Template Testes - São Paulo
+gupy-12774048	1	Gupy	0	[Teste 23.10] - Analista Bilíngue
+gupy-12775912	1	Gupy	0	[Teste 23/10] - Template Testes - Rio de Janeiro
+gupy-12767728	1	Gupy	0	[TESTE CF] Regressivo V0 - Vaga Padrao
+solides-283507	1	Sólides	0	[TESTE MARI] Advogado
+infojobs-12070130	1	InfoJobs	0	[TESTE] EE Publicação — Ignorar - PAULO CESAR SOARES
+infojobs-12061081	1	InfoJobs	0	[TESTE] Vaga De Teste — Ignorar - PAULO CESAR SOARES
+infojobs-12085202	1	InfoJobs	0	[TESTE] Vaga Link — Ignorar - PAULO CESAR SOARES
+infojobs-12085439	1	InfoJobs	0	[TESTE] Vaga Retorno — Ignorar - PAULO CESAR SOARES
+infojobs-12116597	1	InfoJobs	0	[TESTE] Vaga Teste Publicação Infojobs — Ignorar - PAULO CESAR SOARES
+solides-939077	1	Sólides	1	[UBERLÂNDIA] - Analista de Produto III
+solides-t6uJ8dmOTe	1	Sólides	0	[VAGA ABERTA] AUXILIAR INSTALADOR DE REDES TEL. E COMUNICACAO DE DADOS
+solides-L88WOFk92U	2	Sólides	0	[VAGA ABERTA] INSTALADOR DE REDES TEL. E COMUNICACAO DE DADOS
+infojobs-12070844	1	InfoJobs	0	Abastecedor(A) De Vending Machines
+gupy-12701992	1	Gupy	1	Account Analyst Junior
+gupy-12470271	1	Gupy	1	Account Analyst Pleno
+gupy-12662548	1	Gupy	0	Account Analyst SR.
+gupy-12732297	1	Gupy	2	Account Manager - Soluções em Cloud
+solides-777896	1	Sólides	0	Account Manager de TI Sênior
+gupy-12712939	1	Gupy	0	ACCOUNT MANAGER ENTERPRISE - T.I
+gupy-11200492	1	Gupy	3	Account Manager II – App Innovation & Desenvolvimento de Software
+gupy-12480837	1	Gupy	1	Account Manager Regional (MG) - Cibersegurança
+catho-38147842	1	Catho	0	ACCOUNT MANAGER TECNOLOGIA SETOR PRIVADO
+catho-38147713	1	Catho	1	ACCOUNT MANAGER TECNOLOGIA SETOR PÚBLICO
+gupy-11306296	3	Gupy/Sólides	1	Accounting Analyst
+gupy-12514544	1	Gupy	1	ACCOUNTS PAYABLE ANALYST II
+gupy-12456611	1	Gupy	1	ACCOUNTS RECEIVABLE ANALYST II
+solides-75392	1	Sólides	0	Administrador - Teste
+gupy-12694317	1	Gupy	2	Administrador de Armazenamento, Backup e Centro de Dados - Natal RN
+gupy-12694135	1	Gupy	4	Administrador de Banco e Plataformas de Dados - Natal RN
+gupy-12693293	1	Gupy	1	Advogado Contencioso - Tecnologia, Privacidade e Proteção de Dados
+catho-38349370	1	Catho	0	Advogado de Direito Bancário e Digital
+catho-37958136	2	Catho	0	Advogado de Direito Digital
+catho-38638388	1	Catho	0	Advogado de Direito Digital LGPD
+gupy-12480529	1	Gupy	0	ADVOGADO PL- Privacidade & Proteção de Dados
+gupy-11259225	1	Gupy	1	Advogado Pleno – Governança de Dados
+gupy-12746212	2	Gupy	1	Advogado(a) Contencioso Cível e Direito Digital
+catho-37958035	1	Catho	0	Advogado(a) Controller Coordenador(a) Jurídico(a) Direito Bancário e Digital
+solides-943106	1	Sólides	0	Advogado(a) Cível Pl - Equipe de Infraestrutura
+gupy-12773585	1	Gupy	0	Advogado(a) Júnior - Contencioso Estratégico (Direito Digital) - São Paulo
+catho-38449515	2	Catho	1	ADVOGADO(A) JÚNIOR - DIREITO ADMINISTRATIVO | SERVIDORES PÚBLICOS
+gupy-12693618	1	Gupy	0	Advogado(a) Júnior - Financiamento de Projetos de Infraestrutura (RJ)
+gupy-12693651	1	Gupy	0	Advogado(a) Júnior - Financiamento de Projetos de Infraestrutura (SP)
+gupy-12483365	1	Gupy	0	Advogado(a) Júnior - Infraestrutura: foco em Telecomunicações
+infojobs-12027982	1	InfoJobs	0	ADVOGADO(A) JÚNIOR – DIREITO ADMINISTRATIVO | SERVIDORES PÚBLICOS
+solides-918365	1	Sólides	1	Advogado(a) Júnior/ Pleno – Tecnologia e Governança | Salvador - Ba
+gupy-12693684	1	Gupy	0	Advogado(a) Pleno - Financiamento de Projetos de Infraestrutura (RJ)
+gupy-12693715	1	Gupy	0	Advogado(a) Pleno - Financiamento de Projetos de Infraestrutura (SP)
+gupy-12480528	1	Gupy	0	Advogado(a) Pleno – Governança de Inteligência Artificial & Tecnologia
+infojobs-11935216	1	InfoJobs	0	Advogado(A) Supervisor(A) Técnico(A) – Recuperação De Crédito - Suporte À Supervisão
+gupy-12578412	1	Gupy	0	ADVOGADO(A) SÊNIOR – CONTRATOS | TECNOLOGIA
+gupy-12489522	1	Gupy	0	AEROPORTO I AGENTE DE OPERAÇÕES E SEGURANÇA AEROPORTUÁRIA (VAGA AFIRMATIVA PARA PCDs)
+gupy-12396666	1	Gupy	1	Afirma Crê | Programa de Contratação para Pessoas com Deficiência
+catho-38533365	1	Catho	0	Agente Atendimento Segurança
+gupy-12726945	1	Gupy	1	Agente comercial - Desenvolvimento de Mercado
+infojobs-11996953	1	InfoJobs	0	Agente Comercial E Suporte - Banco Mercantil - Maceió, AL
+infojobs-11996691	1	InfoJobs	0	Agente Comercial E Suporte - Banco Mercantil - Pouso Alegre, MG
+infojobs-11914371	1	InfoJobs	1	Agente Comercial E Suporte - Banco Mercantil - Vaga Afirmativa PCD - Belo Horizonte, MG
+gupy-12439604	1	Gupy	0	Agente Comercial e Suporte - Escriturário - Itajubá/MG
+gupy-11920703	1	Gupy	0	Agente Comercial e Suporte - Escriturário | Campo Grande/MS
+gupy-12724357	1	Gupy	0	Agente Comercial e Suporte - Escriturário | Ituiutaba/MG
+gupy-12439420	1	Gupy	0	Agente Comercial e Suporte - Escriturário | Maceió/AL
+gupy-11623333	1	Gupy	0	Agente Comercial e Suporte - Escriturário | PA ITABIRA
+gupy-12443242	1	Gupy	0	Agente Comercial e Suporte - Escriturário | Patos de Minas/MG
+catho-38329572	1	Catho	0	Agente Comercial e Suporte Banco Mercantil Maceió, AL
+catho-38329371	2	Catho	0	Agente Comercial e Suporte Banco Mercantil Pouso Alegre, MG
+catho-37946422	1	Catho	1	Agente Comercial e Suporte Banco Mercantil Vaga Afirmativa PCD Belo Horizonte, MG
+catho-37946440	1	Catho	1	Agente Comercial e Suporte Vaga afirmativa PCD Região Zona da Mata Mineira, MG
+infojobs-11914369	1	InfoJobs	1	Agente Comercial E Suporte | Vaga Afirmativa PCD - Região Zona Da Mata Mineira, MG
+gupy-12765364	1	Gupy	0	Agente Comercial e Suporte-Escriturário | Araraquara/SP
+gupy-12741155	1	Gupy	0	Agente Comercial e Suporte-Escriturário | Belo Horizonte / MG | PA Avenida
+gupy-12732391	1	Gupy	0	Agente Comercial e Suporte-Escriturário | Belo Horizonte / MG | PA Comércio INSS 03
+gupy-12726517	1	Gupy	0	Agente Comercial e Suporte-Escriturário | Bragança Paulista/SP
+gupy-12741285	1	Gupy	0	Agente Comercial e Suporte-Escriturário | Congonhas / MG
+gupy-12741248	1	Gupy	0	Agente Comercial e Suporte-Escriturário | Contagem / MG | PA Bairro Industrial
+gupy-12764781	1	Gupy	0	Agente Comercial e Suporte-Escriturário | Florianópolis/SC
+gupy-12741099	1	Gupy	0	Agente Comercial e Suporte-Escriturário | Formosa / DF
+gupy-12726601	1	Gupy	0	Agente Comercial e Suporte-Escriturário | Jacarei/SP
+gupy-12765337	1	Gupy	0	Agente Comercial e Suporte-Escriturário | Jundiai/SP (PA Vigario Joao Jose Rodrigues)
+gupy-12663929	1	Gupy	0	Agente Comercial e Suporte-Escriturário | Marília/SP
+gupy-11623077	1	Gupy	0	Agente Comercial e Suporte-Escriturário | PA JOAO MONLEVADE
+gupy-12741218	1	Gupy	0	Agente Comercial e Suporte-Escriturário | Pará de Minas / MG
+gupy-12691841	1	Gupy	0	Agente Comercial e Suporte-Escriturário | Rua Professor Toledo - Sorocaba/SP
+gupy-12726345	2	Gupy	0	Agente Comercial e Suporte-Escriturário | Sao Jose dos Campos/SP
+gupy-12765253	1	Gupy	0	Agente Comercial e Suporte-Escriturário | Sertaozinho/SP
+gupy-12687491	1	Gupy	0	Agente Comercial e Suporte-Escriturário | Sorocaba/ SP (Vila Olimpia)
+gupy-12687369	1	Gupy	0	Agente Comercial e Suporte-Escriturário | Sorocaba/SP
+gupy-12730928	1	Gupy	0	Agente Comercial e Suporte-Escriturário | Uberlândia / MG | PA Fórum
+catho-38552928	1	Catho	0	Agente de Apoio à Produção e Logística - Setor de Digitalização - Tempo Determinado
+solides-929651	1	Sólides	0	Agente de Atendimento (Backup) - Rio Claro/Araras
+solides-929670	1	Sólides	0	Agente de Atendimento (Backup) - São José dos Campos
+catho-37685853	1	Catho	0	Agente de atendimento - banco digital libras
+catho-37688069	1	Catho	0	Agente de atendimento - banco digital libras Presencial
+infojobs-12041185	1	InfoJobs	0	Agente De Atendimento - Conta Digital - Lapa - 5X2
+infojobs-12041154	1	InfoJobs	0	Agente De Atendimento - Retenção Produtos Digitais - 5X2
+infojobs-11238544	1	InfoJobs	0	Agente De Atendimento - SAC - Suporte Ao Cliente
+infojobs-11874567	1	InfoJobs	0	Agente De Atendimento - Suporte Compras Online - Lapa (Exclusiva Pcd)
+catho-38178925	1	Catho	0	Agente de Atendimento - Suporte Vendas
+infojobs-12041191	1	InfoJobs	0	Agente De Atendimento - Suporte À Maquinas E Cafés - 5X2
+solides-942732	1	Sólides	0	Agente de Atendimento Backup - Região de Rio Claro/SP
+catho-38946274	1	Catho	1	Agente de atendimento cliente digital vaga inclusiva pcd
+catho-38517058	1	Catho	0	Agente de Atendimento Conta Digital lapa 5x2
+solides-932612	1	Sólides	0	Agente de atendimento Digital
+gupy-12500198	6	Catho/Gupy/InfoJobs	0	Agente de Atendimento e Segurança
+gupy-12620968	4	Gupy	0	Agente de Atendimento e Segurança - Porteiro - São Lucas Hospital Particular e Convênios
+gupy-12432717	1	Gupy	0	Agente de Atendimento e Segurança - São Paulo/SP (Linhas 04/05 (Metrô) e Linhas 08/09 (Trem))
+infojobs-12047949	2	Catho/InfoJobs	0	Agente De Atendimento E Segurança Trainee
+solides-891561	1	Sólides	0	Agente de Atendimento e Suporte ao Usuário
+catho-37753596	1	Catho	1	AGENTE DE ATENDIMENTO NÍVEL 2 (SEGMENTO BANCO DIGITAL)| FORTALEZA, ESCALA 5X2, SALÁRIO DE 1.800!
+infojobs-12151506	1	InfoJobs	0	AGENTE DE ATENDIMENTO NÍVEL II - (BANCO DIGITAL), ESCALA 5X2, SALÁRIO DE 1.800! TAMBÉM PARA PCD.
+catho-38562669	1	Catho	1	Agente de atendimento produto de aço 6x1 barra funda
+infojobs-12041110	1	InfoJobs	0	AGENTE DE ATENDIMENTO REDE PRODUTOS DE BELEZA - 5X2
+catho-38516980	1	Catho	0	Agente de atendimento rede produtos de beleza 5x2
+catho-38517026	1	Catho	0	Agente de atendimento retenção produtos digitais 5x2
+catho-38180906	1	Catho	1	AGENTE DE ATENDIMENTO SAC (SEGMENTO BANCO DIGITAL) | FORTALEZA -
+catho-37999182	1	Catho	0	Agente de atendimento suporte ao cliente - delivery 5x2
+catho-37784970	1	Catho	0	Agente de atendimento Suporte compras online lapa (Exclusiva PcD)
+catho-38517064	1	Catho	0	Agente de atendimento Suporte à maquinas e cafés 5x2
+infojobs-12143023	1	InfoJobs	0	AGENTE DE ATENDIMENTO | CLIENTE DIGITAL - VAGA INCLUSIVA PCD
+infojobs-12054550	1	InfoJobs	0	AGENTE DE ATENDIMENTO | PRODUTO DE AÇO | 6X1 | BARRA FUNDA
+infojobs-11923567	1	InfoJobs	0	AGENTE DE ATENDIMENTO | SUPORTE AO CLIENTE – DELIVERY | 5X2
+infojobs-11966567	1	InfoJobs	0	Agente De Atendimento – Suporte & Vendas
+infojobs-12096960	2	Catho/InfoJobs	0	Agente De Call Center (Suporte)
+infojobs-12055587	1	InfoJobs	0	AGENTE DE CONTACT CENTER SENIOR - SUPORTE AO CLIENTE- 1.896,79 - 14:00 Ás 20:20
+infojobs-12133717	1	InfoJobs	0	AGENTE DE CONTACT CENTER SENIOR - SUPORTE AO CLIENTE- SALÁRIO: 1.896,79.
+catho-38349439	1	Catho	1	Agente de contact center senior suporte ao cliente 1.896,79 14:00 ás 20:20
+catho-37942941	1	Catho	1	Agente de contact center senior suporte ao cliente 1.896,79 início imediato
+infojobs-11912522	1	InfoJobs	0	AGENTE DE CONTACT CENTER SENIOR- SUPORTE AO CLIENTE- 1.896,79- Início Imediato
+infojobs-11542583	2	InfoJobs	0	Agente De Desenvolvimento Da Família
+gupy-12777526	1	Gupy	0	Agente de Desenvolvimento da Família - Programa Família Gaúcha
+catho-38865716	2	Catho	0	Agente de Desenvolvimento Infantil
+infojobs-11975875	1	InfoJobs	0	Agente De Implantação - Sistema WMS
+gupy-10861747	1	Gupy	1	Agente de Negócios (Nível I & II) - FOCO no Atendimento Digital - Blumenau/SC
+gupy-5088384	1	Gupy	0	Agente de Negócios - Rede de Agências | Vagas em todo o Brasil 🤝🏽🚀
+gupy-12373499	1	Gupy	0	Agente de Negócios I | Produto EDP
+gupy-12375570	1	Gupy	0	Agente de Negócios I | Produto EDP (Tarde)
+gupy-12296664	1	Gupy	0	Agente de Negócios I | Produto EDP MOGI DAS CRUZES
+gupy-12409200	2	Gupy	0	Agente de Negócios I | Produto EDP | Turno da Tarde | Inicio Imediato
+gupy-12476703	1	Gupy	0	Agente de Negócios I | Produto EDP | Turno da Tarde | Inicio Imediato (CÓPIA)
+gupy-12541781	1	Gupy	0	Agente de Negócios I | Produto EDP | Turno da Tarde | Inicio Imediato Mogi
+gupy-12541566	1	Gupy	0	Agente de Negócios I | Produto EDP | Turno da Tarde | Inicio Imediato Neoyhpe Mogi Lar
+catho-38016904	1	Catho	0	Agente de Novos Negócios (PJ) - Ifood/ Anota AI
+infojobs-12000872	16	Catho/InfoJobs	0	Agente De Novos Negócios - Executivo De Contas PJ - Ifood/ Anota AI
+solides-878518	2	Sólides	0	Agente de rede e internet - Operacional
+solides-900910	1	Sólides	1	AGENTE DE REGISTRO (Vendas de Certificado Digital)
+infojobs-12107766	2	Catho/InfoJobs	0	Agente De Registro De Certificado Digital
+catho-37722180	1	Catho	1	AGENTE DE REGISTRO EM CERTIFICAÇÃO DIGITAL
+infojobs-11853536	2	Catho/InfoJobs	0	Agente De Segurança
+catho-38641546	1	Catho	0	Agente de Segurança - Minas Gerais
+solides-915659	1	Sólides	1	Agente de Segurança - Santana
+gupy-12570031	1	Gupy	0	Agente de Segurança Corporativa
+solides-uXDDQXS7FR	1	Sólides	1	AGENTE DE SEGURANÇA LIDER
+infojobs-11685231	6	Catho/InfoJobs	0	Agente De Segurança Patrimonial
+infojobs-12124758	1	InfoJobs	0	Agente De Segurança Patrimonial - ATACADÃO MACAÉ
+catho-38035917	1	Catho	0	Agente de Segurança Patrimonial - Pirituba
+infojobs-11932532	2	Catho/InfoJobs	0	Agente De Segurança Patrimonial - Vila Menck Osasco - SP
+catho-38504450	1	Catho	0	Agente de segurança patrimonial paraty
+infojobs-11965966	2	Catho/InfoJobs	0	Agente De Segurança Pessoal
+catho-38549401	4	Catho	1	Agente de Suporte ao Cliente
+catho-38071923	1	Catho	1	AGENTE DE SUPORTE AO CLIENTE - SEGMENTO APLICATIVO CORRIDAS ( R$1.703,96) | INICIO IMEDIATO
+catho-38850430	1	Catho	1	Agente de teleatendimento sac produto bancário
+catho-38949876	1	Catho	0	Agente de teleatendimento suporte curitiba
+infojobs-12121256	1	InfoJobs	0	AGENTE DE TELEATENDIMENTO | SAC | PRODUTO BANCÁRIO
+catho-38440644	1	Catho	0	AGENTE DE TELEATENDIMENTO | SUPORTE AO CLIENTE | CURITIBA
+infojobs-12145401	1	InfoJobs	0	AGENTE DE TELEATENDIMENTO | SUPORTE | CURITIBA
+catho-37899451	1	Catho	0	Agente de Telemarketing (Suporte)
+catho-38117068	1	Catho	0	Agente de Vendas Ecommerce Rede Social
+infojobs-11950591	1	InfoJobs	0	Agente De Vendas | E-Commerce Rede Social
+catho-38246412	2	Catho	0	Agente de Voz em Suporte Receptivo Osasco
+infojobs-11515559	1	InfoJobs	0	Agente Desenvolvimento Da Família
+catho-38436456	3	Catho	0	Agente especialista ii suporte a investimentos com experiência
+infojobs-12137647	1	InfoJobs	0	AGENTE ESPECIALISTA II- SUPORTE A INVESTIMENTOS COM EXPERIÊNCIA
+infojobs-12136931	1	InfoJobs	0	AGENTE ESPECIALISTA III - SUPORTE DE INVESTIMENTOS (COM EXPERIÊNCIA, C-PRO/CPA20 OU CEA ATIVA)
+catho-38523854	2	Catho	0	Agente especialista iii suporte de investimentos (com experiência, cpro/cpa20 ou cea ativa)
+catho-38365495	1	Catho	1	AGENTE TELEATENDIMENTO - IMOBILIÁRIA DIGITAL
+catho-38237433	1	Catho	0	AGENTE TELEATENDIMENTO - IMOBILIÁRIA DIGITAL - PRESENCIAL SÃO PAULO
+infojobs-12093828	1	InfoJobs	0	AGENTE TELEATENDIMENTO - IMOBILIÁRIA DIGITAL - TAMBÉM VAGA PARA PCD
+catho-38765282	2	Catho	1	Agente teleatendimento suporte curitiba
+infojobs-12102910	1	InfoJobs	1	AGENTE TELEATENDIMENTO | SUPORTE | CURITIBA
+infojobs-12139113	1	InfoJobs	1	AGENTE TELEATENDIMENTO | SUPORTE| CURITIBA
+solides-763655	1	Sólides	0	AGENTE TÁTICO DE SEGURANÇA PATRIMONIAL
+solides-917055	1	Sólides	0	Ajudante de Aplicador de Produto
+infojobs-11333352	1	InfoJobs	0	Ajudante De Eletricista (Infraestrutura)
+gupy-10873049	1	Gupy	0	Ajudante de Eletricista - Rede Aérea
+solides-889556	1	Sólides	0	AJUDANTE DE INFRAESTRUTURA II
+solides-902785	1	Sólides	0	Ajudante de Instalador (Infraestrutura)
+infojobs-12148545	2	Catho/InfoJobs	0	Ajudante De Instalador De Redes De Telecomunicações.
+catho-38909527	1	Catho	0	AJUDANTE DE INSTALAÇÃO - REDES DE GÁS
+infojobs-12151076	2	Catho/InfoJobs	0	Ajudante De Instalação Sistema Fotovoltaico
+infojobs-12132398	1	InfoJobs	0	AJUDANTE DE INSTALAÇÃO – REDES DE GÁS
+catho-37808403	3	Catho	0	Ajudante de rede (rede externa)
+solides-882443	1	Sólides	0	Ajudante de Reparador (Infraestrutura)
+infojobs-8897635	1	InfoJobs	0	AJUDANTE DE SEGURANÇA ALIMENTAR (HIGIENIZAÇÃO) - GRAVATAÍ/RS
+infojobs-12055903	1	InfoJobs	0	Ajudante Geral - AJUDANTE COM CARGA E DESCARGA DE PRODUTO
+infojobs-12048250	2	Catho/InfoJobs	0	AJUDANTE GERAL DE INFRAESTRUTURA
+catho-38345782	1	Catho	0	Ajudante Geral de Obras (Infraestrutura Elétrica e Hidráulica para Irrigação) - Barueri - São Paulo
+infojobs-12002075	2	Catho/InfoJobs	0	Ajudante Geral De Obras (Infraestrutura Hidráulica Para Irrigação Urbana) - Barueri - São Paulo
+catho-37784580	1	Catho	0	Ajudante Geral em Segurança do Trabalho
+solides-BBxoR1r9c4	1	Sólides	0	Ajudante geral teste
+gupy-12716612	2	Gupy	0	AJUDANTE INFRA - SSO
+infojobs-11974185	1	InfoJobs	0	Ajudante Para Instalaçãod De Sistema CFTV
+infojobs-12011518	1	InfoJobs	0	Ajundante Ou Técnico De Segurança Eletrônica - Sala 46
+infojobs-12134936	1	InfoJobs	0	ALM - Técnico(A) De Segurança Do Trabalho (Mina Subterrânea)
+catho-38916775	1	Catho	1	ALM Técnico(a) de Segurança do Trabalho (Mina Subterrânea)
+catho-37734066	1	Catho	0	Almoxarifado de sistema de segurança
+catho-38963896	1	Catho	0	ALMOXARIFADO PARA REDE DE CAFETEIRA DE ALTO PADRÃO EM MOEMA (MANHÃ/TARDE)
+infojobs-12122098	2	Catho/InfoJobs	1	ALMOXARIFADO PARA REDE DE CAFETEIRA DE ALTO PADRÃO EM MOEMA (MANHÃ/TARDE))
+gupy-12704676	2	Gupy	2	ALMOXARIFE (TI) P/205- TIC
+infojobs-11967261	2	Catho/InfoJobs	0	Almoxarife Automação
+solides-CWBFqKjZSq	1	Sólides	0	Almoxarife de Produtos Químicos
+gupy-12730434	1	Gupy	1	AMBEV I Aprendiz (CDD CAMPINAS) - Áreas de Gente (RH), Segurança e Dados
+gupy-12392970	1	Gupy	1	AMBEV I Aprendiz - Segurança (Olinda)
+gupy-12437163	1	Gupy	1	AMBEV I Aprendiz - Segurança do Trabalho (CDD Belém/PA)
+gupy-12733153	1	Gupy	1	AMBEV I Aprendiz de Segurança (AS/São Paulo)
+gupy-12538628	1	Gupy	1	AMBEV I Técnico(a) de Segurança do Trabalho (CDD Joinville)
+gupy-12666676	1	Gupy	1	AMBEV I Técnico/Técnica de Segurança do Trabalho (CDD Mogi Mirim - SP)
+gupy-12381576	1	Gupy	1	AMBEV I Técnico/Técnica de Segurança do Trabalho (CDD Rondonópolis) / COM CNH
+gupy-12443174	1	Gupy	0	Ambev | Supervisor (a) de Envase - Segurança | F.Jundiaí
+gupy-12149908	1	Gupy	0	Ambev | Supervisor (a) de Envase - Segurança | Juatuba
+gupy-12518063	1	Gupy	0	Ambev | Supervisor(a) de Envase - Segurança (Águas Claras do Sul - Viamão)
+gupy-12073356	1	Gupy	0	Ambev | Supervisor(a) de Envase - Segurança | Arosuco Rolhas
+gupy-12439270	1	Gupy	0	Ambev | Supervisor(a) de Envase - Segurança | Cebrasa
+gupy-12047179	1	Gupy	0	AMBEV | Técnico (a) de Automação (F. Vidros Rio)
+gupy-11493878	1	Gupy	0	AMBEV | Técnico (a) de Automação e Instrumentação (F. Cachoeiras de Macacu)
+gupy-12071608	1	Gupy	0	AMBEV | Técnico (a) de Automação e Instrumentação - Cervejaria Adriática
+infojobs-11993650	1	InfoJobs	0	Ambev | Técnico (A) De Segurança Do Trabalho - Cebrasa
+gupy-12702967	1	Gupy	1	Ambev | Técnico (a) de Segurança do Trabalho - Filial Camaçari
+gupy-12524212	1	Gupy	1	Ambev | Técnico(a) de Segurança do Trabalho - Cervejaria Adriática
+gupy-12677856	1	Gupy	1	Ambev | Técnico(a) de Segurança do Trabalho - F. Jaguariúna
+gupy-12535142	1	Gupy	1	Ambev | Técnico(a) de Segurança do Trabalho - Filial Agudos
+catho-38865722	1	Catho	0	Amplie sua rede de relacionamentos
+infojobs-11863840	1	InfoJobs	0	Analisa De Dados (Logística) - Guarulhos/SP
+catho-37727377	2	Catho	3	Analisa de Dados (Logística) Guarulhos/SP
+catho-38075420	1	Catho	3	Analisa de Dados (Logística) Piracicaba/SP
+catho-38104280	1	Catho	3	analise de dados de auditoria interna
+solides-897735	1	Sólides	3	analista
+infojobs-11856519	1	InfoJobs	0	Analista (PJ) De Atendimento Digital - Setor Financeiro (Noturno)
+infojobs-11921384	1	InfoJobs	0	ANALISTA - Empresa Digital Center
+gupy-12317732	1	Gupy	5	Analista Adm - Inteligência de Mercado & Sinistro | RJ ou BH
+catho-37914898	1	Catho	3	Analista Administrativo
+catho-37810319	1	Catho	0	Analista administrativo (foco em análise de dados)
+gupy-12723410	1	Gupy	1	Analista Administrativo (Produtos & Serviços - Seguros) | Cresol Grandes Lagos PR/SP
+solides-845767	1	Sólides	1	Analista Administrativo (RH, Dados e Direitos Autorais)
+catho-38834280	1	Catho	1	Analista administrativo (Segurança do trabalho)
+catho-38933488	1	Catho	1	Analista Administrativo - Foco Saúde e Segurança do Trabalho
+gupy-12281548	1	Gupy	1	Analista Administrativo de Arquitetura JR | Desenvolvimento Imobiliário
+catho-38696584	1	Catho	4	Analista Administrativo de Contratos
+solides-rYx8I4zyUf	1	Sólides	1	ANALISTA ADMINISTRATIVO DE PROJETOS DE TECNOLOGIA E OBRAS
+catho-38749688	1	Catho	1	Analista administrativo de SST (Saúde e segurança do trabalho)
+solides-936388	1	Sólides	2	ANALISTA ADMINISTRATIVO DE TECNOLOGIA
+catho-38820552	1	Catho	2	Analista Administrativo de TI Pleno (Curitiba)
+gupy-12631680	1	Gupy	1	Analista Administrativo Financeiro Jr | Desenvolvimento Imobiliário | Urba | Belo Horizonte
+infojobs-12099101	2	Catho/InfoJobs	2	ANALISTA ADMINISTRATIVO IA (Melhorias De Processos)
+gupy-12480437	1	Gupy	1	Analista Administrativo Jr II – SDR e Suporte Comercial
+gupy-12507933	1	Gupy	1	Analista Administrativo Júnior - Contratos e Processos | Desenvolvimento Imobiliário
+catho-37793374	1	Catho	2	Analista Administrativo Júnior DADOS
+catho-37793371	5	Catho	2	Analista Administrativo Júnior DADOS #1417
+gupy-12494113	1	Gupy	4	ANALISTA ADMINISTRATIVO PL (PLANEJAMENTO ORÇAMENTÁRIO)- TEMPORÁRIO
+gupy-12722244	1	Gupy	4	ANALISTA ADMINISTRATIVO SR
+infojobs-12017939	2	Catho/InfoJobs	0	Analista Administrativo Sr. III (Dados)
+solides-400357	1	Sólides	0	Analista Ambiental e Desenvolvimento de Negócios
+gupy-12300814	1	Gupy	2	Analista Atendimento ao Cliente foco em Dados Jr | Afirmativa PCD
+gupy-12520000	1	Gupy	3	Analista Atendimento ao Cliente JR (Inteligência de Mercado)
+gupy-11929094	1	Gupy	5	ANALISTA AUDITORIA INTERNA PL. - JOINVILLE/SC
+gupy-12288088	2	Gupy	2	ANALISTA AUTOMACAO PL
+catho-38641655	1	Catho	0	Analista Automação
+gupy-12702431	1	Gupy	2	Analista Automação PL
+gupy-11505460	1	Gupy	0	Analista Automação Sênior
+gupy-12775779	1	Gupy	0	Analista Bilíngue - Teste 23.10
+gupy-12775887	1	Gupy	0	Analista Bilíngue - Teste piloto
+catho-38032035	1	Catho	1	analista comercial de dados
+catho-38012087	1	Catho	3	Analista Comercial de Vendas
+gupy-12462530	1	Gupy	1	Analista Comercial Digital B2B Pleno
+gupy-12421805	1	Gupy	1	Analista Comercial Digital Jr. - Petz Holding
+gupy-12457536	1	Gupy	1	Analista Comercial Jr | Produtos Panvel
+gupy-12554407	1	Gupy	4	Analista Comercial Pleno | Dados e PBM
+gupy-12627727	1	Gupy	4	Analista Command Center Jr - Exclusiva para Pessoas com Deficiência
+gupy-12738798	1	Gupy	3	Analista Compras Sr
+solides-40174	1	Sólides	0	ANALISTA CONTABIL TESTE
+solides-529219	1	Sólides	0	ANALISTA CONTABIL teste oculto
+gupy-12748070	1	Gupy	0	Analista Contas a Receber - Suporte financeiro
+infojobs-12144724	1	InfoJobs	0	ANALISTA CONTÁBIL - SISTEMA PROTHEUS
+catho-38433670	1	Catho	0	Analista Contábil e Fiscal | Produto & Financeiro - 1023
+infojobs-12022151	1	InfoJobs	0	Analista Contábil E Fiscal | Produto & Financeiro – 1023
+catho-38663913	1	Catho	0	Analista Contábil Jr. - SAP Business One / SAP HANA
+infojobs-11918264	2	Catho/InfoJobs	0	Analista Contábil Pl. (Sistema Protheus)
+infojobs-12067185	2	Catho/InfoJobs	1	Analista Contábil Pleno | SAP ECC| Projeto Temporário | Híbrido 3X Presencial| Barueri/SP
+infojobs-12138860	2	Catho/InfoJobs	0	Analista Contábil Pleno | SAP | Fechamento Contábil | Conciliações | Controle Patrimonial
+gupy-12459932	1	Gupy	3	Analista Contábil Sênior
+infojobs-11850659	2	Catho/InfoJobs	0	Analista Corporativo SR De Engenharia E Infraestrutura
+gupy-12714305	1	Gupy	4	Analista CRM SR
+gupy-12671555	1	Gupy	3	Analista CRM Sênior
+catho-38100940	2	Catho	3	Analista de Abastecimento Pl (Varejo)
+gupy-12704571	1	Gupy	3	Analista de Aceleração de Canal SR – Pernod Ricard Brasil
+gupy-12650577	1	Gupy	3	Analista de Administração de Vendas Júnior (Capitalização)
+solides-xb6ECx7NLD	2	Sólides	1	Analista de Agricultura Digital
+gupy-12764044	1	Gupy	0	Analista de Anatomia Patológica | Patologia Digital | Hospital Quinta D'Or
+solides-677343	1	Sólides	3	Analista de Aplicação Sênior
+gupy-12750126	1	Gupy	0	ANALISTA DE APRENDIZAGEM E DESENVOLVIMENTO PL. - TEMPORÁRIO
+catho-38752680	1	Catho	0	Analista de Assistência Técnica e Suporte em Motores e Geradores
+catho-38903787	1	Catho	0	Analista de atención al cliente español banco digital
+infojobs-12132384	1	InfoJobs	0	ANALISTA DE ATENCIÓN AL CLIENTE | ESPAÑOL | BANCO DIGITAL
+catho-38036299	1	Catho	0	Analista de Atendimento (Vendas Produtos Financeiros) - Colatina/ES
+catho-37724890	4	Catho	0	Analista de atendimento - imobiliária digital
+catho-38178922	1	Catho	1	Analista de Atendimento - Suporte Seguros 5x2
+infojobs-12074015	1	InfoJobs	0	Analista De Atendimento Ao Cliente - Suporte JR
+catho-38647895	1	Catho	0	Analista de Atendimento ao Cliente Suporte JR
+gupy-11951796	1	Gupy	0	Analista de Atendimento Digital - CX
+gupy-12687738	1	Gupy	1	Analista de Atendimento Digital Jr.- CX
+infojobs-12092093	2	Catho/InfoJobs	1	Analista De Atendimento E Suporte
+solides-728540	1	Sólides	1	Analista de Atendimento e Suporte [PRESENCIAL]
+catho-38226840	1	Catho	1	Analista de Atendimento e Suporte Junior
+catho-38432349	1	Catho	0	Analista de Atendimento Fiscal Júnior (Sistema Domínio)
+catho-38377445	2	Catho	0	Analista de atendimento imobiliária digital.
+infojobs-11883580	2	Catho/InfoJobs	0	Analista De Atendimento Jr (Produtos Financeiros)
+catho-38368381	1	Catho	0	Analista de Atendimento Jr. (Produtos Financeiros)
+infojobs-12122102	1	InfoJobs	0	Analista De Atendimento Jr. (Produtos Financeiros) - Cachoeiro De Itapemirim/ES
+catho-38105268	1	Catho	0	Analista de Atendimento Jr. (Vendas Produtos Financeiros) - Paranoa - DF
+gupy-12584099	1	Gupy	0	ANALISTA DE ATENDIMENTO JÚNIOR - PROGRAMA SUPORTE AO PACIENTE
+catho-38493285	1	Catho	0	Analista de Atendimento | Redes Sociais e Plataformas de E-commerce
+infojobs-11573197	2	InfoJobs	0	ANALISTA DE ATENDIMENTO – IMOBILIÁRIA DIGITAL
+infojobs-11618863	1	InfoJobs	0	ANALISTA DE ATENDIMENTO – IMOBILIÁRIA DIGITAL (INICIO IMEDIATO).
+infojobs-11966556	1	InfoJobs	1	Analista De Atendimento – Suporte & Seguros - 5X2
+solides-848205	1	Sólides	2	Analista de Auditoria de Dados
+solides-868276	1	Sólides	0	Analista de Auditoria de Rede Passiva (ISPs)
+gupy-12691139	30	Catho/Gupy/InfoJobs/Sólides	3	Analista de Automação
+gupy-12769675	1	Gupy	1	Analista de Automação / COMEX Sênior
+solides-26jv4xhZJo	1	Sólides	1	ANALISTA DE AUTOMAÇÃO CRM
+infojobs-12152393	1	InfoJobs	2	Analista De Automação De Procecesos E Fluxos Digitais - Home Office
+catho-38562423	1	Catho	2	Analista de Automação e Dados
+gupy-12094595	3	Catho/Gupy	6	Analista de Automação Industrial
+solides-902756	1	Sólides	1	Analista de Automação Industrial (Sistemas Rockwell)
+solides-901287	1	Sólides	0	Analista de Automação Industrial (Sistemas Siemens)
+solides-MihjEy2uGA	1	Sólides	2	ANALISTA DE AUTOMAÇÃO JR (CRM/RevOps)
+gupy-12719238	1	Gupy	0	Analista de Automação Jr – Volante (12x36 das 10h as 22h)
+solides-894318	2	Catho/Sólides	0	Analista de Automação Júnior
+gupy-12753036	2	Gupy/Sólides	3	Analista de Automação Pleno
+gupy-12759428	1	Gupy	3	Analista de Automação Pleno - Appium
+catho-38622818	1	Catho	2	Analista de Automação Pleno - Temporário
+gupy-12768122	1	Gupy	3	Analista de Automação Pleno | Tricents Tosca
+solides-854951	1	Sólides	0	ANALISTA DE AUTOMAÇÃO PREDIAL E SEGURANÇA - CFTV, CONTROLE DE ACESSO E SDAI
+catho-38233280	1	Catho	2	Analista de Automação Supervisório
+gupy-12766586	1	Gupy	4	ANALISTA DE AUTOMAÇÃO TELECOM I
+catho-38936630	2	Catho	0	ANALISTA DE AUTOMAÇÃO | EFICIÊNCIA ENERGÉTICA
+solides-857382	1	Sólides	0	ANALISTA DE AUTOMAÇÃO | PORTO ALEGRE DO NORTE _ MT
+infojobs-12118392	2	Catho/InfoJobs	0	Analista De Automação | Recife/PE
+solides-ySNmn7ayKk	1	Sólides	1	Analista de Autorização - Rede ICC Saúde
+infojobs-12089678	1	InfoJobs	0	ANALISTA DE BACKOFFICE III – Programador De Ligação
+infojobs-11866479	1	InfoJobs	0	Analista De Cadastro - Rede De Saúde
+catho-37689432	4	Catho	0	Analista de Cadastro de Produtos
+catho-37993102	1	Catho	1	Analista de Cadastro de Produtos Junior
+catho-37993115	1	Catho	1	Analista de Cadastro de Produtos Pleno
+catho-37736744	1	Catho	0	Analista de Cadastro Rede de Saúde
+gupy-11044679	1	Gupy	1	Analista de Cadastro | Foco em sistemas hospitalares (MV)
+solides-933638	1	Sólides	0	Analista de Campo e Integridade de Dados Zootécnicos
+solides-1UTjiQgZAH	1	Sólides	3	Analista de Carteiras Contábil Sênior
+infojobs-11934012	2	Catho/InfoJobs	1	Analista De Categoria De Produtos
+gupy-11677775	1	Gupy	1	Analista de Categorias de Produtos III | São Paulo - SP
+catho-37517289	1	Catho	1	Analista de Centro de Operações de Segurança - PJ - ABC
+catho-38464943	1	Catho	0	Analista de Certificação de Produtos
+gupy-12764665	1	Gupy	0	Analista de Ciclo de Vida e/ou Produtos Financeiros Sênior - Temporário
+gupy-12682970	1	Gupy	0	Analista de Cobrança - Digital - São Paulo
+gupy-12524290	1	Gupy	3	Analista de Cobrança Digital Sênior
+gupy-12077281	1	Gupy	3	Analista de Cobrança e Arrecadação Sênior
+gupy-12562766	1	Gupy	0	Analista de Cobrança Sr - Produtos Financeiros (Alphaville)
+infojobs-11893173	2	Catho/InfoJobs	0	Analista De Coleta De Dados Cirúrgicos
+gupy-12634670	1	Gupy	4	Analista de Compliance Sênior
+catho-38048233	1	Catho	1	Analista de Compras (Infraestrutura/Telecomunicações/TI)
+catho-37911643	1	Catho	0	Analista de Compras e Desenvolvimento
+catho-38400368	1	Catho	3	Analista de Compras Jr.
+gupy-12532421	1	Gupy	1	Analista de Compras Sênior - Tecnologia - Grandes Projetos | Inglês fluente (CÓPIA)
+catho-38417571	1	Catho	1	Analista de Compras Sênior Analista de Compras Sênior - Especialista em TOTVS Protheus
+gupy-12484597	1	Gupy	1	Analista de Compras Sênior — Especialista em TOTVS Protheus
+solides-918123	1	Sólides	0	Analista de Compras – Importação e Desenvolvimento de Produtos
+gupy-12671309	1	Gupy	0	Analista de comunicação II (Conteúdo Digital)
+gupy-12671167	1	Gupy	0	Analista de comunicação III (Conteúdo Digital)
+gupy-12676647	1	Gupy	3	Analista de Contas a Pagar CSC II
+gupy-11717761	1	Gupy	3	ANALISTA DE CONTAS A RECEBER PL | BELO HORIZONTE/MG
+solides-140671	1	Sólides	0	Analista de conteúdo (Marketing digital)
+solides-927454	1	Sólides	0	ANALISTA DE CONTEÚDO DIGITAL / CONTENT CREATOR
+catho-37717713	1	Catho	0	ANALISTA DE CONTEÚDO DIGITAL E PERFORMANCE - ASA SUL
+gupy-12562082	1	Gupy	0	Analista de Conteúdo Digital e Social Media - Pleno
+catho-38950145	2	Catho	0	Analista de Conteúdo Digital Tarde/Noite
+infojobs-12147622	1	InfoJobs	0	Analista De Conteúdo Digital | Tarde/Noite
+solides-894521	1	Sólides	0	Analista de Conteúdo e Redes Sociais
+gupy-12597322	1	Gupy	1	Analista de Conteúdo e Social Media Pleno – B2B Tecnologia
+gupy-12687219	1	Gupy	0	Analista de Contratos Pleno (Produtos Bancários)
+catho-38125442	1	Catho	3	Analista de Controladoria
+solides-843598	1	Sólides	3	Analista de Controladoria - Gentil Negócios | Natal/RN
+solides-887039	1	Sólides	3	ANALISTA DE CONTROLADORIA DE FUNDOS PL
+solides-942430	1	Sólides	2	Analista de Controladoria e Sistemas Pleno
+catho-38552728	1	Catho	3	Analista de Controladoria FP&A
+gupy-12752933	1	Gupy	3	ANALISTA DE CONTROLADORIA JÚNIOR
+gupy-12701508	1	Gupy	4	ANALISTA DE CONTROLADORIA PL
+gupy-12492699	1	Gupy	3	Analista de Controladoria SR
+catho-38666251	1	Catho	2	Analista de Controladoria | Dados e Performance
+infojobs-12062494	2	Catho/InfoJobs	0	Analista De Controle Da Qualidade Jr (Análise De Produto)
+infojobs-12111199	1	InfoJobs	0	Analista De Controle De Dados (Controller)
+catho-38812710	1	Catho	0	Analista de Controle de Qualidade - Desenvolvimento
+gupy-12747340	1	Gupy	3	Analista de Controle de Tesouraria CSC I | Vaga Afirmativa para Pessoas com Deficiência (PcD)
+infojobs-12128002	1	InfoJobs	0	Analista De Controles E Ciencias De Dados - Controladoria
+gupy-12204017	1	Gupy	3	Analista de Controles Gerenciais Sr (Dados)
+solides-940781	1	Sólides	3	Analista de Coordenação Acadêmica
+solides-896752	1	Sólides	0	Analista de CPS (Clube, Programa e Shopping) — Marketplace Out
+solides-941422	1	Sólides	0	ANALISTA DE CRIAÇÃO DIGITAL JR
+solides-808698	1	Sólides	2	Analista de CRM & Automação Pleno
+gupy-12745673	1	Gupy	3	ANALISTA DE CRM DE NEGÓCIOS PL
+solides-924187	1	Sólides	0	Analista de CRM e Dados
+infojobs-12137562	1	InfoJobs	1	Analista De CRM E Retenção | CRM Analítico E Automação De Marketing
+gupy-11442688	1	Gupy	1	Analista de CRM II - Desenvolvimento Imobiliário
+gupy-12503627	1	Gupy	3	Analista de CRM Júnior - Operações
+gupy-10452683	1	Gupy	1	Analista de CRM Pl. (Dados)
+solides-927395	1	Sólides	3	ANALISTA DE CRM SR
+gupy-11391146	1	Gupy	3	Analista de CRM Sr III - Vila Olímpia - SP
+gupy-12598048	1	Gupy	0	Analista de CRM Sr | Programa de Fidelidade
+gupy-12420626	1	Gupy	1	Analista de CRM Sr. (Dados)
+solides-930920	1	Sólides	3	Analista de CRM — Varejo de Moda
+gupy-12186125	1	Gupy	2	Analista de CRM/Tracking (Marketing Operation Analyst ) - Curitiba/PR
+gupy-12332180	1	Gupy	1	Analista de Crédito | Suporte Matriz
+solides-eiNb51JvxL	3	Sólides	0	ANALISTA DE CULTURA E DESENVOLVIMENTO - PLENO
+catho-38204592	1	Catho	0	Analista de Cultura e Desenvolvimento Junior
+solides-131975	1	Sólides	1	Analista de Cultura e Desenvolvimento Pleno
+gupy-12594575	1	Gupy	4	ANALISTA DE CUSTOS JR
+solides-935586	1	Sólides	3	Analista de Custódia Pleno
+infojobs-12005559	1	InfoJobs	0	Analista De Data Entry Jr - Salvador/BA
+catho-38354961	1	Catho	1	Analista de Data Entry Jr Salvador/BA
+infojobs-11927579	2	Catho/InfoJobs	1	Analista De Definição De Produto
+catho-38734269	2	Catho	4	Analista de Demanda
+infojobs-12041846	1	InfoJobs	0	Analista De Departamento Pessoal - Folha De Pagamento (TOTVS)
+catho-38517609	1	Catho	0	Analista de departamento pessoal folha de pagamento (totvs)
+solides-889148	1	Sólides	1	Analista de Departamento Pessoal Jr – Suporte ao Jurídico e Preposto
+infojobs-12148860	2	Catho/InfoJobs	1	Analista De Departamento Pessoal Sênior - Foco Em Automação Com IA
+gupy-12731140	1	Gupy	3	Analista de Desenv. de Novos Negócios Sr
+gupy-12314068	11	Catho/Gupy/InfoJobs/Sólides	1	ANALISTA DE DESENVOLVIMENTO
+gupy-3925248	1	Gupy	1	Analista de desenvolvimento - Calibração
+solides-868277	1	Sólides	0	Analista de Desenvolvimento Analítico
+infojobs-12023722	2	Catho/InfoJobs	0	Analista De Desenvolvimento Analítico Jr.
+gupy-12719205	1	Gupy	0	Analista de Desenvolvimento Analítico Júnior - Pré Formulação - Barueri/SP
+gupy-12615321	1	Gupy	0	Analista de Desenvolvimento Analítico Pl - Dissolução
+solides-9575	1	Sólides	0	Analista de Desenvolvimento Analítico Pl.
+gupy-12674126	1	Gupy	0	Analista de Desenvolvimento Analítico Pleno - Barueri/SP
+gupy-11634379	1	Gupy	0	Analista de Desenvolvimento Analítico Pleno - Jundiai/SP
+catho-38019600	1	Catho	3	Analista de Desenvolvimento Analítico Sênior
+gupy-5756030	4	Catho/Gupy/InfoJobs/Sólides	1	Analista de Desenvolvimento Comercial
+infojobs-11892949	1	InfoJobs	0	Analista De Desenvolvimento Comercial BB - Inside Sales | SDR | Prospecção Comercial
+catho-38950365	1	Catho	0	Analista de Desenvolvimento Comercial e Relacionamento
+gupy-12515961	1	Gupy	0	Analista de Desenvolvimento de Embalagem Sênior | Foco em Pesquisa & Desenvolvimento
+solides-936237	1	Sólides	1	Analista de Desenvolvimento de Fornecedores
+gupy-12769677	1	Gupy	0	Analista de Desenvolvimento de Laboratório Júnior | Incotec
+infojobs-12003727	2	Catho/InfoJobs	1	ANALISTA DE DESENVOLVIMENTO DE LOTEAMENTO
+solides-914491	5	Catho/InfoJobs/Sólides	0	Analista de Desenvolvimento de Metodologia Físico-Química
+infojobs-12146620	2	Catho/InfoJobs	0	Analista De Desenvolvimento De Métodos
+gupy-12617096	1	Gupy	1	Analista de Desenvolvimento de Negócio Off Road Sr | LOTS Group
+solides-934543	1	Sólides	1	Analista de Desenvolvimento de Negócios
+catho-37805203	1	Catho	1	ANALISTA DE DESENVOLVIMENTO DE NEGÓCIOS ( BUSINESS DEVELOPMENT ANALYST)
+gupy-12611544	1	Gupy	0	Analista de Desenvolvimento de Negócios (OEM) - Contagem/MG, São Paulo/SP ou Curitiba/PR
+infojobs-11957172	1	InfoJobs	1	Analista De Desenvolvimento De Negócios - Pleno
+infojobs-12136059	1	InfoJobs	0	Analista De Desenvolvimento De Negócios I (BDR)
+gupy-12775008	1	Gupy	1	Analista de Desenvolvimento de Negócios Sênior
+gupy-12632130	1	Gupy	1	Analista de Desenvolvimento de Negócios | BDR
+infojobs-11938420	1	InfoJobs	1	Analista De Desenvolvimento De Novos Negócios
+catho-38118357	1	Catho	1	Analista de Desenvolvimento de Novos Negócios (Remoto)
+gupy-12305161	1	Gupy	0	Analista de Desenvolvimento de Novos Produtos - PL
+catho-38881274	1	Catho	1	Analista de Desenvolvimento de Parceiros
+gupy-12691040	3	Catho/Gupy	1	Analista de Desenvolvimento de Pessoas
+gupy-11545987	1	Gupy	0	ANALISTA DE DESENVOLVIMENTO DE PESSOAS - SÊNIOR | BELO HORIZONTE, MG
+gupy-12279065	8	Catho/Gupy/InfoJobs/Sólides	1	Analista de Desenvolvimento de Produto
+catho-38936110	1	Catho	0	Analista de Desenvolvimento de Produto (Projetista - Motores Diesel)
+solides-794076	1	Sólides	0	Analista de Desenvolvimento de Produto - Betim - MG ou São Paulo
+solides-719654	1	Sólides	1	Analista de Desenvolvimento de Produto - Betim - MG.
+infojobs-12095960	1	InfoJobs	0	Analista De Desenvolvimento De Produto - Moda Fitness Feminina
+catho-38570849	1	Catho	0	Analista de Desenvolvimento de Produto e Projetos
+solides-846725	1	Sólides	0	Analista de Desenvolvimento de Produto Imobiliário
+infojobs-11963888	1	InfoJobs	0	Analista De Desenvolvimento De Produto Jr
+gupy-12459151	1	Gupy	1	ANALISTA DE DESENVOLVIMENTO DE PRODUTO JR.
+gupy-7318734	1	Gupy	0	Analista de Desenvolvimento de Produto JR/PL/SR Diagnóstico Veículares
+catho-38661002	1	Catho	0	Analista de Desenvolvimento de Produto Júnior
+catho-38736796	1	Catho	0	Analista de Desenvolvimento de Produto Moda Fitness Feminina
+gupy-12729089	1	Gupy	0	Analista de Desenvolvimento de Produto Pl. | São Paulo
+infojobs-12112998	2	Catho/InfoJobs	0	Analista De Desenvolvimento De Produto Pleno
+solides-843385	1	Sólides	0	Analista de Desenvolvimento de Produto Senior
+infojobs-11836333	2	Catho/InfoJobs	0	ANALISTA DE DESENVOLVIMENTO DE PRODUTO SR (HARDWARE)
+gupy-11972429	1	Gupy	1	ANALISTA DE DESENVOLVIMENTO DE PRODUTO SÊNIOR (SKINCARE & MAQUIAGEM)
+gupy-12413783	1	Gupy	0	Analista de Desenvolvimento de Produto Sênior | TRACK&FIELD | Ipiranga
+infojobs-12068412	2	Catho/InfoJobs	0	Analista De Desenvolvimento De Produto Textil - Foco Em Bordado
+catho-38566781	1	Catho	0	Analista de Desenvolvimento de Produto Têxtil Junior
+gupy-11990677	6	Catho/Gupy/Sólides	0	Analista de Desenvolvimento de Produtos
+solides-881371	1	Sólides	0	Analista de Desenvolvimento de Produtos (e-commerce)
+solides-886233	1	Sólides	0	Analista de Desenvolvimento de Produtos (Junior)
+infojobs-11891209	1	InfoJobs	1	Analista De Desenvolvimento De Produtos E Fornecedores Internacionais
+infojobs-12074307	2	Catho/InfoJobs	0	Analista De Desenvolvimento De Produtos E Processos
+solides-936218	1	Sólides	0	Analista de Desenvolvimento de Produtos Júnior
+gupy-12020669	1	Gupy	0	Analista de Desenvolvimento de Produtos Sr - Barueri/SP - Vaga temporária
+catho-37752403	2	Catho	0	Analista de Desenvolvimento de Produtos Sênior
+catho-38352551	1	Catho	1	Analista de Desenvolvimento de Produtos Sênior | Marketing | Cosméticos
+solides-939713	1	Sólides	0	Analista de Desenvolvimento de Projetos- Especialista BIM
+solides-929017	3	Sólides	0	ANALISTA DE DESENVOLVIMENTO DE VENDAS
+solides-9080	1	Sólides	0	Analista de desenvolvimento DELPHI
+infojobs-11987843	2	Catho/InfoJobs	0	Analista De Desenvolvimento E Automação Indl Sênior
+solides-923819	1	Sólides	1	ANALISTA DE DESENVOLVIMENTO E AUTOMAÇÃO JÚNIOR - CLÁUDIO/MG
+catho-38255444	1	Catho	2	Analista de Desenvolvimento e Dados
+catho-38070132	2	Catho	1	Analista de Desenvolvimento e Parcerias
+catho-38516889	1	Catho	1	Analista de Desenvolvimento e Processos
+infojobs-12087151	2	Catho/InfoJobs	0	ANALISTA DE DESENVOLVIMENTO E RETENÇÃO DE TALENTOS
+infojobs-11889307	1	InfoJobs	1	ANALISTA DE DESENVOLVIMENTO E TREINAMENTO
+catho-38433561	1	Catho	0	ANALISTA DE DESENVOLVIMENTO ESTRATÉGICO DE SUPPLY CHAIN JR
+solides-862576	1	Sólides	0	ANALISTA DE DESENVOLVIMENTO ESTRATÉGICO DE SUPPLY CHAIN JUNIOR
+gupy-12664743	1	Gupy	0	Analista de Desenvolvimento Farmacotécnico Pl. - Novos Produtos
+gupy-12531234	1	Gupy	1	Analista de Desenvolvimento Farmacotécnico Sênior - São José da Lapa (MG)
+solides-MiqpviO9RW	4	Catho/Sólides	1	ANALISTA DE DESENVOLVIMENTO HUMANO
+gupy-3797685	1	Gupy	1	Analista de Desenvolvimento Humano e Organizacional - HRBP
+gupy-12376669	1	Gupy	1	Analista de desenvolvimento humano e organizacional júnior
+catho-38904433	1	Catho	1	Analista de Desenvolvimento Humano e Organizacional PL - 1023
+infojobs-12126115	1	InfoJobs	1	Analista De Desenvolvimento Humano E Organizacional PL – 1023
+gupy-12670962	1	Gupy	1	Analista de Desenvolvimento Humano Organizacional (DHO) Jr.
+solides-I9a4LRJwHY	1	Sólides	0	ANALISTA DE DESENVOLVIMENTO HUMANO SR
+gupy-12745282	1	Gupy	0	Analista de Desenvolvimento Imobiliário Júnior | Legalização | Goiânia
+solides-922426	1	Sólides	0	ANALISTA DE DESENVOLVIMENTO IMOBILIÁRIO PLENO
+gupy-11583270	1	Gupy	1	ANALISTA DE DESENVOLVIMENTO IMOBILIÁRIO SÊNIOR (Belo Horizonte/MG)
+gupy-12611493	1	Gupy	0	Analista de Desenvolvimento Imobiliário Sênior | Legalização | Teresina
+catho-38254905	1	Catho	0	Analista de Desenvolvimento Jr
+infojobs-12051893	2	Catho/InfoJobs	1	Analista De Desenvolvimento Jr. - Guarulhos
+solides-168689	1	Sólides	0	Analista de Desenvolvimento Junior
+gupy-12541714	1	Gupy	2	Analista de Desenvolvimento Júnior
+catho-38537417	1	Catho	1	Analista de Desenvolvimento Júnior - P&D
+infojobs-12046225	1	InfoJobs	1	Analista De Desenvolvimento Júnior – P&D
+gupy-12396088	10	Catho/Gupy/InfoJobs	1	Analista de Desenvolvimento Organizacional
+infojobs-11863332	2	Catho/InfoJobs	0	Analista De Desenvolvimento Organizacional JR
+gupy-12718416	1	Gupy	1	Analista de Desenvolvimento Pessoal SR
+gupy-11598158	1	Gupy	2	Analista de Desenvolvimento Pl
+gupy-12731736	1	Gupy	0	Analista de Desenvolvimento Pleno
+gupy-12379106	1	Gupy	0	Analista de Desenvolvimento Pleno (Métodos Analíticos - Portfólio)
+catho-38672321	1	Catho	0	Analista de Desenvolvimento Social Saúde Corporativa - Hospital Mater Dei Santo Agostinho
+gupy-12493829	1	Gupy	1	Analista de Desenvolvimento SR - Manaus
+gupy-12776265	1	Gupy	1	Analista de Desenvolvimento Tecnológico Jr (445882)
+catho-38313412	1	Catho	1	ANALISTA DE DESENVOLVIMENTO TEXTIL
+infojobs-12117672	2	Catho/InfoJobs	0	Analista De Design Digital E Conteúdo Audiovisual
+infojobs-12110111	1	InfoJobs	0	Analista De Design E Desenvolvimento De Produtos
+gupy-12642085	1	Gupy	0	Analista de Design e Experiência II - Product Designer Pleno
+infojobs-12125652	2	Catho/InfoJobs	1	ANALISTA DE DHO ( DESENVOLVIMENTO HUMANO ORGANIZACIONAL)
+catho-38619457	1	Catho	0	Analista de DHO (Desenvolvimento Humano e Organizacional)
+solides-OUK5TRY34N	1	Sólides	0	ANALISTA DE DHO (DESENVOLVIMENTO HUMANO) - ATUAÇÃO CD/INDUSTRIA/MATRIZ
+gupy-12426770	1	Gupy	1	Analista de DHO - Atração e Desenvolvimento (Área Florestal)
+solides-917084	1	Sólides	1	Analista de DHO Jr - Treinamento e Desenvolvimento
+solides-912574	1	Sólides	0	Analista de DHO – Desenvolvimento Humano Organizacional
+catho-38694728	1	Catho	0	Analista de Digital Insights
+solides-872578	1	Sólides	0	Analista de Digital PR Pleno
+gupy-12055507	1	Gupy	3	Analista de Distribuição Pleno - Dados
+solides-942332	1	Sólides	0	Analista de DP SR (Foco em Dados)
+infojobs-12088046	2	Catho/InfoJobs	3	ANALISTA DE E-COMMERCE & PERFORMANCE DIGITAL
+gupy-12418682	1	Gupy	0	Analista de E-commerce - Growth e Plataformas (Digital)
+catho-38131391	1	Catho	0	Analista de E-commerce e Marketing Digital (Presencial)
+solides-890818	1	Sólides	1	Analista de E-commerce | Marketplaces | IA
+catho-38749546	2	Catho	0	Analista de Ecommerce Suporte
+gupy-12775329	1	Gupy	1	Analista de Educação e Desenvolvimento Sênior
+catho-38580894	1	Catho	4	Analista de Energia Pleno
+solides-M5xZXgOdk3	1	Sólides	0	ANALISTA DE ENG DE PRODUTO
+solides-942773	1	Sólides	0	Analista de Engenharia - (Automação Industrial)
+catho-37807513	1	Catho	0	Analista de Engenharia - Infraestrutura e Saneamento
+catho-37736613	1	Catho	0	Analista de Engenharia - Segurança de Maquinas
+gupy-12733446	1	Gupy	0	Analista de Engenharia de Processos Sênior – Dados e Balanceamento | Carpina/PE
+gupy-12298096	3	Catho/Gupy/InfoJobs	0	Analista de Engenharia de Produto
+catho-38220103	1	Catho	0	Analista de Engenharia de Produto - Chicotes Elétricos
+catho-38451912	1	Catho	0	Analista de Engenharia de Produto - Chicotes Elétricos Vaga Afirmativa para Mulheres
+catho-38141555	1	Catho	1	ANALISTA DE ENGENHARIA DE PRODUTO JR - JOINVILLE / SC
+gupy-12759818	1	Gupy	0	Analista de Engenharia de Produto PL
+catho-38141468	1	Catho	0	ANALISTA DE ENGENHARIA DE PRODUTO PLENO - JOINVILLE / SC
+gupy-12760903	1	Gupy	0	Analista de Engenharia de Produto SR
+infojobs-11974440	1	InfoJobs	0	Analista De Engenharia De Produto – Chicotes Elétricos
+infojobs-12028545	1	InfoJobs	0	Analista De Engenharia De Produto – Chicotes Elétricos - Vaga Afirmativa Para Mulheres
+catho-37887147	1	Catho	0	Analista de Engenharia de Produtos Jr - Joinville SC
+infojobs-12099408	2	Catho/InfoJobs	0	Analista De Engenharia E Infraestrutura SR (Corporativo)
+solides-912252	1	Sólides	3	ANALISTA DE ENGENHARIA E SUPORTE A FERRAMENTAS
+gupy-12755341	1	Gupy	0	ANALISTA DE ENGENHARIA JR - FOCO EM DADOS
+infojobs-11693594	1	InfoJobs	0	Analista De Engenharia Pleno (Desenvolvimento De Produtos)
+gupy-12603905	1	Gupy	0	ANALISTA DE ENGENHARIA SR - FOCO EM DADOS
+catho-38026570	1	Catho	0	Analista de Ensaios e Testes Laboratoriais II
+infojobs-11880209	2	Catho/InfoJobs	0	Analista De Especificação De Produto
+infojobs-12144552	1	InfoJobs	0	Analista De Estoque - Produtos Médicos
+gupy-12608203	1	Gupy	3	Analista de Estoques Senior – Laticínios e Cadeia Fria
+gupy-11298674	1	Gupy	2	ANALISTA DE ESTRATEGIA DE PREVENÇÃO A FRAUDE SÊNIOR - DADOS | BELO HORIZONTE/MG
+infojobs-11995269	1	InfoJobs	0	Analista De Estratégia Comercial (Foco Em Dados)
+gupy-12143477	1	Gupy	3	Analista de Estratégia de Canais Sênior – Performance e Indicadores (Inbound/Outbound)
+gupy-12627932	1	Gupy	3	Analista de Estratégia de Crédito Pleno
+gupy-12497339	1	Gupy	2	Analista de Estratégia de Prevenção a Fraudes Sênior (Dados)
+gupy-12484708	1	Gupy	3	Analista de Estratégia de Prevenção a Fraudes Sênior (Foco KYC/Onboarding)
+gupy-12440129	1	Gupy	3	Analista de Estratégia de Prevenção a Fraudes Sênior - Foco Cartão (Emissor)
+gupy-12492377	1	Gupy	4	Analista de Estratégia de Prevenção a Fraudes Sênior - Transacional
+catho-37784840	1	Catho	1	Analista de Estratégia Digital
+gupy-12678266	1	Gupy	0	Analista de Estratégia Digital Mídia- Pl
+gupy-11882108	1	Gupy	3	Analista de Estratégia e Performance de Prevenção à Fraude Sênior | Meios de Pagamentos e Prevenção à Fraude
+gupy-12585624	1	Gupy	0	Analista de Excelência Operacional e Melhoria Contínua Júnior | Atendimento Produtos Digitais - Vaga exclusiva para pessoas com deficiência 🦾
+gupy-12574560	1	Gupy	0	Analista de Excelência Operacional e Melhoria Contínua Pleno | Atendimento Produtos Digitais
+gupy-12683668	1	Gupy	6	Analista de Excelência Operacional Júnior (Automações e Soluções) - Randon Consórcios | Rands
+gupy-12687765	1	Gupy	4	Analista de Excelência Operacional Pleno - Paulínia/SP
+catho-38063292	1	Catho	0	Analista de Expansão da Rede Logística
+catho-38255447	1	Catho	0	Analista de Expansão de Redes
+catho-38336892	1	Catho	1	Analista de Expansão e Redes
+solides-867836	1	Sólides	2	Analista de Experiência de Produto
+gupy-12720921	1	Gupy	1	Analista de Exportação - Japi
+gupy-12687049	1	Gupy	3	Analista de Faturamento I - Faturamento | Maxpar
+gupy-11230422	1	Gupy	4	Analista de Field Júnior
+infojobs-12129535	2	Catho/InfoJobs	1	Analista De Folha E Dados
+gupy-12072242	1	Gupy	3	ANALISTA DE FORNECEDORES - DADOS | BELO HORIZONTE/MG
+gupy-12432846	1	Gupy	1	ANALISTA DE FORNECEDORES E GESTÃO DE DADOS SÊNIOR | BELO HORIZONTE/MG
+solides-932938	1	Sólides	1	Analista de FP&A e Dados
+gupy-12756857	1	Gupy	3	Analista de FP&A Jr. | Belo Horizonte/MG
+catho-38933591	1	Catho	3	Analista de FP&A SR
+solides-OmoYEESoBQ	1	Sólides	2	Analista de Fraudes Junior - Foco em Dados
+gupy-12478771	1	Gupy	5	Analista de Frotas
+gupy-12694068	1	Gupy	3	Analista de Fundos Júnior (Asset/Middle Office)
+gupy-12749350	1	Gupy	1	Analista de Gente e Gestão | Desenvolvimento e Cultura
+gupy-12572970	1	Gupy	2	Analista de Geoprocessamento | Dados |
+gupy-11343397	1	Gupy	1	Analista de Geotecnologias PL (Energia)
+gupy-12693976	1	Gupy	3	ANALISTA DE GESTÃO DE ACESSO PLENO
+gupy-12673581	1	Gupy	1	Analista de Gestão de Categoria Pleno (Produto)
+catho-38471176	1	Catho	5	Analista de Gestão de Identidade Pleno - PCD
+gupy-12531514	1	Gupy	1	Analista de Gestão de Pessoas - Foco em Treinamento e Desenvolvimento
+gupy-12746488	1	Gupy	1	Analista de Gestão de Programas Comerciais Sr. - Água Branca (SP)
+gupy-12733225	1	Gupy	0	ANALISTA DE GESTÃO DE PROJETOS EM SEGURANÇA ELETRONICA
+catho-38900252	1	Catho	1	Analista de Gestão de Terceiros (Segurança do Trabalho)
+gupy-12716674	1	Gupy	3	Analista de Gestão de Tráfego Pago na Toda Up
+solides-939604	1	Sólides	1	Analista de Gestão e Rede Credenciada Jr
+gupy-12731257	1	Gupy	3	Analista de Gestão Estoques Júnior
+gupy-12552844	1	Gupy	6	Analista de Gestão Operacional I - Exclusiva para pessoas com deficiência
+gupy-12413996	1	Gupy	4	Analista de Governança e Prevenção Sênior
+gupy-12512808	1	Gupy	3	Analista de IAM Senior
+catho-38460262	1	Catho	0	Analista de Implantação - Infraestrutura de Telecomunicações
+solides-891533	1	Sólides	1	Analista de Implantação e Desenvolvimento de Novos Negócios | PJ | Arapiraca-AL
+solides-927855	1	Sólides	3	Analista de Implantação e Projetos
+solides-921151	1	Sólides	1	ANALISTA DE IMPLANTAÇÃO E SUPORTE A PRODUTOS DE ENGENHARIA
+gupy-12722973	1	Gupy	0	Analista de Implantação e Treinamento (Sistema Domínio)
+catho-38701017	1	Catho	1	Analista de Implantação ERP | Produção, Custos, Estoque e Compras
+solides-870476	1	Sólides	3	Analista de Implantação Júnior
+solides-qwCIWzOA4U	1	Sólides	3	Analista de Implantação Sênior
+infojobs-12030246	1	InfoJobs	0	Analista De Implantação – Infraestrutura De Telecomunicações
+solides-857794	1	Sólides	0	Analista de implantação, manutenção de produtos e contratos
+infojobs-11593546	1	InfoJobs	0	Analista De Importação - Especialista Em Produtos Farmacêuticos - Itapevi/SP
+gupy-12720035	1	Gupy	1	Analista de Importação e Exportação Pleno - Suporte ao cliente
+gupy-12734028	1	Gupy	4	Analista de Indicadores Corporativos SR
+infojobs-12080447	1	InfoJobs	0	Analista De Infra-Estrutura Júnior
+solides-886586	1	Sólides	0	Analista de Infraestrutura Predial - PJ
+catho-38919559	1	Catho	1	Analista de Inovação Digital
+infojobs-11874956	2	Catho/InfoJobs	0	Analista De Inovação E Produto Sênior
+solides-888571	1	Sólides	6	Analista de Inovação Júnior
+gupy-12749865	1	Gupy	4	Analista de Inovação Sr.
+catho-38963765	1	Catho	3	Analista de Integração Ensemble/IRIS - Pleno - HOME OFFICE
+catho-38558206	2	Catho	6	Analista de Integrações PL (Foco em Requisitos e Modelagem) - Curitiba
+gupy-12771437	1	Gupy	3	Analista de Inteligencia de Mercado Pleno - São Paulo
+solides-915717	1	Sólides	3	Analista de Inteligência Comercial Pleno
+infojobs-12110532	2	Catho/InfoJobs	1	Analista De Inteligência Comercial Pleno| Dados
+catho-38500464	1	Catho	3	Analista de Inteligência Comercial Sênior
+infojobs-12140233	2	Catho/InfoJobs	2	Analista De Inteligência Comercial Sênior | Dados
+catho-38033437	1	Catho	1	Analista de Inteligência Comercial | Dados | Vargem Grande Paulista
+gupy-12740499	1	Gupy	3	Analista de Inteligência de Mercado
+catho-38407931	1	Catho	3	Analista de Inteligência de Mercado e Geomarketing (PCD)
+solides-925639	1	Sólides	1	ANALISTA DE INTELIGÊNCIA DE MERCADO E PRODUTO
+gupy-12762783	1	Gupy	3	Analista de Inteligência de Mercado II - Pesquisa de Mercado e Consumer Insights
+gupy-12767063	1	Gupy	3	ANALISTA DE INTELIGÊNCIA DE MERCADO III - GOLLOG (ACESSÍVEL TAMBÉM PARA PESSOAS COM DEFICIÊNCIA)
+gupy-12459251	1	Gupy	3	Analista de Inteligência de Mercado Sênior
+solides-VSrYRJ42Tk	1	Sólides	3	Analista de Inteligência de Negócios
+solides-929755	1	Sólides	1	Analista de Inteligência Logística e Dados Júnior | Santo Cristo -RJ
+gupy-11594927	1	Gupy	3	ANALISTA DE INTELIGÊNCIA OPERACIONAL SÊNIOR | BELO HORIZONTE/MG
+catho-38433464	1	Catho	0	Analista de Laboratório de Pesquisa e Desenvolvimento - Cosméticos
+catho-38479111	1	Catho	0	ANALISTA DE LABORATÓRIO I - AUTOMAÇÃO / Campinas
+catho-38009235	1	Catho	1	Analista de Licitação - Produtos Hospitalares
+catho-37924663	1	Catho	0	Analista de Logistica na area de TI no ABCD
+catho-38936737	1	Catho	3	Analista de logistica pleno Temporário
+catho-38404674	1	Catho	0	analista de logistica programacao de roteiros
+catho-38236234	2	Catho	3	Analista de Logística
+solides-757447	1	Sólides	2	Analista de Logística (Análise de Dados)
+gupy-12708373	1	Gupy	1	Analista de Logística - Programação
+catho-37846904	1	Catho	3	Analista de Logística Foco em Análise de dados
+gupy-12306213	1	Gupy	3	ANALISTA DE LOGÍSTICA JR - SÃO BERNARDO DO CAMPO/SP
+gupy-12043438	1	Gupy	3	Analista de Logística Júnior | Ambev BSC Jaguariúna
+gupy-12541350	1	Gupy	0	Analista de Manutenção I - Sistemas e Aeronavegabilidade | SEDE SP - Acessível também para pessoas com deficiência
+infojobs-12145038	2	Catho/InfoJobs	1	Analista De Marketing ( Produtos E Serviços Financeiros )
+solides-781753	1	Sólides	1	Analista de Marketing (B2B SaaS | Campanhas Digitais, Dados & IA)
+gupy-12500374	1	Gupy	0	Analista de Marketing (Conteúdo, Design & IA) - Vinhedo/SP
+gupy-12746774	1	Gupy	1	Analista de Marketing (Dados)
+solides-771413	1	Sólides	0	Analista de Marketing (Design + Vídeo + Redes Sociais)
+gupy-12597610	1	Gupy	1	Analista de Marketing (Digital)
+solides-864042	1	Sólides	1	ANALISTA DE MARKETING (MARKETING DE PRODUTO) - RIO CLARO
+gupy-12285395	1	Gupy	0	Analista de Marketing (Redes Sociais e Conteúdo - São Paulo/SP)
+infojobs-11997894	1	InfoJobs	0	Analista De Marketing - Analista De Marketing Digital JR. (PJ)
+solides-929830	1	Sólides	0	Analista de Marketing - Comunicação e Redes sociais
+gupy-12767252	1	Gupy	0	Analista de Marketing - Foco em Eventos e Redes Sociais
+solides-942344	1	Sólides	1	Analista de Marketing - Mídia e Tecnologia
+gupy-12753254	1	Gupy	0	Analista de Marketing - Recrutamento Misto Simultâneo - UniFTC Rede
+infojobs-11905152	1	InfoJobs	0	Analista De Marketing - Tráfego E Mídia Digital
+solides-759490	1	Sólides	0	Analista de Marketing de Automação - MARTECH
+catho-37784916	1	Catho	0	Analista de Marketing de Conteúdo Digital e Social Media | Midias Sociais
+solides-922471	4	Catho/Sólides	1	Analista de Marketing de Produto
+infojobs-11930571	1	InfoJobs	1	Analista De Marketing De Produto - Tecnologia
+gupy-11674960	1	Gupy	0	Analista de Marketing de Produto e IA - SR
+gupy-12688138	1	Gupy	0	Analista de Marketing de Produto I
+gupy-12456289	1	Gupy	1	Analista de Marketing de Produto Júnior
+gupy-12724408	2	Catho/Gupy	1	Analista de Marketing de Produto Sênior
+gupy-12470484	1	Gupy	1	Analista de Marketing de Produto Sênior (PMM) | Temporário
+gupy-12685190	1	Gupy	1	Analista de Marketing de Produtos e Ofertas
+gupy-12601229	1	Gupy	2	Analista de Marketing de Produtos PL - São Paulo/SP
+infojobs-12147879	1	InfoJobs	0	Analista De Marketing De Produtos Sênior
+gupy-12651452	68	Catho/Gupy/InfoJobs/Sólides	1	ANALISTA DE MARKETING DIGITAL
+solides-936630	1	Sólides	0	Analista de Marketing Digital & Customer Success | PJ | 100% Remoto
+catho-38334115	1	Catho	0	Analista de Marketing Digital & Growth
+catho-38634624	1	Catho	0	ANALISTA DE MARKETING DIGITAL & LIVES
+catho-37937467	1	Catho	0	Analista de Marketing Digital & Pré-Vendas (SDR)
+catho-38701841	1	Catho	0	Analista de marketing digital -
+infojobs-12067113	1	InfoJobs	0	Analista De Marketing Digital - **Valinhos/SP**
+gupy-12714443	1	Gupy	0	ANALISTA DE MARKETING DIGITAL - CAMPO GRANDE / MS
+infojobs-12038985	1	InfoJobs	0	Analista De Marketing Digital - Design Gráfico – Canoas – RS
+catho-38410137	1	Catho	0	Analista de Marketing Digital - Design, Vídeo e Marketplaces
+solides-708227	1	Sólides	0	Analista de Marketing Digital - foco em performance - 100% Presencial - Vinhedo/SP
+infojobs-11905278	1	InfoJobs	0	Analista De Marketing Digital - Marketing Digital
+infojobs-12003871	1	InfoJobs	0	Analista De Marketing Digital - Pleno
+solides-855900	1	Sólides	0	ANALISTA DE MARKETING DIGITAL - RIO CLARO
+catho-38877473	1	Catho	0	Analista de Marketing Digital - Vídeo, Conteúdo e Reputação
+infojobs-12147077	1	InfoJobs	0	Analista De Marketing Digital - Zona Leste
+solides-67025	1	Sólides	0	Analista de Marketing Digital 44 horas
+infojobs-12068714	1	InfoJobs	0	ANALISTA DE MARKETING DIGITAL COM FOCO EM IA E TRÁFEGO PAGO
+catho-35457250	1	Catho	2	Analista de Marketing Digital e CRM
+infojobs-12138614	3	Catho/InfoJobs	1	Analista De Marketing Digital E E-Commerce
+infojobs-12146161	1	InfoJobs	0	Analista De Marketing DIGITAL E E-COMMERCE - ANALISTA DE MARKETING DIGITAL E E-COMMERCE
+catho-38939703	1	Catho	0	ANALISTA DE MARKETING DIGITAL E LOCAL
+infojobs-11747175	1	InfoJobs	0	Analista De Marketing Digital E Marketplace
+solides-892546	4	Catho/InfoJobs/Sólides	2	Analista de Marketing Digital e Performance
+gupy-12424054	1	Gupy	1	Analista de Marketing Digital e Performance Sênior
+catho-37704737	1	Catho	0	Analista de Marketing Digital e Social
+infojobs-11484907	1	InfoJobs	0	Analista De Marketing Digital E TI
+catho-38631624	1	Catho	0	Analista de Marketing Digital e Vendas Internas
+infojobs-12041734	1	InfoJobs	0	ANALISTA DE MARKETING DIGITAL I
+catho-38854206	1	Catho	0	Analista de Marketing Digital JR
+solides-PfP1bjEmtC	6	Catho/InfoJobs/Sólides	1	ANALISTA DE MARKETING DIGITAL JUNIOR
+catho-38345624	4	Catho	0	Analista de Marketing Digital Júnior
+gupy-12679465	1	Gupy	1	Analista de Marketing Digital Júnior | E-commerce Schutz Internacional
+gupy-12682880	11	Catho/Gupy/InfoJobs	1	Analista de Marketing Digital Pleno
+gupy-12558823	1	Gupy	0	ANALISTA DE MARKETING DIGITAL PLENO (PROJETOS)
+gupy-12379691	1	Gupy	0	Analista de Marketing Digital Pleno | TFSports | São Paulo
+infojobs-12021506	2	Catho/InfoJobs	1	Analista De Marketing Digital SR
+catho-38707678	1	Catho	0	Analista de Marketing Digital TikTok Shop
+catho-38619314	1	Catho	0	Analista de Marketing Digital Valinhos/SP
+gupy-12505715	1	Gupy	1	Analista de Marketing Digital | JR
+gupy-4421130	1	Gupy	0	Analista de Marketing Digital | Natal, RN
+gupy-11923286	1	Gupy	2	Analista de Marketing Digital | Timbó
+infojobs-12085046	1	InfoJobs	0	ANALISTA DE MARKETING DIGITAL –
+gupy-12634444	1	Gupy	1	Analista de Marketing Digital – São Paulo/SP
+infojobs-11900607	2	Catho/InfoJobs	0	Analista De Marketing Digital, Social Media E E-Commerce
+catho-38830500	1	Catho	1	Analista de Marketing Digital/Ecommerce
+solides-941863	1	Sólides	1	Analista de Marketing e Conteúdo Digital
+infojobs-12140530	1	InfoJobs	0	Analista De Marketing E Dados (Júnior/Pleno)
+solides-892307	1	Sólides	1	ANALISTA DE MARKETING E PRODUTO
+solides-907000	1	Sólides	1	Analista de Marketing e Suporte a Vendas
+solides-822700	1	Sólides	1	Analista de Marketing Estratégico (Growth & IA)
+gupy-12769634	1	Gupy	4	Analista de Marketing II - Projetos Comerciais
+gupy-12704328	1	Gupy	0	Analista de Marketing Jr | Marketing Digital
+gupy-12743040	1	Gupy	0	Analista de Marketing Pl | Comunicação Digital C-level
+gupy-12491294	1	Gupy	1	Analista de Marketing Pleno - CRM e Marketing Digital
+gupy-12736261	1	Gupy	1	Analista de Marketing Pleno | CRM, Fidelização e Produtos
+gupy-11927290	1	Gupy	1	Analista de Marketing Produtos
+gupy-12748588	1	Gupy	1	Analista de Marketing Sr | Parcerias Estratégicas e Produtos Digitais
+solides-914237	1	Sólides	0	ANALISTA DE MARKETING SÊNIOR - Foco em Criação, Branding & Comunicação Digital
+gupy-12707601	1	Gupy	0	Analista de Marketing Sênior - Redes Sociais - Nova Iguaçu
+solides-926354	1	Sólides	1	Analista de Marketing Sênior | Produtos (Alimentos)
+solides-884096	1	Sólides	0	ANALISTA DE MARKETING | DESIGN DIGITAL
+gupy-12756283	1	Gupy	0	Analista de Marketing – Audiovisual e Redes Sociais - Plano&Plano Goiânia
+solides-937034	1	Sólides	0	Analista de Marketing, Growth & IA | Presencial Uberlândia/MG
+solides-751154	1	Sólides	0	Analista de Martech (Automação de Marketing e CRM)
+gupy-12491299	1	Gupy	0	Analista de Masterplan | Desenvolvimento Imobiliário
+catho-38773029	1	Catho	3	Analista de Meio de Pagamentos e Serviços Financeiros
+gupy-12691424	1	Gupy	3	Analista de Microsegmentação de Redes Sênior
+solides-r73kkmslj5	1	Sólides	3	ANALISTA DE MIDDLE OFFICE
+catho-38632406	1	Catho	0	ANALISTA DE MIDIA DIGITAL SÊNIOR/ESPECIALISTA EM MIDIA PAGA
+solides-942016	1	Sólides	4	Analista de Migração de Dados JR
+solides-815957	1	Sólides	0	ANALISTA DE MKT DIGITAL- MÍDIAS SOCIAIS
+catho-38604996	2	Catho	0	Analista de Moderação de Conteúdo - Marketplace Digital
+infojobs-12142578	3	Catho/InfoJobs	0	Analista De Moderação De Conteúdo Digital
+catho-38753115	10	Catho	0	Analista de Moderação Digital Escala 5x2
+infojobs-12138030	1	InfoJobs	0	Analista De Moderação Digital | Escala 5X2
+gupy-12714101	1	Gupy	6	Analista de Monitoramento - 12x36 | Cresol Confederação - CSC
+gupy-12661682	1	Gupy	3	Analista de Monitoramento e Fraudes Sênior
+catho-38651037	1	Catho	1	Analista de Monitoramento e Investigação de Segurança Digital Júnior
+gupy-12714592	2	Gupy	6	Analista de Monitoramento | Cresol Confederação - CSC
+gupy-12374836	1	Gupy	4	Analista de Métricas Pleno
+solides-936607	2	Catho/Sólides	1	Analista de Mídia Digital
+infojobs-12123395	2	Catho/InfoJobs	1	Analista De Mídia Digital (Tráfego Pago).
+catho-38361815	1	Catho	0	Analista de Mídia Digital / Performance
+solides-900188	1	Sólides	1	ANALISTA DE NEGOCIAÇÃO - REDE CREDENCIADA
+solides-893621	1	Sólides	0	ANALISTA DE NEGOCIAÇÃO PL - REDE CREDENCIADA
+solides-836757	1	Sólides	3	Analista de Negócios (Faturista) - Maranhão (São Luís)
+catho-38154384	1	Catho	3	Analista de Negócios (PJ) - HCAC - Cuiabá MT - Presencial
+gupy-10808608	1	Gupy	3	Analista de Negócios - (Fundos de Investimentos)
+catho-37736978	1	Catho	4	Analista de Negócios - Seguros
+catho-38700627	2	Catho	3	Analista de Negócios - Área Jurídica e Licitações
+gupy-12746199	1	Gupy	1	Analista de Negócios de TI Sr. (Logística Hospitalar) / Hospital Care
+gupy-12685286	1	Gupy	6	Analista de Negócios e Processos Sênior
+gupy-12474129	1	Gupy	2	Analista de Negócios e Projetos Pleno | Business Analyst
+solides-942540	1	Sólides	1	Analista de Negócios e Receita Sr. (Business and Revenue Sr. analyst)
+gupy-12682122	1	Gupy	1	Analista de Negócios Júnior | Sistemas CCTI
+gupy-12700629	1	Gupy	3	Analista de Negócios Sênior – Mercado Secundário de Consórcio
+gupy-12762646	1	Gupy	3	Analista de Negócios/Requisitos - Pleno
+catho-37930954	1	Catho	7	Analista de nocsoc são jose dos campos
+gupy-12503513	1	Gupy	4	Analista de Novos Canais de Vendas Digitais Sr.
+solides-934903	1	Sólides	0	Analista de Novos Produtos
+solides-LuAQ0CUio0	1	Sólides	1	ANALISTA DE OPERACOES REDES JR
+solides-925462	1	Sólides	1	ANALISTA DE OPERAÇÕES COMERCIAIS DIGITAL
+gupy-12418501	1	Gupy	3	Analista de Operações de E-commerce
+catho-38204633	1	Catho	3	Analista de Operações de Mensageria e Provisionamento
+gupy-11975568	1	Gupy	3	Analista de Operações Financeiras Sênior
+gupy-12298876	1	Gupy	3	Analista de Operações Financeiras Sênior - Conta Digital
+infojobs-12114661	2	Catho/InfoJobs	1	Analista De Operações Júnior | Dados | Presencial | POA
+solides-82obAeIiDq	1	Sólides	3	Analista de Operações PL - Planejamento e Controle
+gupy-12524342	1	Gupy	3	Analista de Operações Pleno
+catho-38920669	1	Catho	3	Analista de Operações SR
+gupy-11929835	1	Gupy	3	Analista de Operações SR - Lavras MG - Vaga também para PcD - BANCO DE TALENTOS
+solides-uf9u5dMUrS	1	Sólides	4	Analista de Operações SR - Planejamento e Controle
+gupy-12507582	1	Gupy	3	Analista de Operações Sênior
+gupy-12733356	1	Gupy	3	Analista de Orçamento de Pessoal - Goiânia/GO
+catho-38969934	1	Catho	0	ANALISTA DE ORÇAMENTOS DE INFRAESTRUTURA
+catho-38361593	1	Catho	5	Analista de P&D Pl. (SW/Teste)
+catho-38122032	1	Catho	2	Analista de Pagamentos e Prevenção à Fraude (Payments & Fraud Analyst)
+gupy-12746341	1	Gupy	1	Analista de Parcerias Estratégicas de Distribuição JR | Produtos Digitais
+solides-935462	1	Sólides	0	Analista de Partner Experience (Suporte)
+solides-1P3Tv9pEuo	1	Sólides	1	Analista de Patrimônio - Rede ICC Saúde
+solides-545185	1	Sólides	0	Analista de PCP - Fábrica de Produtos de Iluminação
+gupy-12664238	1	Gupy	1	ANALISTA DE PCP JÚNIOR - PROGRAMAÇÃO - ASTRA
+solides-937418	1	Sólides	5	Analista de Performance - Júnior
+solides-46120	1	Sólides	1	ANALISTA DE PERFORMANCE DE PROGRAMAS DE FIDELIDADE SR - AGRO
+infojobs-11976584	2	Catho/InfoJobs	0	Analista De Performance Digital
+catho-38716909	1	Catho	0	ANALISTA DE PERFORMANCE DIGITAL & CRM
+gupy-12440567	1	Gupy	0	Analista de Performance Digital Pleno - Petz Holding
+catho-38248455	1	Catho	2	Analista de Performance Digital Pleno São Paulo
+gupy-12446753	1	Gupy	3	ANALISTA DE PERFORMANCE E PRODUTIVIDADE - PLENO | BELO HORIZONTE/MG
+gupy-12745624	1	Gupy	3	Analista de Performance e Projetos Estratégicos | OKRs - SP
+gupy-12679830	1	Gupy	8	Analista de Performance III
+gupy-12768249	1	Gupy	3	Analista de Performance Marketing Sênior
+gupy-12686153	3	Catho/Gupy/InfoJobs	1	Analista de Pesquisa & Desenvolvimento
+catho-37795224	1	Catho	0	Analista de Pesquisa de Desenvolvimento (P&D)
+gupy-2198152	20	Catho/Gupy/InfoJobs/Sólides	1	Analista de Pesquisa e Desenvolvimento
+solides-896550	1	Sólides	1	ANALISTA DE PESQUISA E DESENVOLVIMENTO (APLICAÇÃO)
+gupy-12671317	1	Gupy	0	Analista de Pesquisa e Desenvolvimento (P&D)
+gupy-11249685	1	Gupy	0	Analista de Pesquisa e Desenvolvimento (P&D) | Volta Redonda
+infojobs-12019604	1	InfoJobs	0	Analista De Pesquisa E Desenvolvimento (Sênior)- PINK CHEEKS E KIND
+solides-845344	1	Sólides	1	Analista de Pesquisa e Desenvolvimento - P&D
+gupy-10913271	1	Gupy	0	Analista de Pesquisa e Desenvolvimento - Pesquisa e Escrita Científica
+gupy-12759112	1	Gupy	0	Analista de Pesquisa e Desenvolvimento II
+infojobs-11903628	4	Catho/InfoJobs	0	Analista De Pesquisa E Desenvolvimento Júnior(Aplicação)
+gupy-12598157	1	Gupy	0	Analista de Pesquisa e Desenvolvimento Pleno
+gupy-12770497	1	Gupy	0	Analista de Pesquisa e Desenvolvimento SR
+gupy-12770409	1	Gupy	0	Analista de Pesquisa e Desenvolvimento SR - Inovação
+infojobs-12047550	1	InfoJobs	0	Analista De Pesquisa, Desenvolvimento E Inovação (PDI) - Gestão De Projetos
+catho-38536007	1	Catho	0	Analista de Pesquisa, Desenvolvimento e Inovação (PDI) Gestão de projetos
+solides-800394	1	Sólides	0	Analista de Pessoas (R&S + Desenvolvimento) | Híbrido 3x por semana em Pinhais
+solides-938861	1	Sólides	3	Analista de Planejamento (Cobrança)
+catho-38957308	1	Catho	3	Analista de Planejamento Comercial
+gupy-12132998	1	Gupy	1	ANALISTA DE PLANEJAMENTO COMERCIAL E PRODUTO SR
+solides-STJTbuylba	1	Sólides	3	ANALISTA DE PLANEJAMENTO COMERCIAL JR
+solides-DyRMhCgfYS	2	Catho/Sólides	3	ANALISTA DE PLANEJAMENTO COMERCIAL PLENO
+gupy-12733287	1	Gupy	3	Analista de Planejamento Comercial Sênior
+infojobs-11903798	1	InfoJobs	0	Analista De Planejamento De Dados
+solides-917716	1	Sólides	3	Analista de Planejamento de Materiais Pleno - Análise de Dados
+catho-38063274	1	Catho	0	Analista de Planejamento de Rede Logística
+gupy-12758391	1	Gupy	3	ANALISTA DE PLANEJAMENTO E CONTAS A RECEBER SR
+gupy-12528398	1	Gupy	3	Analista de Planejamento e Orçamento Sr. (Rio de Janeiro ou São Paulo)
+catho-38805419	1	Catho	3	Analista de Planejamento e Sell-Out
+catho-38805493	1	Catho	3	Analista de Planejamento e Sell-Out Senior
+solides-464406	1	Sólides	1	Analista de Planejamento e Suporte Comercial Sênior
+gupy-12670052	1	Gupy	3	Analista de Planejamento Estratégico III
+catho-38404359	1	Catho	3	Analista de Planejamento Financeiro
+gupy-12484382	1	Gupy	4	Analista de Planejamento Financeiro - Nova Iguaçu
+catho-38740675	1	Catho	4	Analista de Planejamento Financeiro PL - Foco em Dados (FP&A)
+gupy-12757039	1	Gupy	3	Analista de Planejamento Financeiro Pl.
+gupy-12599502	1	Gupy	1	Analista de Planejamento Financeiro Pleno (FP&A) | Desenvolvimento Imobiliário
+gupy-12672370	1	Gupy	3	Analista de Planejamento Financeiro Sênior (SG&A) - Acessível também para Pessoas com Deficiência
+gupy-12741827	1	Gupy	4	Analista de Planejamento Financeiro Sênior | ARGENTA
+gupy-12622072	1	Gupy	4	Analista de Planejamento Operacional Sr (Área de CX)
+catho-38923253	1	Catho	4	Analista de planejamento Pleno
+gupy-12408168	1	Gupy	4	Analista de Planejamento Pleno (Inteligência Comercial)
+gupy-4151056	1	Gupy	3	Analista de Planejamento SR
+gupy-12771008	1	Gupy	3	Analista de Planejamento Tributário Sênior
+catho-37807922	1	Catho	0	Analista de Planejamento, Programação e Controle da Produção
+catho-38866608	1	Catho	0	Analista de Planejamento/Dados Sênior SC
+gupy-12763034	1	Gupy	3	Analista de Políticas de Cobrança Senior
+gupy-12767962	1	Gupy	4	ANALISTA DE POLÍTICAS DE COBRANÇA SR
+gupy-12435696	1	Gupy	3	Analista de Políticas de Cobrança Sênior
+gupy-12570883	1	Gupy	3	Analista de Políticas de Crédito Sênior
+gupy-11429123	1	Gupy	0	Analista de Portfólio (produtos de beleza)
+gupy-12764305	1	Gupy	4	Analista de Potência Pleno (research de preços de energia)
+catho-38607923	1	Catho	3	Analista de Precificação Sênior
+gupy-12470116	1	Gupy	4	Analista de Prevenção a Fraudes e Garantia de Receita
+gupy-12505491	1	Gupy	3	Analista de Prevenção a Fraudes Sênior (Exclusiva para Pessoas com Deficiência)
+gupy-12559671	2	Catho/Gupy	3	Analista de Prevenção de Perdas Pleno
+catho-38000152	1	Catho	3	Analista de Prevenção à Fraudes Pleno
+gupy-12661845	1	Gupy	1	Analista de Preço - Análise de Dados
+catho-38503850	1	Catho	3	Analista de Pricing
+catho-37733506	1	Catho	4	Analista de Pricing Júnior Vaga Afirmativa Para Pessoas com Deficiência (Pcd)
+catho-37731260	1	Catho	3	Analista de Pricing Pleno
+catho-37941097	1	Catho	3	Analista de Pricing Sênior
+gupy-12420381	1	Gupy	0	ANALISTA DE PRIVACIDADE E PROTEÇÃO DE DADOS JR.
+gupy-12419177	1	Gupy	1	ANALISTA DE PRIVACIDADE E PROTEÇÃO DE DADOS SR.
+gupy-12706638	1	Gupy	1	Analista de Privacidade e Proteção de Dados Sênior
+solides-916126	2	Sólides	5	Analista de Processos
+gupy-12611261	1	Gupy	3	Analista de Processos - Dados e Projetos
+catho-38138299	2	Catho	1	Analista de processos e automação
+gupy-12748936	1	Gupy	4	Analista de Processos e Governança ITIL (CMDB)
+gupy-12679013	1	Gupy	5	Analista de Processos e Informações Jr.
+gupy-12478617	1	Gupy	3	Analista de Processos e Inteligência Digital — Business Operations Excellence (Barra Funda/SP)
+gupy-12377442	1	Gupy	3	Analista de Processos e Melhoria Contínua
+gupy-11560934	1	Gupy	2	Analista de Processos e Melhorias Sr (Análise de dados)
+solides-7599	1	Sólides	0	Analista de Processos e Produtos
+catho-38722860	1	Catho	3	Analista de Processos e Projetos PL
+solides-886445	1	Sólides	1	ANALISTA DE PROCESSOS E QUALIDADE - Segurança Patrimonial e Controle de Acessos
+catho-38916029	1	Catho	3	Analista de Processos e Qualidade I Temporário Belo Horizonte
+gupy-12690726	1	Gupy	6	Analista de Processos Jr
+solides-887853	1	Sólides	3	Analista de processos Junior
+catho-38403634	1	Catho	3	Analista de Processos Pleno
+solides-916113	1	Sólides	0	Analista de Processos SR (Automação)
+gupy-12605655	1	Gupy	0	Analista de Product Marketing Pleno
+gupy-12461278	2	Gupy	0	Analista de Product Marketing Sênior
+catho-38412488	1	Catho	0	Analista de Product Operations & Delivery
+gupy-12730122	1	Gupy	1	Analista de Product Performance III (Acessível também para Pessoas com Deficiência)
+gupy-12417424	11	Gupy/InfoJobs/Sólides	1	Analista de Produto
+solides-893250	1	Sólides	0	Analista de Produto & Compras
+catho-38260289	1	Catho	0	Analista de Produto (Equipamentos Médico
+solides-hsf1emLCjd	1	Sólides	0	Analista de Produto (Operações Educacionais)
+catho-37684663	1	Catho	0	Analista de Produto (Testes Veiculares)
+gupy-12748299	1	Gupy	0	Analista de Produto - Chassi: Freios
+gupy-12324157	1	Gupy	1	ANALISTA DE PRODUTO - IMPORTAÇÃO
+infojobs-11984456	3	Catho/InfoJobs	0	Analista De Produto - Marketing
+solides-929483	1	Sólides	0	Analista de Produto - Original Penguin
+gupy-12698886	1	Gupy	0	Analista de Produto - Powertrain|Design
+gupy-11100648	1	Gupy	1	Analista de Produto - Teresina - PI
+gupy-12699027	1	Gupy	0	Analista de Produto - Testes de Powertrain
+gupy-12143201	1	Gupy	3	ANALISTA DE PRODUTO AUTOMÓVEL II - FROTA
+gupy-12375478	1	Gupy	2	Analista de Produto Consignado Pleno
+catho-38851292	1	Catho	1	Analista de Produto de Moda
+gupy-12651026	1	Gupy	0	Analista de Produto e Conteúdo (Vagas de Escala: High Ticket / Palestras / Livros)
+gupy-11377274	1	Gupy	1	Analista de Produto e Marketing — Cosméticos
+gupy-11562293	1	Gupy	1	ANALISTA DE PRODUTO E-COMMERCE
+infojobs-12089581	1	InfoJobs	0	Analista De Produto Engenharia
+gupy-12603261	1	Gupy	1	Analista de Produto Evolução - Fiscal
+solides-932076	1	Sólides	1	ANALISTA DE PRODUTO I
+gupy-12768689	1	Gupy	4	ANALISTA DE PRODUTO II
+solides-938971	1	Sólides	0	Analista de Produto III
+solides-937910	1	Sólides	0	Analista de produto Jr
+infojobs-11851728	1	InfoJobs	0	Analista De Produto Jr (Durabilidade)
+infojobs-11856079	1	InfoJobs	0	Analista De Produto Jr (Rolling Resistance)
+gupy-12411437	1	Gupy	1	Analista de Produto Jr - Canoas ou Lajeado/RS
+infojobs-12003630	2	Catho/InfoJobs	1	Analista De Produto Jr - CD Joinville
+infojobs-11882073	2	Catho/InfoJobs	0	Analista De Produto Jr - Joinville - SC
+gupy-12759827	1	Gupy	0	Analista de Produto Jr. - Arquitetura | Araras
+infojobs-11920851	1	InfoJobs	0	Analista De Produto Junior
+infojobs-12136102	3	Catho/InfoJobs	1	Analista De Produto Júnior
+gupy-10943077	1	Gupy	0	Analista de Produto Júnior (Motorista de Testes Veiculares)
+gupy-11596872	1	Gupy	1	Analista de Produto Júnior - Exclusiva para Pessoas com Deficiência
+solides-921179	1	Sólides	0	Analista de Produto Pl
+gupy-12303329	1	Gupy	0	Analista de Produto PL - Marquise Incorporações
+gupy-12708670	1	Gupy	1	Analista de Produto Pl | Retail JHSF
+gupy-12046877	4	Catho/Gupy/Sólides	1	Analista de Produto Pleno
+gupy-12320891	1	Gupy	1	Analista de Produto Pleno - Consignado e Credito ao Trabalhador
+gupy-12755024	1	Gupy	1	Analista de Produto Pleno | Arezzo | Temporário
+gupy-12724693	1	Gupy	1	Analista de Produto Pleno | Merchandising Schutz
+gupy-11823415	1	Gupy	0	Analista de Produto Powertrain
+gupy-12720894	1	Gupy	1	Analista de Produto Sr (Vida)
+gupy-12726934	1	Gupy	1	Analista de Produto Sr - EDENRED
+gupy-12771123	1	Gupy	1	Analista de Produto Sênior
+gupy-12521025	1	Gupy	1	Analista de Produto Sênior (Marketing)
+catho-38151056	1	Catho	1	Analista de Produto Sênior - Produto, Sourcing & Regulatório
+gupy-12699854	1	Gupy	1	ANALISTA DE PRODUTO SÊNIOR - ZARP | BELO HORIZONTE/MG
+gupy-12284499	1	Gupy	1	Analista de Produto Sênior | Merchandising Arezzo
+solides-907419	1	Sólides	1	Analista de Produto | Portfólio, Mix e Performance
+gupy-12718876	1	Gupy	0	Analista de Produto | Porto Alegre/RS
+gupy-12545008	1	Gupy	0	Analista de Produto: gestão de Testes de Durabilidade
+gupy-12613121	13	Catho/Gupy/InfoJobs/Sólides	1	Analista de Produtos
+gupy-1000019244	1	Gupy	0	Analista de Produtos (Turismo)
+gupy-12625798	1	Gupy	0	Analista de Produtos de Agricultura de Precisão
+gupy-12758458	1	Gupy	1	Analista de Produtos e Negócios (Estratégias de Crédito) | Francisco Beltrão - PR
+gupy-12554598	1	Gupy	1	Analista de Produtos e Negócios - (Foco em Seguros e Consórcios) - Ibirama/SC
+gupy-12713913	1	Gupy	1	Analista de Produtos e Negócios - Lages / SC
+gupy-12716199	1	Gupy	1	Analista de Produtos e Negócios II - Foco em Consórcio
+gupy-11079607	1	Gupy	3	Analista de Produtos e Negócios Sr. - FOCO em Estratégia Comercial
+gupy-12777250	1	Gupy	2	Analista de Produtos e Negócios Sênior
+infojobs-11954197	4	Catho/InfoJobs	0	ANALISTA DE PRODUTOS E ORÇAMENTOS (Sênior)
+gupy-12040209	1	Gupy	2	Analista de Produtos e Pricing | Timbó
+gupy-12764766	1	Gupy	1	Analista de Produtos e Serviços - Unicred Evolução - Patos de Minas/MG
+gupy-12481297	1	Gupy	1	Analista de Produtos e Serviços | Crédito PF/PJ | Cresol Confederação (Presencial)
+solides-906161	1	Sólides	0	Analista de Produtos e Soluções
+infojobs-11941474	4	Catho/InfoJobs	1	Analista De Produtos Financeiros
+infojobs-12126387	2	Catho/InfoJobs	0	Analista De Produtos Financeiros - TANGARA DA SERRA
+infojobs-12023184	2	Catho/InfoJobs	1	ANALISTA DE PRODUTOS FINANCEIROS JR (FOCO EM AGRO NEGÓCIO) - LAURO DE FREITAS - BA
+solides-ToKNb51sdw	1	Sólides	3	Analista de Produtos Financeiros Junior
+gupy-11882171	1	Gupy	3	Analista de Produtos Financeiros Sr. (Crédito)
+gupy-12632452	1	Gupy	0	Analista de Produtos III
+gupy-12747061	2	Gupy	1	ANALISTA DE PRODUTOS JR
+infojobs-12081583	2	Catho/InfoJobs	0	Analista De Produtos JR - Curitiba
+gupy-12551002	2	Gupy/InfoJobs	1	ANALISTA DE PRODUTOS JR - IMPLANTAÇÃO
+catho-38850483	1	Catho	1	Analista de produtos jr implantação
+gupy-12707027	1	Gupy	0	Analista de Produtos Jr.
+gupy-12383384	1	Gupy	2	ANALISTA DE PRODUTOS JUNIOR
+catho-38019725	1	Catho	1	Analista de Produtos Júnior
+gupy-12279021	1	Gupy	0	Analista de Produtos Júnior - BeFly
+solides-926799	3	Catho/InfoJobs/Sólides	1	ANALISTA DE PRODUTOS PL
+gupy-12445543	2	Gupy	1	Analista de Produtos Pl.
+gupy-11607767	1	Gupy	2	Analista de Produtos Pl. (Autorização e Bandeira)
+gupy-12592611	6	Catho/Gupy/Sólides	2	Analista de Produtos Pleno
+gupy-12665337	1	Gupy	0	Analista de Produtos Pleno (Produtos Imobiliários)
+gupy-11555240	1	Gupy	0	Analista de Produtos Pleno (seguro de danos)
+gupy-12453754	1	Gupy	0	Analista de Produtos Pleno (Trade Finance e Câmbio)
+gupy-11767666	1	Gupy	0	Analista de Produtos Pleno - Queensberry - BeFly
+gupy-12745288	1	Gupy	1	Analista de Produtos Pleno DPK
+catho-37790475	1	Catho	0	Analista de produtos pleno temporário
+infojobs-12116463	4	Catho/InfoJobs	1	Analista De Produtos Publicitários
+gupy-12314739	1	Gupy	1	ANALISTA DE PRODUTOS SENIOR
+gupy-12734104	3	Gupy/Sólides	1	Analista de Produtos Sr
+infojobs-12080475	2	Catho/InfoJobs	0	ANALISTA DE PRODUTOS SR (AIDC)
+solides-810272	1	Sólides	0	Analista de Produtos SR (Sourcing)
+gupy-11294234	1	Gupy	1	Analista de Produtos SR - Moeda Local, Repasses e Agro
+gupy-12288053	1	Gupy	1	Analista de Produtos SR REDE - Gestão de Hardware - PJ VENDER MEUS PRODUTOS E SERVIÇOS
+gupy-12683333	1	Gupy	1	ANALISTA DE PRODUTOS SR, HÍBRIDA - VALINHOS-SP
+gupy-11986761	1	Gupy	4	Analista de Produtos Sr. (Pricing e Condições Comerciais)
+gupy-11883081	1	Gupy	0	Analista de Produtos Sr. (Produtos Digitais)
+gupy-12658775	1	Gupy	3	Analista de Produtos Sênior
+gupy-12722075	1	Gupy	1	Analista de Produtos Sênior (Danos)
+gupy-12720067	1	Gupy	0	Analista de Produtos Sênior (Residencial e Condomínio)
+gupy-12376063	1	Gupy	0	Analista de Produtos Sênior - Inteligência de Mercado
+solides-sqgYzmSfZh	1	Sólides	0	ANALISTA DE PROGRAMACAO JR
+infojobs-12065577	3	Catho/InfoJobs	1	Analista De Programas E Eventos Médicos Jr.
+solides-932826	1	Sólides	1	Analista de Programas Internacionais
+solides-941824	1	Sólides	1	ANALISTA DE PROGRAMAS SÊNIOR
+gupy-12763664	8	Catho/Gupy/InfoJobs/Sólides	1	ANALISTA DE PROGRAMAÇÃO
+solides-829410	1	Sólides	1	Analista de Programação - (Cópia)
+infojobs-12096088	2	Catho/InfoJobs	1	Analista De Programação - Noturno
+catho-36601671	1	Catho	1	ANALISTA DE PROGRAMAÇÃO - TRANSPORTE
+infojobs-12090610	1	InfoJobs	0	Analista De Programação - Transportes
+solides-893067	2	InfoJobs/Sólides	0	Analista de Programação CNC
+solides-918315	5	Catho/Sólides	0	Analista de Programação de Cargas
+gupy-12611229	1	Gupy	0	Analista de Programação de Materiais Júnior - Randon, unidade de Caxias do Sul
+gupy-12707111	1	Gupy	1	Analista de Programação de Materiais Sr (Reposição) - Randon, unidade de Caxias do Sul
+catho-37102785	1	Catho	1	Analista de Programação de Mídia OOH
+gupy-12611404	1	Gupy	0	Analista de Programação de Produção Júnior, Randon - unidade de Caxias do Sul
+infojobs-11966904	3	Catho/InfoJobs	0	Analista De Programação De Rotas
+solides-808361	1	Sólides	1	Analista de Programação Jr
+gupy-11519892	1	Gupy	1	Analista de Programação Júnior - Suspensys Caxias do Sul/RS (Turno 1)
+gupy-12428349	1	Gupy	2	ANALISTA DE PROGRAMAÇÃO LOGISTICO PLENO (SP) | LOTS GROUP
+gupy-12636717	1	Gupy	1	Analista de Programação Logístico
+catho-38903695	1	Catho	0	Analista de projeto e desenvolvimento Júnior
+infojobs-12100125	1	InfoJobs	0	Analista De Projetos - Produtos
+gupy-12732876	1	Gupy	0	Analista de Projetos - Programa Empreendedorismo
+solides-UWT1zdVRdE	1	Sólides	1	Analista de Projetos - Rede ICC Saúde
+catho-38816252	1	Catho	0	Analista de Projetos - Segurança Eletrônica
+solides-933575	1	Sólides	0	ANALISTA DE PROJETOS DE AUTOMAÇÃO - RIO DE JANEIRO/RJ
+solides-933993	1	Sólides	0	ANALISTA DE PROJETOS DE AUTOMAÇÃO - SÃO PAULO/SP
+infojobs-12059717	2	Catho/InfoJobs	0	Analista De Projetos De Infraestrutura SR
+gupy-12664993	1	Gupy	1	Analista de Projetos de Integração de Sistemas- Vaga afirmativa PCD
+solides-765562	1	Sólides	2	ANALISTA DE PROJETOS E AUTOMAÇÃO
+infojobs-12107877	1	InfoJobs	1	Analista De Projetos E Desenvolvimento De Conteúdo Educacional (B2B) - N1
+infojobs-12079978	2	Catho/InfoJobs	1	Analista De Projetos E Desenvolvimento De Produto Júnior
+solides-942810	1	Sólides	3	Analista de Projetos e Processos
+catho-38966052	1	Catho	0	Analista de Projetos e Processos de Desenvolvimento de Produtos
+solides-906009	1	Sólides	0	ANALISTA DE PROJETOS E PRODUTO
+infojobs-11919920	2	Catho/InfoJobs	2	ANALISTA DE PROJETOS E SISTEMAS
+gupy-12629893	1	Gupy	2	Analista de Projetos e Sistemas II (Governança Corporativa)
+catho-38479085	1	Catho	4	Analista de Projetos Júnior
+catho-38210935	1	Catho	3	Analista de Projetos Logísticos JR (PCD)
+catho-38752436	1	Catho	1	Analista de Projetos Produtos
+gupy-12320914	2	Gupy	3	Analista de Projetos Sênior
+infojobs-12132112	2	Catho/InfoJobs	0	Analista De Propostas De Sistemas De Proteção E Controle Pleno
+catho-38323218	1	Catho	1	Analista de Prospecção e Desenvolvimento de Vendas (SDR)
+solides-925420	1	Sólides	1	Analista de Proteção e Privacidade de Dados PL
+gupy-12668217	1	Gupy	0	Analista de Práticas de Qualidade e Segurança de Serviços Próprios
+infojobs-12068039	1	InfoJobs	0	Analista De Pré-Venda De TI Com Ênfase Em Licitações
+solides-942553	1	Sólides	1	Analista de Pré-Vendas (SDR/BDR) - Serviços e Produtos de TI
+gupy-12761705	1	Gupy	0	Analista de Pré-Vendas Pleno (Desenvolvimento Comercial B2B)
+catho-38416288	1	Catho	1	Analista de pós vendas - Externo (Equipamento de rastreamento e segurança)
+solides-909286	1	Sólides	4	ANALISTA DE QUALIDADE
+infojobs-12093074	2	Catho/InfoJobs	0	Analista De Qualidade (Experiência Com A Plataforma Reclame Aqui/ Redes Sociais)
+solides-545191	1	Sólides	1	Analista de Qualidade - Fábrica de Produtos de Iluminação
+gupy-12662176	1	Gupy	2	Analista de Qualidade com foco em Dados e Planejamento (Temporário)
+gupy-12626103	1	Gupy	6	Analista de Qualidade de Testes Pleno
+gupy-12518094	1	Gupy	1	ANALISTA DE QUALIDADE E PROCESSOS DE REDE
+infojobs-12066823	2	Catho/InfoJobs	1	Analista De Qualidade Operacional De Infraestrutura
+gupy-12770751	1	Gupy	5	Analista de Qualidade PL
+gupy-12663711	1	Gupy	3	Analista de Qualidade Sênior
+gupy-12739775	1	Gupy	6	ANALISTA DE QUALIDADE SÊNIOR (bondy) - VAGA TESTE
+infojobs-12127342	1	InfoJobs	1	Analista De R&S (Suporte A Consultorias Parceiras) - Jurubatuba/SP
+catho-38266854	1	Catho	0	Analista de Recrutamento e Seleção CRP Ativo (RS e Testes)
+gupy-12545497	1	Gupy	2	Analista de Recuperação de Crédito PF (foco em dados)
+solides-wESt6blNC2	1	Sólides	1	Analista de Recursos Humanos (Generalista) - Rede ICC Saúde
+infojobs-11996099	1	InfoJobs	0	Analista De Recursos Humanos - Area De Desenvolvimento
+solides-892330	1	Sólides	0	Analista de Recursos Humanos - Atração e Desenvolvimento de Talentos
+catho-38097621	1	Catho	0	Analista de Recursos Humanos - Desenvolvimento de Pessoas
+gupy-12367604	1	Gupy	1	Analista de Recursos Humanos - Generalista com Foco em Desenvolvimento
+infojobs-12143641	2	Catho/InfoJobs	1	Analista De Recursos Humanos - Treinamento E Desenvolvimento
+gupy-12681070	1	Gupy	1	ANALISTA DE RECURSOS HUMANOS PL (Treinamento&Desenvolvimento)
+gupy-12650283	1	Gupy	1	Analista de Recursos Humanos SR - Treinamento & Desenvolvimento
+gupy-12438717	1	Gupy	1	Analista de Recursos Humanos Sênior - Desenvolvimento Humano Organizacional
+solides-9075	1	Sólides	1	Analista de recursos humanos treinamento e desenvolvimento
+solides-765479	1	Sólides	1	Analista de Rede sociais - Junior
+gupy-4443578	7	Catho/Gupy/Sólides	1	Analista de Redes Sociais
+catho-38869018	1	Catho	0	Analista de Redes Sociais Pleno
+gupy-12757811	1	Gupy	0	Analista de Redes Sociais | Social Media na Toda Up
+solides-914656	1	Sólides	0	Analista de Registro (Certificado Digital)
+solides-775888	1	Sólides	3	ANALISTA DE REGRAS E PROCESSOS - PLENO
+solides-eDgDB9CRCx	1	Sólides	0	ANALISTA DE RELACIONAMENTO - SUPORTE BASICO
+infojobs-12110485	5	Catho/InfoJobs	0	Analista De Relacionamento E Suporte Ao Cliente
+solides-940261	1	Sólides	1	Analista de Relacionamento e Suporte Estratégico - Sênior
+solides-930597	1	Sólides	0	Analista de Relacionamento Junior - Backup Compartilhadas
+gupy-12618585	1	Gupy	1	Analista de Relacionamento – Certificado Digital
+catho-37843997	1	Catho	0	Analista de Relacionamento, Suporte e Treinamento
+solides-942812	1	Sólides	3	Analista de Revops
+gupy-12520912	1	Gupy	6	Analista de RevOps Senior
+gupy-12288538	1	Gupy	4	Analista de Revops Senior (CRM)
+solides-634267	1	Sólides	1	Analista de RH (Teste)
+catho-38440476	1	Catho	0	Analista de Rh Jr ( TREINAMENTO E DESENVOLVIMENTO)
+infojobs-12100024	1	InfoJobs	0	Analista De RH Pleno - Rede Dor
+catho-38752355	1	Catho	0	Analista de RH Pleno Rede Dor
+gupy-12740250	1	Gupy	0	Analista de RH Sr | Programas de Talentos | Corporativo RJ
+solides-421606	1	Sólides	0	analista de rh teste
+solides-75693	1	Sólides	0	Analista de RH- TESTE
+gupy-12693665	1	Gupy	3	Analista de Risco (Dados e estatística) | Cresol Confederação - CSC
+solides-614829	1	Sólides	0	Analista de Risco - Programa Novos Talentos - Vaga Exclusiva para PCD
+gupy-12465755	1	Gupy	3	ANALISTA DE RISCO DE CRÉDITO II
+gupy-12170414	1	Gupy	4	Analista de Risco de Crédito Sênior (Parâmetros e Motor de Crédito)
+solides-71301	1	Sólides	0	Analista de Risco e Segurança
+catho-38141448	1	Catho	4	Analista de Riscos de Crédito Pleno - AFIRMATIVAS - PCD
+gupy-12562918	1	Gupy	1	Analista de Riscos e Controles Internos Júnior (Foco em Privacidade de Dados e LGPD)
+gupy-12500481	1	Gupy	3	Analista de Riscos Financeiros Pleno (Mercado e Liquidez)
+catho-38869265	1	Catho	1	Analista de RS (Suporte a Consultorias Parceiras) Jurubatuba/SP
+gupy-12714464	1	Gupy	1	ANALISTA DE SAÚDE (NÚCLEO DE SEGURANÇA DO PACIENTE)
+infojobs-12016738	2	Catho/InfoJobs	1	ANALISTA DE SAÚDE E SEGURANÇA
+gupy-11605890	1	Gupy	1	Analista de Saúde e Segurança do Trabalho
+catho-38253762	1	Catho	1	ANALISTA DE SAÚDE E SEGURANÇA PL
+gupy-12737737	1	Gupy	1	Analista de SC Infraestrutura I (Frota)
+gupy-12755471	1	Gupy	0	Analista de SC Infraestrutura II (Frota)
+solides-932008	1	Sólides	1	ANALISTA DE SEGURANCA JR
+solides-935595	2	Sólides	2	ANALISTA DE SEGURANÇA
+gupy-12477592	1	Gupy	1	Analista de Segurança (Frota - Mobilidade e transporte)
+infojobs-12049951	2	Catho/InfoJobs	1	Analista De Segurança Corporativa Pleno - Joinville/SC
+infojobs-12116199	2	Catho/InfoJobs	1	Analista De Segurança Corporativa Pleno - Linhares/ES
+gupy-12599918	1	Gupy	1	Analista de Segurança de Alimentos - Uberlândia
+infojobs-12141551	1	InfoJobs	1	Analista De Segurança De Alimentos Jr| Centro De Distribuição
+infojobs-11954273	2	Catho/InfoJobs	0	Analista De Segurança De Máquinas
+infojobs-11875254	2	Catho/InfoJobs	1	Analista De Segurança De Processos
+infojobs-12059964	2	Catho/InfoJobs	2	Analista De Segurança De Processos Jr
+solides-fOOXpVlLlu	1	Sólides	0	ANALISTA DE SEGURANÇA DE TRABALHO
+gupy-12693627	1	Gupy	2	Analista de Segurança do Produto Sênior - Meios de Pagamento
+gupy-12693633	1	Gupy	1	Analista de Segurança do Produto Sênior - Segmento PJ
+gupy-12701587	20	Catho/Gupy/InfoJobs/Sólides	1	Analista de Segurança do Trabalho
+gupy-12697705	1	Gupy	0	Analista de Segurança do Trabalho I | Agência Centro
+infojobs-12119278	3	Catho/InfoJobs	1	Analista De Segurança Do Trabalho Jr
+catho-38503893	1	Catho	0	Analista de Segurança do Trabalho PL
+gupy-12740470	1	Gupy	0	Analista de Segurança do Trabalho Pl.
+gupy-12316673	1	Gupy	1	Analista de Segurança do Trabalho Pleno
+infojobs-12039456	4	Catho/InfoJobs	1	Analista De Segurança Do Trabalho Pleno - Bofete/SP
+gupy-7354509	1	Gupy	1	Analista de Segurança do Trabalho | Sênior
+gupy-12716696	1	Gupy	1	Analista de Segurança Eletrônica S. (Sistema de Segurança Patrimonial)
+gupy-12432242	1	Gupy	0	Analista de Segurança Funcional (Safety)
+gupy-12775433	1	Gupy	0	Analista de Segurança III
+solides-902296	1	Sólides	3	ANALISTA DE SEGURANÇA INFORMAÇÃO PL
+gupy-12726134	1	Gupy	0	Analista de Segurança Patrimonial II
+catho-38049395	1	Catho	0	ANALISTA DE SEGURANÇA PATRIMONIAL JUNIOR - BELA VISTA / SP
+gupy-12746805	1	Gupy	1	ANALISTA DE SEGURANÇA PATRIMONIAL PL - EXTREMA MG
+gupy-12745063	1	Gupy	1	ANALISTA DE SEGURANÇA PATRIMONIAL PL - GUARULHOS
+infojobs-12113566	1	InfoJobs	0	Analista De Segurança Patrimonial Pleno - Viana/ES
+catho-38827464	1	Catho	1	Analista de Segurança Patrimonial Pleno Viana/ES
+gupy-12562922	1	Gupy	1	Analista de Segurança Patrimonial | Hospital Regional de Mato Grosso do Sul
+infojobs-11967400	1	InfoJobs	1	Analista De Segurança PL - Hidrolândia/GO
+catho-38198631	1	Catho	1	Analista de Segurança PL Hidrolândia/GO
+infojobs-12020667	1	InfoJobs	1	Analista De Segurança Pleno - Nova Santa Rita/RS
+catho-38430117	1	Catho	1	Analista de Segurança Pleno Nova Santa Rita/RS
+infojobs-12080410	6	Catho/InfoJobs	1	ANALISTA DE SEGURANÇA PRIVADA VIAMÃO
+gupy-11240709	1	Gupy	1	ANALISTA DE SEGURANÇA SÊNIOR
+gupy-11968858	2	Gupy	5	Analista de Segurança Telecom Sr
+gupy-12278790	1	Gupy	1	Analista de Segurança, Saúde e Meio Ambiente II
+gupy-12603238	1	Gupy	4	Analista de Seguros Pleno - Foco em dados e contratos
+gupy-12592498	1	Gupy	3	Analista de Serviços Financeiros Sr | Foco em Meios de Pagamentos
+gupy-12753667	1	Gupy	1	Analista de Sistema de Gestão - ALP
+infojobs-12103169	2	Catho/InfoJobs	1	Analista De Sistema De Gestão Da Qualidade (SGI) Sênior
+catho-37782037	1	Catho	1	Analista de Sistema de Gestão de Qualidade
+infojobs-11994778	1	InfoJobs	0	Analista De Sistema De Gestão De Qualidade Jr
+infojobs-12139083	10	Catho/InfoJobs	0	Analista De Sistema De Gestão De Qualidade Pleno
+solides-937839	2	Catho/Sólides	1	Analista de Sistema de Gestão Integrada
+gupy-12282990	1	Gupy	0	Analista de Sistema de Gestão Integrada I (Lucas do Rio Verde-MT)
+catho-38232700	1	Catho	1	Analista de Sistema de Gestão Integrado (SGI)
+infojobs-12090321	2	Catho/InfoJobs	1	Analista De Sistema De Gestão Senior
+solides-783070	1	Sólides	0	Analista de Sistemas de Baterias e Tração Elétrica
+catho-37890888	1	Catho	0	Analista de Sistemas de Gestão da Qualidade
+gupy-12724582	1	Gupy	1	Analista de Sistemas de Gestão Integrado Júnior - Nakata Extrema / MG
+catho-37891522	1	Catho	2	Analista de Sistemas de Gestão, Dados e Inteligência Artificial
+gupy-12171432	1	Gupy	1	Analista de Sistemas Fiscal e Tributário (ERP Senior)
+gupy-11660927	1	Gupy	3	Analista de sistemas PL (PROTHEUS | REFORMA TRIBUTÁRIA)
+infojobs-11539517	1	InfoJobs	0	Analista De Sourcing & Inteligência De Dados (Remoto) Residir No Norte Ou Nordeste Do Brasil
+infojobs-11925144	1	InfoJobs	0	Analista De Sucesso Do Cliente (Customer Success) - Analista De Relacionamento — Agência De Marketing Digital
+gupy-10661194	1	Gupy	0	Analista de Sucesso do Cliente com foco em Segurança do Trabalho (Banco de Talentos)
+gupy-12725817	1	Gupy	3	Analista de Sucesso do Cliente PL (Enablement)
+catho-38665963	1	Catho	3	Analista de Suport
+solides-939587	1	Sólides	0	Analista de Suporte a Motoristas Jr - 12x36
+solides-919307	1	Sólides	0	Analista de Suporte a Vendas Pleno
+infojobs-12149605	2	Catho/InfoJobs	1	Analista De Suporte Administrativo
+solides-935214	2	Sólides	1	Analista de Suporte Administrativo e Comercial
+solides-922833	13	Catho/InfoJobs/Sólides	1	Analista de Suporte ao Cliente
+catho-37958259	5	Catho	0	Analista de Suporte ao Cliente (SAC) Taboão da Serra
+solides-45384	1	Sólides	0	ANALISTA DE SUPORTE AO CLIENTE - CE
+solides-890568	1	Sólides	0	Analista de Suporte ao Cliente - Júnior
+infojobs-12010590	1	InfoJobs	0	Analista De Suporte Ao Cliente - Operação De Trade Marketing
+solides-915707	1	Sólides	0	Analista de Suporte ao Cliente - Pleno
+catho-38663617	1	Catho	1	Analista de Suporte ao Cliente - Sistema ERP
+infojobs-11677404	1	InfoJobs	0	ANALISTA DE SUPORTE AO CLIENTE E E-COMMERCE/ ASSISTENTE DE CUSTOMER EXPERIENCE (CX) E VENDAS | (PJ)
+infojobs-11899297	1	InfoJobs	0	Analista De Suporte Ao Cliente II
+infojobs-12149630	13	Catho/InfoJobs	0	Analista De Suporte Ao Cliente Multicanal
+infojobs-11876100	2	Catho/InfoJobs	0	Analista De Suporte Comercial
+solides-933938	1	Sólides	0	Analista de Suporte Comercial - Júnior
+gupy-12562366	1	Gupy	0	Analista de Suporte Comercial - Sucursal Curitiba | Vaga afirmativa para Pessoas com Deficiência
+gupy-12419636	1	Gupy	1	Analista de Suporte Comercial Júnior - Contrato Temporário
+gupy-12756854	1	Gupy	0	Analista de Suporte Comercial | Goiás
+gupy-12432874	1	Gupy	1	Analista de Suporte Comercial( RN)- Afirmativa para pessoas com Deficiência
+solides-659176	1	Sólides	0	Analista de Suporte de vendas
+infojobs-12045225	1	InfoJobs	0	Analista De Suporte De Vendas - PJ
+solides-ESoEEkeF6Y	1	Sólides	1	ANALISTA DE SUPORTE DE VENDAS E ORÇAMENTOS I
+infojobs-12016005	2	Catho/InfoJobs	1	Analista De Suporte De Vendas JR
+catho-38936928	1	Catho	2	Analista de Suporte Funcional / Analista de Tesouraria
+solides-432367	1	Sólides	0	ANALISTA DE SUPORTE PÓS VENDA FOTOVOLTAICO
+catho-37717464	1	Catho	0	ANALISTA DE SUPORTE TECNICO EM AUTOMAÇÃO INDUSTRIAL
+gupy-12689405	1	Gupy	1	Analista de Suporte Telecom Júnior/Pleno
+catho-38866009	1	Catho	1	ANALISTA DE SUPORTE TELECOMUNICAÇÕES NIVEL 1 E 2
+catho-38932622	1	Catho	0	Analista de Suporte Técnico (eletroeletronica)
+gupy-11541678	1	Gupy	0	Analista de Suporte Técnico Fotovoltaico - NEXEN
+catho-38950974	1	Catho	0	Analista de Supply Chain Pleno Cadastro de Produtos
+infojobs-12146704	1	InfoJobs	0	Analista De Supply Chain Pleno | Cadastro De Produtos
+solides-931726	2	Catho/Sólides	1	Analista de Suprimentos e Infraestrutura
+gupy-12689191	1	Gupy	3	ANALISTA DE SUPRIMENTOS E LOGÍSTICA SR
+gupy-12777429	1	Gupy	2	Analista de Suprimentos II (Aquisição de Materiais) | Supply Chain Analyst II
+gupy-12472180	1	Gupy	3	Analista de Suprimentos Jr. - Serviços
+gupy-12691595	1	Gupy	0	Analista de Suprimentos SR | Desenvolvimento Imobiliário
+gupy-12472645	1	Gupy	3	Analista de Suprimentos Sênior - Serviços
+solides-941022	1	Sólides	3	Analista de Sustentação
+gupy-12598257	1	Gupy	6	Analista de SysOps Sênior - GA
+catho-38224007	1	Catho	4	Analista de Telecom
+gupy-12023156	1	Gupy	4	Analista de Telecom e Redes Pleno (Vaga Mista)
+solides-935442	2	Catho/Sólides	4	ANALISTA DE TELEFONIA
